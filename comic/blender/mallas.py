@@ -4,6 +4,7 @@
 #   tema_cristal.py    'cristal'  cristal con bordes de luz, Cycles
 #   tema_arcilla.py    'arcilla'  diorama de arcilla blanca, todo malla, Cycles
 #   tema_cobalto.py    'cobalto'  diorama blanco y azul cobalto con materiales de BlenderKit (deriva de arcilla)
+#   tema_hormigon.py   'hormigon' estudio de hormigon con losas grafito flotantes y cintas naranjas (deriva de arcilla)
 # Los temas 'diorama' (arcilla y cobalto) no usan Grease Pencil: PincelMalla dibuja los adornos como placas con relieve.
 import math, os, random
 import bpy
@@ -12,8 +13,9 @@ from mathutils import Vector, Matrix
 import comic_parametros as CP
 import tecnico as T
 
-MODULOS = {"toon": "tema_cyberpunk", "cristal": "tema_cristal", "arcilla": "tema_arcilla", "cobalto": "tema_cobalto"}
-DIORAMAS = ("arcilla", "cobalto")
+MODULOS = {"toon": "tema_cyberpunk", "cristal": "tema_cristal", "arcilla": "tema_arcilla", "cobalto": "tema_cobalto",
+           "hormigon": "tema_hormigon"}
+DIORAMAS = ("arcilla", "cobalto", "hormigon")
 
 def estilo():
     """Valor de TEMA["piezas"]: 'toon' (cyberpunk), 'cristal', 'arcilla' o 'cobalto'."""
@@ -384,6 +386,15 @@ class PincelMalla:
         ob = bpy.data.objects.new(self.nombre, me); col_.objects.link(ob)
         return ob
 
+def letrero(p, ad, M, vista, col_):
+    """Letrero de los dioramas (componentes.cartel) en el sitio del adorno 'cartel'. Devuelve (objeto, puntos que ocupa)."""
+    import componentes as CO
+    sup, W, H, N = T.cara_local(p, ad["cara"], vista, M); xc, yc = (ad["u"] - 0.5) * W, (ad["v"] - 0.5) * H
+    top, P0, s, dere, arr = T._cartel(sup, xc, yc, ad["ancho"] * W, ad["alto"] * H, vista, ad.get("poste", 0.0))
+    s *= 0.92
+    ob = CO.cartel(p["id"] + "_cartel", P0, top, s, dere, arr, vista, CO.acento_de(dict(p, color=ad["color"] if ad["color"] != T.TEMA.get("secundario") else p["color"])), col_, ad.get("icono"), ad.get("texto"))
+    return ob, [P0 + dere * (s * x) + arr * (s * y) for x in (-0.6, 0.6) for y in (-0.5, 0.5)]
+
 def adornos_pieza(p, ob, col_, params):
     """Adornos (o el detalle generico) de la pieza como malla hija de la pieza. Devuelve puntos extra (carteles).
     Los carteles van en un objeto hijo aparte con LIMIT_ROTATION en espacio de mundo para quedar estaticos si la pieza gira."""
@@ -392,8 +403,10 @@ def adornos_pieza(p, ob, col_, params):
     ads = p.get("_adornos") or []
     sup_ads = [a for a in ads if a.get("tipo") != "cartel"]
     carteles = [a for a in ads if a.get("tipo") == "cartel"]
+    if p.get("_componente"): sup_ads = []                         # el modelo ya trae su detalle
     pin = PincelMalla(p["id"] + "_adornos", vista); extra = []
-    if ads:
+    if p.get("_componente"): pass
+    elif ads:
         extra += T.dibujar_adornos(dict(p, _adornos=sup_ads), M, pin, vista, p["color"], surcos=True) or []
     elif p["forma"] not in ("manguera", "varilla", "muelle", "peana", "icono") and p["material"] not in ("transparente", "liquido"):
         T.detalles(p, M, pin, vista)
@@ -401,9 +414,11 @@ def adornos_pieza(p, ob, col_, params):
     if a is not None:
         hijo(a, ob)
     if carteles:
-        pin_c = PincelMalla(p["id"] + "_cartel", vista)
-        extra += T.dibujar_adornos(dict(p, _adornos=carteles), M, pin_c, vista, p["color"], surcos=False) or []
-        ac = pin_c.objeto(col_)
+        if T.TEMA.get("foto") and diorama(): ac, ext = letrero(p, carteles[0], M, vista, col_); extra += ext
+        else:
+            pin_c = PincelMalla(p["id"] + "_cartel", vista)
+            extra += T.dibujar_adornos(dict(p, _adornos=carteles), M, pin_c, vista, p["color"], surcos=False) or []
+            ac = pin_c.objeto(col_)
         if ac is not None:
             piv = Vector((p["x"], p["y"], p["z"]))
             ac.data.transform(Matrix.Translation(-piv))

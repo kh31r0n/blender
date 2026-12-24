@@ -10,7 +10,7 @@ import {Curso, Motion} from '../tipos';
 
 const D = datos as Motion;
 const C = D.curso as Curso;
-const K = C.colores;
+const K = (C?.colores ?? {}) as Curso['colores'];     // este modulo se carga tambien al renderizar paneles, subtitulos... (sin datos de curso)
 const W = D.ancho, H = D.alto, FPS = D.fps;
 const F = 'Plus Jakarta Sans';
 const s = (n: number) => n / FPS;

@@ -71,9 +71,35 @@ def _cifra_norm(s):
 # ---------------------------------------------------------------- motion.json
 def banda(params):
     w, h, _ = CP.resolucion(params)
-    p = float(params.get("tam_panel", 0.40))
+    p = CP.tam_panel(params)
     if params.get("orientacion") == "vertical": return dict(x=0, y=0, w=w, h=round(h * p))
     return dict(x=0, y=0, w=round(w * p * 0.95), h=h)
+
+def _vocabulario(guion):
+    """{palabra normalizada: como se escribe en la voz} para devolver al titular sus mayusculas (MCP, Jira) y minusculas."""
+    out = {}
+    for e in guion["escenas"]:
+        for ln in e.get("lineas") or []:
+            for i, w in enumerate(CP._palabras(ln["texto"])):
+                k = CP._norm_palabra(w); w = w.strip("¿?¡!.,;:«»\"()")
+                if k and (k not in out or (i and w.islower())): out[k] = w
+    return out
+
+def _natural(w, dicha, sueltas):
+    """Palabra del titular (suele venir en mayusculas) como se escribe normalmente, con sus signos."""
+    base = (dicha or "").strip("¿?¡!.,;:«»\"()"); base = base if CP._norm_palabra(base) == CP._norm_palabra(w) else sueltas.get(CP._norm_palabra(w), "")
+    if not base: base = w.strip("¿?¡!.,;:") if any(c.isdigit() for c in w) else w.strip("¿?¡!.,;:").lower()
+    if base[:1].isupper() and base[1:].islower() and (sueltas.get(CP._norm_palabra(w)) or base).islower(): base = base.lower()      # mayuscula solo por ir tras un punto
+    m = re.match(r"^([¿¡]*).*?([?!.,;:]*)$", w); return m.group(1) + base + m.group(2)
+
+def etiquetar(v, e, guion):
+    """Un contador sin etiqueta no dice nada: se toma la del dato del guion con el mismo valor; si no hay, el panel queda en titular."""
+    if (v.get("etiqueta") or "").strip(): return
+    c = guion.get("comparativa") or {}; vals = [str(x) for x in (v.get("valor"), v.get("hasta")) if x]
+    cand = [(d.get("etiqueta"), [str(d.get("valor")), str(d.get("hasta"))]) for d in e.get("datos") or []]
+    cand += [(i.get("etiqueta"), [str(i.get("valor"))]) for i in (c.get("items") or c.get("barras") or []) if isinstance(i, dict)]
+    v["etiqueta"] = next((t for t, xs in cand if t and set(xs) & set(vals)), "")
+    if not v["etiqueta"]: v["tipo"] = "ninguno"
 
 def construir_motion(guion, tiempos, paneles, params):
     w, h, _ = CP.resolucion(params)
@@ -87,7 +113,7 @@ def construir_motion(guion, tiempos, paneles, params):
     for eid in orden:            # escena desde la que se ve la cinta de pasos
         e = escenas[eid]
         if (e.get("paso") or e.get("ciclo_rapido")) and primero_ciclo is None: primero_ciclo = orden.index(eid)
-    salida = []
+    salida = []; sueltas = _vocabulario(guion)
     for p in sorted(paneles, key=lambda q: orden.index(q["escena"])):
         eid = p["escena"]; e = escenas[eid]; te = tes.get(eid)
         if te is None: continue
@@ -102,10 +128,13 @@ def construir_motion(guion, tiempos, paneles, params):
             if i is not None: usadas.add(i); f = voz[i][1] - 1        # un fotograma antes de que suene
             else: f = (ult + 3) if ult is not None else f0 + 4
             f = max(f0 + 2, f if ult is None else max(f, ult + 2))
-            pal.append(dict(t=w_, f=min(f, f1 - 6), clave=CP._norm_palabra(w_) in claves)); ult = f
+            if CP.editorial(params): f = min(f, f0 + int(0.42 * (f1 - f0)) + 3 * len(pal))         # sin sonido tambien se lee: encendido antes de la mitad
+            pal.append(dict(t=w_, tn=_natural(w_, voz[i][0] if i is not None else None, sueltas), f=min(f, f1 - 6), clave=CP._norm_palabra(w_) in claves)); ult = f
+        if pal: pal[0]["tn"] = re.sub(r"^([¿¡]?)(.)", lambda m: m.group(1) + m.group(2).upper(), pal[0]["tn"])
         # ---- visual: aparece pronto (con la primera palabra del titular o al 25 % de la escena, lo que llegue antes) y
         # su accion (el contador rueda, las barras crecen, la aguja gira) cuando la voz dice su cifra o su etiqueta
         v = dict(p["visual"]); f_num = f_etq = None
+        if CP.editorial(params) and v["tipo"] == "contador": etiquetar(v, e, guion)
         objetivos = [x for x in (v.get("valor"), v.get("hasta")) if x] + [it.get("valor") for it in v.get("items") or []]
         cifras = {c for c in (_cifra_norm(x) for x in objetivos) if c is not None}
         for wv, fw in voz:
@@ -141,7 +170,7 @@ def construir_motion(guion, tiempos, paneles, params):
         else: tramos.append(dict(inicio=p["inicio"], fin=p["fin"]))
     for t in tramos: t.update(entra=True, sale=t["fin"] < frames - 1)
     tema = params.get("tema") or "clasico"
-    return dict(ancho=w, alto=h, fps=fps, frames=frames, orientacion=params.get("orientacion", "horizontal"), banda=banda(params),
+    return dict(diseno="editorial" if CP.editorial(params) else None, ancho=w, alto=h, fps=fps, frames=frames, orientacion=params.get("orientacion", "horizontal"), banda=banda(params),
                 paleta=CP.PALETA_PANELES.get(tema, CP.PALETA_PANELES["cyberpunk"]), icono_flujo=params.get("icono_flujo", "sobre"),
                 tramos=tramos, paneles=salida)
 

@@ -11,6 +11,7 @@
 #   modelo         (estilo tecnico) busca un modelo prediseñado (Poly Haven / Sketchfab), Gemini elige, se descarga y se
 #                  convierte en partes -> modelo/partes.json. Con --modelo-3d auto|polyhaven:<id>|<url Sketchfab>|<archivo>
 #   0 guion        descripcion -> guion.json (Gemini). --audio: el guion se escribe sobre tu audio. --ejemplo: sin IA
+#     arte         (temas arcilla, cobalto y hormigon) director de arte: camara y componentes por escena -> arte.json. --sin-ia: por reglas
 #   1 objetos      dibuja con Grease Pencil los objetos que pide el guion        -> 01_objetos.blend
 #   2 rig          esqueleto para cada personaje y elemento                      -> 02_rig.blend
 #   3 audio        voces Gemini TTS (o --audio propio transcrito)               -> tiempos.json + audio/
@@ -52,6 +53,7 @@ import paneles_mc as PM
 import subtitulos_mc as SM
 import marca as MA
 import anuncio as AN
+import arte as DA
 import parabola as PA
 import remake as RM
 
@@ -60,7 +62,7 @@ SCRIPTS = os.path.join(COMIC, "blender")
 PROYECTOS = os.path.join(COMIC, "proyectos")
 UA = {"User-Agent": "agente-comic-blender/1.0"}
 
-ETAPAS = ["modelo", "guion", "detalles", "objetos", "rig", "audio", "paneles", "subtitulos", "animacion", "efectos", "previa", "render", "montaje", "miniatura", "publicacion"]
+ETAPAS = ["modelo", "guion", "detalles", "arte", "objetos", "rig", "audio", "paneles", "subtitulos", "animacion", "efectos", "previa", "render", "montaje", "miniatura", "publicacion"]
 NUMEROS = {"0": "guion", "1": "objetos", "2": "rig", "3": "audio", "4": "animacion", "5": "render"}
 
 # ================================================================ utilidades
@@ -708,6 +710,21 @@ def ajustar_maqueta(pr):
         for a in av: log(f"    maqueta: {a}")
     return av
 
+def textura_ambientcg(id_, res="2K"):
+    """Textura PBR de ambientCG (CC0) en descargas/ambientcg/<id>/, una sola vez. Sin red, el tema sigue con su material de reserva."""
+    d = os.path.join(CP.DESCARGAS, "ambientcg", id_)
+    if glob.glob(os.path.join(d, "*_NormalGL.jpg")): return d
+    z = os.path.join(CP.DESCARGAS, "ambientcg", f"{id_}_{res}-JPG.zip")
+    try:
+        if not os.path.exists(z): descargar(f"https://ambientcg.com/get?file={id_}_{res}-JPG.zip", z)
+        os.makedirs(d, exist_ok=True)
+        with zipfile.ZipFile(z) as f:
+            for n in f.namelist():
+                if n.lower().endswith(".jpg") and os.path.basename(n) == n: f.extract(n, d)
+        log(f"    ambientCG {id_} (CC0) en {os.path.relpath(d, CP.DESCARGAS)}")
+    except (OSError, zipfile.BadZipFile) as e: log(f"    aviso: sin la textura {id_} ({e}); material procedural")
+    return d
+
 def modo_objetos(op, pr=None, previa=None):
     pr = pr or abrir_o_crear(op); pr.necesita("guion")
     ajustar_maqueta(pr)
@@ -715,6 +732,9 @@ def modo_objetos(op, pr=None, previa=None):
     if es_tecnico(pr) and (CP.TEMAS_TECNICOS.get(tema) or {}).get("blenderkit"):
         import blenderkit as BK                   # materiales de BlenderKit del tema (cobalto): se bajan una vez
         for k, v in BK.bajar_tema(tema).items(): log(f"    BlenderKit {k}: {os.path.relpath(v, CP.DESCARGAS)}")
+    for k in ("hormigon_pbr", "normal"):              # texturas con mapa de normales del tema (CC0): se bajan una vez
+        tx = es_tecnico(pr) and (CP.TEMAS_TECNICOS.get(tema) or {}).get(k)
+        if tx: textura_ambientcg(tx["id"], tx["res"])
     log("[1 objetos] " +("dibujando las piezas, sus versiones de rayos X y el entorno" if es_tecnico(pr) else "dibujando escenarios, elementos y personajes con Grease Pencil"))
     inf = etapa_blender(pr, "objetos", "b_objetos.py", None, "01_objetos.blend", extra=["--previa", previa, "--frames", "1"] if previa else ())
     for a in inf.get("avisos_adornos") or []: log(f"    aviso: {a}")
@@ -831,6 +851,36 @@ def modo_detalles(op, pr=None, completar=None):
     except Exception as e:
         log(f"    (sin comparativa: {e})")
     return lista
+
+def _corto(e):
+    """Error de Vertex en una linea: el mensaje, sin el JSON."""
+    m = re.search(r'"message": "([^"]+)"', str(e)); return (m.group(1) if m else str(e)).split(". ")[0][:180]
+
+def modo_arte(op, pr=None, rehacer=True):
+    """Director de arte (dioramas): modelo 3D de cada pieza y plano de cada escena -> arte.json. Con --sin-ia o --ejemplo, por reglas."""
+    pr = pr or abrir_o_crear(op); pr.necesita("guion")
+    if not DA.activo(pr.params): raise SystemExit("El modo arte es para los temas de maqueta fotografiada: " + ", ".join(k for k, t in CP.TEMAS_TECNICOS.items() if t.get("foto")))
+    g = leer(pr.p("guion.json")); ad = leer(pr.archivo("detalles")).get("adornos", []) if pr.archivo("detalles") and os.path.exists(pr.archivo("detalles")) else []
+    base = DA.por_reglas(g, ad)
+    if op.ejemplo or getattr(op, "sin_ia", False): datos, av = DA.validar({}, g, base); origen = "reglas"
+    else:
+        log(f"[arte] {op.modelo} elige el modelo de cada pieza y el plano de cada escena")
+        try:
+            bruto, meta = IA.llamar(op, [{"text": f"TEMA: {CP.tema_tecnico(pr.params)['desc']}\nFORMATO: {pr.params['orientacion']}\n\n{DA.texto(g, ad)}"}], DA.SISTEMA, DA.esquema(g), 0.4)
+            datos, av = DA.validar(bruto, g, base); origen = "ia"; registrar_ia(pr, "arte", meta, avisos=av)
+        except IA.ErrorIA as e:
+            log(f"    (Gemini fallo: {_corto(e)}; arte por reglas)"); datos, av = DA.validar({}, g, base); origen = "reglas"
+    for a in av[:8]: log(f"    aviso: {a}")
+    guardar_arte(pr, datos, origen)
+    por = {}
+    for c in datos["componentes"]: por.setdefault(c["modelo"], []).append(c["pieza"])
+    log("    modelos: " + "; ".join(f"{k} ({len(v)})" for k, v in por.items()))
+    for e in datos["escenas"]: log(f"    {e['id']:2d}. {e.get('plano', '-'):8s} {e.get('objetivo', '-'):20s} {e.get('movimiento', '-'):8s} {e.get('intencion', '')[:80]}")
+    if rehacer: modo_objetos(op, pr)
+    return datos
+
+def guardar_arte(pr, datos, origen):
+    archivar(pr.dir, "arte.json"); escribir(pr.p("arte.json"), datos); pr.registrar("arte", pr.p("arte.json"), origen=origen, componentes=len(datos["componentes"]), escenas=len(datos["escenas"]))
 
 def modo_rig(op, pr=None):
     pr = pr or abrir_o_crear(op); ent = pr.necesita("objetos")
@@ -1013,7 +1063,7 @@ def esquema_revision(tec=False):
 def render_previa(pr, n):
     ent = pr.necesita("efectos"); carpeta = pr.p(f"previa/iter_{n}")
     if os.path.exists(carpeta): carpeta = ruta_nueva(carpeta)
-    inf = blender("b_render.py", ["--proyecto", pr.dir, "--fotogramas", "auto", "--carpeta", carpeta, "--calidad", "previa"], blend=ent)
+    inf = blender("b_render.py", ["--proyecto", pr.dir, "--fotogramas", "auto", "--carpeta", carpeta, "--calidad", "previa"] + (["--metricas", "1"] if DA.activo(pr.params) else []), blend=ent)
     hoja = os.path.join(carpeta, "hoja.png")
     imgs = [i["png"] for i in inf.get("imagenes", [])]
     capas = [c for c in (paneles_vigentes(pr), subtitulos_vigentes(pr)) if c]
@@ -1038,7 +1088,68 @@ def render_previa(pr, n):
                            check=True, capture_output=True)
     except Exception as e:
         log(f"    (sin hoja de contactos: {e})")
+    escribir(os.path.join(carpeta, "imagenes.json"), inf.get("imagenes", []))
     return imgs, carpeta, hoja
+
+def medir_previa(pr, carpeta):
+    """Fallos medidos de la previa: (graves, leves) como [(escena, texto)], sin contar paneles ni subtitulos en los pixeles."""
+    g = leer(pr.p("guion.json")); arte = {e["id"]: e for e in (leer(pr.archivo("arte")) if pr.archivo("arte") else {}).get("escenas", [])}; G, L = [], []
+    vert = pr.params.get("orientacion") == "vertical"; con = set(CP.escenas_con_panel(g, pr.params)) if paneles_vigentes(pr) else set(); esc = {e["id"]: e for e in g["escenas"]}
+    z = CP.zona_subtitulos(pr.params) if subtitulos_vigentes(pr) else None; h = CP.resolucion(pr.params)[1]
+    for i in leer(os.path.join(carpeta, "imagenes.json")):
+        if "metricas" not in i: continue
+        e = esc[i["escena"]]; e = dict(e, camara=dict(e["camara"], **{k: v for k, v in arte.get(e["id"], {}).items() if k in ("plano", "objetivo", "objetivos")}))
+        zonas = dict(panel=CP.tam_panel(pr.params) if vert and e["id"] in con else 0.0)
+        if z: zonas["subtitulos"] = (1 - (z["y"] + z["alto"] / 2) / h, 1 - (z["y"] - z["alto"] / 2) / h)
+        gr, le = DA.fallos(e, i["metricas"], DA.pixeles(i["png"]), zonas); G += [(e["id"], t) for t in gr]; L += [(e["id"], t) for t in le]
+    return G, L
+
+def previa_arte(op, pr):
+    """Previa de los dioramas: mide cada fotograma, Gemini puntua con rubrica y referencia, y se corrige arte.json (camara y
+    modelos), no el guion. La nota tiene el techo de los fallos medidos; una correccion que empeora se deshace."""
+    iteraciones = max(1, op.iteraciones); mejor = None
+    for n in range(1, iteraciones + 1):
+        log(f"[previa] iteracion {n}: un fotograma por escena, con medidas"); imgs, carpeta, hoja = render_previa(pr, n); pr.registrar("previa", carpeta, imagenes=len(imgs))
+        g = leer(pr.p("guion.json")); G, L = medir_previa(pr, carpeta); ns = len(g["escenas"])
+        log(f"    {len(imgs)} imagenes en {carpeta}  (hoja: {hoja})\n    medidas: {len(G)} fallos graves y {len(L)} leves (techo de nota {DA.techo(G, L, ns)})")
+        for i, t in (G + L)[:14]: log(f"      - escena {i}: {t}")
+        arte = leer(pr.archivo("arte")) if pr.archivo("arte") else DA.validar({}, g, DA.por_reglas(g))[0]
+        if op.sin_revision or op.ejemplo:
+            escribir(os.path.join(carpeta, "revision.json"), dict(graves=G, leves=L, techo=DA.techo(G, L, ns))); return
+        ref = CP.tema_tecnico(pr.params).get("referencia_revision"); ref = os.path.join(COMIC, "referencias", ref) if ref else None
+        medidos = "\n".join(f"- escena {i} [{'GRAVE' if (i, t) in G else 'leve'}]: {t}" for i, t in G + L) or "- ninguno"
+        partes = [{"text": f"TEMA: {CP.tema_tecnico(pr.params)['desc']}\n\n{DA.texto(g)}\n\nARTE APLICADO\n{json.dumps(arte, ensure_ascii=False)}\n\nRUBRICA\n"
+                           + "\n".join(f"- {k}: {v}" for k, v in DA.RUBRICA.items()) + f"\n\nFALLOS MEDIDOS\n{medidos}\n\n"
+                           + ("La franja de datos de arriba y los subtitulos son capas de Motion Canvas: su texto no sale de aqui.\n" if paneles_vigentes(pr) else "")
+                           + ("La PRIMERA imagen es la REFERENCIA de acabado (no es una escena: compara nivel, no contenido). " if ref else "") + f"Siguen {len(imgs)} imagenes, una por escena y en orden."}]
+        if ref and os.path.exists(ref): partes.append(IA.imagen(ref, "image/png" if ref.endswith("png") else "image/jpeg"))
+        log(f"    revision de {op.modelo}…")
+        try: rev, meta = IA.llamar(op, partes + [IA.imagen(i) for i in imgs], DA.SISTEMA_REVISION, DA.esquema_revision(g), 0.2)
+        except IA.ErrorIA as e:                              # sin Gemini siguen valiendo las medidas: se corrigen los fallos graves por reglas
+            log(f"    (Gemini fallo: {_corto(e)}; sin nota, solo medidas)"); escribir(os.path.join(carpeta, "revision.json"), dict(graves=G, leves=L, techo=DA.techo(G, L, ns), error=_corto(e)))
+            nuevo = DA.validar(dict(escenas=DA.arreglo_por_reglas(g, arte, G)), g, arte)[0] if G else arte
+            if nuevo == arte or n == iteraciones: return
+            guardar_arte(pr, nuevo, f"medidas {n}"); reconstruir_imagen(op, pr); continue
+        fin = DA.nota_final(rev, G, L, ns); rev.update(fin, graves=G, leves=L); escribir(os.path.join(carpeta, "revision.json"), rev)
+        registrar_ia(pr, "revision", meta, iteracion=n, problemas=rev.get("problemas"), notas=rev.get("notas"), puntuacion=fin["nota"])
+        log(f"    nota {fin['nota']}/10 (techo {fin['techo']}), cumple={fin['cumple']}: " + ", ".join(f"{k} {v:g}" for k, v in rev["notas"].items()))
+        for p in rev.get("problemas", [])[:10]: log(f"      - escena {p['escena']} ({p['gravedad']}): {p['defecto']} -> {p['arreglo']}")
+        if rev.get("cambio_guion"): log(f"    propuesta para el guion (no se aplica sola): {rev['cambio_guion']}")
+        if mejor and fin["nota"] < mejor[0]:
+            log(f"    la correccion empeoro ({fin['nota']} < {mejor[0]}): vuelvo al arte anterior"); guardar_arte(pr, mejor[1], "restaurado"); reconstruir_imagen(op, pr); return
+        mejor = (fin["nota"], arte)
+        if fin["cumple"]: return
+        cambio = rev.get("arte") or {}; tocadas = {e.get("id") for e in cambio.get("escenas") or []}
+        cambio["escenas"] = (cambio.get("escenas") or []) + [e for e in DA.arreglo_por_reglas(g, arte, G) if e["id"] not in tocadas]
+        nuevo, av = DA.validar(cambio, g, arte)
+        for a in av[:6]: log(f"    aviso: {a}")
+        if nuevo == arte: log("    sin cambios de arte que aplicar"); return
+        if n == iteraciones:
+            escribir(os.path.join(carpeta, "arte_propuesto.json"), nuevo); log(f"    (ultima iteracion: la propuesta queda en {carpeta}/arte_propuesto.json sin aplicar)"); return
+        guardar_arte(pr, nuevo, f"revision {n}"); log("    aplicado el arte corregido; rehago la imagen (voces, paneles y subtitulos no cambian)"); reconstruir_imagen(op, pr)
+
+def reconstruir_imagen(op, pr):
+    modo_objetos(op, pr); modo_rig(op, pr); modo_animacion(op, pr); modo_efectos(op, pr)
 
 def reconstruir(op, pr):
     if es_tecnico(pr) and pr.archivo("detalles") and not op.ejemplo and not getattr(op, "sin_detalles", False):
@@ -1052,6 +1163,7 @@ def reconstruir(op, pr):
 
 def modo_previa(op, pr=None):
     pr = pr or abrir_o_crear(op)
+    if es_tecnico(pr) and DA.activo(pr.params) and not tiene_modelo(pr): return previa_arte(op, pr)
     iteraciones = max(1, op.iteraciones)
     mejor = None                  # (puntuacion, guion): una correccion que empeora se deshace
     for n in range(1, iteraciones + 1):
@@ -1554,7 +1666,8 @@ def modo_todo(op):
     if es_tecnico(pr) and getattr(op, "modelo_3d", None) and not tiene_modelo(pr): modo_modelo(op, pr)
     pr = modo_guion(op, pr)
     if es_tecnico(pr) and not getattr(op, "sin_detalles", False): modo_detalles(op, pr)     # adornos + objetos
-    else: modo_objetos(op, pr)
+    elif not DA.activo(pr.params): modo_objetos(op, pr)
+    if DA.activo(pr.params): modo_arte(op, pr)                                             # modelos y planos + objetos
     modo_rig(op, pr); modo_audio(op, pr)
     if es_tecnico(pr) and CP.paneles_activos(pr.params): modo_paneles(op, pr)
     if CP.subtitulos_activos(pr.params): modo_subtitulos(op, pr)
@@ -2408,7 +2521,7 @@ MODOS_RUTA = dict(datos=ruta_datos, mapa=ruta_mapa, estado=ruta_estado, guion=ru
 def main():
     ap = argparse.ArgumentParser(description="Agente de animacion de comic con Grease Pencil (Blender + Gemini)",
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("modo", help="materiales, biblioteca, modelo, guion(0), detalles, enriquecer, objetos(1), rig(2), audio(3), paneles, subtitulos, animacion(4), efectos, previa, render(5), montaje, miniatura, publicacion, todo, estado. "
+    ap.add_argument("modo", help="materiales, biblioteca, modelo, guion(0), detalles, arte, enriquecer, objetos(1), rig(2), audio(3), paneles, subtitulos, animacion(4), efectos, previa, render(5), montaje, miniatura, publicacion, todo, estado. "
                     "Estilo anuncio: productos, guion, musica, objetos, animacion, textos, previa, render, montaje, publicacion, todo, estado. "
                     "Estilo parabola: catalogo, guion, cita (cambia solo la cita: NVI), fidelidad, personajes, audio, efectos, musica, escena, animacion, subtitulos, textos, "
                     "previa, render, montaje, publicacion, todo (hasta la previa), estado")
@@ -2447,7 +2560,7 @@ def main():
     op = ap.parse_args()
     modo = NUMEROS.get(op.modo, op.modo)
     funciones = {"materiales": modo_materiales, "biblioteca": modo_biblioteca, "modelo": modo_modelo, "guion": modo_guion, "objetos": modo_objetos,
-                 "detalles": modo_detalles, "enriquecer": modo_enriquecer, "rig": modo_rig, "audio": modo_audio, "paneles": modo_paneles, "subtitulos": modo_subtitulos, "animacion": modo_animacion, "efectos": modo_efectos,
+                 "detalles": modo_detalles, "arte": modo_arte, "enriquecer": modo_enriquecer, "rig": modo_rig, "audio": modo_audio, "paneles": modo_paneles, "subtitulos": modo_subtitulos, "animacion": modo_animacion, "efectos": modo_efectos,
                  "previa": modo_previa, "render": modo_render, "montaje": modo_montaje, "miniatura": modo_miniatura, "publicacion": modo_publicacion, "todo": modo_todo, "estado": modo_estado}
     if modo == "catalogo": return parabola_catalogo(op)
     if modo not in ("materiales", "biblioteca") and estilo_de(op, modo) == "ruta":

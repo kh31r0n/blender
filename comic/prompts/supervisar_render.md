@@ -4,6 +4,8 @@ Pega este texto en una sesión nueva de Claude Code abierta en `~/blender`, o l�
 
 Antes de pegarlo, cambia la línea `P=` de «Proyecto» si quieres supervisar otro vídeo.
 
+*Nota del 2026-12-24: los temas `arcilla`, `cobalto` y `hormigon` tienen ahora etapa `arte`, componentes detallados, revisor con medidas, paneles editoriales y otros tiempos de render; lee «Dirección de arte y maqueta fotografiada» en el README antes de aplicar los criterios de abajo a esos temas.*
+
 *Actualizado el 2026-11-12. Recoge el **tema nuevo `cobalto`** (diorama blanco y azul cobalto con materiales de BlenderKit, tubos de cristal con bolas, líneas de luz, paneles de cristal y ciudad de maqueta alrededor), la **división de `blender/cyberpunk.py`** en `mallas.py` (lo común) y un módulo por tema (`tema_cyberpunk.py`, `tema_cristal.py`, `tema_arcilla.py`, `tema_cobalto.py`), la **iluminación del tema arcilla** (sol de ventana solo sobre el piso con sombras de árboles que se mecen, luz de estudio solo en la plataforma, piso blanco mate y plataforma gris con textura), los temas cyberpunk y cristal, Cycles en la GPU, los paneles de datos y los **subtítulos** con Motion Canvas, el **revelado** de las mangueras en los temas con mallas, el **ajuste de la maqueta** (mangueras con sobres de al menos 1 m y mangueras que no aparecen antes que lo que unen), el encuadre de las escenas con flujo y las regresiones conocidas.*
 
 ---

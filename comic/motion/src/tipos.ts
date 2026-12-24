@@ -9,12 +9,12 @@ export interface Visual {
   items?: Item[]; valor_num?: Numero; hasta_num?: Numero;
   pasos?: string[]; activo?: number; rapido?: boolean; hechos?: number[];
 }
-export interface Palabra { t: string; f: number; clave: boolean }
+export interface Palabra { t: string; f: number; clave: boolean; tn?: string }      // tn: con las mayusculas del guion (diseno editorial)
 export interface Titular { palabras: Palabra[]; color: string; bloque: boolean; grande: boolean }
 export interface Cinta { pasos: string[]; activo: number; hechos: number[]; rapido: boolean }
 export interface Panel { escena: number; inicio: number; fin: number; titular: Titular; visual: Visual; cinta: Cinta | null }
 export interface Tramo { inicio: number; fin: number; entra: boolean; sale: boolean }
-export interface Paleta { fondo: string; texto: string; bueno: string; problema: string; espera: string; neutro: string; tenue: string; acento: string }
+export interface Paleta { fondo: string; texto: string; bueno: string; problema: string; espera: string; neutro: string; tenue: string; acento: string; velo?: number; sobre?: string; tinta_bueno?: string; tinta_espera?: string; sub_fondo?: string; sub_texto?: string; sub_activa?: string }
 // subtitulos (subtitulos_mc.py): un bloque cada vez; cada palabra se enciende en su fotograma f
 export interface PalabraSub { t: string; f: number }
 export interface Bloque { inicio: number; fin: number; palabras: PalabraSub[] }
@@ -58,6 +58,7 @@ export interface Curso {
   cifra?: { valor: string; f: number };
 }
 export interface Motion {
+  diseno?: 'editorial';          // temas de maqueta fotografiada: sin banda opaca (paneles) y pastilla oscura (subtitulos)
   tipo?: 'paneles' | 'subtitulos' | 'miniatura' | 'anuncio' | 'parabola' | 'curso';     // que escena se renderiza (sin tipo: paneles)
   curso?: Curso;
   subtitulos?: Subtitulos;

@@ -84,7 +84,7 @@ def construir_motion(tiempos, params, bl=None):
     sub = dict(fs=z["fs"], ancho=z["ancho"], x=z["x"], y=z["y"],
                bloques=[dict(inicio=b["inicio"] - 1, fin=b["fin"] - 1, palabras=[dict(t=p["t"], f=p["f"] - 1) for p in b["palabras"]])
                         for b in bl])
-    return dict(tipo="subtitulos", ancho=w, alto=h, fps=fps, frames=frames, orientacion=params.get("orientacion", "horizontal"),
+    return dict(tipo="subtitulos", diseno="editorial" if CP.editorial(params) else None, ancho=w, alto=h, fps=fps, frames=frames, orientacion=params.get("orientacion", "horizontal"),
                 paleta=CP.PALETA_PANELES.get(tema, CP.PALETA_PANELES["cyberpunk"]), icono_flujo=params.get("icono_flujo", "sobre"),
                 banda=dict(x=0, y=0, w=0, h=0), tramos=[], paneles=[], subtitulos=sub)
 

@@ -33,6 +33,28 @@ def adornos_proyecto(dirp):
     for a in GB.leer_json(os.path.join(dirp, rel)).get("adornos", []): out.setdefault(a["pieza"], []).append(a)
     return out
 
+def componentes_proyecto(dirp, guion, adornos):
+    """{pieza: componente detallado} (temas con 'componentes'): lo que decidio el director de arte (arte.json) y, para las
+    piezas que no nombre, las reglas de componentes_cat.sugerir. 'ninguno' en arte.json deja la primitiva."""
+    if not T.TEMA.get("componentes"): return {}
+    import componentes_cat as CC
+    arte = arte_proyecto(dirp)
+    dichos = {c["pieza"]: c["modelo"] for c in arte.get("componentes", [])}; out = {}
+    for p in guion["piezas"]:
+        if not CC.admite(p): continue
+        pistas = " ".join(str(a.get("texto") or "") + " " + str(a.get("icono") or "") for a in adornos.get(p["id"], []) if a["tipo"] == "cartel")
+        m = dichos.get(p["id"]) or CC.sugerir(p, pistas)
+        m = (T.TEMA.get("equivale") or {}).get(m, m)              # el tema puede preferir otro modelo (monitor -> ventana)
+        if m in CC.CATALOGO: out[p["id"]] = m
+    return out
+
+def arte_proyecto(dirp):
+    """arte.json vigente del director de arte (componentes por pieza y plano por escena); {} si no se ha hecho."""
+    rel = GB.leer_json(os.path.join(dirp, "proyecto.json")).get("archivos", {}).get("arte")
+    return GB.leer_json(os.path.join(dirp, rel)) if rel and os.path.exists(os.path.join(dirp, rel)) else {}
+
+def arte_escenas(dirp): return {e["id"]: e for e in arte_proyecto(dirp).get("escenas", [])} if T.TEMA.get("lente") else {}
+
 def unir_partes(ids, partes):
     V, F, E = [], [], []
     for i in ids:
@@ -55,12 +77,15 @@ def etapa_objetos(dirp, params, guion, sin_adornos=False):
     partes = mallas_modelo(dirp) if any(p["forma"] == "malla" for p in guion["piezas"]) else {}
     adornos = {} if sin_adornos else adornos_proyecto(dirp); T.AVISOS_ADORNOS.clear()
     T.recolocar_carteles(guion["piezas"], adornos, T.dir_camara(params))       # que no atraviesen otras piezas
+    visten = componentes_proyecto(dirp, guion, adornos)
     # mangueras por las que viaja algun flujo (el tema cobalto las hace tubos de cristal; las demas, lineas de luz)
     con_flujo = {ef.get("pieza") for e in guion["escenas"] for ef in e.get("efectos") or [] if ef.get("tipo") in ("flujo", "flujo_vuelta")}
-    for p in guion["piezas"]:
+    rutas = CYB._del_tema("rutas") if mallas else None               # hormigon: las cintas preparan su camino y su ancho
+    for p in (rutas(guion["piezas"]) if rutas else guion["piezas"]):
         if p["forma"] == "manguera": p = dict(p, _flujo=p["id"] in con_flujo)
         if p["forma"] == "malla": p = dict(p, _malla=unir_partes(p["partes"], partes))
         if p["id"] in adornos: p = dict(p, _adornos=adornos[p["id"]])
+        if visten.get(p["id"]): p = dict(p, _componente=visten[p["id"]])
         if mallas:
             # tema cyberpunk: malla toon + adornos en malla (el GP se pintaria por delante de todo) + casco de resalte
             # el cerebro, en su coleccion: su Line Art propio pinta los surcos en neon (el negro general no lo traza)
@@ -146,6 +171,8 @@ def rotulos_y_tarjetas(guion, indice, params, col_):
     cajas = {pid: [CP.aabb_pieza(q) for q in [next(p for p in peanas if p["id"] == pid)] + qs] for pid, qs in grupos.items()}
     def union(cs): return ([min(c[0][i] for c in cs) for i in range(3)], [max(c[1][i] for c in cs) for i in range(3)])
     tipos = {"turquesa": "grafica", "naranja": "mensaje", "rojo": "estado"}
+    tope = T.TEMA.get("tarjetas") or 0; con_tarjeta = {pe["id"] for pe in peanas} if tope is True else \
+        {pe["id"] for pe in sorted(peanas, key=lambda q: len(grupos[q["id"]]) == 1, reverse=True)[:int(tope)]}        # las de un solo componente primero
     for i, pe in enumerate(peanas):
         ob_pe = bpy.data.objects[indice["piezas"][pe["id"]]["objeto"]]
         (x0, y0, _), (x1, y1, _) = CP.aabb_pieza(pe); top = pe["z"] + pe["alto"]
@@ -157,7 +184,7 @@ def rotulos_y_tarjetas(guion, indice, params, col_):
                 ob = CYB.rotulo(f"Rotulo {pe['id']}", f"{num[pe['id']]:02d}.", Vector((x0 + 0.035, y0 + (franja - hh) / 2, top + 0.0004)),
                                 hh, col_, color="gris_oscuro")
                 CYB.hijo(ob, ob_pe)
-        if T.TEMA.get("tarjetas") and qs:
+        if pe["id"] in con_tarjeta and qs:
             (gx0, gy0, _), (gx1, gy1, gz1) = union(cajas[pe["id"]])
             g = Vector(((gx0 + gx1) / 2, (gy0 + gy1) / 2, 0))
             media = max(abs(Vector((sx, sy, 0)).dot(r)) for sx in (gx0 - g.x, gx1 - g.x) for sy in (gy0 - g.y, gy1 - g.y))
@@ -180,6 +207,8 @@ def rotulos_y_tarjetas(guion, indice, params, col_):
 
 def camara(params, col_):
     cd = bpy.data.cameras.new("Camara"); cd.type = 'ORTHO'; cd.clip_start = 0.05; cd.clip_end = 300; cd.sensor_fit = 'AUTO'
+    if T.TEMA.get("lente"):             # maqueta fotografiada: teleobjetivo con perspectiva ('lente': angulo de vision, grados)
+        cd.type = 'PERSP'; cd.sensor_width = 36.0; cd.lens = 18.0 / math.tan(math.radians(T.TEMA["lente"]) / 2)
     cam = bpy.data.objects.new("Camara", cd); col_.objects.link(cam)
     obj = bpy.data.objects.new("Camara_objetivo", None); col_.objects.link(obj)
     c = cam.constraints.new('TRACK_TO'); c.target = obj; c.track_axis = 'TRACK_NEGATIVE_Z'; c.up_axis = 'UP_Y'
@@ -194,13 +223,13 @@ def caja_total(indice, ids=None):
     return (mn + mx) / 2, (mx - mn).length / 2
 
 def encuadre(params, indice, plano, objetivo, guion, az=None, factor=1.0, objetivos=None, visibles=None, hueco_arriba=0.0, extra=None,
-             hueco_izq=0.0, hueco_abajo=0.0):
+             hueco_izq=0.0, hueco_abajo=0.0, el=None):
     """Encuadre ortografico: proyecta los puntos del objetivo (o del grupo 'objetivos') en los ejes de la camara y lo hace caber.
     visibles: piezas que ya estan montadas en la escena; el plano general encuadra solo esas (no la maqueta que aun no existe).
     hueco_arriba: fraccion del alto del cuadro que queda libre arriba (>0) o abajo (<0); hueco_izq: fraccion del ancho libre
     a la izquierda; hueco_abajo: fraccion libre abajo ademas de la de hueco_arriba (subtitulos). El objeto cabe entero en lo
     que queda y se centra en esa parte (paneles, gancho, comparativa, subtitulos)."""
-    d = T.dir_camara(params, az); fwd = -d
+    d = T.dir_camara(params, az, el); fwd = -d
     right = fwd.cross(Vector((0, 0, 1))); right = right.normalized() if right.length > 1e-4 else Vector((1, 0, 0))
     up = right.cross(fwd).normalized()
     grupo = [i for i in (objetivos or []) if i in indice["piezas"]]
@@ -228,7 +257,7 @@ def encuadre(params, indice, plano, objetivo, guion, az=None, factor=1.0, objeti
     mw = min(m, 1.2 if plano == "general" else 1.3) if a >= 1 else (1.3 if plano == "general" else m)
     minimo = 0.45
     if plano != "general":           # sin zooms extremos: un minimo relativo al plano general (contexto de la maqueta)
-        minimo = max(minimo, encuadre(params, indice, "general", "objeto", guion, az=az, visibles=visibles)["alto"] * (0.35 if plano == "medio" else 0.25))
+        minimo = max(minimo, encuadre(params, indice, "general", "objeto", guion, az=az, el=el, visibles=visibles)["alto"] * (0.35 if plano == "medio" else 0.25))
     arriba, abajo = max(0.0, hueco_arriba), max(0.0, -hueco_arriba) + max(0.0, hueco_abajo)
     pv, ph = min(0.75, arriba + abajo), min(0.7, max(0.0, hueco_izq))
     # el aire del margen se reparte con los huecos: con panel y subtitulos (vertical) la parte libre es ya un 38 % del alto,
@@ -240,7 +269,115 @@ def encuadre(params, indice, plano, objetivo, guion, az=None, factor=1.0, objeti
     if arriba or abajo: c = c + up * (alto * (arriba - abajo) / 2)   # el centro del objeto baja (o sube) al de la parte libre
     if ph: c = c - right * (alto * a * ph / 2)                    # y se va a la derecha de la columna libre
     mayor = alto * a if a >= 1 else alto
+    if T.TEMA.get("lente"): return ajuste_perspectiva(pts, d, right, up, a, (ph, arriba, abajo), plano, factor, minimo / 1.0)
     return dict(cam=c + d * 30.0, obj=c, ortho=mayor, alto=alto)
+
+ANGULOS = [(az, el) for az in (12, 18, 24, 30, 35, 41, 48) for el in (28, 33, 39, 46)]
+ANGULOS_CERCA = [(az, el) for az in (-14, -4, 5, 24, 41, 54) for el in (24, 33, 46, 54)]          # planos cortos: mas libertad para esquivar
+def cajas(enc, indice, visibles, params):
+    """Caja en pantalla (x0, x1, y0, y1; alto del cuadro = 1, centro en 0) de cada pieza que no es manguera, en ese encuadre."""
+    c, cam = enc["obj"], enc["cam"]; d = (cam - c); D = d.length; d = d / D
+    right = (-d).cross(Vector((0, 0, 1))).normalized(); up = right.cross(-d).normalized()
+    for pid in visibles:
+        v_ = indice["piezas"][pid]
+        if v_["forma"] == "manguera": continue
+        xs, ys = [], []
+        for q in v_["geo"]["puntos"]:
+            v = Vector(q) - c; s = D / max(0.2 * D, D - v.dot(d)) / enc["alto"]; xs.append(v.dot(right) * s); ys.append(v.dot(up) * s)
+        yield pid, min(xs), max(xs), min(ys), max(ys)
+
+def tras_panel(enc, indice, visibles, params, tam, izq=0.0):
+    """Parte de la franja del panel (sin fondo propio en los temas de maqueta) que ocupan piezas de la maqueta en ese encuadre."""
+    w, h, _ = CP.resolucion(params); a = w / h; X0, X1, Y0 = -a / 2, (a / 2 if tam else -a / 2 + a * izq), (0.5 - tam if tam else -0.5); t = 0.0
+    for _, x0, x1, y0, y1 in cajas(enc, indice, visibles, params):
+        y1 += 0.35 * (y1 - y0)                                    # el cartel, encima de la pieza
+        t += max(0.0, min(x1, X1) - max(x0, X0)) * max(0.0, min(y1, 0.5) - max(y0, Y0))
+    return t / max(1e-6, (X1 - X0) * (0.5 - Y0))
+
+def cortadas(enc, indice, visibles, params, el=None, az=None):
+    """Piezas (no mangueras) que el borde del cuadro parte por la mitad en ese encuadre: ni dentro ni fuera. {pieza: parte visible}"""
+    w, h, _ = CP.resolucion(params); a = w / h; out = {}
+    for pid, x0, x1, y0, y1 in cajas(enc, indice, visibles, params):
+        W_, H_ = x1 - x0, y1 - y0
+        dx = min(x1, a / 2) - max(x0, -a / 2); dy = min(y1, 0.5) - max(y0, -0.5)
+        if dx <= 0 or dy <= 0 or W_ * H_ < 1e-9: continue
+        f = dx * dy / (W_ * H_)
+        if 0.06 < f < 0.97: out[pid] = f
+    return out
+
+def sin_cortes(objs, k, vis, indice, params, az, el, tope=1.7):
+    """Amplia el motivo de un plano medio con las piezas que el borde cortaria, si el plano no se abre mas de 'tope' veces."""
+    base = encuadre(az=az, el=el, objetivos=objs, **k); grupo = list(objs or [k["objetivo"]]); mejor = grupo
+    for _ in range(3):
+        e = encuadre(az=az, el=el, objetivos=grupo, **k); c = cortadas(e, indice, vis, params)
+        if not c: return grupo
+        cabe = lambda g: encuadre(az=az, el=el, objetivos=g, **k)["alto"] <= base["alto"] * tope
+        prueba = grupo + [q for q in c if q not in grupo]
+        if len(prueba) == len(grupo): break
+        if not cabe(prueba):                       # todas no: de una en una, primero la que mas se ve (sin las peanas)
+            suelta = [q for q in sorted(c, key=c.get, reverse=True) if q not in grupo and c[q] > 0.3 and indice["piezas"][q]["forma"] != "peana"]
+            prueba = next((grupo + [q] for q in suelta if cabe(grupo + [q])), None)
+            if not prueba: break
+        grupo = mejor = prueba
+    return mejor
+
+def tarjetas_cortadas(encs, params, vecinos=(), tam=0.0):
+    """Tarjetas flotantes (decorado) que el borde del cuadro parte en alguno de los encuadres del plano: en ese plano no salen. Tampoco
+    los carteles de los vecinos (piezas que no son el motivo) que el borde parte o que asoman por detras del panel (tam: su franja)."""
+    w, h, _ = CP.resolucion(params); a = w / h; out = []
+    for o in bpy.data.objects:
+        letrero = o.name.endswith("_cartel") and o.name[:-7] in vecinos
+        if not (o.get("comic_tarjeta") or letrero): continue
+        pts = [list(o.matrix_world @ Vector(q)) for q in o.bound_box]; ind = {"piezas": {"t": {"forma": "caja", "geo": {"puntos": pts}}}}
+        for e in encs:
+            _, x0, x1, y0, y1 = next(cajas(e, ind, ["t"], params)); f = max(0, min(x1, a / 2) - max(x0, -a / 2)) * max(0, min(y1, .5) - max(y0, -.5)) / max(1e-9, (x1 - x0) * (y1 - y0))
+            if 0.0 < f < 0.985 or (letrero and f > 0 and tam and y1 > 0.5 - tam): out.append(o); break
+    return out
+
+def mejor_angulo(previo=None, tope=None, **k):
+    """Acimut, elevacion y motivo con los que este se ve mas grande en el hueco libre (una maqueta larga, casi de frente en vertical; una
+    ancha, de lado), sin alejarse sin motivo de la isometrica y sin repetir el angulo del plano anterior. tope (planos cortos): el motivo
+    se amplia en CADA angulo con lo que el borde cortaria (sin_cortes) antes de compararlos: ampliarlo despues de elegir el angulo
+    metia detras del titular piezas que ese angulo no tenia."""
+    tam, izq = max(0.0, k.get("hueco_arriba") or 0.0), k.get("hueco_izq") or 0.0; cerca = k["plano"] != "general"; vis = k.get("visibles") or []
+    base = [q for q in (k.get("objetivos") or [k["objetivo"]]) if q in k["indice"]["piezas"]] or None; grupos = {}
+    def coste(az, el):
+        if tope: grupos[az, el] = k["objetivos"] = sin_cortes(base, {q: v for q, v in k.items() if q != "objetivos"}, vis, k["indice"], k["params"], az, el, tope)
+        e = encuadre(az=az, el=el, **k); q = e["alto"] * (1 + 0.10 * abs(az - 33) / 20 + 0.08 * abs(el - 34) / 12)
+        if tam or izq: q *= 1 + 8.0 * tras_panel(e, k["indice"], vis, k["params"], tam, izq)              # nada detras del titular
+        if cerca: q *= 1 + 0.10 * sum(0.12 < f < 0.94 for f in cortadas(e, k["indice"], vis, k["params"]).values())       # ni vecinos partidos
+        return q * (1.05 if previo and abs(previo[0] - az) < 5 and abs(previo[1] - el) < 5 else 1.0)
+    az, el = min(ANGULOS + (ANGULOS_CERCA if cerca else []), key=lambda t: coste(*t)); return az, el, grupos.get((az, el), k.get("objetivos"))
+
+LLENADO = {"general": 1.13, "medio": 1.22, "detalle": 1.62}        # hueco libre / caja del motivo, en el lado que limita
+SEGURO = 0.045                                                   # margen de seguridad en los bordes del cuadro
+
+def ajuste_perspectiva(pts, d, right, up, a, huecos, plano, factor=1.0, minimo=0.0):
+    """Camara en perspectiva: busca la distancia y el centro con que la caja en pantalla de los puntos llena la parte LIBRE del
+    cuadro (sin panel, subtitulos ni margen de seguridad) y queda centrada en ella. 'alto': metros que abarca el cuadro en el
+    plano del motivo. Resuelto por iteracion, porque lo cercano se ve mayor que lo lejano."""
+    ph, arr_, aba = huecos; t = math.tan(math.radians(T.TEMA["lente"]) / 2); lado = a if a >= 1 else 1.0; m = LLENADO.get(plano, 1.2)
+    x0, x1 = -a / 2 + a * ph + SEGURO * min(a, 1), a / 2 - SEGURO * min(a, 1); y0, y1 = -0.5 + max(aba, SEGURO), 0.5 - max(arr_, SEGURO)
+    c = sum(pts, Vector()) / len(pts); alto = max(minimo, max((p - c).length for p in pts) * 2.5)
+    def caja(alto):
+        D = alto * lado / (2 * t); xs, ys = [], []
+        for p in pts:
+            v = p - c; s = D / max(0.25 * D, D - v.dot(d)) / alto; xs.append(v.dot(right) * s); ys.append(v.dot(up) * s)
+        return min(xs), max(xs), min(ys), max(ys)
+    def centrar(alto):
+        nonlocal c
+        a0, a1, b0, b1 = caja(alto); c = c + right * (((a0 + a1) - (x0 + x1)) / 2 * alto) + up * (((b0 + b1) - (y0 + y1)) / 2 * alto)
+    for _ in range(14):
+        centrar(alto); a0, a1, b0, b1 = caja(alto); alto = max(minimo, alto * max((a1 - a0) * m / (x1 - x0), (b1 - b0) * m / (y1 - y0)))
+    alto *= factor
+    for _ in range(4): centrar(alto)
+    return dict(cam=c + d * (alto * lado / (2 * t)), obj=c, ortho=alto * lado, alto=alto)
+
+ABERTURA = {"general": 0.0045, "medio": 0.012, "detalle": 0.020}       # radio del diafragma / alto del cuadro: desenfoque de maqueta
+def f_stop(plano, alto):
+    """Diafragma del plano: en perspectiva, proporcional a lo que abarca el cuadro (el desenfoque se ve igual en todos)."""
+    if not T.TEMA.get("lente"): return F_DOF.get(plano, F_DOF["general"])
+    return max(0.1, 0.018 / math.tan(math.radians(T.TEMA["lente"]) / 2) / (2 * ABERTURA.get(plano, 0.0045) * alto))
 
 def colocar(cam, enc, params):
     cam.location = enc["cam"]; bpy.data.objects["Camara_objetivo"].location = enc["obj"]; cam.data.ortho_scale = enc["ortho"]
@@ -363,7 +500,7 @@ def hueco_subtitulos(dirp, params):
 
 def etapa_animacion(dirp, params, guion, tiempos):
     sc = bpy.context.scene; indice = json.loads(sc["comic_indice"])
-    con_panel, pieza_panel = paneles_del_proyecto(dirp, params, guion)
+    con_panel, pieza_panel = paneles_del_proyecto(dirp, params, guion); arte = arte_escenas(dirp)
     hueco_sub = hueco_subtitulos(dirp, params)
     for esc in guion["escenas"]:     # el componente del que habla el panel se resalta, si la escena no resalta ya otro
         pz = pieza_panel.get(esc["id"])
@@ -466,6 +603,7 @@ def etapa_animacion(dirp, params, guion, tiempos):
         put(emi.id_data, f'nodes["{emi.name}"].inputs[1].default_value', 0, fin, fuerza, "BEZIER")
         put(emi.id_data, f'nodes["{emi.name}"].inputs[1].default_value', 0, fin + APAGA_F, 0.0, "BEZIER")
     hueso_rest = {pid: rig.data.bones[pid].matrix_local.to_3x3() for pid in indice["piezas"]}
+    angulo = None        # el del plano anterior (mejor_angulo)
     acum = {}            # desplazamiento acumulado de cada pieza (subir/bajar/desplazar se suman; 'volver' lo deshace)
     def a_local(pid, v): return hueso_rest[pid].inverted() @ Vector(v)
     for k, (esc, te) in enumerate(zip(guion["escenas"], tiempos["escenas"])):
@@ -586,9 +724,10 @@ def etapa_animacion(dirp, params, guion, tiempos):
                     u = suave((f - fa) / max(1, fb - fa)); q = quat(eje, ang * (u if mov == "abrir" else 1 - u))
                     for i in range(4): put(rig, ruta_q, i, f, q[i])
         # camara
-        c = esc["camara"]; az0 = 35; hueco_i = 0.0
+        c = esc["camara"]; ar = arte.get(esc["id"], {}); az0 = ar.get("azimut", 35); el0 = ar.get("elevacion"); hueco_i = 0.0
+        if ar: c = dict(c, **{q: ar[q] for q in ("plano", "objetivo", "objetivos", "movimiento") if ar.get(q)})
         if con_panel is not None:          # paneles de Motion Canvas: franja arriba (vertical) o columna izquierda (horizontal)
-            tam = float(params.get("tam_panel", 0.40)) if esc["id"] in con_panel else 0.0
+            tam = CP.tam_panel(params) if esc["id"] in con_panel else 0.0
             vertical = params.get("orientacion") == "vertical"
             hueco, hueco_i = (tam, 0.0) if vertical else (0.0, tam * 0.95)
             ins = None
@@ -607,21 +746,43 @@ def etapa_animacion(dirp, params, guion, tiempos):
         fa_ = {"acercar": 1.22, "alejar": 1.0}.get(c["movimiento"], 1.0); fb_ = {"acercar": 1.0, "alejar": 1.25}.get(c["movimiento"], 1.0)
         if c["plano"] == "general" and c["movimiento"] == "alejar": fa_, fb_ = 0.82, 1.0       # alejarse hasta el general, no mas alla
         aza, azb = (az0 - 14, az0 + 14) if c["movimiento"] == "rodear" and params.get("formato") != "2d" else (az0, az0)
+        if T.TEMA.get("lente") and c["movimiento"] == "fijo": fa_ = 1.05                  # nunca un plano muerto: acercamiento minimo
         orb = float(T.TEMA.get("orbita") or 0)         # arcilla: los generales fijos giran despacio (+-orb grados)
-        gira = c["movimiento"] == "rodear" or (orb and c["plano"] == "general" and c["movimiento"] == "fijo")
+        gira = c["movimiento"] == "rodear" or (orb and (c["plano"] == "general" or T.TEMA.get("lente")) and c["movimiento"] == "fijo")
         if gira and c["movimiento"] != "rodear" and params.get("formato") != "2d": aza, azb = az0 - orb, az0 + orb
         if T.TEMA.get("dof"):                          # profundidad de campo: enfoca el objetivo; en el general, todo nitido
             cam.data.dof.use_dof = True; cam.data.dof.focus_object = tgt
-            put(cam.data, "dof.aperture_fstop", 0, f0, F_DOF.get(c["plano"], F_DOF["general"]))
+        cerca = T.TEMA.get("lente") and c["plano"] in ("medio", "detalle"); tope = (1.75 if c["plano"] == "detalle" else 1.28 if hueco or hueco_i else 1.6) if cerca else None; junto = False        # junto: angulo y motivo, elegidos a la vez
+        if T.TEMA.get("lente") and params.get("formato") != "2d" and "azimut" not in ar:
+            junto = bool(cerca and not el0); nuevo, el_, objs = mejor_angulo(angulo, tope if junto else None, params=params, indice=indice, plano=c["plano"], objetivo=c["objetivo"], guion=guion, objetivos=objs, visibles=vis, hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub)
+            aza, azb = aza + nuevo - az0, azb + nuevo - az0; el0 = el0 or el_; angulo = (nuevo, el0)
+        if cerca and not junto:
+            objs = sin_cortes([q for q in (objs or [c["objetivo"]]) if q in indice["piezas"]] or None, dict(params=params, indice=indice, plano=c["plano"], objetivo=c["objetivo"], guion=guion, visibles=vis,
+                              hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub), vis, indice, params, (aza + azb) / 2, el0, tope=tope)
+        if T.TEMA.get("lente") and c["plano"] != "general":          # un plano medio nunca abarca mas que el general
+            kw = dict(az=(aza + azb) / 2, el=el0, visibles=vis, hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub)
+            gen = encuadre(params, indice, "general", c["objetivo"], guion, **kw)["alto"]; med = encuadre(params, indice, c["plano"], c["objetivo"], guion, objetivos=objs, **kw)["alto"]
+            tope_f = max(0.8, gen / med)
+            if max(fa_, fb_) > tope_f: r_ = min(fa_, fb_) / max(fa_, fb_); fa_, fb_ = (tope_f, tope_f * max(r_, 0.88)) if fa_ >= fb_ else (tope_f * max(r_, 0.88), tope_f)
+        encs = []
         for f, fac, az, it in ((f0, fa_, aza, "BEZIER"), (f1 - 1, fb_, azb, "CONSTANT")):
-            e = encuadre(params, indice, c["plano"], c["objetivo"], guion, az=az, factor=fac, objetivos=objs, visibles=vis, hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub)
+            e = encuadre(params, indice, c["plano"], c["objetivo"], guion, az=az, el=el0, factor=fac, objetivos=objs, visibles=vis, hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub)
+            encs.append(e)
             if f == f0 and T.TEMA.get("textura"): put(sc, '["grano"]', 0, f0, fuerza_grano(e["alto"]))
             for i in range(3): put(cam, "location", i, f, e["cam"][i], it); put(tgt, "location", i, f, e["obj"][i], it)
             put(cam.data, "ortho_scale", 0, f, e["ortho"], it)
+            if f == f0 and T.TEMA.get("dof"): put(cam.data, "dof.aperture_fstop", 0, f0, f_stop(c["plano"], e["alto"]))
+        if T.TEMA.get("lente"):
+            motivo = set(objs or []) | {c["objetivo"]} | set(esc["resaltar"])
+            for o in tarjetas_cortadas(encs, params, [q for q in vis if q not in motivo] if c["plano"] != "general" else (), hueco):
+                for prop in ("hide_render", "hide_viewport"):
+                    for q in [q for q in claves.get((o, prop, 0), {}) if f0 <= q < f1] or [f0]: put(o, prop, 0, q, 1.0)
         if gira and params.get("formato") != "2d":
             for j in range(1, 4):
-                f = f0 + int(n * j / 4); e = encuadre(params, indice, c["plano"], c["objetivo"], guion, az=aza + (azb - aza) * j / 4, objetivos=objs, visibles=vis, hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub)
-                for i in range(3): put(cam, "location", i, f, e["cam"][i], "BEZIER")
+                f = f0 + int(n * j / 4); e = encuadre(params, indice, c["plano"], c["objetivo"], guion, az=aza + (azb - aza) * j / 4, el=el0, factor=fa_ + (fb_ - fa_) * j / 4, objetivos=objs, visibles=vis, hueco_arriba=hueco, extra=ins, hueco_izq=hueco_i, hueco_abajo=hueco_sub)
+                for i in range(3):
+                    put(cam, "location", i, f, e["cam"][i], "BEZIER")
+                    if T.TEMA.get("lente"): put(tgt, "location", i, f, e["obj"][i], "BEZIER")
         alto = encuadre(params, indice, c["plano"], c["objetivo"], guion, objetivos=objs, visibles=vis)["alto"]
         g = max(0.35, min(1.5, (alto / 2.6) ** 0.6))
         for o in bpy.data.objects:
@@ -831,6 +992,34 @@ def insignias_cortadas(ciclo, sitios, escenas, vista, dere, arr, margen=0.005):
     return out
 
 # ================================================================ efectos
+INSIGNIAS = {"aprobado": ("lima", "check"), "rechazo": ("rojo", "equis"), "alerta": ("rojo", "alerta"), "rayo": (None, "rayo"), "reloj": (None, "reloj"),
+             "ondas": (None, "ondas")}
+
+def insignia(nombre, tipo, g, col_, vista, dere, arr, fa, fb, fps):
+    """Efectos de estado de los dioramas: una ficha redonda de plastico con su simbolo en relieve, como un aviso de interfaz, que
+    sale con un rebote corto junto al componente, late (alerta) o tiembla (rechazo) y se recoge. 'ondas': anillos que se abren."""
+    import componentes as CO
+    color, simbolo = INSIGNIAS[tipo]; color = color or T.TEMA.get("acento", "turquesa"); c = Vector(g["centro"]); r = max(0.05, g["radio"]); S = "BEZIER"
+    def ver(ob, a, b):
+        ob.visible_shadow = False
+        for ruta in ("hide_render", "hide_viewport"): GB.curva(ob, ruta, 0, [(0, 1.0, "CONSTANT"), (a, 0.0, "CONSTANT"), (b, 1.0, "CONSTANT")])
+    if simbolo == "ondas":
+        cen = Vector((c.x, c.y, g["z0"] + 0.004)); dt = int(0.55 * fps); L = int(1.5 * fps); j = 0
+        while fa + j * dt < fb - 6 and j < 12:
+            a = fa + j * dt; b = min(fb, a + L); q = CO.Maqueta(); q.aro((0, 0, 0), 1.0, 0.018, "luz", n=64, m=8); ob = q.objeto(f"{nombre}_{j}", color, Matrix.Translation(cen), col_)
+            ob.data.transform(Matrix.Translation(-cen)); ob.location = cen; ver(ob, a, b)
+            for i in range(3): GB.curva(ob, "scale", i, [(a, r * 0.6, "LINEAR"), (b, r * 2.1 if i < 2 else r * 0.05, "LINEAR")])
+            j += 1
+        return
+    tam = max(0.045, min(0.085, r * 0.42)); cen = Vector((c.x, c.y, g["z1"])) + dere * (r * 0.62 + tam * 0.9) + arr * tam * 0.25 + vista * r * 0.6
+    ob = CO.insignia(nombre, simbolo, color, tam, dere, arr, col_); ob.location = cen; ver(ob, fa, fb)
+    e, s = max(4, int(0.34 * fps)), max(3, int(0.20 * fps)); ks = [(fa, 0.02, S), (fa + int(e * 0.62), 1.16, S), (fa + e, 1.0, S)]
+    if tipo == "alerta": ks += [(f, 1.09 if k % 2 == 0 else 1.0, S) for k, f in enumerate(range(fa + e + int(0.4 * fps), fb - s - 2, max(4, int(0.4 * fps))))]
+    ks += [(max(ks[-1][0] + 1, fb - s), 1.0, S), (max(ks[-1][0] + 2, fb), 0.02, S)]
+    for i in range(3): GB.curva(ob, "scale", i, ks)
+    if tipo == "rechazo":
+        for i in range(3): GB.curva(ob, "location", i, [(fa + e + k, cen[i] + dere[i] * tam * 0.22 * math.sin(k * 1.9) * (1 - k / 12), "LINEAR") for k in range(13)])
+
 def etapa_efectos(dirp, params, guion, tiempos):
     import b_efectos as BE
     sc = bpy.context.scene; indice = json.loads(sc["comic_indice"]); fps = params["fps"]
@@ -1064,6 +1253,8 @@ def etapa_efectos(dirp, params, guion, tiempos):
                         fichas_malla(t, punto, L, vel, dt, ultimo, fa, fb, emp, dibujo)
                     else:
                         hervir(t, fa, fb, d)
+                elif t in INSIGNIAS and T.TEMA.get("foto") and CYB.diorama():
+                    n_fx += 1; insignia(f"FX_{n_fx:03d}_{t}", t, g, col_, vista, dere, arr, fa, fb, fps)
                 elif t in ("aprobado", "rechazo"):
                     # Los carteles ya ocupan la vertical de los componentes.
                     # Colocamos los iconos de estado mas bajos y desplazados a un lado

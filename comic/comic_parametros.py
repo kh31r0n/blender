@@ -603,7 +603,7 @@ TEMAS_TECNICOS["arcilla"] = dict(
                 gris="#8C99A3", gris_oscuro="#38434C", negro="#2B343C", turquesa="#00A69F", cian="#2EC7DA",
                 naranja="#FF7A1F", amarillo="#FFC23A", rojo="#E9474F", verde="#8FD13A", lima="#8FD13A", mostaza="#FFC23A",
                 morado="#7A5CF0", violeta="#7A5CF0", rosa_vivo="#E5469B", rosa="#E5469B",
-                papel="#DEE3E8", baldosa="#DEE3E8", azul_base="#F3EFE8", suelo_estudio="#F3F5F5", plataforma="#D8DDE1", azul_neon="#2EC7DA", cielo="#2EC7DA",
+                papel="#DEE3E8", baldosa="#DEE3E8", azul_base="#F3EFE8", suelo_estudio="#C9CFD3", plataforma="#BFC7CC", azul_neon="#2EC7DA", cielo="#2EC7DA",
                 azul="#00A69F", menta_oscuro="#00A69F"),
     colores=["blanco", "gris_claro", "turquesa", "cian", "naranja", "lima", "morado", "rosa_vivo", "amarillo", "rojo", "gris_oscuro"],
     mapa={"verde": "lima", "menta": "turquesa", "menta_oscuro": "turquesa", "verde_agua": "turquesa", "azul": "turquesa",
@@ -614,7 +614,13 @@ TEMAS_TECNICOS["arcilla"] = dict(
           "pared": "blanco", "pared_oscura": "gris_claro"},
     pantalla="gris_oscuro", marco="blanco", fx_reloj="naranja", fx_ondas="turquesa", manguera="turquesa",
     # cinta transportadora: altura del eje (m), ancho y alto del perfil; las mangueras del guion se suben a esta altura
-    cinta=dict(z=0.085, ancho=0.105, alto=0.03), dof=True, orbita=5.0, rotulos=True, tarjetas=True,
+    cinta=dict(z=0.085, ancho=0.105, alto=0.03), dof=True, orbita=5.0, rotulos=True, tarjetas=2,
+    # MAQUETA FOTOGRAFIADA (2026-12-24): superficies PBR propias (blender/superficies.py), componentes detallados que visten
+    # las piezas (componentes_cat.py, blender/componentes.py) y luz con contraste. 'acento' es el color de los componentes
+    # de piezas blancas o grises; 'secundario', el de los detalles. 'estudio': vatios de cada luz (por escala k al cuadrado)
+    referencia_revision="arcilla/2_fabrica_cintas.png", normal=dict(id="Plastic004", res="1K", metros=0.95, fuerza=1.0), tam_panel=0.34, foto=True, componentes=True, lente=24.0, acento="turquesa", secundario="naranja", fuerza_luz=2.4,
+    estudio=dict(principal=470, relleno=85, cenital=40, contra=200, frontal=75, tam_principal=2.4),
+    sol=dict(fuerza=2.4, cielo=1.25, angulo=1.6), exposicion=-0.1,
     sombras_plantas=True, margen_plantas=0.5,      # sol por la ventana con la sombra de una planta de fuera, que se mece
     # textura de plastico descargada (descargas/ambientcg/<id>, CC0) para los cuerpos: relieve por Bump y rugosidad
     # (el color es el de la paleta). escala: repeticiones por metro (proyeccion de caja en coordenadas de objeto)
@@ -639,13 +645,14 @@ TEMAS_TECNICOS["cobalto"] = dict(
     desc="diorama isometrico blanco y azul cobalto (referencias/cobalto): plastico blanco satinado, depositos y acentos de "
          "plastico azul cobalto brillante, cristal esmerilado azulado, suelo claro con rejilla fina, tubos de cristal con "
          "bolas azules, lineas de luz, paneles de datos de cristal y una ciudad de maqueta alrededor; luz de estudio high-key",
-    piezas="cobalto", bloom="arcilla", elevacion=35.0, exposicion=-0.2, mundo="suelo_estudio", mundo_fuerza=0.45,
+    referencia_revision="cobalto/ref_1.jpg", normal=dict(id="Plastic004", res="1K", metros=0.95, fuerza=0.55), tam_panel=0.34, piezas="cobalto", bloom="arcilla", elevacion=35.0, exposicion=-0.1, mundo="suelo_estudio", mundo_fuerza=0.45,
+    acento="cobalto", secundario="naranja",
     paleta=dict(blanco="#F4F6FA", blanco_hueso="#EEF2F8", gris_claro="#D5DCE7", azul_claro="#D5DCE7", metal="#C8D0DC",
                 gris="#8E9AAE", gris_oscuro="#2A3446", negro="#1B2232", cobalto="#1F4FD6", azul="#2F6BEA", cian="#6FA6FF",
                 hielo="#BBD3FF", naranja="#FF8A3D", amarillo="#FFC23A", rojo="#E5484D", lima="#7FD18B", verde="#7FD18B",
                 turquesa="#2F6BEA", morado="#5B4FE0", violeta="#5B4FE0", rosa_vivo="#E5469B", rosa="#E5469B", mostaza="#FFC23A",
-                papel="#E9EEF5", baldosa="#E9EEF5", azul_base="#EEF2F8", suelo_estudio="#F1F4F8", plataforma="#E3E8F0",
-                suelo_cuarto="#BFC2C7",
+                papel="#E9EEF5", baldosa="#E9EEF5", azul_base="#EEF2F8", suelo_estudio="#C6CEDB", plataforma="#BAC4D4",
+                suelo_cuarto="#A9B0BC",
                 azul_neon="#6FA6FF", menta_oscuro="#2F6BEA"),
     colores=["blanco", "gris_claro", "cobalto", "azul", "cian", "hielo", "naranja", "rojo", "gris_oscuro"],
     mapa={"verde": "azul", "lima": "azul", "menta": "cian", "menta_oscuro": "azul", "verde_agua": "cian", "turquesa": "azul",
@@ -662,21 +669,22 @@ TEMAS_TECNICOS["cobalto"] = dict(
     cinta=dict(z=0.052, ancho=0.08, alto=0.08), tubo=dict(radio=0.04), linea_luz=dict(radio=0.007),
     fichas_sep=0.075,              # m entre bolas del flujo (las demas temas: 1 ficha cada 0,3-0,9 m)
     rejilla=dict(paso=0.25, grosor=0.004, color="gris_claro", fuerza=0.55), entorno=True,
-    sombras_plantas=False, rotulos=True, tarjetas=True,
+    sombras_plantas=False, rotulos=True, tarjetas=2,
+    estudio=dict(principal=860, relleno=110, cenital=60, contra=330, frontal=95, tam_principal=2.4),
     # interior (referencia pin_1102044971367872971): paredes blancas en rincon detras de la maqueta (m, por escala k:
     # 'fondo' desde la plataforma, media cana y esquina redondas) y sol por una ventana del lado de la camara con
     # arboles fuera (tema_cobalto.sombras_ventana). Ninguna sombra de la ventana ni de las hojas cae a menos de
     # margen_plantas del borde de la plataforma, y el sol de la ventana no da a la maqueta (light linking)
     # color: el del piso y las paredes (gris claro: el HDRI no se puede quitar del piso, asi que la sombra la da el
     # color y el sol de la ventana lo lleva casi al blanco)
-    habitacion=dict(fondo=1.0, alto=3.4, media_cana=0.45, esquina=0.9, largo=14.0, color="suelo_cuarto"),
+    habitacion=dict(fondo=1.0, alto=5.0, media_cana=0.45, esquina=0.9, largo=14.0, color="suelo_cuarto"),
     # ventana: 'distancia' del plano de la ventana a la zona protegida (todo el piso visible queda dentro del cuarto),
     # 'antes'/'lado' margen de la mancha de sol alrededor de esa zona, 'hoja2' ancho de la segunda hoja (tras el
     # parteluz), 'subida' lo que trepa la luz por el rincon; 'copas' arboles (mitad en un anillo de 'anillo' m
     # alrededor de la zona protegida, mitad sobre las paredes), 'copa' radio y 'fuera' distancia a la ventana (m)
     ventana=dict(azimut=35, distancia=6.0, antes=0.8, lado=1.2, parteluz=0.12, hoja2=2.5, travesano=0.9,
                  grosor_travesano=0.12, subida=1.6, margen=8.0, copas=24, copa=(0.9, 1.8), fuera=(0.2, 1.2), anillo=2.5),
-    sol=dict(elevacion=38, angulo=0.5, fuerza=14.0, cielo=0.6, pared=0.5),
+    sol=dict(elevacion=38, angulo=1.4, fuerza=2.1, cielo=0.55, pared=0.7),
     margen_plantas=0.5,
     textura=None, textura_plataforma=None,
     # materiales de BlenderKit (gratuitos, Royalty Free): 'color' es la entrada que recibe el color de la paleta;
@@ -698,7 +706,7 @@ TEMAS_TECNICOS["cobalto"] = dict(
         emision=dict(id="be7f327f-d148-4351-8c39-467f3de70b1f", carpeta="neon", nombre="Neon", autoria="Laura Chilled Moose"),
         # fondo e iluminacion ambiente: HDRI de estudio (Poly Haven, CC0, publicado en BlenderKit), imagen de 2K
         hdri=dict(id="42f3a72c-2532-4f2f-9336-48bb703152cb", carpeta="studio_small_03", archivo="resolution_2K",
-                  nombre="Studio Small 03", autoria="Poly Haven", fuerza=0.6, giro=0.0)),     # tubos claros: las bolas se ven nitidas
+                  nombre="Studio Small 03", autoria="Poly Haven", fuerza=0.34, giro=0.0)),     # tubos claros: las bolas se ven nitidas
     guia=TEMAS_TECNICOS["neon"]["guia"].split(" Un color vivo")[0] + " Es un DIORAMA ISOMETRICO BLANCO Y AZUL COBALTO: "
          "los edificios y cajas son plastico blanco (blanco o gris_claro) con el color como acento en la cara de arriba; "
          "los depositos, cilindros, esferas y piezas pequenas van enteros de su color. Paleta casi monocroma: cobalto para "
@@ -707,12 +715,49 @@ TEMAS_TECNICOS["cobalto"] = dict(
          "mangueras por las que viajan datos son TUBOS DE CRISTAL con bolas azules dentro; las demas conexiones son lineas "
          "de luz en el suelo. Usa material transparente para pantallas y paneles de cristal; no hay objetos-icono.")
 
+# HORMIGON: estudio de hormigon gris con losas grafito que flotan, ventanas de interfaz y cintas naranjas (los cuatro pines
+# de referencias/tema_nuevo_20261224, 2026-12-24). Lo dibuja blender/tema_hormigon.py; deriva de arcilla.
+TEMAS_TECNICOS["hormigon"] = dict(
+    TEMAS_TECNICOS["arcilla"],
+    desc="estudio de hormigon gris claro con luz de ventana suave: losas de grafito que flotan sobre el piso, ventanas de "
+         "interfaz oscuras y de cristal con graficas, objetos blancos con acentos naranjas, cintas naranjas planas con punta de "
+         "flecha y galones que avanzan, y cintas de cristal en las conexiones secundarias",
+    referencia_revision="tema_nuevo_20261224/ref_1.jpg", hormigon_pbr=dict(id="Concrete034", res="2K", metros=2.4, normal=0.8), tam_panel=0.34, piezas="hormigon", bloom="arcilla", elevacion=33.0, exposicion=0.12, mundo="suelo_estudio", mundo_fuerza=0.30,
+    acento="naranja", secundario="azul", fuerza_luz=1.15, flota=0.15, equivale={"monitor": "ventana"},
+    paleta=dict(blanco="#F6F7F8", blanco_hueso="#EEEFF0", gris_claro="#C9CDD2", azul_claro="#C9CDD2", metal="#AEB5BD",
+                gris="#858D97", gris_oscuro="#1C212C", negro="#12161F", grafito="#2A303D", filo_losa="#414A5B", junta="#7F8386",
+                naranja="#F4731C", azul="#5B7CFA", cian="#6FC3E8", hielo="#DCE4EA", lima="#35B56A", verde="#35B56A",
+                rojo="#E5484D", amarillo="#FFB82E", mostaza="#FFB82E", turquesa="#5B7CFA", cobalto="#5B7CFA", cielo="#6FC3E8",
+                morado="#8B7CF6", violeta="#8B7CF6", rosa="#F4731C", rosa_vivo="#F4731C", menta_oscuro="#35B56A", azul_neon="#5B7CFA",
+                papel="#B9BCBF", baldosa="#B9BCBF", azul_base="#2A303D", suelo_estudio="#9CA0A5", plataforma="#9CA0A5"),
+    colores=["blanco", "gris_claro", "naranja", "azul", "cian", "lima", "rojo", "gris_oscuro"],
+    mapa={"verde": "lima", "menta": "lima", "menta_oscuro": "lima", "verde_agua": "cian", "turquesa": "azul", "cielo": "cian",
+          "agua": "cian", "azul_neon": "azul", "azul_claro": "gris_claro", "azul_base": "blanco", "azul_sombra": "gris_claro",
+          "cobalto": "azul", "morado": "azul", "violeta": "azul", "rosa": "naranja", "rosa_vivo": "naranja", "rosa_brillo": "naranja",
+          "amarillo": "naranja", "mostaza": "naranja", "marron": "naranja", "madera": "naranja", "cobre": "naranja",
+          "metal": "gris_claro", "gris": "gris_claro", "negro": "gris_oscuro", "cafe": "gris_oscuro", "hielo": "blanco",
+          "blanco_hueso": "blanco", "papel": "blanco", "baldosa": "blanco", "pared": "blanco", "pared_oscura": "gris_claro"},
+    roles={"losa": ("plastico", "grafito"), "filo_losa": ("plastico", "filo_losa"), "cristal": ("cristal", "hielo"), "luz_ok": ("luz", "lima")},
+    colores_brillantes=("naranja", "azul"), pantalla="gris_oscuro", marco="blanco", fx_reloj="naranja", fx_ondas="naranja", manguera="naranja",
+    chispa="blanco", color_resalte="naranja", resalte_propio=("rojo", "naranja"),
+    cinta=dict(z=0.0455, ancho=0.075, alto=0.009, monta=0.045),
+    tarjetas=2, estudio=dict(principal=200, relleno=235, contra=60, tam_principal=1.9), letrero=("losa", "luz_blanca"),
+    # bandas de sol (m por escala k, en los ejes de la plantilla): entre 'bandas' y 'huecos' pasa la luz de la ventana
+    ventana_suave=dict(elevacion=42, blandura=2.2, fuerza=1.7, bandas=((0.9, 2.3), (2.75, 5.2)), huecos=((-3.6, -0.6), (-0.3, 3.4))),
+    sombras_plantas=False, textura=None, textura_plataforma=None,
+    guia=TEMAS_TECNICOS["neon"]["guia"].split(" Un color vivo")[0] + " Es un ESTUDIO DE HORMIGON con losas de grafito que "
+         "flotan: los componentes son blancos (blanco o gris_claro) sobre la losa oscura y el acento es NARANJA, que manda en las "
+         "cintas y en un detalle por componente; azul para la IA y los modelos; cian para lo secundario; lima SOLO para lo "
+         "aprobado; rojo SOLO para fallos y alertas. Las aplicaciones (SIEM, CRM, ERP, Jira) y los paneles son VENTANAS de "
+         "interfaz. Las mangueras son cintas planas naranjas de losa a losa; no hay objetos-icono.")
+
 PARAMS.insert(1, ("tema", "MENU", "clasico", list(TEMAS_TECNICOS),
                   "estilo tecnico: clasico (papel, paleta apagada), iconos (set de iconos isometricos: blanco, azul claro, lima, "
                   "contorno negro), neon (maqueta de infraestructura sobre peanas luminosas, mangueras de neon, colores vivos), "
                   "cyberpunk (mallas toon con Line Art, EEVEE), cristal (piezas de cristal con bordes de luz, Cycles) o arcilla (maqueta "
                   "de arcilla blanca con acentos turquesa y naranja, cintas transportadoras, todo malla sin Grease Pencil, Cycles) o "
-                  "cobalto (diorama blanco y azul cobalto con materiales de BlenderKit, tubos de cristal con bolas, Cycles)."))
+                  "cobalto (diorama blanco y azul cobalto con materiales de BlenderKit, tubos de cristal con bolas, Cycles) o hormigon (estudio "
+                  "de hormigon con losas grafito que flotan, ventanas de interfaz y cintas naranjas, Cycles)."))
 PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
 
 def tema_tecnico(params=None):
@@ -1628,16 +1673,28 @@ PALETA_PANELES = {
     "cristal": dict(fondo="#061029", texto="#E4F1FF", bueno="#2EF29B", problema="#FF2E88", espera="#46C8FF", neutro="#E4F1FF",
                     tenue="#1C2E5A", acento="#3D8BFF"),
     # arcilla: banda clara (blanco roto), texto grafito, turquesa para lo bueno y naranja para estados y datos
-    "arcilla": dict(fondo="#F4F7F9", texto="#1F2A33", bueno="#139C98", problema="#E5484D", espera="#F07F2E", neutro="#1F2A33",
-                    tenue="#C7D2DA", acento="#16A9A5"),
+    "arcilla": dict(fondo="#F4F7F9", texto="#1F2A33", bueno="#008F84", problema="#BE1238", espera="#EB7F30", neutro="#1F2A33",
+                    tenue="#C7D2DA", acento="#008F84", velo=0.62, tinta_bueno="#00716C", tinta_espera="#A84B0C", sub_fondo="#18222AE8", sub_activa="#5FE0D8"),
     # cobalto: banda blanca azulada, texto grafito azulado, cobalto para lo bueno y naranja para estados y datos
-    "cobalto": dict(fondo="#F3F6FB", texto="#1B2232", bueno="#1F4FD6", problema="#E5484D", espera="#FF8A3D", neutro="#1B2232",
-                    tenue="#C9D4E6", acento="#2F6BEA"),
+    "cobalto": dict(fondo="#F3F6FB", texto="#1B2232", bueno="#1F4FD6", problema="#C4183C", espera="#F07A2B", neutro="#1B2232",
+                    tenue="#C9D4E6", acento="#1F4FD6", velo=0.66, tinta_espera="#B34A08", sub_fondo="#141C33E8", sub_activa="#8FB2FF"),
+    # hormigon: texto grafito directamente sobre el gris del estudio, naranja para lo que importa
+    "hormigon": dict(fondo="#B9BCBF", texto="#171C28", bueno="#1D62C9", problema="#B0102C", espera="#E8610C", neutro="#171C28",
+                     tenue="#8F959C", acento="#E8610C", velo=0.5, tinta_bueno="#1B55B0", tinta_espera="#A83A06", sub_fondo="#171C28E8", sub_activa="#FF9A4D"),
     # parabola (subtitulos de los shorts): blanco con contorno marron muy oscuro y la palabra que suena en oro
     "parabola": dict(fondo="#1E1408", texto="#FFFFFF", bueno="#F6C445", problema="#E5484D", espera="#F07F2E", neutro="#FFFFFF",
                      tenue="#5A4A35", acento="#F6C445"),
 }
 FUENTE_PANEL_MONO = os.path.join(DESCARGAS, "fuentes", "JetBrainsMono-Variable.ttf")
+
+def tam_panel(params):
+    """Fraccion del alto (o del ancho, en horizontal) de la franja de los paneles: el parametro, con el tope del tema en vertical."""
+    p = float((params or {}).get("tam_panel", 0.40)); t = TEMAS_TECNICOS.get((params or {}).get("tema") or "", {}).get("tam_panel")
+    return min(p, t) if t and (params or {}).get("orientacion") == "vertical" else p
+
+def editorial(params):
+    """Temas de maqueta fotografiada: paneles sin banda opaca y subtitulos en pastilla (motion.json -> diseno)."""
+    return (params or {}).get("estilo") == "tecnico" and bool(TEMAS_TECNICOS.get((params or {}).get("tema") or "", {}).get("foto"))
 
 def paneles_activos(params):
     p = params or {}
@@ -1845,6 +1902,9 @@ SUBTITULOS = {
     "shorts": dict(margen=0.265, fs=0.056, lineas=2, max_pal=5, ancho=0.78, cx=0.465),
 }
 
+# temas de maqueta fotografiada: Plus Jakarta Sans (0,57 em por caracter) en una pastilla oscura
+SUBTITULOS_EDITORIAL = {"vertical": dict(fs=0.050, ancho=0.86, em=0.62, margen=0.115), "horizontal": dict(fs=0.0235, em=0.62)}
+
 def zona_subtitulos(params):
     """Medidas en pixeles del cuadro final: tamano de letra, ancho de linea, centro (x, y) y fraccion del alto que la camara
     deja libre abajo (margen + dos lineas + aire). En horizontal con paneles, centrados en la parte libre de la derecha.
@@ -1852,12 +1912,13 @@ def zona_subtitulos(params):
     w, h, _ = resolucion(params)
     vert = params.get("orientacion") == "vertical"
     z = SUBTITULOS["shorts" if vert and params.get("estilo") == "parabola" else "vertical" if vert else "horizontal"]
+    if editorial(params): z = dict(z, **SUBTITULOS_EDITORIAL["vertical" if vert else "horizontal"])
     fs = round(z["fs"] * w); alto = round(z["lineas"] * fs * 1.14)
     x0 = 0
-    if not vert and paneles_activos(params): x0 = round(w * float(params.get("tam_panel", 0.40)) * 0.95)
+    if not vert and paneles_activos(params): x0 = round(w * tam_panel(params) * 0.95)
     cy = round(h * (1 - z["margen"]) - alto / 2); ancho = round((w - x0) * z["ancho"])
     return dict(fs=fs, ancho=ancho, x=round(x0 + (w - x0) * z.get("cx", 0.5)), y=cy, alto=alto,
-                car_linea=int(ancho / (fs * 0.8)), max_pal=z["max_pal"], lineas=z["lineas"],     # Archivo Black: ~0.8 em
+                car_linea=int(ancho / (fs * z.get("em", 0.8))), max_pal=z["max_pal"], lineas=z["lineas"],     # Archivo Black: ~0.8 em
                 hueco=round(z["margen"] + alto / h + 0.025, 3))
 
 def subtitulos_activos(params):
@@ -2186,10 +2247,13 @@ def es_remake(params): return (params or {}).get("estilo") == "remake"
 
 # Trayectos sobre una maqueta de terreno real.
 ESTILOS.append("ruta")
-TEMAS_RUTA = {"menta": dict(TEMAS_TECNICOS["cobalto"], paleta=dict(
+TEMAS_RUTA = {"menta": dict(TEMAS_TECNICOS["cobalto"], normal=None, paleta=dict(
     TEMAS_TECNICOS["cobalto"]["paleta"], blanco="#F4F6F8", nieve="#FBFCFD",
     palido="#E3F1EC", menta="#A9DCC0", campo="#8CCB8E", lima="#7ED957",
-    cobalto="#1F5FE0", azul="#2F7BEA", hielo="#BBD3FF", grafito="#1B2232"))}
+    cobalto="#1F5FE0", azul="#2F7BEA", hielo="#BBD3FF", grafito="#1B2232", suelo_estudio="#F1F4F8", plataforma="#E3E8F0", suelo_cuarto="#BFC2C7"),
+    # el estilo ruta conserva sus materiales y su luz (los de cobalto antes de la maqueta fotografiada)
+    foto=False, componentes=False, lente=None, estudio=None, exposicion=-0.2, sol=dict(elevacion=38, angulo=0.5, fuerza=14.0, cielo=0.6, pared=0.5),
+    blenderkit=dict(TEMAS_TECNICOS["cobalto"]["blenderkit"], hdri=dict(TEMAS_TECNICOS["cobalto"]["blenderkit"]["hdri"], fuerza=0.6)))}
 PARAMS_POR_CLAVE["tema"][3].extend(TEMAS_RUTA)
 PARAMS.extend([
     ("origen", "MENU", "", None, "Ruta: ciudad o estación de salida"),

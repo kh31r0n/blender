@@ -5,7 +5,8 @@ import {all, easeInCubic, ThreadGenerator} from '@motion-canvas/core';
 import {banda, bucle, cinta, Fichas} from '../componentes/banda';
 import {titular} from '../componentes/titular';
 import {visual} from '../componentes/visuales';
-import {BH, BW, D, hasta, s, zonas} from '../estilo';
+import * as ED from '../componentes/editorial';
+import {BH, BW, D, EDITORIAL, hasta, s, zonas} from '../estilo';
 import {Panel, Tramo} from '../tipos';
 
 export default makeScene2D(function* (view) {
@@ -16,14 +17,14 @@ export default makeScene2D(function* (view) {
 
   function* tramo(t: Tramo): ThreadGenerator {
     yield* hasta(t.inicio);
-    const b = banda();
+    const b = EDITORIAL ? ED.velo() : banda();
     raiz.add(b.nodo);
     b.nodo.zIndex(0);
     // cinta de pasos: una por tramo, cambia de estado con cada panel que la lleva
     const conCinta = D.paneles.filter((p) => p.cinta && p.inicio >= t.inicio && p.inicio <= t.fin);
-    let fichas: Fichas | null = null;
+    let fichas: (Fichas | ED.Fichas) | null = null;
     if (conCinta.length) {
-      fichas = cinta(conCinta[0].cinta!);
+      fichas = EDITORIAL ? ED.cinta(conCinta[0].cinta!, ED.reparto(conCinta[0]).cinta) : cinta(conCinta[0].cinta!);
       fichas.nodo.opacity(0);
       fichas.nodo.zIndex(1);
       raiz.add(fichas.nodo);
@@ -37,7 +38,7 @@ export default makeScene2D(function* (view) {
           if (!p.cinta) { yield* f.nodo.opacity(0, s(5)); continue; }
           f.pon(p.cinta.activo, p.cinta.hechos);
           if (f.nodo.opacity() < 1) yield* f.nodo.opacity(1, s(6));
-          if (p.cinta.rapido) yield* bucle(f, p.inicio, p.fin);
+          if (p.cinta.rapido) yield* 'n' in f ? ED.bucle(f, p.inicio, p.fin) : bucle(f, p.inicio, p.fin);
         }
       })());
     }
@@ -62,9 +63,10 @@ export default makeScene2D(function* (view) {
     const cont = <Node /> as Node;
     cont.zIndex(2);
     raiz.add(cont);
-    const z = zonas(p);
-    const tit = titular(p.titular, z.titular, t.entra && p.inicio === t.inicio ? p.inicio + 8 : p.inicio);
-    const vis = visual(p.visual, z.visual, p);
+    const desde = t.entra && p.inicio === t.inicio ? p.inicio + (EDITORIAL ? 2 : 8) : p.inicio;
+    const r = EDITORIAL ? ED.reparto(p) : null, z = zonas(p);
+    const tit = r ? ED.titular(p.titular, r.titular, desde) : titular(p.titular, z.titular, desde);
+    const vis = r ? ED.visual(p.visual, r.visual, p) : visual(p.visual, z.visual, p);
     cont.add(tit.nodo);
     cont.add(vis.nodo);
     // el panel se va 5 fotogramas antes de su fin (o antes de que se recoja la banda si es el ultimo del tramo)

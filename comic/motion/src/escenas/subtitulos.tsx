@@ -1,9 +1,9 @@
 // Subtitulos: un bloque de 3-6 palabras cada vez, en mayusculas gruesas con contorno oscuro, en el tercio inferior; la
 // palabra que suena se enciende en el color 'bueno' del tema (lima en cyberpunk). Fotogramas absolutos de motion.json
 // (comic/subtitulos_mc.py): cada bloque entra en `inicio`, cada palabra se enciende en su `f` y el bloque se va en `fin`.
-import {Layout, makeScene2D, Txt} from '@motion-canvas/2d';
+import {Layout, makeScene2D, Rect, Txt} from '@motion-canvas/2d';
 import {all, easeInCubic, easeOutCubic, ThreadGenerator} from '@motion-canvas/core';
-import {D, F_TITULO, hasta, mayus, P, s} from '../estilo';
+import {D, EDITORIAL, F_SANS, F_TITULO, hasta, mayus, medir, P, partir, s} from '../estilo';
 import {Bloque} from '../tipos';
 
 // contorno del color de fondo del tema: letras claras con borde oscuro en los temas oscuros, y al reves en los claros
@@ -45,9 +45,39 @@ export default makeScene2D(function* (view) {
     caja.remove();
   }
 
+  // diseno editorial: pastilla oscura con el texto como esta en el guion; se lee sobre cualquier fondo y tapa lo justo
+  function* pastilla(b: Bloque): ThreadGenerator {
+    const pal = b.palabras.map((p, i) => (i === b.palabras.length - 1 ? p.t.replace(/[,.;:]+$/, '') : p.t));
+    const ls = -0.02 * S.fs, lineas = partir(pal, S.fs, S.ancho - S.fs * 1.4), alto = S.fs * 1.22;
+    const an = (t: string) => medir(t, S.fs) + 0.01 * S.fs * t.length, esp = medir('a a', S.fs) - medir('aa', S.fs) + 0.03 * S.fs;
+    const anchos = lineas.map((l) => l.reduce((a, w) => a + an(w), 0) + esp * (l.length - 1));
+    const caja = <Rect x={S.x - D.ancho / 2} y={S.y - D.alto / 2} width={Math.max(...anchos) + S.fs * 1.3} height={alto * lineas.length + S.fs * 0.62}
+                       radius={S.fs * 0.5} fill={P.sub_fondo ?? '#141821E6'} opacity={0} scale={0.96} /> as Rect;
+    const txts: Txt[] = [];
+    lineas.forEach((l, i) => {
+      let x = -anchos[i] / 2;
+      for (const w of l) {
+        const t = <Txt text={w} fontFamily={F_SANS} fontWeight={800} fontSize={S.fs} letterSpacing={ls} fill={P.sub_texto ?? '#FFFFFF'}
+                       x={x} y={alto * (i - (lineas.length - 1) / 2)} offset={[-1, 0]} /> as Txt;
+        caja.add(t); txts.push(t); x += an(w) + esp;
+      }
+    });
+    view.add(caja);
+    yield* all(caja.opacity(1, s(3), easeOutCubic), caja.scale(1, s(4), easeOutCubic), (function* () {
+      for (let i = 0; i < txts.length; i++) {
+        yield* hasta(b.palabras[i].f);
+        if (i > 0) txts[i - 1].fill(P.sub_texto ?? '#FFFFFF');
+        txts[i].fill(P.sub_activa ?? P.acento);
+      }
+    })());
+    yield* hasta(b.fin - 2);
+    yield* caja.opacity(0, s(2), easeInCubic);
+    caja.remove();
+  }
+
   for (const b of S.bloques) {
     yield* hasta(b.inicio);
-    yield* bloque(b);
+    yield* EDITORIAL ? pastilla(b) : bloque(b);
   }
   yield* hasta(D.frames);
 });

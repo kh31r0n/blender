@@ -83,7 +83,11 @@ try {
       ultimo = f ?? ultimo;
     } catch { /* la pagina puede estar ocupada */ }
   }, 2000);
-  await pagina.waitForFunction(() => window.__fin !== undefined, null, {timeout: limite, polling: 250});
+  // un error al cargar el proyecto deja la pagina sin terminar nunca: si no ha empezado en 20 s y hay un pageerror, se acaba ya
+  const caida = new Promise((_, mal) => setInterval(() => {
+    if (Date.now() - t0 > 20000 && ultimo < 0 && informe.log.some((l) => l.startsWith('pageerror'))) mal(new Error('el proyecto no cargo'));
+  }, 1000).unref());
+  await Promise.race([caida, pagina.waitForFunction(() => window.__fin !== undefined, null, {timeout: limite, polling: 250})]);
   clearInterval(tic);
   informe.resultado = await pagina.evaluate(() => window.__fin);
   informe.log.push(...(await pagina.evaluate(() => window.__log || [])));

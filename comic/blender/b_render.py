@@ -102,10 +102,18 @@ def main():
             lista = [(e["id"], fotograma_clave(e)) for e in tiempos["escenas"]]
         else:
             lista = [(None, int(x)) for x in str(a["fotogramas"]).split(",") if x]
-        salidas = []
+        salidas = []; escenas = {}
+        if a.get("metricas"):
+            import tecnico, b_tecnico
+            tecnico.aplicar_tema(params); arte = b_tecnico.arte_escenas(dirp)
+            for e in GB.leer_json(os.path.join(dirp, "guion.json"))["escenas"]:
+                escenas[e["id"]] = dict(e, camara=dict(e["camara"], **{k: v for k, v in arte.get(e["id"], {}).items() if k in ("plano", "objetivo", "objetivos", "movimiento")}))
         for eid, f in lista:
             ruta = os.path.join(carpeta, f"escena_{eid}.png" if eid is not None else f"fotograma_{f:05d}.png")
             GB.render_fotograma(ruta, f); salidas.append(dict(escena=eid, fotograma=f, png=ruta))
+            if eid is not None and a.get("metricas") and "comic_indice" in sc:             # arte.fallos: composicion medida
+                import metricas
+                salidas[-1]["metricas"] = metricas.medir(sc, escenas[eid], f)
         informe["imagenes"] = salidas
     if a.get("secuencia"):
         informe.update(secuencia(sc, a))

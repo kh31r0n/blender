@@ -37,10 +37,10 @@ def aplicar_tema(params):
     return TEMA
 EMPUJE = 3.0                      # adelanto del origen de los objetos translucidos hacia la camara
 
-def dir_camara(params, az=None):
-    """Direccion del objeto a la camara: isometrica alta en 3d, frontal en 2d."""
+def dir_camara(params, az=None, el=None):
+    """Direccion del objeto a la camara: isometrica alta en 3d, frontal en 2d. az, el: azimut y elevacion (grados) del plano."""
     if params.get("formato") == "2d": return Vector((0, -1, 0.0001)).normalized()
-    a = math.radians(35 if az is None else az); e = math.radians(TEMA.get("elevacion", 32))      # arcilla: 35
+    a = math.radians(35 if az is None else az); e = math.radians(TEMA.get("elevacion", 32) if el is None else el)      # arcilla: 35
     return Vector((-math.sin(a) * math.cos(e), -math.cos(a) * math.cos(e), math.sin(e))).normalized()
 
 # ---------------------------------------------------------------- materiales del estilo
@@ -109,8 +109,10 @@ class Pincel:
 def anillo_pts(r, z, n, a0=0.0):
     return [Vector((r * math.cos(a0 + 2 * math.pi * i / n), r * math.sin(a0 + 2 * math.pi * i / n), z)) for i in range(n)]
 
-def perfil_redondeado(p, n=4):
-    """Planta de una caja con las esquinas verticales redondeadas (tema con bisel), en sentido antihorario; None si es recta."""
+def perfil_redondeado(p, n=None):
+    """Planta de una caja con las esquinas verticales redondeadas (tema con bisel), en sentido antihorario; None si es recta.
+    n: tramos por esquina (en los temas de maqueta fotografiada, 14: en los planos de detalle se veian poligonales)."""
+    n = n or (14 if TEMA.get("foto") else 4)
     if p["forma"] == "peana": a, b = p["ancho"] / 2, p["fondo"] / 2; r = min(0.08, 0.5 * min(a, b))
     elif not TEMA.get("bisel") or p["forma"] != "caja": return None
     else: a, b = p["ancho"] / 2, p["fondo"] / 2; r = min(0.06, 0.36 * min(a, b))

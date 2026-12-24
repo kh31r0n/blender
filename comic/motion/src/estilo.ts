@@ -11,6 +11,8 @@ export const FPS = D.fps;
 export const VERTICAL = D.orientacion === 'vertical';
 export const F_TITULO = 'Archivo Black';
 export const F_MONO = 'JetBrains Mono';
+export const F_SANS = 'Plus Jakarta Sans';
+export const EDITORIAL = D.diseno === 'editorial';
 export const BW = D.banda.w;
 export const BH = D.banda.h;
 export const PAD = VERTICAL ? 56 : 48;
@@ -61,6 +63,30 @@ export function zonas(p: Panel): { titular: Zona; visual: Zona } {
 export function ajustar(txt: string, w: number, lineas: number, min: number, max: number, em = 0.8): number {
   const n = Math.max(4, txt.length);
   return Math.max(min, Math.min(max, Math.floor((w * lineas * 0.92) / (n * em))));
+}
+
+const lienzo = document.createElement('canvas').getContext('2d')!;
+/** ancho real en pixeles de un texto en Plus Jakarta Sans con el interletrado de los titulares */
+export function medir(t: string, fs: number, peso = 800): number {
+  lienzo.font = `${peso} ${fs}px "${F_SANS}"`;
+  return lienzo.measureText(t).width - 0.03 * fs * Math.max(0, t.length - 1);
+}
+/** palabras en el minimo de lineas de ancho w, repartidas para que ninguna quede huerfana (la mas larga, lo mas corta posible) */
+export function partir(pal: string[], fs: number, w: number): string[][] {
+  const an = (l: string[]) => medir(l.join(' '), fs);
+  let n = 1, linea: string[] = [];
+  for (const p of pal) { if (linea.length && an([...linea, p]) > w) { n++; linea = [p]; } else linea.push(p); }
+  let mejor: string[][] = [pal], coste = Infinity;
+  const prueba = (i: number, hechas: string[][]) => {
+    if (hechas.length === n - 1) {
+      const t = [...hechas, pal.slice(i)], c = Math.max(...t.map(an));
+      if (t[t.length - 1].length && c < coste) { coste = c; mejor = t; }
+      return;
+    }
+    for (let j = i + 1; j < pal.length; j++) prueba(j, [...hechas, pal.slice(i, j)]);
+  };
+  if (n > 1 && n <= 4) prueba(0, []);
+  return mejor;
 }
 
 /** entrada estandar de un bloque: sube dy px mientras aparece, en `frames` fotogramas */

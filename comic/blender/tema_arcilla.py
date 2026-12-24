@@ -67,6 +67,9 @@ def material_arcilla(color, acento=None, alfa=1.0, brillo=0.0, vidrio=False, rug
     tipo = "vidrio" if vidrio else (tipo or "plastico")
     if tipo in ("polimero", "satinado", "ceramica", "brillante", "goma"): tipo = "plastico"      # un unico plastico
     if ao is True: ao = (0.06, 0.78)
+    if T.TEMA.get("foto"):                  # maqueta fotografiada: superficies propias (superficies.py)
+        import superficies as SF
+        return SF.material(tipo, color, acento, alfa, brillo, rugosidad, ao or None, rejilla, liso, relieve)
     if T.TEMA.get("blenderkit"):
         import blenderkit_mat as BKM
         m = BKM.material(color, tipo, acento=acento, alfa=alfa, brillo=brillo, rugosidad=rugosidad, ao=ao or None,
@@ -148,7 +151,7 @@ def oclusion(N, L, color, distancia, minimo, rejilla=None):
     """Color multiplicado por la oclusion ambiental de Cycles (nodo AO): 'minimo' en los rincones, 1 al aire libre.
     Da la sombra de contacto blanda bajo cada pieza sin oscurecer la escena. Devuelve la salida de color.
     'color' puede ser una tupla RGB o una salida de color (rejilla)."""
-    ao = N.new("ShaderNodeAmbientOcclusion"); ao.samples = 16; ao.inputs["Distance"].default_value = distancia
+    ao = N.new("ShaderNodeAmbientOcclusion"); ao.samples = 4 if T.TEMA.get("foto") else 16; ao.inputs["Distance"].default_value = distancia
     rango = N.new("ShaderNodeMapRange"); rango.inputs["To Min"].default_value = minimo
     L.new(ao.outputs["AO"], rango.inputs["Value"])
     mix = N.new("ShaderNodeMix"); mix.data_type = 'RGBA'; mix.blend_type = 'MULTIPLY'; mix.inputs["Factor"].default_value = 1.0
@@ -292,12 +295,15 @@ def pieza(p, col_, params, rx=False, col_neon=None):
     nombre = p["id"] + ("_rx" if rx else "")
     if f == "manguera":
         return cinta(nombre, p["camino"], col_neon or col_, rx=rx)
+    if p.get("_componente") and not rx:                  # componente detallado: ocupa la caja de la pieza
+        import componentes as CO
+        return CO.construir(p, p["_componente"], nombre, col_, p.get("_adornos") or ())
     if f == "biohazard": return biohazard_pieza(p, nombre, col_, params)
     me = _malla(nombre, caras_pieza(p, M), suave_grados=85.0 if f == "cerebro" else 35.0)
     tam = max((p.get(k) or 0) for k in ("ancho", "fondo", "alto", "radio"))
     if rx: mat_ = material_arcilla(c if c not in CLAROS_ARCILLA else "cian", alfa=0.22, tipo="acrilico")
     elif trans: mat_ = material_arcilla(c if c not in CLAROS_ARCILLA else "cian", tipo="acrilico" if p["material"] == "transparente" else "vidrio")
-    elif f == "peana": mat_ = material_arcilla("blanco_hueso", ao=True, liso=True)                       # sombra de contacto
+    elif f == "peana": mat_ = material_arcilla("blanco_hueso", ao=True, liso=not T.TEMA.get("normal"))                       # sombra de contacto
     elif c in CLAROS_ARCILLA or tam < 0.13 or f in T.TEMA.get("enteras", ()): mat_ = material_arcilla(c)   # entero de su color
     else: mat_ = material_arcilla("blanco", acento=c)
     me.materials.append(mat_)
@@ -388,7 +394,7 @@ PLATAFORMA = dict(margen=0.3, radio=0.2, alto=0.07, bisel=0.016)   # m: la base 
 
 def _material_ao(nombre, color, tipo, distancia, minimo, liso=False, relieve=1.6):
     """Copia de un material del diorama con la oclusion ambiental en el color (sombra de contacto)."""
-    if T.TEMA.get("blenderkit"):              # el material descargado ya lleva la oclusion por dentro
+    if T.TEMA.get("blenderkit") or T.TEMA.get("foto"):      # el material ya lleva la oclusion por dentro
         m = material_arcilla(color, tipo=tipo, liso=liso, relieve=relieve, ao=(distancia, minimo)).copy(); m.name = nombre
         return m
     m = material_arcilla(color, tipo=tipo, liso=liso, relieve=relieve).copy(); m.name = nombre
@@ -446,10 +452,11 @@ def luces_estudio(centro, tam, col_, sol_dir=None, sombras=None):
         e = math.radians(elev); ob.location = centro + (direccion.normalized() * math.cos(e) + Vector((0, 0, math.sin(e)))) * dist * k
         ob.rotation_euler = (centro - ob.location).to_track_quat('-Z', 'Y').to_euler()
         return ob
-    pr = area("Luz principal", (1.0, 0.95, 0.88), 1700, -cam + dere * 0.55, 68, 7.4, 2.2)     # alta: sombras cortas y suaves; calida
-    estudio = [pr, area("Relleno", (0.88, 0.94, 1.0), 240, cam, 28, 7.0, 6.0),                        # frio: sombras azuladas, mas volumen
-               area("Cenital", (1.0, 1.0, 1.0), 100, Vector((0.001, 0, 0)), 89, 7.0, 9.0),
-               area("Contra", (0.85, 0.93, 1.0), 520, -cam - dere * 0.9, 32, 7.2, 2.2)]            # rasante detras-izquierda: filo de luz en los cantos
+    W_ = dict(principal=1700, relleno=240, cenital=100, contra=520, frontal=260, tam_principal=2.2, **{}) | (T.TEMA.get("estudio") or {})
+    pr = area("Luz principal", (1.0, 0.95, 0.88), W_["principal"], -cam + dere * 0.55, 68, 7.4, W_["tam_principal"])     # alta: sombras cortas y suaves; calida
+    estudio = [pr, area("Relleno", (0.88, 0.94, 1.0), W_["relleno"], cam, 28, 7.0, 6.0),                        # frio: sombras azuladas, mas volumen
+               area("Cenital", (1.0, 1.0, 1.0), W_["cenital"], Vector((0.001, 0, 0)), 89, 7.0, 9.0),
+               area("Contra", (0.85, 0.93, 1.0), W_["contra"], -cam - dere * 0.9, 32, 7.2, 2.2)]            # rasante detras-izquierda: filo de luz en los cantos
     # SOL por la ventana: detras a la derecha y bajo (sombras largas hacia el espectador), casi duro
     # (sol_dir: direccion horizontal hacia el sol, si el tema la cambia; sombras: funcion que pone lo que da sombra
     # con el sol, por defecto sombras_plantas; devuelve los objetos, que no dan sombra con las luces de estudio)
@@ -463,7 +470,7 @@ def luces_estudio(centro, tam, col_, sol_dir=None, sombras=None):
         ob.location = centro + hacia * 9 * k; ob.rotation_euler = (-hacia).to_track_quat('-Z', 'Y').to_euler()
         return ob
     # frontal sin sombra, desde la camara y baja: aclara un poco la sombra que las piezas echan hacia el espectador
-    fr = area("Frontal", (1.0, 0.98, 0.95), 260, cam, 14, 7.0, 4.0); fr.data.use_shadow = False
+    fr = area("Frontal", (1.0, 0.98, 0.95), W_["frontal"], cam, 14, 7.0, 4.0); fr.data.use_shadow = False
     if sombras is None and T.TEMA.get("sombras_plantas", True): sombras = sombras_plantas
     hojas = sombras(centro, tam, col_, hacia) if sombras else []
     piso = bpy.data.objects.get("Suelo")
@@ -571,6 +578,8 @@ def render(sc, params):
     import gp_base as GB
     sc.render.engine = 'CYCLES'; GB.gpu_cycles(sc)
     cy = sc.cycles; cy.samples = 96; cy.adaptive_threshold = 0.02; cy.use_denoising = True; cy.use_adaptive_sampling = True
+    if T.TEMA.get("foto"):       # medido a 1080x1920 (RTX 4060): sin arbol de luces (son 8) y con umbral 0,05, igual imagen en un 40 % del tiempo
+        cy.samples = T.TEMA.get("muestras_foto", 48); cy.adaptive_threshold = T.TEMA.get("umbral_foto", 0.06); cy.use_light_tree = False
     cy.max_bounces = 8; cy.diffuse_bounces = 4; cy.glossy_bounces = 4; cy.transmission_bounces = 8
     cy.transparent_max_bounces = 16; cy.caustics_reflective = False; cy.caustics_refractive = False
     cy.sample_clamp_indirect = 5.0; cy.filter_width = 1.5

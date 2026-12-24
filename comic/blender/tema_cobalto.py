@@ -265,66 +265,42 @@ def entorno(col_, centro, tam, caja, z0, semilla=5):
     blanco = material_arcilla("blanco"); cob = material_arcilla("cobalto")
     vidrio = material_arcilla(T.TEMA.get("arbol", "hielo"), tipo="acrilico")
     # edificios (detras)
-    for i in range(int(9 * k)):
-        dx, dy, dz = rnd.uniform(0.35, 0.9), rnd.uniform(0.35, 0.9), rnd.uniform(0.25, 1.0) * k ** 0.5
-        p = sitio(max(dx, dy) * 0.7, False, (0.3, 4.0))
-        if p is None: continue
-        bm = bmesh.new(); _caja_redonda(bm, p + Vector((0, 0, dz / 2)), dx, dy, dz)
-        if rnd.random() < 0.5:                 # cuerpo superior retranqueado
-            _caja_redonda(bm, p + Vector((0, 0, dz + dz * 0.15)), dx * 0.6, dy * 0.6, dz * 0.3)
-        _objeto(f"Entorno edificio {i}", bm, blanco, col_, 0.012)
-    # depositos cobalto (botellas de la referencia 1), en grupos de 1-2; los de delante, bajos
     for i in range(int(7 * k)):
-        delante = i % 2 == 0; rr = rnd.uniform(0.06, 0.1) * (0.8 if delante else 1.2)
-        p = sitio(rr * 2.6, delante, (0.15, 2.0))
+        dx, dy, dz = rnd.uniform(0.35, 0.8), rnd.uniform(0.35, 0.8), rnd.uniform(0.25, 0.8) * k ** 0.5
+        p = sitio(max(dx, dy) * 0.7, False, (0.15, 1.6))
         if p is None: continue
-        bm = bmesh.new()
-        for j in range(1 if rnd.random() < 0.6 else 2):
-            c = p + Vector((j * rr * 2.3, 0, 0)); hb = rr * rnd.uniform(2.2, 3.2)
-            bmesh.ops.create_cone(bm, cap_ends=True, segments=28, radius1=rr, radius2=rr, depth=hb, matrix=Matrix.Translation(c + Vector((0, 0, hb / 2))))
-            bmesh.ops.create_cone(bm, cap_ends=True, segments=28, radius1=rr, radius2=rr * 0.55, depth=rr * 0.5, matrix=Matrix.Translation(c + Vector((0, 0, hb + rr * 0.25))))
-            bmesh.ops.create_cone(bm, cap_ends=True, segments=24, radius1=rr * 0.6, radius2=rr * 0.6, depth=rr * 0.35, matrix=Matrix.Translation(c + Vector((0, 0, hb + rr * 0.5 + rr * 0.17))))
-        _objeto(f"Entorno deposito {i}", bm, cob, col_, 0.006)
-    # esferas cobalto en grupos de 2-3 de tamanos distintos, cerca de los depositos (como en la referencia 1)
-    for i in range(int(3 * k)):
-        p = sitio(0.14, True, (0.1, 1.5))
+        edificio(p, dx, dy, dz, rnd, f"Entorno edificio {i}", col_)
+    # barrios: grupos compactos pegados a la plataforma (deposito, esferas, arboles y gente juntos, con escala comun), nunca
+    # piezas sueltas por el piso, que se leian como restos
+    for i in range(int(6 * k)):
+        p = sitio(0.26, True, (0.04, 0.35))
         if p is None: continue
-        bm = bmesh.new()
-        for j in range(rnd.randint(2, 3)):
-            rr = (0.065, 0.045, 0.03)[j]; a = rnd.uniform(0, 6.28) if j else 0.0; dd = 0.0 if j == 0 else 0.065 + rr + 0.01
-            c = p + Vector((math.cos(a) * dd, math.sin(a) * dd, rr))
-            bmesh.ops.create_uvsphere(bm, u_segments=28, v_segments=16, radius=rr, matrix=Matrix.Translation(c))
-        _objeto(f"Entorno esferas {i}", bm, cob, col_)
-    # arboles de cristal (copa de esferas esmeriladas sobre un tronco blanco fino)
-    for i in range(int(8 * k)):
-        delante = i % 3 != 0; ht = rnd.uniform(0.18, 0.3) * (0.7 if delante else 1.2)
-        p = sitio(ht * 0.45, delante, (0.1, 2.5))
-        if p is None: continue
-        bm = bmesh.new()
-        bmesh.ops.create_cone(bm, cap_ends=True, segments=10, radius1=0.006, radius2=0.004, depth=ht * 0.55, matrix=Matrix.Translation(p + Vector((0, 0, ht * 0.275))))
-        tronco = _objeto(f"Entorno arbol tronco {i}", bm, blanco, col_)
-        # copa: UNA malla cerrada y abollada (varias esferas solapadas se oscurecen: cada capa de cristal absorbe)
-        bm = bmesh.new(); rc = ht * 0.3
-        bmesh.ops.create_icosphere(bm, subdivisions=3, radius=rc, matrix=Matrix.Translation(p + Vector((0, 0, ht * 0.78))) @
-                                   Matrix.Diagonal((1.0, 1.0, 1.25, 1)))
-        fase = [rnd.uniform(0, 6.28) for _ in range(3)]
-        for v in bm.verts:
-            d = (v.co - (p + Vector((0, 0, ht * 0.78)))).normalized()
-            v.co += d * rc * 0.12 * (math.sin(5 * d.x + fase[0]) + math.sin(5 * d.y + fase[1]) + math.sin(5 * d.z + fase[2])) / 3
-        _objeto(f"Entorno arbol copa {i}", bm, vidrio, col_)
-    # personas (capsula y cabeza) en corrillos de 2-4, mirando al centro del grupo (referencia 2), cerca de la plataforma
-    for i in range(int(4 * k)):
-        p = sitio(0.09, True, (0.05, 0.9))
-        if p is None: continue
-        bm = bmesh.new(); bm_b = bmesh.new(); n = rnd.randint(2, 4); a0 = rnd.uniform(0, 6.28)
+        delante = (p - Vector((centro.x, centro.y, z0))).dot(cam) > 0; e = 0.75 if delante else 1.1; bm, bb, bv = bmesh.new(), bmesh.new(), bmesh.new()
+        def en(a, d): return p + Vector((math.cos(a), math.sin(a), 0)) * d * e
+        a0 = rnd.uniform(0, 6.28); rr = 0.062 * e; hb = rr * rnd.uniform(2.0, 2.9); c = en(a0, 0.10)                 # deposito
+        bmesh.ops.create_cone(bm, cap_ends=True, segments=32, radius1=rr, radius2=rr, depth=hb, matrix=Matrix.Translation(c + Vector((0, 0, hb / 2))))
+        bmesh.ops.create_cone(bb, cap_ends=True, segments=32, radius1=rr * 1.05, radius2=rr * 0.7, depth=rr * 0.35, matrix=Matrix.Translation(c + Vector((0, 0, hb + rr * 0.17))))
+        for j, r_ in enumerate((0.036, 0.024)):                                                                      # esferas
+            q = en(a0 + 1.0 + 0.55 * j, 0.15 - 0.03 * j); bmesh.ops.create_uvsphere(bm, u_segments=28, v_segments=16, radius=r_ * e, matrix=Matrix.Translation(q + Vector((0, 0, r_ * e))))
+        for j in range(3):                                                                                           # arboles
+            q = en(a0 + 2.3 + 0.75 * j, rnd.uniform(0.12, 0.19)); ht = e * rnd.uniform(0.13, 0.20)
+            bmesh.ops.create_cone(bb, cap_ends=True, segments=10, radius1=0.006, radius2=0.004, depth=ht * 0.55, matrix=Matrix.Translation(q + Vector((0, 0, ht * 0.27))))
+            bmesh.ops.create_uvsphere(bv, u_segments=24, v_segments=14, radius=ht * 0.30, matrix=Matrix.Translation(q + Vector((0, 0, ht * 0.76))) @ Matrix.Diagonal((1, 1, 1.28, 1)))
+        for j in range(3):                                                                                           # gente
+            q = en(a0 + 4.9 + 0.35 * j, 0.10 + 0.045 * (j % 2)); h_ = 0.062 * e
+            bmesh.ops.create_cone(bm if j else bb, cap_ends=True, segments=14, radius1=0.011 * e, radius2=0.014 * e, depth=h_, matrix=Matrix.Translation(q + Vector((0, 0, h_ / 2))))
+            bmesh.ops.create_uvsphere(bm if j else bb, u_segments=14, v_segments=8, radius=0.011 * e, matrix=Matrix.Translation(q + Vector((0, 0, h_ + 0.013 * e))))
+        _objeto(f"Entorno barrio {i} color", bm, cob, col_, 0.004); _objeto(f"Entorno barrio {i} blanco", bb, blanco, col_, 0.002); _objeto(f"Entorno barrio {i} copas", bv, vidrio, col_)
+
+def edificio(p, dx, dy, dz, rnd, nombre, col_):
+    """Edificio de maqueta: cuerpo blanco con ventanas en franjas, zocalo y, a veces, un cuerpo superior retranqueado."""
+    import componentes as CO
+    q = CO.Maqueta(); q.caja((0, 0, 0), (dx * 1.06, dy * 1.06, 0.03), "cuerpo2", 0.008); q.caja((0, 0, 0.02), (dx, dy, dz), "cuerpo", 0.018, 4); n = max(2, int(dz / 0.11))
+    for pl, w in ((CO.frente(0, -dy / 2, 0.02), dx), (CO.izquierda(-dx / 2, 0, 0.02), dy)):
         for j in range(n):
-            a = a0 + 2 * math.pi * j / n; c = p + Vector((math.cos(a), math.sin(a), 0)) * 0.045; hb = rnd.uniform(0.075, 0.09)
-            dst = bm if rnd.random() < 0.75 else bm_b
-            bmesh.ops.create_cone(dst, cap_ends=True, segments=14, radius1=0.014, radius2=0.017, depth=hb, matrix=Matrix.Translation(c + Vector((0, 0, hb / 2))))
-            bmesh.ops.create_uvsphere(dst, u_segments=14, v_segments=8, radius=0.013, matrix=Matrix.Translation(c + Vector((0, 0, hb + 0.016))))
-        _objeto(f"Entorno personas {i}", bm, cob, col_)
-        if bm_b.verts: _objeto(f"Entorno personas {i} b", bm_b, blanco, col_)
-        else: bm_b.free()
+            for i in range(3): q.placa(pl, w * (i - 1) * 0.29, dz * (j + 0.62) / (n + 0.3), w * 0.21, dz / n * 0.46, 0.003, "esmeril" if (i + j) % 4 else "acento", 0.0008, rc=0.008)
+    if rnd.random() < 0.6: q.caja((0, 0, dz + 0.018), (dx * 0.6, dy * 0.6, dz * 0.28), "cuerpo", 0.014, 4); q.cil((dx * 0.12, 0, dz * 1.28 + 0.018), min(dx, dy) * 0.11, 0.05, "metal")
+    return q.objeto(nombre, "cian", Matrix.Translation(p), col_)
 
 # ---------------------------------------------------------------- habitacion: paredes y ventana con arbol
 # Interior (referencia pin_1102044971367872971): dos paredes blancas en rincon detras de la maqueta, unidas al piso
