@@ -80,7 +80,7 @@ def construir_motion(tiempos, params, bl=None):
     fps = int(tiempos.get("fps") or params.get("fps", 24))
     frames = int(tiempos.get("frame_fin") or tiempos["escenas"][-1]["fin"] - 1)
     z = CP.zona_subtitulos(params); bl = bloques(tiempos, params) if bl is None else bl
-    tema = params.get("tema") or "cyberpunk"
+    tema = "parabola" if params.get("estilo") == "parabola" else (params.get("tema") or "cyberpunk")
     sub = dict(fs=z["fs"], ancho=z["ancho"], x=z["x"], y=z["y"],
                bloques=[dict(inicio=b["inicio"] - 1, fin=b["fin"] - 1, palabras=[dict(t=p["t"], f=p["f"] - 1) for p in b["palabras"]])
                         for b in bl])

@@ -22,10 +22,48 @@ export interface Subtitulos { fs: number; ancho: number; x: number; y: number; b
 // miniaturas (agente_comic.modo_miniatura): un fotograma por variante sobre el render de la maqueta
 export interface VarianteMiniatura { enfoque: string; titular: string; clave: string[]; cifra: string; etiqueta: string; color: string }
 export interface Miniaturas { fondo: string; variantes: VarianteMiniatura[]; logo?: string }
+// anuncio (comic/anuncio.py, estilo anuncio): textos de pantalla por escena y cartela final de la firma
+export interface TextoAnuncio { inicio: number; fin: number; titular: string; apoyo: string; clave: string[]; posicion: string; proposito: string }
+export interface CierreAnuncio { inicio: number; fin: number; cta: string; firma: string; web: string; pie: string }
+export interface ColoresAnuncio { texto: string; acento: string; segundo: string; sombra: string; cierre_fondo: string; cierre_texto: string; cierre_acento: string }
+export interface Anuncio { textos: TextoAnuncio[]; cierre: CierreAnuncio; colores: ColoresAnuncio; seguro: { arriba: number; abajo: number } }
+// parabola (comic/parabola.py, estilo parabola): gancho, tarjeta de la cita y llamada final
+export interface TextoParabola { inicio: number; fin: number; texto: string }
+export interface Parabola {
+  gancho: TextoParabola & { clave: string[] };
+  cita: (TextoParabola & { ref: string; version: string; x: number; y: number; alto: number; fs: number }) | null;
+  cta: TextoParabola;
+  colores: { texto: string; clave: string; sombra: string; tarjeta: string; tarjeta_borde: string; ref: string };
+  seguro: { arriba: number; abajo: number; derecha: number };
+}
+// curso «IA para abogados» (~/blender/curso/agente_curso.py, modo motion): una escena por tramo, fotogramas de la voz real
+export interface Resalte { texto: string; f: number }
+export interface MensajeCurso { rol: 'usuario' | 'ia' | 'sistema'; texto: string; f: number; f_fin: number; rojo?: Resalte[]; verde?: Resalte[] }
+export interface CasoCurso { fecha: string; titulo: string; resumen: string; fuente?: string; f: number }
+export interface PasoCurso { numero: number; titulo: string; detalle: string; f: number }
+export interface ColoresCurso {
+  fondo: string; panel: string; cabecera: string; borde: string; texto: string; texto_2: string; tenue: string;
+  azul: string; azul_claro: string; violeta: string; rojo: string; verde: string; ambar: string; burbuja_ia: string; hecho: string;
+}
+export interface Curso {
+  escena: 'curso_chat' | 'curso_caso' | 'curso_checklist' | 'curso_norma' | 'curso_comparativa' | 'curso_flujo' | 'curso_cifra';
+  titulo: string; clave: string; subtitulo?: string; rotulo?: string; fuente_pie?: string; f_titulo: number;
+  colores: ColoresCurso;
+  chat?: { mensajes: MensajeCurso[] };
+  caso?: { casos: CasoCurso[] };
+  checklist?: { pasos: PasoCurso[] };
+  norma?: { referencia: string; texto: string; palabra_clave: string; f: number; f_clave: number };
+  comparativa?: { columnas: string[]; filas: string[][]; f: number; f_filas: number[] };
+  flujo?: { nodos: string[]; f_nodos: number[] };
+  cifra?: { valor: string; f: number };
+}
 export interface Motion {
-  tipo?: 'paneles' | 'subtitulos' | 'miniatura';     // que escena se renderiza (sin tipo: paneles)
+  tipo?: 'paneles' | 'subtitulos' | 'miniatura' | 'anuncio' | 'parabola' | 'curso';     // que escena se renderiza (sin tipo: paneles)
+  curso?: Curso;
   subtitulos?: Subtitulos;
   miniaturas?: Miniaturas;
+  anuncio?: Anuncio;
+  parabola?: Parabola;
   ancho: number; alto: number; fps: number; frames: number; orientacion: 'vertical' | 'horizontal';
   banda: { x: number; y: number; w: number; h: number };
   paleta: Paleta; icono_flujo: string; tramos: Tramo[]; paneles: Panel[];

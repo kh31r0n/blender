@@ -33,6 +33,7 @@ def aplicar_tema(params):
     TEMA.clear(); TEMA.update(t); TEMA["nombre"] = nombre
     CP.PALETA_TECNICA.update(t["paleta"]); CP.PALETA.update(t["paleta"])
     R_TINTA = R_TINTA_BASE * t["tinta"]
+    escala_rotulos((params or {}).get("escala_rotulos", 1.0))
     return TEMA
 EMPUJE = 3.0                      # adelanto del origen de los objetos translucidos hacia la camara
 
@@ -651,7 +652,20 @@ def dibujar_pieza(p, col_, params, rx=False):
     else:
         dibujar_forma(p, Mo, rel, tin, res, vista, trans, rx)
         if not trans and not p.get("_adornos"): detalles(p, Mo, det, vista)      # los adornos sustituyen al detalle generico
-        extra = (dibujar_adornos(p, Mo, Pincel(ob, "adornos"), vista, c) or []) if (not trans and p.get("_adornos")) else []
+        if not trans and p.get("_adornos"):
+            ads = p["_adornos"]
+            sup_ads = [a for a in ads if a.get("tipo") != "cartel"]
+            carteles = [a for a in ads if a.get("tipo") == "cartel"]
+            extra += dibujar_adornos(dict(p, _adornos=sup_ads), Mo, Pincel(ob, "adornos"), vista, c, surcos=True) or []
+            if carteles:
+                piv = Vector((p["x"], p["y"], p["z"]))
+                ob_c = GB.nuevo_gp(nombre + "_cartel", col_, profundidad3d=True)
+                extra += dibujar_adornos(dict(p, _adornos=carteles), Matrix.Translation(-piv) @ M, Pincel(ob_c, "adornos"), vista, c, surcos=False) or []
+                ob_c.location = piv
+                ob_c.parent = ob; ob_c.matrix_parent_inverse = Matrix.Translation(-off)
+                lim = ob_c.constraints.new('LIMIT_ROTATION'); lim.owner_space = 'WORLD'
+                lim.use_limit_x = lim.use_limit_y = lim.use_limit_z = True
+                GB.temblor_linea(ob_c, factor=0.18 * TEMA["temblor"], paso=4, semilla=(hash(p["id"]) + 7) % 1000)
     ob.location = off
     res.lp.capa.hide = True
     ob["comic_tipo"] = "pieza_rx" if rx else "pieza"; ob["comic_id"] = p["id"]
@@ -1013,7 +1027,16 @@ def ancho_texto(texto):
     return max((abs(x) for t in pol for x, y in t), default=0.5) * 2
 
 # ---------------------------------------------------------------- workflow visible: datos vivos y pasos del ciclo
-H_ETQ, H_VAL, R_PASO, H_PASO = 0.03, 0.058, 0.045, 0.026
+H_ETQ0, H_VAL0, R_PASO0, H_PASO0 = 0.03, 0.058, 0.045, 0.026
+H_ETQ, H_VAL, R_PASO, H_PASO = H_ETQ0, H_VAL0, R_PASO0, H_PASO0
+ER = 1.0                          # escala de los rotulos (parametro escala_rotulos): textos, margenes y separaciones
+
+def escala_rotulos(f):
+    """Agranda (f > 1) los paneles de datos y las insignias de los pasos: letra, margenes, borde, y su sitio junto a la
+    pieza y lo que la camara encuadra con ellos. En horizontal con planos abiertos, a 1 la letra quedaba en 12-30 px."""
+    global ER, H_ETQ, H_VAL, R_PASO, H_PASO
+    ER = max(0.5, min(3.0, float(f or 1.0)))
+    H_ETQ, H_VAL, R_PASO, H_PASO = H_ETQ0 * ER, H_VAL0 * ER, R_PASO0 * ER, H_PASO0 * ER
 COLOR_DATO = {"lima": "lima", "rojo": "rojo", "azul": "cielo", "blanco": "blanco"}     # sobre panel oscuro: el azul, mas claro
 
 def ejes_vista(vista):
@@ -1021,8 +1044,8 @@ def ejes_vista(vista):
 
 def medida_dato(etiqueta, valores):
     """Ancho y alto del panel de un dato (el mismo para todos los valores de un contador: no baila)."""
-    w = max([ancho_texto(etiqueta) * H_ETQ if etiqueta else 0.0] + [ancho_texto(v) * H_VAL for v in valores if v]) + 0.07
-    return w, (H_ETQ + 0.025 if etiqueta else 0.0) + H_VAL + 0.055
+    w = max([ancho_texto(etiqueta) * H_ETQ if etiqueta else 0.0] + [ancho_texto(v) * H_VAL for v in valores if v]) + 0.07 * ER
+    return w, (H_ETQ + 0.025 * ER if etiqueta else 0.0) + H_VAL + 0.055 * ER
 
 def _lado_libre(indice, pid, dere):
     """+1 si el lado libre de la pieza (hacia fuera de la maqueta) es la derecha de la pantalla, -1 si es la izquierda."""
@@ -1030,21 +1053,94 @@ def _lado_libre(indice, pid, dere):
     cm = sum(q.dot(dere) for q in todos) / max(1, len(todos))
     return 1 if Vector(indice["piezas"][pid]["geo"]["centro"]).dot(dere) >= cm else -1
 
-def sitio_dato(indice, pid, vista, w, h, orden=0, n=1):
-    """Centro del panel de un dato: junto a la pieza, por su lado libre, a media altura (apilados si hay dos)."""
-    dere, arr = ejes_vista(vista); g = indice["piezas"][pid]["geo"]; c = Vector(g["centro"]); lado = _lado_libre(indice, pid, dere)
+def _sitio_dato_lado(indice, pid, vista, w, h, orden, n, lado):
+    dere, arr = ejes_vista(vista); g = indice["piezas"][pid]["geo"]; c = Vector(g["centro"])
     ext = max((Vector(q) - c).dot(dere) * lado for q in g["puntos"])
-    cen = c + dere * (lado * (ext + 0.05 + w / 2)) + vista * 0.1
-    cen.z = c.z + (h + 0.03) * ((n - 1) / 2 - orden)
+    cen = c + dere * (lado * (ext + 0.05 * ER + w / 2)) + vista * 0.1
+    cen.z = c.z + (h + 0.03 * ER) * ((n - 1) / 2 - orden)
+    # nunca por debajo de la base de la pieza: una ficha plana sobre una banda hundiria medio panel en la banda
+    cen.z = max(cen.z, g["z0"] + h / 2 + 0.02 + (h + 0.03 * ER) * (n - 1 - orden))
     return cen
+
+def _rect_pantalla(pts, dere, arr):
+    us = [q.dot(dere) for q in pts]; vs = [q.dot(arr) for q in pts]
+    return min(us), min(vs), max(us), max(vs)
+
+def _solape(a, b):
+    return max(0.0, min(a[2], b[2]) - max(a[0], b[0])) * max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+
+def rect_paso(cen, texto, dere, arr):
+    """Rectangulo de pantalla (u0, v0, u1, v1) de una insignia: circulo (activo, el mayor) y la palabra debajo."""
+    r = R_PASO * 1.18; wl = (ancho_texto(texto.upper()) * H_PASO + 0.03 * ER) / 2 if texto else 0.0
+    u, v = cen.dot(dere), cen.dot(arr); hw = max(r, wl); abajo = r + 0.016 * ER + H_PASO * 1.85 if texto else r
+    return u - hw, v - abajo, u + hw, v + r
+
+def sitio_dato(indice, pid, vista, w, h, orden=0, n=1, ciclo=None):
+    """Centro del panel de un dato. Prueba su lado libre (hacia fuera de la maqueta), el otro lado y encima de la pieza,
+    y se queda con el que menos tapa en pantalla las demas piezas (sin peanas ni mangueras), la suya y las insignias
+    del ciclo; a igualdad, el lado libre. Con los rotulos grandes, el lado libre de una ficha de la banda caia sobre el
+    cerebro de al lado y bajo su insignia."""
+    dere, arr = ejes_vista(vista); g = indice["piezas"][pid]["geo"]; c = Vector(g["centro"]); lado = _lado_libre(indice, pid, dere)
+    cands = [_sitio_dato_lado(indice, pid, vista, w, h, orden, n, lado), _sitio_dato_lado(indice, pid, vista, w, h, orden, n, -lado)]
+    arriba = c + vista * 0.1; arriba.z = g["z1"] + 0.05 * ER + h / 2 + (h + 0.03 * ER) * (n - 1 - orden); cands.append(arriba)
+    obst = []
+    for oid, v in indice["piezas"].items():
+        if v["forma"] in ("manguera", "peana") or not v["geo"]["puntos"]: continue
+        pts_ = [Vector(q) for q in v["geo"]["puntos"]]
+        obst.append((1.0, _rect_pantalla(pts_, dere, arr)))
+        # encima de cada pieza flotan su cartel y las alertas de los efectos: un panel ahi los tapaba (S5 E2)
+        obst.append((2.0, _rect_pantalla([q + Vector((0, 0, dz)) for q in pts_ for dz in (0.02, 0.5)], dere, arr)))
+    if ciclo:
+        for pid_p, cen_p in sitios_pasos(indice, ciclo, vista).items():
+            txt = next((p_.get("texto") for p_ in ciclo if p_.get("pieza") == pid_p), "")
+            obst.append((10.0, rect_paso(cen_p, txt, dere, arr)))        # texto sobre texto: lo peor
+    mejor, mejor_s = cands[0], None
+    for i, cen in enumerate(cands):
+        u, v_ = cen.dot(dere), cen.dot(arr); r = (u - w / 2, v_ - h / 2, u + w / 2, v_ + h / 2)
+        s_ = sum(peso * _solape(r, ob) for peso, ob in obst) / max(w * h, 1e-6) + 0.02 * i
+        if mejor_s is None or s_ < mejor_s - 1e-9: mejor, mejor_s = cen, s_
+    return mejor
 
 def sitio_paso(indice, pid, vista):
     """Centro de la insignia de un paso del ciclo: por el lado contrario a los datos, en la parte alta de la pieza."""
     dere, arr = ejes_vista(vista); g = indice["piezas"][pid]["geo"]; c = Vector(g["centro"]); lado = -_lado_libre(indice, pid, dere)
     ext = max((Vector(q) - c).dot(dere) * lado for q in g["puntos"])
-    cen = c + dere * (lado * (ext + 0.04 + R_PASO)) + vista * 0.1
+    cen = c + dere * (lado * (ext + 0.04 * ER + R_PASO)) + vista * 0.1
     cen.z = c.z + (g["z1"] - c.z) * 0.55
+    # pieza baja o metida en otra mas alta (una ficha dentro de la banda): la insignia y su palabra quedaban detras de
+    # la ficha vecina y bajo la pared de la banda; va por encima de lo que la contiene
+    techo = g["z1"]
+    for oid, v in indice["piezas"].items():
+        if oid == pid or v["forma"] == "manguera" or not v["geo"]["puntos"]: continue
+        xs = [q[0] for q in v["geo"]["puntos"]]; ys = [q[1] for q in v["geo"]["puntos"]]
+        if min(xs) <= c.x <= max(xs) and min(ys) <= c.y <= max(ys): techo = max(techo, v["geo"]["z1"])
+    if techo > g["z1"] + 1e-3 or g["z1"] - g["z0"] < 2 * R_PASO:
+        cen.z = techo + R_PASO * 1.18 + 0.016 * ER + H_PASO * 1.85 + 0.03 * ER
     return cen
+
+def sitios_pasos(indice, ciclo, vista):
+    """Centros de las insignias del ciclo sin choques. Cada insignia va por el lado de dentro de su pieza (sitio_paso);
+    si dos piezas vecinas apuntan al mismo hueco (un cerebro y la banda que sale de el), la del paso posterior caeria
+    sobre la anterior y le taparia la palabra: entonces sube por encima de su pieza y, si aun choca, se desliza hacia
+    el centro de la pieza. La distancia se mide en pantalla (ejes de la vista)."""
+    dere, arr = ejes_vista(vista); D = 2 * R_PASO + 0.08 * ER; out = {}
+    def pant(p): return Vector((p.dot(dere), p.dot(arr)))
+    def libre(p): return all((pant(p) - pant(q)).length >= D for q in out.values())
+    for paso in ciclo or []:
+        pid = paso.get("pieza")
+        if pid in out or pid not in indice["piezas"]: continue
+        cen = sitio_paso(indice, pid, vista)
+        if not libre(cen):
+            g = indice["piezas"][pid]["geo"]; c = Vector(g["centro"])
+            base = cen.copy(); base.z = g["z1"] + R_PASO + 0.06 * ER; hacia = (c - base).dot(dere); mejor = None
+            for k in range(9):
+                for s_ in range(6):
+                    p = base + Vector((0, 0, 0.04 * ER * s_)) + dere * (hacia * k / 8)
+                    if libre(p): mejor = p; break
+                if mejor is not None: break
+            cen = mejor if mejor is not None else cen
+        out[pid] = cen
+    return out
 
 def puntos_workflow(indice, guion, vista, k):
     """Esquinas (mundo) de las insignias de la escena k, por pieza: la camara las encuadra con su pieza."""
@@ -1053,26 +1149,27 @@ def puntos_workflow(indice, guion, vista, k):
     for pid in {d["pieza"] for d in datos}:
         mios = [d for d in datos if d["pieza"] == pid]
         for i, d in enumerate(mios):
-            w, h = medida_dato(d["etiqueta"], [d["valor"], d.get("hasta")]); cen = sitio_dato(indice, pid, vista, w, h, i, len(mios))
+            w, h = medida_dato(d["etiqueta"], [d["valor"], d.get("hasta")]); cen = sitio_dato(indice, pid, vista, w, h, i, len(mios), guion.get("ciclo"))
             out.setdefault(pid, []).extend(cen + dere * sx * w / 2 + Vector((0, 0, sz * h / 2)) for sx in (-1, 1) for sz in (-1, 1))
+    sitios = sitios_pasos(indice, guion.get("ciclo"), vista)
     for n_, paso in enumerate(guion.get("ciclo") or [], 1):
         if esc.get("paso") == n_ or esc.get("ciclo_rapido"):
-            cen = sitio_paso(indice, paso["pieza"], vista); r = R_PASO + 0.05
+            cen = sitios.get(paso["pieza"]) or sitio_paso(indice, paso["pieza"], vista); r = R_PASO + 0.05 * ER
             out.setdefault(paso["pieza"], []).extend(cen + dere * sx * r + Vector((0, 0, sz * r)) for sx in (-1, 1) for sz in (-1, 1))
     return out
 
 def dibujar_dato(pin, pl, etiqueta, valor, color, w, h):
     """Panel oscuro de esquinas redondeadas con borde de color, la etiqueta arriba y el valor grande debajo."""
-    o = Vector(); col = COLOR_DATO.get(color, "blanco"); rr = 0.022; esq = []
+    o = Vector(); col = COLOR_DATO.get(color, "blanco"); rr = 0.022 * ER; esq = []
     for cx, cy, a0 in ((w / 2 - rr, -h / 2 + rr, -90), (w / 2 - rr, h / 2 - rr, 0), (-w / 2 + rr, h / 2 - rr, 90), (-w / 2 + rr, -h / 2 + rr, 180)):
         esq += [(cx + rr * math.cos(math.radians(a0 + 90 * i / 4)), cy + rr * math.sin(math.radians(a0 + 90 * i / 4))) for i in range(5)]
     pin.cara([pl(o, x, y, 0) for x, y in esq], "T plano gris_oscuro")
-    pin.linea([pl(o, x, y, 1) for x, y in esq + esq[:1]], f"T trazo {col}", 0.0045)
-    y_v = -h / 2 + 0.028 + H_VAL / 2
+    pin.linea([pl(o, x, y, 1) for x, y in esq + esq[:1]], f"T trazo {col}", 0.0045 * ER)
+    y_v = -h / 2 + 0.028 * ER + H_VAL / 2
     if etiqueta:
-        y_e = h / 2 - 0.022 - H_ETQ / 2
-        dibujar_texto(pin, lambda x, y, k=0: pl(o, x, y_e + y, 2 + k), etiqueta.upper(), H_ETQ, w - 0.05, "blanco")
-    dibujar_texto(pin, lambda x, y, k=0: pl(o, x, y_v + y, 2 + k), valor, H_VAL, w - 0.05, col)
+        y_e = h / 2 - 0.022 * ER - H_ETQ / 2
+        dibujar_texto(pin, lambda x, y, k=0: pl(o, x, y_e + y, 2 + k), etiqueta.upper(), H_ETQ, w - 0.05 * ER, "blanco")
+    dibujar_texto(pin, lambda x, y, k=0: pl(o, x, y_v + y, 2 + k), valor, H_VAL, w - 0.05 * ER, col)
 
 ESTADOS_PASO = {"apagado": ("gris_oscuro", "gris", "gris"), "activo": ("lima", "blanco", "gris_oscuro"), "hecho": ("gris_oscuro", "cielo", "cielo")}
 
@@ -1081,10 +1178,10 @@ def dibujar_paso(pin, pl, n, texto, estado):
     o = Vector(); fondo, borde, letra = ESTADOS_PASO[estado]; r = R_PASO * (1.18 if estado == "activo" else 1.0)
     circ = [(r * math.cos(2 * math.pi * i / 28), r * math.sin(2 * math.pi * i / 28)) for i in range(28)]
     pin.cara([pl(o, x, y, 0) for x, y in circ], f"T plano {fondo}")
-    pin.linea([pl(o, x, y, 1) for x, y in circ + circ[:1]], f"T trazo {borde}", 0.005)
+    pin.linea([pl(o, x, y, 1) for x, y in circ + circ[:1]], f"T trazo {borde}", 0.005 * ER)
     dibujar_texto(pin, lambda x, y, k=0: pl(o, x, y, 2 + k), str(n), r * 0.95, r * 1.3, letra)
     if texto:
-        yy = -r - 0.016 - H_PASO / 2; w = ancho_texto(texto.upper()) * H_PASO + 0.03
+        yy = -r - 0.016 * ER - H_PASO / 2; w = ancho_texto(texto.upper()) * H_PASO + 0.03 * ER
         caja = [(-w / 2, yy - H_PASO * 0.85), (w / 2, yy - H_PASO * 0.85), (w / 2, yy + H_PASO * 0.85), (-w / 2, yy + H_PASO * 0.85)]
         pin.cara([pl(o, x, y, 0) for x, y in caja], "T plano gris_oscuro")
         dibujar_texto(pin, lambda x, y, k=0: pl(o, x, yy + y, 2 + k), texto.upper(), H_PASO, 1.0, "lima" if estado == "activo" else letra if estado == "hecho" else "gris")
@@ -1192,10 +1289,10 @@ def recolocar_carteles(piezas, adornos, vista, margen=0.008):
             else:
                 lista.remove(ad); AVISOS_ADORNOS.append(f"{pid}: el cartel chocaba con {qid} y no hay sitio libre; se quita")
 
-def dibujar_adornos(p, M, pin, vista, color_pieza):
+def dibujar_adornos(p, M, pin, vista, color_pieza, surcos=True):
     """Dibuja los adornos de la pieza; devuelve puntos extra (mundo) que sobresalen de ella (carteles) para encuadre y efectos."""
     f = p["forma"]; extra = []
-    if f == "cerebro": surcos_cerebro(p, M, pin)
+    if f == "cerebro" and surcos: surcos_cerebro(p, M, pin)
     if f == "manguera":
         ruta = suave3([Vector(q) for q in p["camino"]]); r = p["radio"]
         if len(ruta) < 2: return

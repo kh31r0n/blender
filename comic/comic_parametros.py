@@ -68,8 +68,15 @@ PARAMS = [
      "Estilo tecnico: pregunta de apertura que engancha (la dice la voz y sale en grande en pantalla los primeros segundos, "
      "porque en redes el video arranca sin sonido). dolor: algo que le cuesta dinero, tiempo o riesgo al publico; "
      "contraintuitiva: rompe una creencia; reto: interpela al espectador; auto: lo elige el guionista; ninguno: sin gancho."),
+    ("caso", "MENU", "auto", None, "Estilo tecnico: industria o caso concreto que sigue todo el video, en texto libre: una industria "
+     "('logistica') o un caso completo ('una clinica dental que agenda 300 citas al mes'). Es obligatorio: maqueta, datos vivos, "
+     "paneles, gancho y comparativa son de ese caso, y el guion avisa si el caso generado no lo menciona. auto: Gemini elige "
+     "una industria distinta de las de los videos anteriores (salvo que la descripcion ya fije una)."),
     ("datos_vivos", "BOOL", True, None, "Estilo tecnico: etiquetas con numeros del caso junto a los componentes (estado, accion, "
      "resultado) que cambian paso a paso; si un numero cambia dentro de la escena se anima como contador."),
+    ("escala_rotulos", "FLOAT", 1.0, (0.5, 3.0), "Estilo tecnico: tamano de los paneles de datos y de las insignias de los pasos "
+     "(letra, margenes y separaciones; la camara los encuadra con su pieza). 1 = el de siempre; en horizontal a 1080p con planos "
+     "abiertos la letra se queda en 12-30 px y no se lee: 2 la duplica."),
     ("pasos_ciclo", "BOOL", True, None, "Estilo tecnico: insignias numeradas de los pasos del proceso sobre sus componentes, que se "
      "encienden cuando se explican y se repiten cada vez mas rapido en la escena del entrenamiento (con contador)."),
     ("comparativa", "BOOL", True, None, "Estilo tecnico: grafica final de dos barras (antes / despues, con el resultado en %) y una "
@@ -87,6 +94,12 @@ PARAMS = [
      "pequeno abajo a la derecha todo el video, cartela de cierre con el logo y la web en lugar de '¡FIN!', y logo en las "
      "miniaturas. Vacio: sin marca."),
     ("web_marca", "MENU", "vervux.com", None, "Web que sale bajo el logo en la cartela de cierre."),
+    ("audiencia_redes", "MENU", "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+     None, "A quien llega de verdad el perfil de LinkedIn (analitica del 2026-11-12: Bogota, seguridad informatica y servicios "
+     "de TI, senior). El copy de 'publicacion' le habla a este publico: el caso del guion queda de ejemplo y el angulo es "
+     "el suyo (que datos ve la IA, quien aprueba, que se audita)."),
+    ("corte_redes", "FLOAT", 40.0, (0.0, 60.0), "Modo 'publicacion': segundos objetivo del corte para LinkedIn (30-45 s; el "
+     "gancho, las escenas que elige Gemini, la cifra y el cierre de marca). 0 = sin corte."),
     ("largo_flujo", "FLOAT", 1.0, (0.0, 3.0), "Estilo tecnico: largo minimo (m) de las mangueras por las que viajan sobres "
      "(efectos flujo): si una es mas corta, se separan las peanas (se abre hueco entre filas o columnas de componentes y las "
      "mangueras que cruzan el hueco se estiran) hasta que lo alcance. 0 = no se toca la maqueta."),
@@ -127,6 +140,8 @@ ESCALA_CALIDAD = {"borrador": 25, "previa": 50, "final": 100}
 def resolucion(params):
     w, h = RESOLUCION_BASE
     if params.get("orientacion") == "vertical": w, h = h, w
+    if params.get("estilo") == "parabola" and params.get("resolucion_render"):   # render y capas a mas resolucion (post)
+        w, h = (int(x) for x in str(params["resolucion_render"]).lower().split("x"))
     return w, h, ESCALA_CALIDAD.get(params.get("calidad"), 100)
 
 # ---------------------------------------------------------------- voces Gemini TTS
@@ -411,6 +426,8 @@ def validar_guion(g, params=None):
                             duracion_minima=_num(s.get("duracion_minima"), 2.5, 1.0, 30.0)))
     if not escenas: av.append("el guion no tiene escenas")
     out["escenas"] = escenas
+    a_redes = aviso_redes(out)
+    if a_redes: av.append(a_redes)
     return out, av
 
 # ---------------------------------------------------------------- guion de ejemplo (sin IA, para pruebas)
@@ -586,7 +603,7 @@ TEMAS_TECNICOS["arcilla"] = dict(
                 gris="#8C99A3", gris_oscuro="#38434C", negro="#2B343C", turquesa="#00A69F", cian="#2EC7DA",
                 naranja="#FF7A1F", amarillo="#FFC23A", rojo="#E9474F", verde="#8FD13A", lima="#8FD13A", mostaza="#FFC23A",
                 morado="#7A5CF0", violeta="#7A5CF0", rosa_vivo="#E5469B", rosa="#E5469B",
-                papel="#DEE3E8", baldosa="#DEE3E8", azul_base="#F3EFE8", suelo_estudio="#F7F7F7", plataforma="#D3D5D7", azul_neon="#2EC7DA", cielo="#2EC7DA",
+                papel="#DEE3E8", baldosa="#DEE3E8", azul_base="#F3EFE8", suelo_estudio="#F3F5F5", plataforma="#D8DDE1", azul_neon="#2EC7DA", cielo="#2EC7DA",
                 azul="#00A69F", menta_oscuro="#00A69F"),
     colores=["blanco", "gris_claro", "turquesa", "cian", "naranja", "lima", "morado", "rosa_vivo", "amarillo", "rojo", "gris_oscuro"],
     mapa={"verde": "lima", "menta": "turquesa", "menta_oscuro": "turquesa", "verde_agua": "turquesa", "azul": "turquesa",
@@ -598,9 +615,11 @@ TEMAS_TECNICOS["arcilla"] = dict(
     pantalla="gris_oscuro", marco="blanco", fx_reloj="naranja", fx_ondas="turquesa", manguera="turquesa",
     # cinta transportadora: altura del eje (m), ancho y alto del perfil; las mangueras del guion se suben a esta altura
     cinta=dict(z=0.085, ancho=0.105, alto=0.03), dof=True, orbita=5.0, rotulos=True, tarjetas=True,
+    sombras_plantas=True, margen_plantas=0.5,      # sol por la ventana con la sombra de una planta de fuera, que se mece
     # textura de plastico descargada (descargas/ambientcg/<id>, CC0) para los cuerpos: relieve por Bump y rugosidad
     # (el color es el de la paleta). escala: repeticiones por metro (proyeccion de caja en coordenadas de objeto)
     textura=dict(id="Leather039", escala=1.6, relieve=1.0, distancia=0.012, rug=0.1),
+    textura_plataforma=dict(id="Plastic013A", relieve=0.25, escala=4.0, distancia=0.001, rug=0.05),
     guia=TEMAS_TECNICOS["neon"]["guia"].split(" Un color vivo")[0] + " Es un DIORAMA DE INGENIERIA futurista: el cuerpo de "
          "los componentes es polimero blanco o gris_claro y su color va como acento de polimero brillante (la cara de "
          "arriba; las piezas pequenas, enteras). Un acento distinto por SISTEMA, con moderacion: turquesa o cian para los "
@@ -609,11 +628,91 @@ TEMAS_TECNICOS["arcilla"] = dict(
          "gris_oscuro para pantallas. Las mangueras son CINTAS TRANSPORTADORAS de acrilico turquesa sobre patas por las que "
          "viajan las fichas: van de borde a borde de las peanas, rectas y con codos en angulo recto; no hay objetos-icono.")
 
+# COBALTO: diorama isometrico blanco y azul cobalto (referencias/cobalto: la planta con depositos azules y el panel de
+# datos, el edificio de cristal azul con arboles y personas, la red de nodos, la maqueta de laboratorio con tubos de
+# bolas, el diorama de cristal y el anillo de datos). Deriva de arcilla (todo malla, Cycles, sin GP) con MATERIALES DE
+# BLENDERKIT (descargas/blenderkit/, blenderkit.py; los adapta blender/blenderkit_mat.py), tubos de cristal con bolas
+# para los flujos, lineas de luz para las conexiones sin flujo, paneles de datos de cristal, suelo con rejilla y una
+# ciudad de maqueta alrededor. Lo dibuja blender/tema_cobalto.py.
+TEMAS_TECNICOS["cobalto"] = dict(
+    TEMAS_TECNICOS["arcilla"],
+    desc="diorama isometrico blanco y azul cobalto (referencias/cobalto): plastico blanco satinado, depositos y acentos de "
+         "plastico azul cobalto brillante, cristal esmerilado azulado, suelo claro con rejilla fina, tubos de cristal con "
+         "bolas azules, lineas de luz, paneles de datos de cristal y una ciudad de maqueta alrededor; luz de estudio high-key",
+    piezas="cobalto", bloom="arcilla", elevacion=35.0, exposicion=-0.2, mundo="suelo_estudio", mundo_fuerza=0.45,
+    paleta=dict(blanco="#F4F6FA", blanco_hueso="#EEF2F8", gris_claro="#D5DCE7", azul_claro="#D5DCE7", metal="#C8D0DC",
+                gris="#8E9AAE", gris_oscuro="#2A3446", negro="#1B2232", cobalto="#1F4FD6", azul="#2F6BEA", cian="#6FA6FF",
+                hielo="#BBD3FF", naranja="#FF8A3D", amarillo="#FFC23A", rojo="#E5484D", lima="#7FD18B", verde="#7FD18B",
+                turquesa="#2F6BEA", morado="#5B4FE0", violeta="#5B4FE0", rosa_vivo="#E5469B", rosa="#E5469B", mostaza="#FFC23A",
+                papel="#E9EEF5", baldosa="#E9EEF5", azul_base="#EEF2F8", suelo_estudio="#F1F4F8", plataforma="#E3E8F0",
+                suelo_cuarto="#BFC2C7",
+                azul_neon="#6FA6FF", menta_oscuro="#2F6BEA"),
+    colores=["blanco", "gris_claro", "cobalto", "azul", "cian", "hielo", "naranja", "rojo", "gris_oscuro"],
+    mapa={"verde": "azul", "lima": "azul", "menta": "cian", "menta_oscuro": "azul", "verde_agua": "cian", "turquesa": "azul",
+          "cielo": "cian", "agua": "cian", "azul_neon": "cian", "azul_claro": "hielo", "azul_base": "blanco",
+          "azul_sombra": "gris_claro", "morado": "cobalto", "violeta": "cobalto", "rosa": "naranja", "rosa_vivo": "naranja",
+          "rosa_brillo": "naranja", "amarillo": "naranja", "mostaza": "naranja", "marron": "naranja", "madera": "naranja",
+          "cobre": "naranja", "metal": "gris_claro", "gris": "gris_claro", "negro": "gris_oscuro", "cafe": "gris_oscuro",
+          "blanco_hueso": "blanco", "papel": "blanco", "baldosa": "blanco", "pared": "blanco", "pared_oscura": "gris_claro"},
+    pantalla="gris_oscuro", marco="blanco", fx_reloj="naranja", fx_ondas="azul", manguera="hielo",
+    filo="cian", chispa="cian", color_resalte="azul", resalte_propio=("rojo", "naranja", "amarillo"), color_linea="azul", panel="blanco", arbol="hielo",
+    # piezas enteras de su color (las demas, blancas con el acento arriba): los depositos y botellas de las referencias
+    enteras=("cilindro", "esfera", "capsula", "cono", "disco"),
+    # tubo de cristal de los flujos: el eje (z de la 'cinta', a la que ajustar_maqueta sube los caminos) y su radio
+    cinta=dict(z=0.052, ancho=0.08, alto=0.08), tubo=dict(radio=0.04), linea_luz=dict(radio=0.007),
+    fichas_sep=0.075,              # m entre bolas del flujo (las demas temas: 1 ficha cada 0,3-0,9 m)
+    rejilla=dict(paso=0.25, grosor=0.004, color="gris_claro", fuerza=0.55), entorno=True,
+    sombras_plantas=False, rotulos=True, tarjetas=True,
+    # interior (referencia pin_1102044971367872971): paredes blancas en rincon detras de la maqueta (m, por escala k:
+    # 'fondo' desde la plataforma, media cana y esquina redondas) y sol por una ventana del lado de la camara con
+    # arboles fuera (tema_cobalto.sombras_ventana). Ninguna sombra de la ventana ni de las hojas cae a menos de
+    # margen_plantas del borde de la plataforma, y el sol de la ventana no da a la maqueta (light linking)
+    # color: el del piso y las paredes (gris claro: el HDRI no se puede quitar del piso, asi que la sombra la da el
+    # color y el sol de la ventana lo lleva casi al blanco)
+    habitacion=dict(fondo=1.0, alto=3.4, media_cana=0.45, esquina=0.9, largo=14.0, color="suelo_cuarto"),
+    # ventana: 'distancia' del plano de la ventana a la zona protegida (todo el piso visible queda dentro del cuarto),
+    # 'antes'/'lado' margen de la mancha de sol alrededor de esa zona, 'hoja2' ancho de la segunda hoja (tras el
+    # parteluz), 'subida' lo que trepa la luz por el rincon; 'copas' arboles (mitad en un anillo de 'anillo' m
+    # alrededor de la zona protegida, mitad sobre las paredes), 'copa' radio y 'fuera' distancia a la ventana (m)
+    ventana=dict(azimut=35, distancia=6.0, antes=0.8, lado=1.2, parteluz=0.12, hoja2=2.5, travesano=0.9,
+                 grosor_travesano=0.12, subida=1.6, margen=8.0, copas=24, copa=(0.9, 1.8), fuera=(0.2, 1.2), anillo=2.5),
+    sol=dict(elevacion=38, angulo=0.5, fuerza=14.0, cielo=0.6, pared=0.5),
+    margen_plantas=0.5,
+    textura=None, textura_plataforma=None,
+    # materiales de BlenderKit (gratuitos, Royalty Free): 'color' es la entrada que recibe el color de la paleta;
+    # 'escala', repeticiones por metro; 'ganancia', lo que se aclara una textura de color al multiplicarla; 'fijos',
+    # entradas que se fijan. 'brillante' se usa para colores_brillantes (los acentos cobalto).
+    colores_brillantes=("cobalto", "azul", "cian"),
+    blenderkit=dict(
+        plastico=dict(id="a31b5a65-788c-4378-9ca2-96a8b88d0d09", carpeta="plastic_white_material", nombre="Plastic white material",
+                      autoria="ydd 3D", color="Base Color", escala=1.5, ganancia=1.15, relieve=0.6,
+                      sueltos=("Metallic",), fijos=dict(Metallic=0.0)),
+        brillante=dict(id="49ab4ca8-bc65-4f39-8aa1-f4d7cc7b31a3", carpeta="blue_plastic_glossy", nombre="Blue Plastic Glossy",
+                       autoria="L Carter", color="Base Color", escala=2.0, ganancia=1.0),
+        acrilico=dict(id="2232afbc-29ef-414a-973d-e2770e276f73", carpeta="frosted_glass_02", nombre="Frosted Glass 02",
+                      autoria="Paco Salas", color="Glass Color", fijos=dict(Roughness=0.35)),
+        vidrio=dict(id="81838dbe-cb84-47dd-9fcb-f6b8e82f18ae", carpeta="outer_inner_gloss_glass_crystal",
+                    nombre="Outer / Inner Gloss Glass (Crystal)", autoria="Paco Salas", color="Glass Color",
+                    fijos={"IOR": 1.12, "Dispersion": 0.0, "Refraction Roughness": 0.0}),
+        # emision (chispas y lineas de luz): su nodo de color recibe el color de la paleta
+        emision=dict(id="be7f327f-d148-4351-8c39-467f3de70b1f", carpeta="neon", nombre="Neon", autoria="Laura Chilled Moose"),
+        # fondo e iluminacion ambiente: HDRI de estudio (Poly Haven, CC0, publicado en BlenderKit), imagen de 2K
+        hdri=dict(id="42f3a72c-2532-4f2f-9336-48bb703152cb", carpeta="studio_small_03", archivo="resolution_2K",
+                  nombre="Studio Small 03", autoria="Poly Haven", fuerza=0.6, giro=0.0)),     # tubos claros: las bolas se ven nitidas
+    guia=TEMAS_TECNICOS["neon"]["guia"].split(" Un color vivo")[0] + " Es un DIORAMA ISOMETRICO BLANCO Y AZUL COBALTO: "
+         "los edificios y cajas son plastico blanco (blanco o gris_claro) con el color como acento en la cara de arriba; "
+         "los depositos, cilindros, esferas y piezas pequenas van enteros de su color. Paleta casi monocroma: cobalto para "
+         "lo principal y los componentes tecnologicos, azul y cian para el flujo y lo secundario, hielo para lo de cristal; "
+         "naranja SOLO para datos y avisos puntuales; rojo SOLO para fallos y bloqueos; gris_oscuro para pantallas. Las "
+         "mangueras por las que viajan datos son TUBOS DE CRISTAL con bolas azules dentro; las demas conexiones son lineas "
+         "de luz en el suelo. Usa material transparente para pantallas y paneles de cristal; no hay objetos-icono.")
+
 PARAMS.insert(1, ("tema", "MENU", "clasico", list(TEMAS_TECNICOS),
                   "estilo tecnico: clasico (papel, paleta apagada), iconos (set de iconos isometricos: blanco, azul claro, lima, "
                   "contorno negro), neon (maqueta de infraestructura sobre peanas luminosas, mangueras de neon, colores vivos), "
                   "cyberpunk (mallas toon con Line Art, EEVEE), cristal (piezas de cristal con bordes de luz, Cycles) o arcilla (maqueta "
-                  "de arcilla blanca con acentos turquesa y naranja, cintas transportadoras, todo malla sin Grease Pencil, Cycles)."))
+                  "de arcilla blanca con acentos turquesa y naranja, cintas transportadoras, todo malla sin Grease Pencil, Cycles) o "
+                  "cobalto (diorama blanco y azul cobalto con materiales de BlenderKit, tubos de cristal con bolas, Cycles)."))
 PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
 
 def tema_tecnico(params=None):
@@ -692,7 +791,7 @@ EFECTOS_TECNICOS = {
     "flecha_giro": "flecha curva alrededor de 'pieza' (sentido de giro)", "flecha_arriba": "flecha que sube junto a 'pieza'",
     "flecha_abajo": "flecha que baja junto a 'pieza'", "llama": "llama bajo 'pieza' (hornillo)", "chispas": "chispas electricas en 'pieza'",
     "flujo": "sobres (mensajes, peticiones, datos) que recorren la manguera 'pieza' del primer al ultimo punto de su camino",
-    "flujo_vuelta": "sobres de respuesta (mostaza) que recorren la manguera 'pieza' del ultimo al primer punto",
+    "flujo_vuelta": "sobres de respuesta (mostaza) que recorren la manguera 'pieza' en sentido contrario a la ida entre los mismos componentes (hacia quien hizo la peticion)",
     "aprobado": "circulo verde con un visto sobre 'pieza' (permitido, correcto)",
     "rechazo": "circulo rojo con una X sobre 'pieza' (denegado, error, fallo)",
     "ondas": "ondas que salen de lo alto de 'pieza' (senales, telemetria, emision)",
@@ -712,7 +811,15 @@ COLORES_DATO = ["lima", "rojo", "azul", "blanco"]       # lima = bueno, rojo = p
 def validar_workflow(out, g, params, av):
     """Datos vivos de cada escena, pasos del ciclo y comparativa final (el workflow visible), limpios y coherentes."""
     p = params or {}; ids = {q["id"] for q in out["piezas"]}; brutas = g.get("escenas") or []
-    corto = lambda t, n: re.sub(r"\s+", " ", str(t or "")).strip()[:n]
+    def corto(t, n):
+        """Texto de 'n' caracteres como mucho, cortado por palabra entera (nunca «Procesamient»); si la primera palabra
+        no cabe, queda vacio y el dato se descarta. Avisa de cada recorte: el guion pedia un texto mas largo."""
+        t = re.sub(r"\s+", " ", str(t or "")).strip()
+        if len(t) <= n: return t
+        r = t[:n + 1].rsplit(" ", 1)[0].rstrip(" ,;:.-") if " " in t[:n + 1] else ""
+        r = r if len(r) <= n else ""
+        av.append(f"workflow: «{t}» no cabe en {n} caracteres" + (f"; queda «{r}»" if r else "; se descarta"))
+        return r
     for e, b in zip(out["escenas"], brutas):
         datos = []
         for d in (b.get("datos") or []) if p.get("datos_vivos", True) else []:
@@ -809,6 +916,52 @@ DIMS_DEFECTO = {"caja": dict(ancho=0.6, fondo=0.6, alto=0.6), "cilindro": dict(r
                 "manguera": dict(radio=0.03), "panel": dict(ancho=0.8, alto=1.0, grosor=0.03), "icono": dict(alto=0.6),
                 "peana": dict(ancho=0.8, fondo=0.8, alto=0.04)}
 
+# ---------------------------------------------------------------- caso / industria (parametro 'caso')
+_VACIAS_CASO = set("""auto para como con sin una uno unos unas los las del que por sus sobre entre desde hasta cada
+empresa empresas compania negocio negocios sector industria caso tipo mes meses dia dias ano anos semana mas menos muy
+the and for with from that this company business industry case""".split())
+
+def _ascii(t):
+    return unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode().lower()
+
+def caso_fijado(params):
+    """Texto del parametro 'caso' si el usuario fijo una industria o un caso; '' si es 'auto' o esta vacio."""
+    v = re.sub(r"\s+", " ", str((params or {}).get("caso") or "")).strip()
+    return "" if v.lower() in ("", "auto") else v[:300]
+
+def claves_caso(caso):
+    """Raices (5 letras) de las palabras con contenido del caso: 'clinica dental' -> ['clini', 'denta']."""
+    return list(dict.fromkeys(w[:5] for w in re.findall(r"[a-z]+", _ascii(caso)) if len(w) >= 4 and w not in _VACIAS_CASO))
+
+def aviso_caso(g, params):
+    """Aviso si el guion no nombra la industria o el caso pedido en 'caso' (en el caso, titulo, sinopsis ni narracion)."""
+    c = caso_fijado(params); claves = claves_caso(c)
+    if not claves: return None
+    textos = [g.get("caso"), g.get("titulo"), g.get("sinopsis")]
+    for e in g.get("escenas") or []: textos += [l.get("texto") for l in e.get("lineas") or []]
+    palabras = set(re.findall(r"[a-z]+", _ascii(" ".join(str(t or "") for t in textos))))
+    if any(w.startswith(k) for k in claves for w in palabras): return None
+    return f"el caso del guion ({str(g.get('caso') or 'vacio')[:90]!r}) no menciona la industria pedida en --caso ({c!r})"
+
+# raices de terminos sensibles que los algoritmos de redes sociales (LinkedIn, TikTok, Reels, YouTube) penalizan o desmonetizan
+RAICES_PENALIZADAS_REDES = (
+    "suicid", "matar", "matars", "muert", "morir", "ahorc", "desangr", "sangr",
+    "cadaver", "autolesion", "terroris", "asesin", "secuestr", "narcotraf",
+)
+
+def aviso_redes(g):
+    """Aviso si el guion contiene palabras penalizadas en redes sociales (suicidio, matar, muerte, etc.)."""
+    g = g or {}
+    gancho = g.get("gancho") or {}
+    textos = [g.get("caso"), g.get("titulo"), g.get("sinopsis"), gancho.get("pregunta"), gancho.get("texto_pantalla")]
+    for e in g.get("escenas") or []:
+        textos += [l.get("texto") for l in e.get("lineas") or []]
+        textos += [d.get("etiqueta") for d in e.get("datos") or []]
+    halladas = sorted({w for w in re.findall(r"[a-z]+", _ascii(" ".join(str(t or "") for t in textos)))
+                       if any(w.startswith(r) for r in RAICES_PENALIZADAS_REDES)})
+    if not halladas: return None
+    return f"moderacion en redes: el guion usa palabras penalizadas por algoritmos ({', '.join(halladas)}); sustituyelas por metaforas de negocio ('quemar el dinero', 'desastre financiero', 'ruina operativa')"
+
 def poner_gancho(out, gancho, params, av):
     """Gancho de apertura: pregunta (voz) y su version corta para pantalla. Si el parametro 'gancho' no es 'ninguno',
     la pregunta abre la escena 1 (si el guionista no la puso alli, se inserta como primera linea)."""
@@ -894,6 +1047,7 @@ def validar_guion_tecnico(g, params=None):
                 q["z"] = round(q["z"] + 0.0008, 4); z0 += 0.0008
     # empujar puntos intermedios de mangueras que rocen o penetren ligeramente el borde de una pieza solida
     solidas_val = [(q["id"], aabb_pieza(q)) for q in piezas if q["forma"] not in ("manguera", "peana") and q["material"] != "liquido"]
+    peanas_val = [(q["id"], aabb_pieza(q)) for q in piezas if q["forma"] == "peana"]
     for q in piezas:
         if q["forma"] != "manguera": continue
         rm = q["radio"] + 0.006
@@ -906,6 +1060,15 @@ def validar_guion_tecnico(g, params=None):
                      if abs(mejor) < 0.12:
                          if mejor in des_x: pt[0] = round(pt[0] + mejor, 4)
                          else: pt[1] = round(pt[1] + mejor, 4)
+        # Los extremos de una manguera deben llegar al borde exterior de la peana, sin montarse encima de su base
+        for pt in (q["camino"][0], q["camino"][-1]):
+            for _, (a0, a1) in peanas_val:
+                if a0[0] - rm < pt[0] < a1[0] + rm and a0[1] - rm < pt[1] < a1[1] + rm and pt[2] <= a1[2] + rm + 0.03:
+                    des_x = [(a0[0] - rm) - pt[0], (a1[0] + rm) - pt[0]]
+                    des_y = [(a0[1] - rm) - pt[1], (a1[1] + rm) - pt[1]]
+                    mejor = min(des_x + des_y, key=abs)
+                    if mejor in des_x: pt[0] = round(pt[0] + mejor, 4)
+                    else: pt[1] = round(pt[1] + mejor, 4)
     if not piezas: av.append("el guion no tiene piezas")
     out["piezas"] = piezas
     out["accesorios"] = [dict(tipo=a["tipo"], x=_num(a.get("x"), 1.5, -6, 6), y=_num(a.get("y"), -1, -6, 6),
@@ -942,8 +1105,12 @@ def validar_guion_tecnico(g, params=None):
     out["personajes"] = []; out["escenarios"] = []
     # caso concreto y gancho: la pregunta de apertura es SIEMPRE la primera linea del narrador
     out["caso"] = str(g.get("caso") or "").strip()[:300]
+    a_caso = aviso_caso(out, params)
+    if a_caso: av.append(a_caso)
     out = poner_gancho(out, g.get("gancho"), params, av)
     out = validar_workflow(out, g, params, av)
+    a_redes = aviso_redes(out)
+    if a_redes: av.append(a_redes)
     out, av_m = ajustar_maqueta(out, params)
     return out, av + av_m
 
@@ -1048,6 +1215,55 @@ def mangueras_tras_extremos(g):
         av.append(f"manguera {hid}: pasa de la escena {escenas[k]['id']} a la {escenas[necesita]['id']}, cuando ya estan sus dos extremos"
                   + (f" (con {len(movidos)} flujo)" if movidos else ""))
     return av
+
+def componente_en(g, pt, m=0.06, lejos=0.12):
+    """Componente en una punta de manguera: la peana que la contiene (con margen m) o, si no, la pieza solida mas
+    cercana a menos de `lejos`. Devuelve su id o None."""
+    piezas = g.get("piezas") or []
+    for q in piezas:
+        if q.get("forma") != "peana": continue
+        (x0, y0, _), (x1, y1, _) = aabb_pieza(q)
+        if x0 - m <= pt[0] <= x1 + m and y0 - m <= pt[1] <= y1 + m: return q["id"]
+    cerca = []
+    for s in piezas:
+        if s.get("forma") in ("manguera", "peana"): continue
+        (x0, y0, _), (x1, y1, _) = aabb_pieza(s)
+        cerca.append((math.dist(pt[:2], (min(max(pt[0], x0), x1), min(max(pt[1], y0), y1))), s["id"]))
+    cerca = [c for c in cerca if c[0] < lejos]
+    return min(cerca)[1] if cerca else None
+
+def vueltas_sin_invertir(g):
+    """Mangueras cuyo flujo_vuelta recorre el camino tal cual (del primer al ultimo punto). La vuelta va al reves que la
+    ida entre los mismos componentes: si la manguera tiene flujo de ida, se invierte; si no, se busca en las idas (grafo
+    de componentes) el camino mas corto entre sus dos puntas, y la vuelta va hacia quien hizo la peticion. Gemini suele
+    dibujar la manguera de respuesta ya en el sentido de la respuesta (tunel -> agente): esa no se invierte. Sin idas
+    que lo decidan, se invierte (del ultimo al primer punto, como dice el vocabulario)."""
+    mang = {p["id"]: p for p in g.get("piezas") or [] if p.get("forma") == "manguera" and len(p.get("camino") or []) >= 2}
+    efs = [ef for e in g.get("escenas") or [] for ef in e.get("efectos") or [] if ef.get("pieza") in mang]
+    ida = {ef["pieza"] for ef in efs if ef.get("tipo") == "flujo"}
+    vuelta = {ef["pieza"] for ef in efs if ef.get("tipo") == "flujo_vuelta"}
+    puntas = {h: (componente_en(g, p["camino"][0]), componente_en(g, p["camino"][-1])) for h, p in mang.items()}
+    sig = {}
+    for h in ida:
+        a, b = puntas[h]
+        if a and b and a != b: sig.setdefault(a, set()).add(b)
+    def pasos(a, b):
+        vistos, frente, n = {a}, [a], 0
+        while frente:
+            n += 1; nuevo = []
+            for x in frente:
+                for y in sig.get(x, ()):
+                    if y == b: return n
+                    if y not in vistos: vistos.add(y); nuevo.append(y)
+            frente = nuevo
+        return None
+    directas = set()
+    for h in vuelta - ida:
+        a, b = puntas[h]
+        if not a or not b or a == b: continue
+        ab, ba = pasos(a, b), pasos(b, a)
+        if ba is not None and (ab is None or ba < ab): directas.add(h)   # la ida va b -> a: la vuelta, a -> b (el camino)
+    return directas
 
 def ajustar_maqueta(g, params=None):
     """Ajustes del estilo tecnico que no dependen de Gemini: mangueras que no aparecen antes que lo que unen y mangueras
@@ -1392,7 +1608,7 @@ TIPOS_VISUAL = {
     "unidades": "rejilla de 'total' puntos (20, 50 o 100) con 'valor' encendidos ('12 DE CADA 100'), 'etiqueta'",
     "pasos": "los pasos del ciclo como fichas numeradas con el de la escena encendido (sale del guion: no rellenes nada; "
              "si la escena es el ciclo rapido, 'etiqueta', 'valor' y 'hasta' son su contador)",
-    "tarjeta": "ventana con 'titulo' (archivo o registro, p. ej. 'vuelo-MAD-PAR.json') y 2-4 lineas 'items' {etiqueta = clave, "
+    "tarjeta": "ventana con 'titulo' (archivo o registro, p. ej. 'registro-0042.json') y 2-4 lineas 'items' {etiqueta = clave, "
                "valor, color}: el EJEMPLO concreto del caso, como un registro de datos",
     "medidor": "semicirculo con aguja: 'valor' de 0 a 100 (un porcentaje del guion) y 'etiqueta'",
     "cola": "fichas que se apilan o se vacian de 'valor' a 'hasta' unidades (colas, pendientes, alertas), con 'etiqueta'",
@@ -1414,6 +1630,12 @@ PALETA_PANELES = {
     # arcilla: banda clara (blanco roto), texto grafito, turquesa para lo bueno y naranja para estados y datos
     "arcilla": dict(fondo="#F4F7F9", texto="#1F2A33", bueno="#139C98", problema="#E5484D", espera="#F07F2E", neutro="#1F2A33",
                     tenue="#C7D2DA", acento="#16A9A5"),
+    # cobalto: banda blanca azulada, texto grafito azulado, cobalto para lo bueno y naranja para estados y datos
+    "cobalto": dict(fondo="#F3F6FB", texto="#1B2232", bueno="#1F4FD6", problema="#E5484D", espera="#FF8A3D", neutro="#1B2232",
+                    tenue="#C9D4E6", acento="#2F6BEA"),
+    # parabola (subtitulos de los shorts): blanco con contorno marron muy oscuro y la palabra que suena en oro
+    "parabola": dict(fondo="#1E1408", texto="#FFFFFF", bueno="#F6C445", problema="#E5484D", espera="#F07F2E", neutro="#FFFFFF",
+                     tenue="#5A4A35", acento="#F6C445"),
 }
 FUENTE_PANEL_MONO = os.path.join(DESCARGAS, "fuentes", "JetBrainsMono-Variable.ttf")
 
@@ -1619,19 +1841,22 @@ def usa_paneles(proy, params):
 SUBTITULOS = {
     "vertical": dict(margen=0.12, fs=0.0575, lineas=2, max_pal=6, ancho=0.86),
     "horizontal": dict(margen=0.07, fs=0.026, lineas=2, max_pal=8, ancho=0.70),
+    # shorts (YouTube Shorts, Reels, TikTok): la interfaz tapa el 20 % de abajo y los botones la franja derecha
+    "shorts": dict(margen=0.265, fs=0.056, lineas=2, max_pal=5, ancho=0.78, cx=0.465),
 }
 
 def zona_subtitulos(params):
     """Medidas en pixeles del cuadro final: tamano de letra, ancho de linea, centro (x, y) y fraccion del alto que la camara
-    deja libre abajo (margen + dos lineas + aire). En horizontal con paneles, centrados en la parte libre de la derecha."""
+    deja libre abajo (margen + dos lineas + aire). En horizontal con paneles, centrados en la parte libre de la derecha.
+    Shorts (estilo parabola): mas arriba (centro a ~0,70 del alto) y algo a la izquierda, fuera de los botones de las apps."""
     w, h, _ = resolucion(params)
     vert = params.get("orientacion") == "vertical"
-    z = SUBTITULOS["vertical" if vert else "horizontal"]
+    z = SUBTITULOS["shorts" if vert and params.get("estilo") == "parabola" else "vertical" if vert else "horizontal"]
     fs = round(z["fs"] * w); alto = round(z["lineas"] * fs * 1.14)
     x0 = 0
     if not vert and paneles_activos(params): x0 = round(w * float(params.get("tam_panel", 0.40)) * 0.95)
     cy = round(h * (1 - z["margen"]) - alto / 2); ancho = round((w - x0) * z["ancho"])
-    return dict(fs=fs, ancho=ancho, x=round(x0 + (w - x0) / 2), y=cy, alto=alto,
+    return dict(fs=fs, ancho=ancho, x=round(x0 + (w - x0) * z.get("cx", 0.5)), y=cy, alto=alto,
                 car_linea=int(ancho / (fs * 0.8)), max_pal=z["max_pal"], lineas=z["lineas"],     # Archivo Black: ~0.8 em
                 hueco=round(z["margen"] + alto / h + 0.025, 3))
 
@@ -1641,3 +1866,344 @@ def subtitulos_activos(params):
 def usa_subtitulos(proy, params):
     """True si el video lleva los subtitulos de Motion Canvas: parametro activo y etapa 'subtitulos' hecha."""
     return subtitulos_activos(params) and bool(((proy or {}).get("archivos") or {}).get("subtitulos"))
+
+# =====================================================================================================
+# ESTILO ANUNCIO: anuncios cortos de producto (belleza) SIN VOZ, con musica y textos en pantalla (Motion Canvas) sobre
+# un bodegon 3D en Cycles. Los productos se modelan desde fotos (anuncio.py, modo 'productos'; blender/producto_3d.py)
+# y el tema pone el ambiente (playa: agua y sol). Lo cuenta comic/README.md («Estilo anuncio»).
+# =====================================================================================================
+ESTILOS.append("anuncio")
+PARAMS[PARAMS.index(PARAMS_POR_CLAVE["estilo"])] = (
+    "estilo", "MENU", "comic", ESTILOS,
+    "comic: historias con personajes, colores muy vivos, bocadillos. tecnico: explicativo de un objeto pieza a pieza en "
+    "vista isometrica. anuncio: anuncio de producto sin voz (musica y textos en pantalla) con los productos modelados "
+    "desde tus fotos (--fotos), bodegon 3D en Cycles y cartela final con la firma (--firma) y la web (--web-marca).")
+
+TEMAS_ANUNCIO = {
+    # AGUA Y SOL (referencias/pinterest_20261122/pin_1136525656054791423.jpg): productos sobre arena rosada bajo una
+    # lamina de agua clara, causticas de sol que tiemblan en la arena, destellos en el agua, conchas y piedras alrededor,
+    # y al fondo agua turquesa y palmeras desenfocadas (HDRI 'Pool' de Poly Haven). Sol a contraluz, alto y calido.
+    "playa": dict(
+        desc="agua y sol: productos sobre arena rosada bajo una lamina de agua clara con causticas de sol, destellos, "
+             "conchas y piedras; agua turquesa y palmeras desenfocadas al fondo; sol calido a contraluz",
+        referencia="referencias/pinterest_20261122/pin_1136525656054791423.jpg",
+        # fondo e iluminacion ambiente (Poly Haven, CC0): 'giro' (grados) pone el agua y las palmeras detras de la camara
+        hdri=dict(id="pool", res="2k", fuerza=1.1, giro=180.0, reflejo="#12A7C2", fuerza_reflejo=1.25,
+                  # lo que VE la camara sobre el horizonte: cielo azul con nubes (Poly Haven, CC0, sin suelo), contra el
+                  # que se recortan las palmeras (como en la referencia del usuario); la luz sigue saliendo de 'pool'
+                  cielo=dict(id="kloofendal_48d_partly_cloudy_puresky", res="2k", fuerza=1.0, giro=60.0)),
+        exposicion=0.3,
+        # arena (ambientCG, CC0): textura de relieve y rugosidad; el color es el de 'color' (rosa palido)
+        # arena del fondo (Poly Haven, CC0): 'Aerial Beach 01', arena con las ondulaciones que deja el agua. La foto cubre
+        # 30 m reales: con 'escala' repeticiones por metro las ondulaciones miden unos centimetros (las del fondo en la
+        # orilla). El color sale de su luminancia por el tono rosado 'color'; el relieve, de su mapa de normales y su
+        # desplazamiento (como relieve)
+        arena=dict(fuente="polyhaven", id="aerial_beach_01", res="2k", color="#EBC6BA", escala=1.8, relieve=0.9,
+                   bump=0.55, rug=0.6, giro=0.0),     # giro 0: ondulaciones paralelas a la orilla y a las olas
+        # agua: lamina de 'nivel' m sobre la arena junto a los productos, que cae a 'hondo' m hacia el fondo (turquesa)
+        agua=dict(color="#0FB7B0", nivel=0.006, hondo=0.09, olas=1.0, absorcion=11.0,   # mar del fondo azul (pedido 2026-11-22)
+                  # agua en movimiento con las fisicas de Blender (fisica=False: solo el sombreado):
+                  # oleaje = modificador Ocean (espectro de aguas someras TMA; olas de 1-2 mm que llegan del fondo;
+                  #   'escala' 0.006 da ~0.5 mm rms: con 0.6 salian olas de 5-14 cm);
+                  # ondas = ecuacion de onda en una zona de simulacion de Geometry Nodes (productos que se posan, gotas y
+                  #   toques abren anillos; los productos quietos son obstaculos). 'velocidad' <= 2 (estable), 3 subpasos;
+                  #   'posar', 'gota', 'toque': impulso en m/fotograma (negativo: hunde el agua)
+                  fisica=True, paso=0.004,
+                  oleaje=dict(espectro="TEXEL_MARSEN_ARSLOE", hondo=0.25, tam=3, resolucion=12, viento=2.2, escala=0.006,
+                              ola_min=0.004, cresta=0.9, alineacion=0.45, direccion=-90.0, semilla=3),
+                  ondas=dict(velocidad=1.2, subpasos=3, amortiguacion=0.012, posar=-0.002, gota=-0.003, toque=-0.002,
+                             # tren de anillos: el impulso oscila 'dur' fotogramas con 'periodo' (posar / gota y toque)
+                             dur_posar=14, periodo_posar=5, dur_gota=8, periodo_gota=4),
+                  enfoque_ondas=320.0),   # cuanto enfocan la luz las ondas (crestas claras en la arena): 1 + 320*h
+        # sol: elevacion y azimut (grados, 0 = detras de la camara, 180 = enfrente); 'angulo': blandura de las sombras
+        sol=dict(elevacion=48.0, azimut=150.0, fuerza=6.0, angulo=4.5, color="#FFE7C7"),
+        # ola que rompe contra los productos (Mantaflow, efecto 'ola'): muro de agua de 'alto' m y 'fondo_muro' m detras del
+        # bodegon que sale a 'velocidad' m/s hacia la camara; dominio con 'delante'/'detras' m de margen; resolucion de la
+        # rejilla (celdas en el lado mayor) y particulas de espuma por celda en las crestas ('espuma_cresta') y en el aire
+        # atrapado ('espuma_aire'); la malla se vuelve espuma blanca entre 'espuma_desde' y 'espuma_hasta' m/s
+        ola=dict(resolucion=210, delante=0.7, detras=0.5, alto_dominio=0.2, medio_ancho=0.5, malla_escala=2, nivel_agua_ola=0.002,
+                 # generador de olas (como el WaveMaker de la referencia de FLIP Fluids): agua quieta de 'alto' m en los
+                 # 'fondo_muro' m de detras y una pala que avanza 'carrera' m en 'empuje_s' s y vuelve; 'velocidad' (m/s)
+                 # da un empujon inicial al agua (0 = solo la pala)
+                 alto=0.085, fondo_muro=0.35, carrera=0.26, empuje_s=0.3, velocidad=0.6,
+                 # espuma doble: puntos blancos (material de espuma de la referencia) y burbujas iridiscentes
+                 # ('Iridescent Soap Bubble', BlenderKit, Paco Salas: eleccion del usuario) 'escala_burbuja' veces
+                 # mayores, 1 de cada 'blancas_por_burbuja' + 1; muchas particulas por celda (nube densa)
+                 espuma_cresta=120, espuma_aire=60, tam_espuma=0.00035, variacion_burbuja=0.85, blancas_por_burbuja=5,
+                 escala_burbuja=18.0, tam_burbuja_grande=0.008, borde_burbuja=0.9, brillo_borde=0.8,
+                 # gotas del spray: agua transparente 'Water 08' de BlenderKit (Paco Salas, gratuito, Royalty Free)
+                 gota=dict(id="f1f8b0f4-c0ae-4a10-80e0-fef5085763f5", carpeta="water_08", nombre="Water 08", autoria="Paco Salas"), tam_spray=0.0005, burbujas=True, tam_burbuja_agua=0.0006, densidad_agua=40.0, brillo_espuma=0.15,
+                 burbuja_micro=1800.0, relieve_espuma=1.0, hondo_espuma=0.0015, pared_espuma=0.72, color_espuma="#ECECE6",
+                 transparencia_espuma=0.15, alto_burbuja_frente=0.008,
+                 # espuma jabonosa en la superficie (referencia del usuario espuma_jabonosa_usuario.jpg): burbujas
+                 # finas y gruesas (escala Voronoi por m), huecos (umbral de ruido: mas alto = mas huecos)
+                 burbuja_fina=900.0, burbuja_gruesa=320.0, escala_huecos=28.0, huecos=0.4,
+                 # algunas burbujas grandes sueltas (fraccion de celdas; escala de la celda: 75/m = 13 mm)
+                 burbujas_grandes=0.35, escala_burbuja_grande=55.0,
+                 # las burbujas grandes van SOLO en el frente de la espuma (eleccion del usuario): donde la lamina esta
+                 # entre frente_desde y frente_hasta m sobre el suelo; no en las particulas
+                 frente_desde=0.0025, frente_hasta=0.009, bajar_agua=0.002, burbujas_en_particulas=False,
+                 absorcion=4.0, espuma_desde=0.3, espuma_hasta=0.8, antes=16,
+                 burbuja=dict(id="526d5bba-045d-44dc-ab41-d8c1e28c55a5", carpeta="iridescent_soap_bubble",
+                              nombre="Iridescent Soap Bubble", autoria="Paco Salas")),
+        desenfoque_movimiento=0.0,       # >0: estela de movimiento (multiplicaba por 5+ el render de la ola)
+        # causticas en la arena: desactivadas (el usuario: «parecen venas de la piel», 2026-11-22)
+        causticas=dict(activas=False, escala=38.0, minimo=0.5, velocidad=0.35),
+        # decorado descargado: Poly Haven (CC0) y BlenderKit (gratuito, Royalty Free); 'alto': tamano real (m)
+        decorado=dict(
+            caracola=dict(fuente="polyhaven", id="lambis_shell", alto=0.09),
+            berberecho=dict(fuente="blenderkit", id="e973d787-fbfb-448a-b28e-32f4f3ff6a11", carpeta="seashell_common_cockle",
+                            nombre="Seashell Common Cockle - orange", autoria="Clemens Beute", alto=0.032)),
+        # FONDO (referencia del usuario: referencias/palmeras_pin_664351382572425092/): orilla de arena a la derecha que
+        # entra en el agua, con palmeras de tamano real inclinadas hacia la playa (desenfocadas por la profundidad de
+        # campo). Modelos de BlenderKit: 'Palm Tree Medium Dense' (Amanpreet Bajwa, CC0) y 'Bent Coconut Palm Tree'
+        # (Haseeb Ahmed, gratuito, Royalty Free). orilla: x del borde del agua en y=0 y pendiente (m de x por m de y)
+        fondo=dict(
+            modelos=dict(palma_densa=dict(id="f9c65ca8-8ad7-4b2b-80c1-b3634862da1d", carpeta="palma_densa",
+                                          nombre="Palm Tree Medium Dense", autoria="Amanpreet Bajwa"),
+                         palma_curva=dict(id="4a6c48f7-bad1-4093-ac8a-1d3e6c4abf7e", carpeta="palma_curva",
+                                          nombre="Bent Coconut Palm Tree", autoria="Haseeb Ahmed")),
+            orilla=dict(x0=0.0, pendiente=0.075, alto=0.6, largo=170.0, ancho=90.0,
+                        # costa ondulada (amplitud relativa) y franja de arena humeda de 'humeda' m de alto sobre el agua
+                        ondulacion=1.0, humeda=0.14, color_humeda="#B98C80"),
+            # 'y' distancia al fondo (m), 'dentro' m tierra adentro desde el borde del agua. Los planos verticales son
+            # estrechos (+-7-11 grados) y el horizonte queda arriba: a 70-120 m y ~5 grados a la derecha de la mirada las
+            # palmeras entran en el cuadro con la copa poco por encima del horizonte (mas cerca, solo se ven los troncos)
+            palmeras=[dict(modelo="palma_curva", y=38.0, dentro=2.5, alto=13.0, giro=250.0),
+                      dict(modelo="palma_densa", y=46.0, dentro=4.5, alto=14.0, giro=30.0),
+                      dict(modelo="palma_densa", y=55.0, dentro=2.5, alto=13.0, giro=140.0),
+                      dict(modelo="palma_curva", y=66.0, dentro=5.5, alto=13.5, giro=230.0),
+                      dict(modelo="palma_densa", y=78.0, dentro=3.5, alto=14.0, giro=300.0)]),
+        # piedras de playa procedurales (cantos rodados marrones moteados y grises oscuros, como en la referencia)
+        piedras=dict(n=7, tam=(0.018, 0.04), colores=("#6E5646", "#4A4643", "#8A7262", "#3B3A3A")),
+        # textos (Motion Canvas): letras claras con sombra suave, palabra clave en coral; cartela final clara
+        paleta=dict(texto="#FFFFFF", acento="#FF6F91", segundo="#7FE0D6", sombra="rgba(70,30,40,0.38)",
+                    cierre_fondo="#FFF4EF", cierre_texto="#3A2A2E", cierre_acento="#E8577A"),
+        musica="instrumental tropical house, warm and airy, soft plucked guitar, marimba, light shaker and a gentle "
+               "four-on-the-floor kick, summery and feminine, clean mix, no vocals",
+        guia="Ambiente de playa luminoso: los productos se posan en la arena rosada bajo una lamina de agua clara; el sol "
+             "a contraluz dibuja causticas en la arena y destellos en el agua. Planos macro y movimientos lentos, "
+             "elegantes. Efectos acordes: gotas que caen al agua, ondas, destellos de sol."),
+}
+PARAMS[PARAMS.index(PARAMS_POR_CLAVE["tema"])] = (
+    "tema", "MENU", "clasico", list(TEMAS_TECNICOS) + list(TEMAS_ANUNCIO),
+    PARAMS_POR_CLAVE["tema"][4] + " Estilo anuncio: playa (agua y sol: arena rosada, agua clara con causticas, "
+    "conchas, palmeras desenfocadas).")
+PARAMS += [
+    ("fotos", "MENU", "", None, "Estilo anuncio: carpeta con las fotos de los productos (jpg, png o webp; una foto por "
+     "producto, de frente). El modo 'productos' las analiza con Gemini y las guarda en comic/productos/ para reutilizarlas."),
+    ("textos", "MENU", "todos", ["todos", "gancho", "ninguno"], "Estilo anuncio: textos de pantalla. todos: un titular "
+     "por escena; gancho: solo el de la primera escena (y la cartela final); ninguno: solo la cartela final."),
+    ("firma", "MENU", "maritbar", None, "Estilo anuncio: nombre que firma la cartela final (la consultora o su tienda)."),
+    ("pie_firma", "MENU", "Tienda en línea", None,
+     "Estilo anuncio: linea pequena bajo la firma en la cartela final (vacio = sin linea)."),
+]
+PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
+MARCA_ANUNCIO = dict(web_marca="maritbar.com", marca="")   # el anuncio firma con texto (sin el kit de vervux)
+
+def es_anuncio(params): return (params or {}).get("estilo") == "anuncio"
+
+def tema_anuncio(params=None):
+    return TEMAS_ANUNCIO.get((params or {}).get("tema") or "playa", TEMAS_ANUNCIO["playa"])
+
+# ---------------------------------------------------------------- productos (fotos -> 3D)
+ENVASES = {
+    "gotero": "frasco con tapa de gotero (bulbo arriba)", "bomba": "frasco con dosificador de bomba",
+    "botella": "botella con tapa de rosca o tapon", "tubo": "tubo flexible que se apoya en su tapa (crema, protector)",
+    "tarro": "tarro ancho y bajo con tapa (crema)", "labial": "barra de labios (estuche cilindrico)",
+    "compacto": "polvera o paleta plana con tapa", "frasco": "frasco de perfume (vidrio grueso) con tapon",
+    "spray": "botella con atomizador", "lapiz": "lapiz o delineador fino", "rimel": "mascara de pestanas (tubo alto y fino)",
+}
+FORMAS_CUERPO = ["redondo", "ovalado", "rectangular"]
+MATERIALES_ENVASE = {"vidrio": "vidrio transparente (se ve el liquido)", "vidrio_esmerilado": "vidrio esmerilado",
+                     "plastico_brillante": "plastico brillante", "plastico_mate": "plastico mate o satinado",
+                     "metal": "metal o metalizado", "acrilico": "plastico transparente"}
+CATEGORIAS_PRODUCTO = ["cuidado_piel", "maquillaje", "labios", "ojos", "fragancia", "corporal", "solar", "hombre"]
+
+# ---------------------------------------------------------------- guion del anuncio
+PROPOSITOS_ANUNCIO = {"gancho": "abre: para el pulgar (pregunta o promesa corta)", "producto": "presenta el producto",
+                      "beneficio": "un beneficio concreto del producto", "textura": "textura, gota o modo de uso",
+                      "rutina": "el set o la rutina con varios productos", "cierre": "plano final para la cartela de la firma"}
+PLANOS_ANUNCIO = {"macro": "muy cerca: un detalle (etiqueta, gotero, gota, textura del agua)",
+                  "detalle": "el producto objetivo llena el cuadro", "medio": "el producto y su entorno cercano",
+                  "general": "todo el bodegon", "cenital": "desde arriba, mirando hacia abajo"}
+MOVIMIENTOS_ANUNCIO = {"acercar": "se acerca despacio", "alejar": "se aleja despacio", "orbita": "gira alrededor del objetivo",
+                       "deslizar": "se desliza de lado", "elevar": "sube mientras mira al objetivo",
+                       "revelar": "el enfoque pasa del decorado en primer plano al objetivo", "fijo": "casi quieta (deriva minima)"}
+EFECTOS_ANUNCIO = {"posar": "el producto baja y se posa en el agua, que abre ondas", "gota": "cae una gota (del gotero o "
+                   "desde arriba) y abre ondas en el agua junto al producto", "ondas": "anillos de ondas alrededor del producto",
+                   "destellos": "destellos de sol (estrellas de luz) en el agua", "girar": "el producto gira despacio sobre si mismo",
+                   "ola": "una ola de mar llega desde el fondo y rompe contra los productos con espuma y salpicadura (simulacion "
+                          "de fluidos: como mucho UNA por anuncio, en un plano medio o general, momento 0.2-0.4)"}
+POSICIONES_TEXTO = ["arriba", "centro", "abajo"]
+
+# =====================================================================================================
+# ESTILO PARABOLA: shorts verticales (45-60 s) que cuentan las parabolas de Jesus con minifiguras LEGO armadas con piezas
+# LDraw (blender/minifig.py), caras animadas (caras.py), decorados biblicos (blender/decorados_biblicos.py), narrador en
+# off + frases cortas de los personajes y la cita final de la NVI (el texto lo pone el usuario en comic/citas_nvi.json).
+# Jesus NO aparece. Lo cuenta comic/README.md («Estilo parabola»); la logica fuera de Blender esta en parabola.py.
+# =====================================================================================================
+ESTILOS.append("parabola")
+PARAMS[PARAMS.index(PARAMS_POR_CLAVE["estilo"])] = (
+    "estilo", "MENU", "comic", ESTILOS, PARAMS_POR_CLAVE["estilo"][4] + " parabola: short vertical de una parabola de "
+    "Jesus con minifiguras LEGO (piezas LDraw), caras animadas, narrador y personajes con voz, y la cita de la NVI al final.")
+PARAMS += [
+    ("parabola", "MENU", "oveja_perdida", None, "Estilo parabola: id de la parabola en comic/parabolas.json (modo "
+     "'catalogo' para verlas)."),
+    ("muestras", "INT", 256, (16, 4096), "Estilo parabola: muestras de Cycles del render final (adaptativas y con denoise; "
+     "256 desde el 2026-12-11, el doble de las 128 de antes)."),
+    ("render_en_dos", "BOOL", True, None, "Estilo parabola: el render final solo hace los fotogramas impares (la animacion, "
+     "la camara y la luz cambian en dos) y escribe los pares como enlaces duros al anterior: secuencia completa a 24 fps "
+     "con la mitad de tiempo y sin ocupar mas disco."),
+    ("resolucion_render", "MENU", "1440x2560", ["1080x1920", "1440x2560", "2160x3840"], "Estilo parabola: resolucion del "
+     "render y de las capas (subtitulos, textos y logo) para postproduccion. El MP4 para las redes sale a 1080x1920."),
+    ("formato_render", "MENU", "exr", ["exr", "png"], "Estilo parabola: 'exr' guarda cada fotograma en OpenEXR multicapa "
+     "lineal (PIZ, sin perdida: imagen, profundidad, normales y Cryptomatte de objeto y material) y ademas en PNG de 16 bits "
+     "con la transformada de vista (para el montaje y para editar sin gestion de color); 'png', solo el PNG de 16 bits."),
+    ("carpeta_render", "MENU", "/run/media/kheiron/64144b0a-0679-402b-8c7a-fd783cc25fcd/vervux_render", None,
+     "Estilo parabola: carpeta del render y del paquete de postproduccion (<carpeta>/<proyecto>/render.vN y post.vN); el "
+     "proyecto guarda un enlace simbolico. Por defecto, el HDD (sdb2): si no esta montado, el agente lo monta con "
+     "udisksctl. Vacia: dentro del proyecto."),
+    ("carga_cordero", "MENU", "auto", ["auto", "brazos", "hombros"], "Estilo parabola: como lleva un personaje al animal "
+     "que carga (accion 'cargar'): 'auto' lo pone sobre el hombro si el texto de la escena dice 'hombros' (Lc 15:5: que la "
+     "imagen no contradiga la voz) y si no, en brazos; 'brazos', delante del pecho; 'hombros', sentado sobre el hombro "
+     "derecho, sujeto con el brazo levantado."),
+    ("ducking_db", "FLOAT", 12.0, (0.0, 30.0), "Estilo parabola: cuanto baja la musica (dB) mientras suena una voz."),
+    ("logo_ancho", "FLOAT", 0.26, (0.10, 0.40), "Estilo parabola: ancho del logo (arriba a la izquierda) en fraccion del "
+     "lado corto del cuadro (0,26 = 281 px en 1080; los demas estilos usan 0,175)."),
+    ("lufs", "FLOAT", -14.0, (-24.0, -9.0), "Estilo parabola: sonoridad integrada del video final (-14 LUFS: YouTube, "
+     "Instagram y TikTok)."),
+    ("efectos_sonido", "BOOL", True, None, "Estilo parabola: ambientes y efectos CC0 de Freesound (necesita el token de la "
+     "API en ~/.config/agente_comic/freesound_token; sin el, el video va sin efectos)."),
+    ("lipsync", "BOOL", True, None, "Estilo parabola: bocas con visemas (m/b/p cerradas, o redonda...) de la extension "
+     "LipSync LEGO (~/blender/lipsync_lego, Vosk offline con el texto del guion) en la etapa audio o en el modo visemas; "
+     "sin la extension, o con 0, la boca sigue la envolvente de la voz (3 aperturas)."),
+]
+PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
+DEFAULTS_PARABOLA = dict(orientacion="vertical", subtitulos=True, cartelas=False, bocadillos=False, duracion=52.0,
+                         modelo_tts="gemini-2.5-pro-tts", ritmo_voz=2.5, motor="cycles")
+
+def es_parabola(params): return (params or {}).get("estilo") == "parabola"
+
+# ---------------------------------------------------------------- minifiguras (piezas LDraw y colores LDraw)
+PIELES_LDRAW = {"nougat_claro": 78, "nougat": 92, "nougat_medio": 84, "marron_rojizo": 70}
+COLORES_ROPA = {"tan": 19, "tan_oscuro": 28, "marron_rojizo": 70, "marron_oscuro": 308, "blanco": 15, "gris_claro": 71,
+                "gris_oscuro": 72, "verde_arena": 378, "azul_arena": 379, "verde_oliva": 330, "rojo_oscuro": 320,
+                "azul_oscuro": 272, "naranja_oscuro": 484, "amarillo_claro": 226, "negro": 0}
+COLORES_PELO = {"negro": 0, "marron_oscuro": 308, "marron_rojizo": 70, "tan_oscuro": 28, "gris": 71, "blanco": 15}
+TOCADOS_LDRAW = {"ninguno": None, "capucha": "30381", "tela": "18927", "capucha_bajada": "15428"}
+PELOS_LDRAW = {"ninguno": None, "corto": "3901", "despeinado": "10048", "corto_raya": "87991", "largo_liso": "40239",
+               "largo_ondulado": "40251", "rizos_largos": "11255", "mono_alto": "27186", "media_melena": "2632"}
+MANTOS_LDRAW = {"ninguno": None}       # las capas de tela de LDraw (50231, 99464) son planas: salen como un disco
+OBJETOS_MANO = {"ninguno": None, "cayado": "49492", "baston": "95049", "pan": "25386", "copa": "2343", "taza": "3899",
+                "cesta": "4523", "antorcha": "3959"}
+BASES_CARA = {"vacia": "sin barba", "barba_corta": "barba corta", "barba_oscura": "barba poblada oscura",
+              "barba_gris": "barba gris (mayor)", "barba_blanca": "barba blanca (anciano)", "arrugas": "arrugas, sin barba"}
+EDADES = ["joven", "adulto", "mayor"]
+PAPELES_PARABOLA = {   # papel -> pistas de vestuario para el guionista (no obligan)
+    "pastor": "tunica corta y tela o capucha en la cabeza, cayado", "vecino": "ropa sencilla de pueblo",
+    "vecina": "tunica larga y capucha o pelo largo", "fariseo": "tunica larga clara y manto, barba", "escriba": "tunica larga, manto",
+    "recaudador": "ropa algo mas rica (rojo oscuro, azul oscuro)", "mujer": "tunica larga, capucha o pelo", "padre": "barba gris, manto",
+    "hijo": "joven, ropa sencilla", "sembrador": "tunica corta, cesta", "viajero": "tunica corta y capucha",
+    "sacerdote": "tunica larga blanca, manto", "levita": "tunica larga clara", "samaritano": "manto, tela en la cabeza",
+    "rey": "manto rojo oscuro", "siervo": "tunica corta", "nino": "joven, sin barba", "anciano": "barba blanca",
+}
+
+# ---------------------------------------------------------------- escenarios (decorados_biblicos.py) y sus sitios
+# Los sitios son las marcas donde el guion coloca a los actores y a donde caminan; sus coordenadas las pone el decorado.
+ESCENARIOS_PARABOLA = {
+    "campo": dict(desc="colinas verdes de placas con olivos, el redil de piedra y un camino de tierra (de dia, al alba o a la "
+                       "hora dorada)",
+                  sitios={"puerta_redil": "la entrada del redil", "dentro_redil": "dentro del cerco, con el rebano",
+                          "prado": "hierba abierta delante del redil (donde pasta el rebano)", "camino": "el camino que sube "
+                          "hacia las colinas", "olivo": "junto al olivo grande", "colina": "lo alto de la loma, con el "
+                          "paisaje detras", "lejos": "a lo lejos, en el camino (para salir o llegar de lejos)"}),
+    "pedregal": dict(desc="ladera seca y rocosa con matorrales, barrancos y piedras grandes (para perderse y buscar; de "
+                          "noche con luna)",
+                     sitios={"sendero": "un sendero entre rocas", "rocas": "un monton de piedras grandes",
+                             "grieta": "una grieta entre dos rocas (donde se esconde o queda atrapado un animal)",
+                             "alto": "lo alto de la ladera", "barranco": "el borde de un barranco"}),
+    "aldea": dict(desc="casas de adobe con azotea alrededor de una plazuela de tierra, palmeras y una mesa larga para comer",
+                  sitios={"plaza": "el centro de la plazuela", "mesa": "junto a la mesa larga (comer, celebrar)",
+                          "puerta_casa": "la puerta de una casa", "calle": "la calle que entra a la plaza",
+                          "oyentes": "un corro de gente que escucha o murmura (fariseos, vecinos), pasado el extremo de la mesa larga",
+                          "comensal": "a la mesa, cerca del sitio del maestro: quien come con el (recaudadores, pecadores); en el "
+                                      "plano 'subjetivo' sale en primer termino y los 'oyentes' al fondo",
+                          "maestro": "el sitio de quien cuenta la parabola, en la cabecera de la mesa: NUNCA se ve a nadie aqui; solo para plano "
+                                     "'subjetivo' o como 'mira' de los oyentes"}),
+}
+MOMENTOS_LUZ = {"manana": "alba, luz rosada y fresca", "dia": "pleno dia, sol alto", "dorada": "hora dorada, sol bajo y calido",
+                "atardecer": "ocaso naranja", "noche": "noche de luna, azulada (la lleva una antorcha si alguien busca)"}
+
+# ---------------------------------------------------------------- acciones, planos y movimientos
+ACCIONES_MINIFIG = {
+    "quieto": "de pie, respira", "caminar": "camina hasta 'hacia' (sitio o actor)", "correr": "corre hasta 'hacia'",
+    "mirar": "gira la cabeza y el cuerpo hacia 'hacia'", "senalar": "senala con el brazo hacia 'hacia'",
+    "buscar": "mano de visera y mira a un lado y a otro", "llamar": "se lleva la mano a la boca y llama",
+    "contar": "senala uno a uno lo que pasa delante (contar ovejas)", "cargar": "levanta al animal 'hacia' y lo carga (ya no "
+    "lo suelta en el resto del video)", "abrazar": "abraza a 'hacia'", "celebrar": "brazos arriba y saltitos de alegria",
+    "saltar": "un salto en el sitio", "sentarse": "se sienta en el suelo", "reverencia": "se inclina con respeto",
+    "triste": "cabeza baja, hombros caidos", "sorpresa": "respingo con los brazos abiertos", "pensar": "mano a la barbilla",
+    "murmurar": "se inclina hacia 'hacia' cuchicheando", "comer": "se lleva la mano a la boca", "brindar": "levanta la copa",
+    "girar": "se da la vuelta hacia 'hacia'",
+}
+ACCIONES_ANIMAL = {"quieto": "quieto", "pastar": "baja la cabeza a comer hierba", "andar": "anda a saltitos hasta 'hacia'",
+                   "correr": "corre hasta 'hacia'", "balar": "levanta la cabeza y bala", "temblar": "tiembla asustado",
+                   "seguir": "sigue a 'hacia' (actor)", "desfilar": "el rebano pasa en fila por delante de 'hacia' (para contarlo)"}
+PLANOS_MINIFIG = {"general": "el paisaje entero con los personajes pequenos", "conjunto": "varios personajes de cuerpo entero",
+                  "medio": "un personaje de la cintura arriba", "primer_plano": "la cara de un personaje",
+                  "detalle": "una mano, un animal o un objeto de cerca",
+                  "subjetivo": "desde el sitio 'maestro' (quien cuenta la parabola), a la altura de los ojos, mirando a los oyentes"}
+MOVIMIENTOS_MINIFIG = {"fijo": "quieta", "acercar": "se acerca despacio", "alejar": "se aleja despacio",
+                       "paneo": "barrido lateral lento", "seguir": "acompana al objetivo que se mueve",
+                       "grua": "sube despacio mientras mira al objetivo"}
+PROPOSITOS_PARABOLA = {"gancho": "0-3 s: abre con una accion y una pregunta corta en pantalla",
+                       "contexto": "a quien y por que se conto la parabola (los oyentes; Jesus no aparece)",
+                       "historia": "la parabola contada como historia", "giro": "el momento inesperado de la historia",
+                       "ensenanza": "lo que significa, con la cita (la tarjeta de la NVI va encima)",
+                       "cierre": "llamada a la accion breve; plano espejo del primero para que el video cierre en bucle"}
+ANIMALES_LDRAW = {"oveja": dict(pieza="1569p01", lana="1570"), "cordero": dict(pieza="1569p01"),
+                  "cabra": dict(pieza="95341p02")}
+
+# =====================================================================================================
+# ESTILO REMAKE (rehace plano a plano un tramo de un video con minifiguras LEGO y su audio original; remake.py)
+# =====================================================================================================
+ESTILOS.append("remake")
+PARAMS.extend([
+    ("video", "MENU", "", None, "Estilo remake: URL de YouTube o ruta del video que se rehace (solo referencia local)."),
+    ("tramo", "MENU", "", None, "Estilo remake: tramo del video que se rehace, 'mm:ss-mm:ss' (p. ej. 12:26-17:10)."),
+    ("umbral_cortes", "FLOAT", 0.30, (0.10, 0.80), "Estilo remake: umbral de cambio de escena de ffmpeg para separar los "
+     "planos (mas bajo: mas cortes)."),
+    ("figuras_mecabricks", "MENU", "~/blender/anim/Minifigures_rig.blend", None, "Estilo remake: .blend con las figuras de "
+     "Mecabricks ya riggeadas (anim/scripts/rig_minifigs.py) que puede usar el reparto; se enlazan, el archivo no se toca."),
+    ("resolucion_remake", "MENU", "1920x864", ["1920x864", "1920x1080", "1280x576", "3840x1728"], "Estilo remake: resolucion "
+     "del render (por defecto, la del original: 2,22:1)."),
+])
+PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
+DEFAULTS_REMAKE = dict(orientacion="horizontal", subtitulos=False, cartelas=False, bocadillos=False, fps=24, motor="cycles")
+
+def es_remake(params): return (params or {}).get("estilo") == "remake"
+
+# Trayectos sobre una maqueta de terreno real.
+ESTILOS.append("ruta")
+TEMAS_RUTA = {"menta": dict(TEMAS_TECNICOS["cobalto"], paleta=dict(
+    TEMAS_TECNICOS["cobalto"]["paleta"], blanco="#F4F6F8", nieve="#FBFCFD",
+    palido="#E3F1EC", menta="#A9DCC0", campo="#8CCB8E", lima="#7ED957",
+    cobalto="#1F5FE0", azul="#2F7BEA", hielo="#BBD3FF", grafito="#1B2232"))}
+PARAMS_POR_CLAVE["tema"][3].extend(TEMAS_RUTA)
+PARAMS.extend([
+    ("origen", "MENU", "", None, "Ruta: ciudad o estación de salida"),
+    ("destino", "MENU", "", None, "Ruta: fin del recorrido"),
+    ("paradas", "MENU", "", None, "Ruta: puntos de paso separados por punto y coma"),
+    ("countrycodes", "MENU", "", None, "Ruta: filtro de países para Nominatim"),
+    ("vehiculo", "MENU", "coche", ["coche", "moto", "bus", "camper"], "Ruta: vehículo de maqueta"),
+    ("ancho_mapa", "FLOAT", 10., (3., 30.), "Ruta: lado del terreno en metros"),
+    ("trazado", "MENU", "", None, "Ruta: archivo JSON de transporte público"),
+    ("color_bus", "MENU", "", None, "Ruta: color hex de la carrocería del bus (vacío = blanco)"),
+])
+PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
+DEFAULTS_RUTA = dict(DEFAULTS_PARABOLA, tema="menta")
+
+
+def es_ruta(params):
+    return (params or {}).get("estilo") == "ruta"

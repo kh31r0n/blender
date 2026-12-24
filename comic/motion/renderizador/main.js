@@ -19,8 +19,15 @@ export async function editor(project) {
       document.fonts.load('80px "Archivo Black"'),
       document.fonts.load('700 40px "JetBrains Mono"'),
       document.fonts.load('400 40px "JetBrains Mono"'),
+      document.fonts.load('600 80px "Playfair Display"'),
+      document.fonts.load('italic 600 80px "Playfair Display"'),
+      document.fonts.load('500 40px "Montserrat"'),
+      document.fonts.load('600 40px "Montserrat"'),
+      document.fonts.load('400 40px "Plus Jakarta Sans"'),
+      document.fonts.load('700 64px "Plus Jakarta Sans"'),
+      document.fonts.load('800 80px "Plus Jakarta Sans"'),
     ]);
-    window.__fuentes = ['Archivo Black', 'JetBrains Mono'].map((f) => [f, document.fonts.check(`40px "${f}"`)]);
+    window.__fuentes = ['Archivo Black', 'JetBrains Mono', 'Playfair Display', 'Montserrat', 'Plus Jakarta Sans'].map((f) => [f, document.fonts.check(`40px "${f}"`)]);
     const renderer = new Renderer(project);
     renderer.onFrameChanged.subscribe((f) => { window.__fotograma = f; });
     renderer.onFinished.subscribe((r) => { window.__fin = r; estado(`fin ${r}`); });

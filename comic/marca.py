@@ -36,13 +36,15 @@ def fuente(params, peso="Bold"):
 
 def _hex(c): c = c.lstrip("#"); return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
 
-def capa_esquina(params, salida):
+def capa_esquina(params, salida, posicion="abajo_derecha", ancho_rel=0.175):
     """Logo horizontal abajo a la derecha, encima de la zona de los subtitulos (si los hay) o del margen de la interfaz
-    de las redes. Ancho: 17,5 % del lado corto (189 px en 1080), por encima del minimo de 96 px."""
+    de las redes. Ancho: 17,5 % del lado corto (189 px en 1080), por encima del minimo de 96 px.
+    posicion 'arriba_izquierda' (shorts: abajo a la derecha lo tapan los botones de TikTok, Reels y Shorts): arriba a la
+    izquierda, por debajo del 12 % superior que tapa la interfaz. 'ancho_rel': ancho del logo en fraccion del lado corto."""
     from PIL import Image
     w, h, _ = CP.resolucion(params)
     logo = Image.open(logo_para(params, escena_clara(params))).convert("RGBA")
-    ancho = max(96, round(min(w, h) * 0.175)); alto = round(logo.height * ancho / logo.width)
+    ancho = max(96, round(min(w, h) * ancho_rel)); alto = round(logo.height * ancho / logo.width)
     logo = logo.resize((ancho, alto), Image.LANCZOS)
     x_alto = alto * 0.36                                   # x: altura de la «v» (~36 % del alto del logotipo)
     margen = round(max(36, 2 * x_alto))                    # area de proteccion (1x) con holgura
@@ -51,9 +53,11 @@ def capa_esquina(params, salida):
     else:
         suelo = h * (1 - (0.12 if params.get("orientacion") == "vertical" else 0.07))
     capa = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    capa.alpha_composite(logo, (w - margen - ancho, round(suelo - alto)))
+    x, y = w - margen - ancho, round(suelo - alto)
+    if posicion == "arriba_izquierda": x, y = margen, round(h * 0.12 + x_alto)
+    capa.alpha_composite(logo, (x, y))
     os.makedirs(os.path.dirname(salida), exist_ok=True); capa.save(salida)
-    return dict(ruta=salida, ancho=ancho, alto=alto, x=w - margen - ancho, y=round(suelo - alto))
+    return dict(ruta=salida, ancho=ancho, alto=alto, x=x, y=y)
 
 def cartela_cierre(params, salida, web="", creditos=""):
     """Cierre de marca: fondo Niebla (o Noche en los temas oscuros), el logo vertical en grande, la web debajo en Plus

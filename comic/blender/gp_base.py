@@ -519,6 +519,12 @@ def gpu_cycles(sc=None, obligatorio=True):
     de renderizar. Sin GPU disponible, error claro en vez de un render de horas en CPU."""
     sc = sc or bpy.context.scene
     if sc.render.engine != 'CYCLES': return None
+    if os.environ.get("COMIC_CPU_ONLY"):
+        sc.cycles.device = 'CPU'
+        sc.cycles.denoiser = 'OPENIMAGEDENOISE'
+        sc.render.threads_mode = 'FIXED'
+        sc.render.threads = int(os.environ.get("COMIC_CPU_THREADS", "8"))
+        return "CPU"
     prefs = bpy.context.preferences.addons['cycles'].preferences
     for tipo in ('OPTIX', 'CUDA'):
         try:

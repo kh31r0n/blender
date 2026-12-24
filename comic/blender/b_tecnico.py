@@ -14,7 +14,7 @@ import bpy
 from mathutils import Vector, Matrix, Quaternion
 import gp_base as GB, personajes as PJ, tecnico as T
 import comic_parametros as CP
-import cyberpunk as CYB          # tema con mallas (TEMA["mallas"]): piezas toon, Line Art, EEVEE
+import mallas as CYB             # temas con mallas (TEMA["mallas"]): cyberpunk, cristal, arcilla, cobalto (tema_*.py)
 
 # ================================================================ objetos
 def mallas_modelo(dirp):
@@ -55,7 +55,10 @@ def etapa_objetos(dirp, params, guion, sin_adornos=False):
     partes = mallas_modelo(dirp) if any(p["forma"] == "malla" for p in guion["piezas"]) else {}
     adornos = {} if sin_adornos else adornos_proyecto(dirp); T.AVISOS_ADORNOS.clear()
     T.recolocar_carteles(guion["piezas"], adornos, T.dir_camara(params))       # que no atraviesen otras piezas
+    # mangueras por las que viaja algun flujo (el tema cobalto las hace tubos de cristal; las demas, lineas de luz)
+    con_flujo = {ef.get("pieza") for e in guion["escenas"] for ef in e.get("efectos") or [] if ef.get("tipo") in ("flujo", "flujo_vuelta")}
     for p in guion["piezas"]:
+        if p["forma"] == "manguera": p = dict(p, _flujo=p["id"] in con_flujo)
         if p["forma"] == "malla": p = dict(p, _malla=unir_partes(p["partes"], partes))
         if p["id"] in adornos: p = dict(p, _adornos=adornos[p["id"]])
         if mallas:
@@ -96,7 +99,7 @@ def etapa_objetos(dirp, params, guion, sin_adornos=False):
         # suelo oscuro con rejilla de neon, luces de datos del toon, contornos Line Art y EEVEE con bloom (sin sombra GP)
         cen = Vector(((x0 + x1) / 2, (y0 + y1) / 2, 0.0)); tam = max(x1 - x0, y1 - y0, alto)
         CYB.suelo(c_ent, cen, tam, caja=(x0, y0, x1, y1))     # arcilla: suelo blanco y plataforma gris del diorama
-        if CYB.estilo() in ("toon", "arcilla"): CYB.luces(cen + Vector((0, 0, alto / 2)), tam, c_ent)   # el cristal es emisivo
+        CYB.luces(cen + Vector((0, 0, alto / 2)), tam, c_ent)           # el cristal es emisivo: no pone luces
         if not T.TEMA.get("sin_gp"):         # arcilla: todo malla, sin Line Art (las formas se leen por la luz)
             CYB.contornos(c_p, c_ent)
             if c_pn.objects: CYB.contornos(c_pn, c_ent, color=T.TEMA.get("trazo_neon", "cian"), nombre="Contornos neon")
@@ -212,7 +215,9 @@ def encuadre(params, indice, plano, objetivo, guion, az=None, factor=1.0, objeti
         pts = [Vector(q) for pid in hay for q in indice["piezas"][pid]["geo"]["puntos"]] or [Vector((0, 0, 0)), Vector((0, 0, 1))]
         m = 1.25 if plano == "medio" else (1.3 if a >= 1 else 1.75)        # en horizontal el general no necesita tanto aire
     if extra:                        # insignias (datos y pasos) de las piezas del plano: que entren en cuadro
-        en_plano = set(grupo) | ({objetivo} if objetivo in indice["piezas"] else set()) if plano != "general" else set(extra)
+        # todas las de la escena: sus datos pueden colgar de otra pieza que el objetivo (una ficha de la banda); antes solo
+        # entraban las del objetivo y el panel de la ultima ficha se salia del cuadro
+        en_plano = set(extra)
         pts = pts + [q for pid in en_plano for q in extra.get(pid, [])]
     xs = [q.dot(right) for q in pts]; ys = [q.dot(up) for q in pts]
     W, H = max(xs) - min(xs), max(ys) - min(ys)
@@ -448,7 +453,7 @@ def etapa_animacion(dirp, params, guion, tiempos):
             for i in range(len(pts) - 1):
                 if dist <= acu[i + 1] or i == len(pts) - 2:
                     return pts[i].lerp(pts[i + 1], min(1.0, max(0.0, (dist - acu[i]) / max(1e-6, acu[i + 1] - acu[i]))))
-        if CYB.arcilla(): bs, emi = CYB.chispa(f"Chispa {pid}", 0.022, col_neon, color="turquesa", fuerza=12.0)
+        if CYB.diorama(): bs, emi = CYB.chispa_manguera(f"Chispa {pid}", col_neon)
         else: bs, emi = CYB.chispa(f"Chispa {pid}", max(0.012, ob.data.bevel_depth * 1.8), col_neon)
         fin = fa + L_rev
         for prop in ("hide_render", "hide_viewport"):
@@ -538,9 +543,10 @@ def etapa_animacion(dirp, params, guion, tiempos):
             cant = an.get("cantidad"); ruta_q = f'pose.bones["{pid}"].rotation_quaternion'
             ruta_l = f'pose.bones["{pid}"].location'; ruta_s = f'pose.bones["{pid}"].scale'
             def quat(eje_mundo, ang):
-                q = Quaternion(a_local(pid, eje_mundo).normalized(), ang); return q
+                ax = a_local(pid, eje_mundo).normalized(); m = ang / 2
+                return Quaternion((math.cos(m), ax.x * math.sin(m), ax.y * math.sin(m), ax.z * math.sin(m)))
             if mov in ("girar", "oscilar"):
-                for f in range(fa, fb + 1, paso):
+                for f in range(fa, fb + 1):
                     u = (f - fa) / max(1, fb - fa)
                     ang = 2 * math.pi * float(cant or 3) * u if mov == "girar" else math.radians(float(cant or 25)) * math.sin(2 * math.pi * 1.5 * (f - fa) / fps) * math.sin(math.pi * u)
                     q = quat((0, 0, 1), ang)
@@ -722,7 +728,7 @@ def workflow_visible(params, guion, tiempos, indice, vista, mallas, col_fichas, 
                 valores = [v for _, _, d, _, _ in g_ for v in (d["valor"], d.get("hasta")) if v]
                 w, h = T.medida_dato(etq, valores)
                 k0, te0, d0, i0, n0 = g_[0]
-                cen = T.sitio_dato(indice, pid, vista, w, h, i0, n0)
+                cen = T.sitio_dato(indice, pid, vista, w, h, i0, n0, guion.get("ciclo"))
                 fa = entra(pid, te0["inicio"] + 4)
                 if fa is None or fa >= g_[-1][1]["fin"] - 6:
                     avisos.append(f"dato {etq} en {pid}: la pieza no se ve"); continue
@@ -759,6 +765,8 @@ def workflow_visible(params, guion, tiempos, indice, vista, mallas, col_fichas, 
                         d *= 0.72
                 elif esc.get("paso"):
                     activos[esc["paso"]].append((te["inicio"], te["fin"] - 1))
+            sitios_ciclo = T.sitios_pasos(indice, ciclo, vista)
+            ocultas = insignias_cortadas(ciclo, sitios_ciclo, escenas, vista, dere, arr)
             for i, paso in enumerate(ciclo, 1):
                 fa = entra(paso["pieza"], ini_ciclo)
                 if fa is None: continue
@@ -771,9 +779,56 @@ def workflow_visible(params, guion, tiempos, indice, vista, mallas, col_fichas, 
                     else: est = "apagado"
                     if tramos and tramos[-1][2] == est and tramos[-1][1] == a - 1: tramos[-1] = (tramos[-1][0], b - 1, est)
                     else: tramos.append((a, b - 1, est))
-                cen = T.sitio_paso(indice, paso["pieza"], vista)
+                cen = sitios_ciclo.get(paso["pieza"]) or T.sitio_paso(indice, paso["pieza"], vista)
+                if ocultas.get(i):
+                    tramos = quitar_tramos(tramos, ocultas[i])
+                    avisos.append(f"insignia {i} ({paso['texto']}) oculta en {len(ocultas[i])} escena(s): el cuadro la cortaba")
                 capa(f"Paso {i}", cen, tramos, lambda est, pin, pl, i=i, txt=paso["texto"]: T.dibujar_paso(pin, pl, i, txt, est))
     return n_obj
+
+def quitar_tramos(tramos, ocultos):
+    """tramos [(a, b, clave)] sin los fotogramas de los intervalos 'ocultos' [(x, y)] (inclusive)."""
+    out = []
+    for a, b, k in tramos:
+        segs = [(a, b)]
+        for x, y in ocultos:
+            nuevos = []
+            for s0, s1 in segs:
+                if y < s0 or x > s1: nuevos.append((s0, s1)); continue
+                if s0 < x: nuevos.append((s0, x - 1))
+                if y < s1: nuevos.append((y + 1, s1))
+            segs = nuevos
+        out += [(s0, s1, k) for s0, s1 in segs if s1 >= s0]
+    return out
+
+def insignias_cortadas(ciclo, sitios, escenas, vista, dere, arr, margen=0.005):
+    """{n_paso: [(f0, f1)]}: escenas en las que la insignia de un paso que no es el de la escena saldria cortada por el
+    borde del cuadro (con la camara real, al principio, en medio y al final de la escena). Con los rotulos grandes, la
+    palabra cortada se leia sola ('MORIA'); la del paso de la escena nunca se oculta (la camara ya la encuadra)."""
+    from bpy_extras.object_utils import world_to_camera_view
+    sc = bpy.context.scene; cam = sc.camera; out = {}
+    if cam is None or not ciclo: return out
+    esquinas = {}
+    for i, paso in enumerate(ciclo, 1):
+        cen = sitios.get(paso.get("pieza"))
+        if cen is None: continue
+        u0, v0, u1, v1 = T.rect_paso(cen, paso.get("texto"), dere, arr); uc, vc = cen.dot(dere), cen.dot(arr)
+        esquinas[i] = [cen + dere * (u - uc) + arr * (v - vc) for u in (u0, u1) for v in (v0, v1)]
+    f_antes = sc.frame_current
+    for esc, te in escenas:
+        a, b = te["inicio"], te["fin"] - 1
+        if b < a: continue
+        cortadas = set()
+        for f in sorted({a, (a + b) // 2, b}):
+            sc.frame_set(f)
+            for i, pts in esquinas.items():
+                if esc.get("paso") == i or esc.get("ciclo_rapido") or i in cortadas: continue
+                cv = [world_to_camera_view(sc, cam, q) for q in pts]
+                dentro = [margen <= q.x <= 1 - margen and margen <= q.y <= 1 - margen for q in cv]
+                if not all(dentro): cortadas.add(i)
+        for i in cortadas: out.setdefault(i, []).append((a, b))
+    sc.frame_set(f_antes)
+    return out
 
 # ================================================================ efectos
 def etapa_efectos(dirp, params, guion, tiempos):
@@ -832,8 +887,8 @@ def etapa_efectos(dirp, params, guion, tiempos):
         lin = next((o for o in bpy.data.objects if o.type == 'GREASEPENCIL' and o.modifiers.get("Line Art")), None)
         col_fichas = GB.coleccion("Fichas del flujo", lin.modifiers["Line Art"].source_collection if lin else bpy.data.collections.get("Tecnico"))
     def malla_ficha(clave, dibujar):
-        if clave[0] == "cubo":                 # arcilla: cubo redondeado que brilla, encima de la cinta
-            return CYB.ficha_cubo(clave[2], clave[1])
+        if CYB.diorama():                      # dioramas: la ficha la hace el tema (cubo en la cinta, bola en el tubo)
+            return CYB.ficha(clave)
         if clave not in mallas_ficha:
             pin = CYB.PincelMalla("Ficha " + " ".join(map(str, clave)), vista); dibujar(pin)
             ob = pin.objeto(col_fichas); mallas_ficha[clave] = ob.data; bpy.data.objects.remove(ob)
@@ -871,6 +926,7 @@ def etapa_efectos(dirp, params, guion, tiempos):
         if g.get("tramo"): return [Vector(q) for q in g["tramo"]]
         c = Vector(g["centro"]); r = max(0.1, g["radio"]); z = g["z1"] + 0.1
         return [Vector((c.x, c.y, z)) - dere * r * 1.2, Vector((c.x, c.y, z)) + dere * r * 1.2]
+    vuelta_directa = CP.vueltas_sin_invertir(guion)
     for esc, te in zip(guion["escenas"], tiempos["escenas"]):
         f0, f1 = te["inicio"], te["fin"]
         for ef in esc["efectos"]:
@@ -970,12 +1026,14 @@ def etapa_efectos(dirp, params, guion, tiempos):
                         avisos.append(f"flujo por {pid}: la manguera no esta visible en la escena {esc['id']}"); continue
                     if v0 > fa - margen: fa = min(f1 - 6, max(fa, v0 + margen)); fb = min(f1, fa + max(6, largo))
                     ruta = recorrido(pid, g)
-                    if t == "flujo_vuelta": ruta = ruta[::-1]
+                    if t == "flujo_vuelta" and pid not in vuelta_directa: ruta = ruta[::-1]   # al reves que la ida
                     acum_ = [0.0]
                     for a_, b_ in zip(ruta, ruta[1:]): acum_.append(acum_[-1] + (b_ - a_).length)
                     L = max(0.05, acum_[-1]); dur = (fb - fa) / fps
                     vel = max(0.7, L / max(0.5, dur * 0.7))           # el primer sobre llega antes del 70 % del efecto
                     dt = max(0.3, min(0.9, L / 3)) / vel; ultimo = max(0.0, dur - L / vel)
+                    if mallas and T.TEMA.get("fichas_sep") and g.get("tramo"):   # cobalto: tren continuo de bolas por el tubo
+                        dt = T.TEMA["fichas_sep"] / vel
                     ancho = max(0.17, min(0.26, L / 6)); mat_ = "T plano mostaza" if t == "flujo_vuelta" else "T plano blanco_hueso"
                     def punto(dist):
                         for i in range(len(ruta) - 1):
@@ -990,12 +1048,11 @@ def etapa_efectos(dirp, params, guion, tiempos):
                                 if bio: biohazard(p, punto(dist), ancho, COLORES_ALERTA[(j + n0) % len(COLORES_ALERTA)])
                                 else: sobre(p, punto(dist), ancho, mat_)
                             j += 1
-                    if mallas and CYB.arcilla() and g.get("tramo"):
-                        # cinta transportadora: las fichas son cubos que brillan y viajan ENCIMA de la banda
-                        ci = T.TEMA.get("cinta") or dict(alto=0.03); lado = 0.042
-                        emp = Vector((0, 0, -ci["alto"] / 2 + 0.017 + lado / 2 + 0.001))
-                        col_f = "turquesa" if t == "flujo_vuelta" else "naranja"
-                        fichas_malla(t, punto, L, vel, dt, ultimo, fa, fb, emp, lambda j, col_f=col_f: (("cubo", col_f, lado), None))
+                    if mallas and CYB.diorama() and g.get("tramo"):
+                        # dioramas: el tema decide la ficha y su altura (arcilla: cubos que brillan ENCIMA de la banda
+                        # de la cinta; cobalto: bolas dentro del tubo de cristal)
+                        emp, clave_ = CYB.fichas_flujo(t)
+                        fichas_malla(t, punto, L, vel, dt, ultimo, fa, fb, emp, lambda j, clave_=clave_: (clave_(j), None))
                     elif mallas:
                         # delante de la manguera (su tubo de neon no la corta por la mitad)
                         emp = vista * (g.get("grosor", 0.0) + 0.012) if g.get("tramo") else Vector()
@@ -1009,10 +1066,9 @@ def etapa_efectos(dirp, params, guion, tiempos):
                         hervir(t, fa, fb, d)
                 elif t in ("aprobado", "rechazo"):
                     # Los carteles ya ocupan la vertical de los componentes.
-                    # Elevamos y desplazamos los iconos de estado para que se
-                    # lean como una llamada independiente, no como otra capa
-                    # atravesando el objeto o su etiqueta.
-                    tam = max(0.12, min(0.3, r * 0.5)); cen0 = Vector((c.x, c.y, z1 + tam + 0.14)) - dere * tam * 0.7
+                    # Colocamos los iconos de estado mas bajos y desplazados a un lado
+                    # para que no queden tapados por el panel superior ni por el cartel.
+                    tam = max(0.12, min(0.22, r * 0.45)); cen0 = Vector((c.x, c.y, z1 + tam * 0.55)) - dere * tam * 1.15
                     def d(p, k, u, s, tam=tam, cen0=cen0, t=t):
                         e = emerge(s) * tam; cen = cen0 + (dere * 0.035 * math.sin(s * 45) * max(0.0, 1 - s / 0.6) if t == "rechazo" else Vector())
                         if e <= 0.005: return
@@ -1044,7 +1100,7 @@ def etapa_efectos(dirp, params, guion, tiempos):
                         p.linea([plano(cen0, 0, 0), plano(cen0, 0, 0.45 * e)], "T tinta", T.R_TINTA * 1.3)
                     hervir("reloj", fa, fb, d)
                 elif t == "alerta":
-                    tam = max(0.14, min(0.3, r * 0.55)); cen0 = Vector((c.x, c.y, z1 + tam + 0.14)) - dere * tam * 0.7
+                    tam = max(0.13, min(0.24, r * 0.5)); cen0 = Vector((c.x, c.y, z1 + tam * 0.55)) - dere * tam * 1.15
                     def d(p, k, u, s, tam=tam, cen0=cen0):
                         e = emerge(s) * tam * (1 + 0.08 * math.sin(s * 9))           # late
                         if e <= 0.005: return
