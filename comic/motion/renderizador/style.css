@@ -1,0 +1,10 @@
+/* fuentes de los paneles (comic/descargas/fuentes, servidas como publicDir) */
+@font-face { font-family: 'Archivo Black'; src: url('/ArchivoBlack-Regular.ttf') format('truetype'); font-weight: 400; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/JetBrainsMono-Variable.ttf') format('truetype'); font-weight: 100 800; }
+/* estilo anuncio: titulares en Playfair Display (serif elegante) y textos en Montserrat */
+@font-face { font-family: 'Playfair Display'; src: url('/PlayfairDisplay-Variable.ttf') format('truetype'); font-weight: 400 900; font-style: normal; }
+@font-face { font-family: 'Playfair Display'; src: url('/PlayfairDisplay-Italic-Variable.ttf') format('truetype'); font-weight: 400 900; font-style: italic; }
+@font-face { font-family: 'Montserrat'; src: url('/Montserrat-Variable.ttf') format('truetype'); font-weight: 100 900; }
+/* curso IA para abogados (marca Vervux): Plus Jakarta Sans */
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('/PlusJakartaSans.ttf') format('truetype'); font-weight: 200 800; }
+body { font-family: 'JetBrains Mono', monospace; background: #222; color: #ddd; }

@@ -84,22 +84,26 @@ ESTILO_TTS = {
     "sorprendido": "with a surprised tone", "asustado": "with a fearful tone", "emocionado": "with an excited tone",
     "susurro": "softly, almost whispering", "misterioso": "with an intriguing tone",
 }
-IDIOMA_TTS = {"es": "Spanish (Spain)", "en": "English", "pt": "Portuguese", "fr": "French", "it": "Italian"}
+IDIOMA_TTS = {"es": "Spanish (Latin America)", "en": "English", "pt": "Portuguese", "fr": "French", "it": "Italian"}
+# papel del que habla (estilo parabola): None = narrador de documental, como siempre (la cache de los demas estilos no cambia)
+PAPEL_TTS = {"narrador": "as a warm, clear storyteller narrating a short animated film",
+             "personaje": "as a character in a short animated film, natural and expressive, like real dialogue"}
 
-def instruccion_tts(texto, emocion="neutral", idioma=None, ritmo=None):
+def instruccion_tts(texto, emocion="neutral", idioma=None, ritmo=None, papel=None):
     """Indicacion de direccion para Gemini TTS: idioma, tono y ritmo (palabras por segundo) antes del texto a leer."""
     if not idioma and not ritmo:
         estilo = ESTILO_TTS.get(emocion, "")
         return f"Say {estilo}: {texto}" if estilo else texto
-    partes = [f"Read aloud in {IDIOMA_TTS.get(idioma, idioma or 'the language of the text')}, as a clear documentary narrator"]
+    quien = PAPEL_TTS.get(papel, "as a clear documentary narrator")
+    partes = [f"Read aloud in {IDIOMA_TTS.get(idioma, idioma or 'the language of the text')}, {quien}"]
     if ESTILO_TTS.get(emocion): partes.append(ESTILO_TTS[emocion])
     if ritmo: partes.append(f"at a natural, steady pace of about {round(ritmo * 60)} words per minute, "
                             "without stretching syllables or adding long pauses")
     return ", ".join(partes) + f": {texto}"
 
-def tts(op, texto, voz, modelo, emocion="neutral", idioma=None, ritmo=None):
+def tts(op, texto, voz, modelo, emocion="neutral", idioma=None, ritmo=None, papel=None):
     """Gemini TTS en Vertex. Devuelve (pcm16 mono bytes, frecuencia)."""
-    prompt = instruccion_tts(texto, emocion, idioma, ritmo)
+    prompt = instruccion_tts(texto, emocion, idioma, ritmo, papel)
     cuerpo = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
               "generationConfig": {"responseModalities": ["AUDIO"],
                                    "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}

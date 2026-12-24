@@ -136,12 +136,13 @@ def atempo(m, rate, factor):
                         "-c:a", "pcm_s16le", b], check=True)
         return wav_leer(b)[0]
 
-def voz_con_ritmo(op, texto, voz, params, emocion, log=print):
+def voz_con_ritmo(op, texto, voz, params, emocion, log=print, papel=None):
     """TTS con control de ritmo: mide silabas/s, regenera las lineas arrastradas o atropelladas (hasta INTENTOS_TTS)
     y, si ninguna toma entra en la banda, ajusta la mejor con atempo. Devuelve (muestras, rate, informe)."""
     obj = params.get("ritmo_voz", 2.6) * SILABAS_POR_PALABRA; mejor = None
     for k in range(INTENTOS_TTS):
-        pcm, rate = IA.tts(op, texto, voz, params["modelo_tts"], emocion, idioma=params.get("idioma"), ritmo=params.get("ritmo_voz", 2.6))
+        pcm, rate = IA.tts(op, texto, voz, params["modelo_tts"], emocion, idioma=params.get("idioma"), ritmo=params.get("ritmo_voz", 2.6),
+                           papel=papel)
         m = array.array("h"); m.frombytes(pcm); m = recortar_silencio(m, rate)
         sps, _ = ritmo_linea(texto, m, rate); desvio = abs(math.log(sps / obj))
         if mejor is None or desvio < mejor[0]: mejor = (desvio, m, rate, sps)
@@ -171,8 +172,9 @@ def generar_tts(op, guion, params, dir_proy, log=print):
         for ln in esc["lineas"]:
             voz = params["voz_narrador"] if ln["quien"] == "narrador" else voces.get(ln["quien"], "Puck")
             if params.get("voz_narrador") == CP.VOZ_SILENCIO: voz = CP.VOZ_SILENCIO
-            clave = hashlib.sha1(f"{params['modelo_tts']}|{voz}|{ln['emocion']}|{ln['texto']}|ritmo{params.get('ritmo_voz', 2.6)}"
-                                 .encode()).hexdigest()[:16]
+            toma = int(params.get("toma_voz", 0) or 0)            # 0: la clave de siempre (la cache de antes sigue valiendo)
+            clave = hashlib.sha1((f"{params['modelo_tts']}|{voz}|{ln['emocion']}|{ln['texto']}|ritmo{params.get('ritmo_voz', 2.6)}"
+                                  + (f"|toma{toma}" if toma else "")).encode()).hexdigest()[:16]
             rel = f"audio/linea_{clave}.wav"; ruta = os.path.join(dir_proy, rel)
             if not os.path.exists(ruta):
                 if voz == CP.VOZ_SILENCIO:
