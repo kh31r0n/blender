@@ -1,0 +1,142 @@
+{
+  "segmentos": [
+    {
+      "inicio": 0.0,
+      "fin": 4.5,
+      "texto": "Tus empleados pierden horas respondiendo las mismas dudas internas una y otra vez."
+    },
+    {
+      "inicio": 4.5,
+      "fin": 7.0,
+      "texto": "Un asistente IA puede absorberlo."
+    },
+    {
+      "inicio": 7.0,
+      "fin": 10.0,
+      "texto": "Pero, ¿es seguro para los datos de tu empresa?"
+    },
+    {
+      "inicio": 10.0,
+      "fin": 13.0,
+      "texto": "Todo empieza en la pasarela de privacidad."
+    },
+    {
+      "inicio": 13.0,
+      "fin": 17.0,
+      "texto": "Este filtro bloquea datos confidenciales al instante."
+    },
+    {
+      "inicio": 17.0,
+      "fin": 20.5,
+      "texto": "Una vez seguro, pasa al ensamblador de contexto."
+    },
+    {
+      "inicio": 20.5,
+      "fin": 23.5,
+      "texto": "El modelo no tiene memoria propia."
+    },
+    {
+      "inicio": 23.5,
+      "fin": 27.0,
+      "texto": "Primero inyectamos las reglas de negocio,"
+    },
+    {
+      "inicio": 27.0,
+      "fin": 30.5,
+      "texto": "cómo debe responder y qué tono usar."
+    },
+    {
+      "inicio": 30.5,
+      "fin": 34.0,
+      "texto": "Luego, sumamos un resumen del historial."
+    },
+    {
+      "inicio": 34.0,
+      "fin": 38.0,
+      "texto": "Comprimir la charla reduce drásticamente tu factura."
+    },
+    {
+      "inicio": 38.0,
+      "fin": 41.0,
+      "texto": "Finalmente, añadimos la nueva consulta."
+    },
+    {
+      "inicio": 41.0,
+      "fin": 45.0,
+      "texto": "Este paquete completo es lo que procesa la IA."
+    },
+    {
+      "inicio": 45.0,
+      "fin": 48.0,
+      "texto": "El paquete viaja al motor central,"
+    },
+    {
+      "inicio": 48.0,
+      "fin": 52.0,
+      "texto": "el gran modelo de lenguaje o LLM."
+    },
+    {
+      "inicio": 52.0,
+      "fin": 57.0,
+      "texto": "Aquí, la IA analiza todo el contexto en milisegundos"
+    },
+    {
+      "inicio": 57.0,
+      "fin": 60.0,
+      "texto": "para redactar la respuesta ideal."
+    },
+    {
+      "inicio": 60.0,
+      "fin": 63.5,
+      "texto": "Genera una solución precisa, disponible 24/7,"
+    },
+    {
+      "inicio": 63.5,
+      "fin": 66.5,
+      "texto": "sin costes por horas extra."
+    },
+    {
+      "inicio": 66.5,
+      "fin": 71.5,
+      "texto": "Pero antes de entregarla, pasa por el verificador de políticas corporativas."
+    },
+    {
+      "inicio": 71.5,
+      "fin": 75.5,
+      "texto": "Este servidor confirma que la respuesta cumple con tu marca."
+    },
+    {
+      "inicio": 75.5,
+      "fin": 78.0,
+      "texto": "Cero alucinaciones."
+    },
+    {
+      "inicio": 78.0,
+      "fin": 81.5,
+      "texto": "Finalmente, la respuesta validada llega al usuario."
+    },
+    {
+      "inicio": 81.5,
+      "fin": 85.0,
+      "texto": "Una experiencia fluida y sin esperas."
+    },
+    {
+      "inicio": 85.0,
+      "fin": 89.0,
+      "texto": "Así automatizas el 80% de consultas,"
+    },
+    {
+      "inicio": 89.0,
+      "fin": 93.0,
+      "texto": "protegiendo datos y hundiendo tu coste operativo."
+    }
+  ],
+  "meta": {
+    "modelo": "gemini-3.1-pro-preview",
+    "fin": "STOP",
+    "segundos": 14.8,
+    "tokens_entrada": 2648,
+    "tokens_salida": 1153,
+    "tokens_razonamiento": null
+  }
+}

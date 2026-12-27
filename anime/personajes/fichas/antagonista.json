@@ -1,0 +1,7 @@
+{
+  "nombre": "Antagonista",
+  "descripcion": "Antagonista: traje vino, perilla y mechón sobre la frente",
+  "cara": "antagonista", "peinado": "atras", "barba": true,
+  "colores": {"piel": "Piel clara", "iris": "Azul hielo", "pelo": "Pelo negro", "barba": "Barba negra", "traje": "Paño vino", "camisa": "Algodón blanco", "corbata": "Seda vino", "metal": "Acero", "boton": "Paño vino", "panuelo": "Algodón blanco", "cuero": "Cuero negro"},
+  "sin": []
+}

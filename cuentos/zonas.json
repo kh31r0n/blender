@@ -1,0 +1,16 @@
+{
+ "jardin": {"gouache": {"fondo": "#BFDDE6", "tinta": "#1F3A4D", "acento": "#9C3524"}, "tinta": {"fondo": "#F1E8D8", "tinta": "#2C2724", "acento": "#9C3B22"}},
+ "bosque": {"gouache": {"fondo": "#D9E6C3", "tinta": "#24402F", "acento": "#8E3B22"}, "tinta": {"fondo": "#E9E5D4", "tinta": "#2B2A22", "acento": "#8E3B22"}},
+ "rio": {"gouache": {"fondo": "#CBE4E9", "tinta": "#1C3D50", "acento": "#A03A28"}, "tinta": {"fondo": "#ECE8DD", "tinta": "#2A2B2C", "acento": "#9C3B22"}},
+ "colina": {"gouache": {"fondo": "#F7D2A6", "tinta": "#572640", "acento": "#A02E27"}, "tinta": {"fondo": "#EFDFC8", "tinta": "#33241F", "acento": "#9C3B22"}},
+ "pueblo": {"gouache": {"fondo": "#F7E7CB", "tinta": "#4A2F2A", "acento": "#A8432D"}, "tinta": {"fondo": "#F1E8D8", "tinta": "#2C2724", "acento": "#9C3B22"}},
+ "cuarto": {"gouache": {"fondo": "#4C4182", "tinta": "#FBF1DF", "acento": "#FFD78C"}, "tinta": {"fondo": "#3A4152", "tinta": "#F4ECDD", "acento": "#F0BE74"}},
+ "cocina": {"gouache": {"fondo": "#F4DFB9", "tinta": "#50301F", "acento": "#A03A1E"}, "tinta": {"fondo": "#EFE4CF", "tinta": "#2F2620", "acento": "#9C3B22"}},
+ "panaderia": {"gouache": {"fondo": "#F0CDB2", "tinta": "#4E2519", "acento": "#97301F"}, "tinta": {"fondo": "#EDDCCB", "tinta": "#30241F", "acento": "#93361F"}},
+ "selva": {"hojas": {"fondo": "#F1EBAE", "tinta": "#2B3A22", "acento": "#A1451B"}},
+ "estanque": {"hojas": {"fondo": "#EEF5B4", "tinta": "#1D4632", "acento": "#A8461A"}},
+ "claro": {"hojas": {"fondo": "#BDF0D0", "tinta": "#0D3A3D", "acento": "#97371C"}},
+ "trigal": {"hojas": {"fondo": "#F0F3D0", "tinta": "#38502A", "acento": "#AD4A28"}},
+ "copa": {"hojas": {"fondo": "#FBE8BE", "tinta": "#4A3320", "acento": "#A8432D"}},
+ "noche": {"hojas": {"fondo": "#0F4450", "tinta": "#F3F7DE", "acento": "#FAE27A"}}
+}

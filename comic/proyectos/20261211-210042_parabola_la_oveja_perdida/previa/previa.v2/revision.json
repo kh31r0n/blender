@@ -1,0 +1,54 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 3,
+      "problema": "El personaje está cortado por la mitad en el borde izquierdo del encuadre y no se ve la acción de la mano en la frente.",
+      "cambio": "Centrar al pastor en el encuadre vertical y posicionar su brazo levantado sobre los ojos."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "No es un plano subjetivo. El personaje borroso en primer plano ensucia la imagen y el fariseo de rojo está sonriendo en lugar de murmurar quejándose.",
+      "cambio": "Situar la cámara desde la perspectiva de Jesús, eliminar el elemento borroso del primer plano y cambiar la cara del fariseo a una expresión de enfado."
+    },
+    {
+      "id": 3,
+      "nota": 5,
+      "problema": "El pastor se ve demasiado pequeño en el fondo y la iluminación es de mediodía, no del atardecer naranja que pide el guion.",
+      "cambio": "Acercar la cámara al pastor con un plano conjunto más cerrado y cambiar la iluminación a tonos naranjas cálidos."
+    },
+    {
+      "id": 4,
+      "nota": 6,
+      "problema": "La iluminación nocturna es correcta, pero el pastor tiene una gran sonrisa, lo cual contradice la preocupación de buscar a la oveja perdida.",
+      "cambio": "Sustituir la cabeza del personaje por una con expresión de preocupación, tristeza o angustia."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La acción se entiende bien, pero la iluminación es demasiado blanca y plana para representar el alba.",
+      "cambio": "Añadir una luz direccional cálida desde un lateral para simular los primeros rayos del amanecer."
+    },
+    {
+      "id": 6,
+      "nota": 3,
+      "problema": "El enorme cuadro de texto oscuro tapa casi por completo a los personajes, arruinando la composición y ocultando el banquete.",
+      "cambio": "Reducir drásticamente el tamaño del cuadro de texto, hacerlo semitransparente y asegurar que se vea una mesa con comida."
+    },
+    {
+      "id": 7,
+      "nota": 3,
+      "problema": "Repite el mismo error de encuadre que la primera escena, dejando al personaje cortado por la mitad en el borde izquierdo.",
+      "cambio": "Centrar al pastor en el plano vertical para que se aprecie claramente su acción de búsqueda en el horizonte."
+    }
+  ],
+  "gancho": 4,
+  "global": "El principal problema del storyboard es el mal uso del formato vertical, que corta a los personajes principales en los bordes (escenas 1 y 7). Además, hay una desconexión importante entre las emociones del guion y las expresiones faciales de los muñecos (escena 4), y los elementos gráficos (textos) son demasiado intrusivos, llegando a tapar la acción principal (escena 6).",
+  "cambios": [
+    "Centrar a los personajes principales en el encuadre vertical para evitar cortes",
+    "Cambiar las expresiones faciales para que coincidan con la emoción de la escena",
+    "Ajustar la iluminación para reflejar correctamente el atardecer y el amanecer",
+    "Reducir el tamaño de los cuadros de texto para no tapar la acción"
+  ]
+}

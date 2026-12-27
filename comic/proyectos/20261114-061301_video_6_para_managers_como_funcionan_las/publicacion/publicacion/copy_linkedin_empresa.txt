@@ -1,0 +1,7 @@
+Las herramientas de búsqueda tradicional están limitando la eficiencia de los equipos de soporte.
+
+En lugar de depender de palabras exactas, las bases de datos vectoriales agrupan la información por significado. Así garantizamos que los agentes accedan a la solución correcta al instante y respetando los permisos de seguridad de la infraestructura.
+
+¿Cómo gestionáis los tickets duplicados en vuestra mesa de ayuda?
+
+#SoporteTecnico #BasesDeDatos #InnovacionIT

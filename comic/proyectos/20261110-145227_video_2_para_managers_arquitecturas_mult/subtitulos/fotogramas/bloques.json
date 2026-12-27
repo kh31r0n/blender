@@ -1,0 +1,1265 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 10,
+      "fin": 37,
+      "palabras": [
+        {
+          "t": "¿Qué",
+          "f": 11
+        },
+        {
+          "t": "pasa",
+          "f": 14
+        },
+        {
+          "t": "cuando",
+          "f": 20
+        },
+        {
+          "t": "le",
+          "f": 27
+        },
+        {
+          "t": "pides",
+          "f": 30
+        },
+        {
+          "t": "a",
+          "f": 36
+        }
+      ],
+      "texto": "¿Qué pasa cuando le pides a"
+    },
+    {
+      "inicio": 38,
+      "fin": 82,
+      "palabras": [
+        {
+          "t": "un",
+          "f": 39
+        },
+        {
+          "t": "único",
+          "f": 43
+        },
+        {
+          "t": "modelo",
+          "f": 52
+        },
+        {
+          "t": "de",
+          "f": 62
+        },
+        {
+          "t": "IA",
+          "f": 65
+        },
+        {
+          "t": "gigante",
+          "f": 75
+        }
+      ],
+      "texto": "un único modelo de IA gigante"
+    },
+    {
+      "inicio": 83,
+      "fin": 115,
+      "palabras": [
+        {
+          "t": "que",
+          "f": 84
+        },
+        {
+          "t": "revise",
+          "f": 88
+        },
+        {
+          "t": "de",
+          "f": 104
+        },
+        {
+          "t": "golpe",
+          "f": 107
+        },
+        {
+          "t": "un",
+          "f": 114
+        }
+      ],
+      "texto": "que revise de golpe un"
+    },
+    {
+      "inicio": 116,
+      "fin": 189,
+      "palabras": [
+        {
+          "t": "contrato",
+          "f": 117
+        },
+        {
+          "t": "de",
+          "f": 127
+        },
+        {
+          "t": "240.000",
+          "f": 130
+        },
+        {
+          "t": "euros?",
+          "f": 172
+        }
+      ],
+      "texto": "contrato de 240.000 euros?"
+    },
+    {
+      "inicio": 210,
+      "fin": 243,
+      "palabras": [
+        {
+          "t": "Que",
+          "f": 211
+        },
+        {
+          "t": "tarda",
+          "f": 214
+        },
+        {
+          "t": "45",
+          "f": 220
+        },
+        {
+          "t": "segundos,",
+          "f": 233
+        }
+      ],
+      "texto": "Que tarda 45 segundos,"
+    },
+    {
+      "inicio": 244,
+      "fin": 279,
+      "palabras": [
+        {
+          "t": "te",
+          "f": 245
+        },
+        {
+          "t": "cuesta",
+          "f": 248
+        },
+        {
+          "t": "1,80",
+          "f": 255
+        },
+        {
+          "t": "euros",
+          "f": 274
+        }
+      ],
+      "texto": "te cuesta 1,80 euros"
+    },
+    {
+      "inicio": 280,
+      "fin": 311,
+      "palabras": [
+        {
+          "t": "por",
+          "f": 281
+        },
+        {
+          "t": "expediente",
+          "f": 284
+        },
+        {
+          "t": "y,",
+          "f": 297
+        }
+      ],
+      "texto": "por expediente y,"
+    },
+    {
+      "inicio": 312,
+      "fin": 342,
+      "palabras": [
+        {
+          "t": "entre",
+          "f": 313
+        },
+        {
+          "t": "45",
+          "f": 319
+        },
+        {
+          "t": "páginas,",
+          "f": 332
+        }
+      ],
+      "texto": "entre 45 páginas,"
+    },
+    {
+      "inicio": 343,
+      "fin": 400,
+      "palabras": [
+        {
+          "t": "se",
+          "f": 344
+        },
+        {
+          "t": "traga",
+          "f": 353
+        },
+        {
+          "t": "una",
+          "f": 360
+        },
+        {
+          "t": "penalización",
+          "f": 366
+        },
+        {
+          "t": "oculta.",
+          "f": 382
+        }
+      ],
+      "texto": "se traga una penalización oculta."
+    },
+    {
+      "inicio": 421,
+      "fin": 457,
+      "palabras": [
+        {
+          "t": "La",
+          "f": 422
+        },
+        {
+          "t": "solución",
+          "f": 425
+        },
+        {
+          "t": "de",
+          "f": 435
+        },
+        {
+          "t": "las",
+          "f": 438
+        },
+        {
+          "t": "corporaciones",
+          "f": 442
+        }
+      ],
+      "texto": "La solución de las corporaciones"
+    },
+    {
+      "inicio": 458,
+      "fin": 506,
+      "palabras": [
+        {
+          "t": "es",
+          "f": 459
+        },
+        {
+          "t": "una",
+          "f": 462
+        },
+        {
+          "t": "Arquitectura",
+          "f": 469
+        },
+        {
+          "t": "Multi-Agente.",
+          "f": 488
+        }
+      ],
+      "texto": "es una Arquitectura Multi-Agente."
+    },
+    {
+      "inicio": 507,
+      "fin": 540,
+      "palabras": [
+        {
+          "t": "Empezamos",
+          "f": 508
+        },
+        {
+          "t": "con",
+          "f": 535
+        },
+        {
+          "t": "un",
+          "f": 539
+        }
+      ],
+      "texto": "Empezamos con un"
+    },
+    {
+      "inicio": 541,
+      "fin": 572,
+      "palabras": [
+        {
+          "t": "Agente",
+          "f": 542
+        },
+        {
+          "t": "Orquestador.",
+          "f": 552
+        }
+      ],
+      "texto": "Agente Orquestador."
+    },
+    {
+      "inicio": 593,
+      "fin": 627,
+      "palabras": [
+        {
+          "t": "En",
+          "f": 594
+        },
+        {
+          "t": "lugar",
+          "f": 597
+        },
+        {
+          "t": "de",
+          "f": 604
+        },
+        {
+          "t": "un",
+          "f": 607
+        },
+        {
+          "t": "prompt",
+          "f": 610
+        },
+        {
+          "t": "gigante,",
+          "f": 614
+        }
+      ],
+      "texto": "En lugar de un prompt gigante,"
+    },
+    {
+      "inicio": 628,
+      "fin": 661,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 629
+        },
+        {
+          "t": "Orquestador",
+          "f": 637
+        },
+        {
+          "t": "divide",
+          "f": 650
+        },
+        {
+          "t": "las",
+          "f": 660
+        }
+      ],
+      "texto": "el Orquestador divide las"
+    },
+    {
+      "inicio": 662,
+      "fin": 702,
+      "palabras": [
+        {
+          "t": "45",
+          "f": 663
+        },
+        {
+          "t": "páginas",
+          "f": 677
+        },
+        {
+          "t": "en",
+          "f": 687
+        },
+        {
+          "t": "tres",
+          "f": 690
+        },
+        {
+          "t": "bloques",
+          "f": 697
+        }
+      ],
+      "texto": "45 páginas en tres bloques"
+    },
+    {
+      "inicio": 703,
+      "fin": 755,
+      "palabras": [
+        {
+          "t": "manejables",
+          "f": 704
+        },
+        {
+          "t": "de",
+          "f": 717
+        },
+        {
+          "t": "15",
+          "f": 720
+        },
+        {
+          "t": "páginas.",
+          "f": 734
+        }
+      ],
+      "texto": "manejables de 15 páginas."
+    },
+    {
+      "inicio": 775,
+      "fin": 828,
+      "palabras": [
+        {
+          "t": "Y",
+          "f": 776
+        },
+        {
+          "t": "los",
+          "f": 780
+        },
+        {
+          "t": "reparte.",
+          "f": 783
+        }
+      ],
+      "texto": "Y los reparte."
+    },
+    {
+      "inicio": 829,
+      "fin": 862,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 830
+        },
+        {
+          "t": "Agente",
+          "f": 833
+        },
+        {
+          "t": "Financiero",
+          "f": 842
+        },
+        {
+          "t": "cruza",
+          "f": 855
+        },
+        {
+          "t": "el",
+          "f": 861
+        }
+      ],
+      "texto": "El Agente Financiero cruza el"
+    },
+    {
+      "inicio": 863,
+      "fin": 908,
+      "palabras": [
+        {
+          "t": "presupuesto",
+          "f": 864
+        },
+        {
+          "t": "con",
+          "f": 876
+        },
+        {
+          "t": "tus",
+          "f": 879
+        },
+        {
+          "t": "tarifas",
+          "f": 882
+        },
+        {
+          "t": "usando",
+          "f": 892
+        }
+      ],
+      "texto": "presupuesto con tus tarifas usando"
+    },
+    {
+      "inicio": 909,
+      "fin": 957,
+      "palabras": [
+        {
+          "t": "un",
+          "f": 910
+        },
+        {
+          "t": "modelo",
+          "f": 913
+        },
+        {
+          "t": "ligero",
+          "f": 922
+        },
+        {
+          "t": "de",
+          "f": 932
+        },
+        {
+          "t": "6",
+          "f": 935
+        },
+        {
+          "t": "céntimos.",
+          "f": 941
+        }
+      ],
+      "texto": "un modelo ligero de 6 céntimos."
+    },
+    {
+      "inicio": 980,
+      "fin": 1019,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 981
+        },
+        {
+          "t": "Agente",
+          "f": 984
+        },
+        {
+          "t": "Legal",
+          "f": 995
+        },
+        {
+          "t": "analiza",
+          "f": 1003
+        },
+        {
+          "t": "en",
+          "f": 1018
+        }
+      ],
+      "texto": "El Agente Legal analiza en"
+    },
+    {
+      "inicio": 1020,
+      "fin": 1057,
+      "palabras": [
+        {
+          "t": "paralelo",
+          "f": 1021
+        },
+        {
+          "t": "solo",
+          "f": 1036
+        },
+        {
+          "t": "las",
+          "f": 1044
+        },
+        {
+          "t": "cláusulas",
+          "f": 1047
+        }
+      ],
+      "texto": "paralelo solo las cláusulas"
+    },
+    {
+      "inicio": 1058,
+      "fin": 1096,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 1059
+        },
+        {
+          "t": "la",
+          "f": 1065
+        },
+        {
+          "t": "letra",
+          "f": 1069
+        },
+        {
+          "t": "pequeña.",
+          "f": 1076
+        }
+      ],
+      "texto": "y la letra pequeña."
+    },
+    {
+      "inicio": 1122,
+      "fin": 1166,
+      "palabras": [
+        {
+          "t": "Y",
+          "f": 1123
+        },
+        {
+          "t": "el",
+          "f": 1127
+        },
+        {
+          "t": "Agente",
+          "f": 1131
+        },
+        {
+          "t": "de",
+          "f": 1141
+        },
+        {
+          "t": "Operaciones",
+          "f": 1144
+        }
+      ],
+      "texto": "Y el Agente de Operaciones"
+    },
+    {
+      "inicio": 1167,
+      "fin": 1193,
+      "palabras": [
+        {
+          "t": "verifica",
+          "f": 1168
+        },
+        {
+          "t": "el",
+          "f": 1181
+        },
+        {
+          "t": "stock",
+          "f": 1184
+        },
+        {
+          "t": "y",
+          "f": 1187
+        }
+      ],
+      "texto": "verifica el stock y"
+    },
+    {
+      "inicio": 1194,
+      "fin": 1229,
+      "palabras": [
+        {
+          "t": "los",
+          "f": 1195
+        },
+        {
+          "t": "plazos",
+          "f": 1198
+        },
+        {
+          "t": "de",
+          "f": 1208
+        },
+        {
+          "t": "entrega.",
+          "f": 1211
+        }
+      ],
+      "texto": "los plazos de entrega."
+    },
+    {
+      "inicio": 1266,
+      "fin": 1298,
+      "palabras": [
+        {
+          "t": "Al",
+          "f": 1267
+        },
+        {
+          "t": "trabajar",
+          "f": 1270
+        },
+        {
+          "t": "a",
+          "f": 1282
+        },
+        {
+          "t": "la",
+          "f": 1285
+        },
+        {
+          "t": "vez,",
+          "f": 1289
+        }
+      ],
+      "texto": "Al trabajar a la vez,"
+    },
+    {
+      "inicio": 1299,
+      "fin": 1321,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 1300
+        },
+        {
+          "t": "tiempo",
+          "f": 1304
+        },
+        {
+          "t": "total",
+          "f": 1311
+        },
+        {
+          "t": "de",
+          "f": 1319
+        }
+      ],
+      "texto": "el tiempo total de"
+    },
+    {
+      "inicio": 1322,
+      "fin": 1367,
+      "palabras": [
+        {
+          "t": "revisión",
+          "f": 1323
+        },
+        {
+          "t": "cae",
+          "f": 1334
+        },
+        {
+          "t": "en",
+          "f": 1341
+        },
+        {
+          "t": "picado:",
+          "f": 1344
+        }
+      ],
+      "texto": "revisión cae en picado:"
+    },
+    {
+      "inicio": 1368,
+      "fin": 1444,
+      "palabras": [
+        {
+          "t": "de",
+          "f": 1369
+        },
+        {
+          "t": "45",
+          "f": 1373
+        },
+        {
+          "t": "segundos",
+          "f": 1388
+        },
+        {
+          "t": "a",
+          "f": 1399
+        },
+        {
+          "t": "solo",
+          "f": 1403
+        },
+        {
+          "t": "12.",
+          "f": 1419
+        }
+      ],
+      "texto": "de 45 segundos a solo 12."
+    },
+    {
+      "inicio": 1466,
+      "fin": 1525,
+      "palabras": [
+        {
+          "t": "Finanzas",
+          "f": 1467
+        },
+        {
+          "t": "y",
+          "f": 1478
+        },
+        {
+          "t": "Operaciones",
+          "f": 1482
+        },
+        {
+          "t": "aprueban,",
+          "f": 1501
+        }
+      ],
+      "texto": "Finanzas y Operaciones aprueban,"
+    },
+    {
+      "inicio": 1526,
+      "fin": 1563,
+      "palabras": [
+        {
+          "t": "pero",
+          "f": 1527
+        },
+        {
+          "t": "Legal",
+          "f": 1535
+        },
+        {
+          "t": "detecta",
+          "f": 1543
+        },
+        {
+          "t": "una",
+          "f": 1554
+        }
+      ],
+      "texto": "pero Legal detecta una"
+    },
+    {
+      "inicio": 1564,
+      "fin": 1624,
+      "palabras": [
+        {
+          "t": "cláusula",
+          "f": 1565
+        },
+        {
+          "t": "abusiva",
+          "f": 1577
+        },
+        {
+          "t": "del",
+          "f": 1592
+        },
+        {
+          "t": "15",
+          "f": 1596
+        },
+        {
+          "t": "%.",
+          "f": 1612
+        }
+      ],
+      "texto": "cláusula abusiva del 15 %."
+    },
+    {
+      "inicio": 1645,
+      "fin": 1680,
+      "palabras": [
+        {
+          "t": "Aquí",
+          "f": 1646
+        },
+        {
+          "t": "está",
+          "f": 1652
+        },
+        {
+          "t": "la",
+          "f": 1658
+        },
+        {
+          "t": "magia:",
+          "f": 1661
+        }
+      ],
+      "texto": "Aquí está la magia:"
+    },
+    {
+      "inicio": 1681,
+      "fin": 1723,
+      "palabras": [
+        {
+          "t": "corriges",
+          "f": 1682
+        },
+        {
+          "t": "ese",
+          "f": 1691
+        },
+        {
+          "t": "anexo",
+          "f": 1697
+        },
+        {
+          "t": "y",
+          "f": 1713
+        },
+        {
+          "t": "solo",
+          "f": 1716
+        },
+        {
+          "t": "el",
+          "f": 1722
+        }
+      ],
+      "texto": "corriges ese anexo y solo el"
+    },
+    {
+      "inicio": 1724,
+      "fin": 1776,
+      "palabras": [
+        {
+          "t": "Agente",
+          "f": 1725
+        },
+        {
+          "t": "Legal",
+          "f": 1735
+        },
+        {
+          "t": "vuelve",
+          "f": 1741
+        },
+        {
+          "t": "a",
+          "f": 1747
+        },
+        {
+          "t": "procesar.",
+          "f": 1750
+        }
+      ],
+      "texto": "Agente Legal vuelve a procesar."
+    },
+    {
+      "inicio": 1777,
+      "fin": 1810,
+      "palabras": [
+        {
+          "t": "No",
+          "f": 1778
+        },
+        {
+          "t": "pagas",
+          "f": 1781
+        },
+        {
+          "t": "todo",
+          "f": 1787
+        },
+        {
+          "t": "de",
+          "f": 1794
+        },
+        {
+          "t": "nuevo.",
+          "f": 1797
+        }
+      ],
+      "texto": "No pagas todo de nuevo."
+    },
+    {
+      "inicio": 1837,
+      "fin": 1862,
+      "palabras": [
+        {
+          "t": "Una",
+          "f": 1838
+        },
+        {
+          "t": "vez",
+          "f": 1845
+        },
+        {
+          "t": "aprobados",
+          "f": 1849
+        }
+      ],
+      "texto": "Una vez aprobados"
+    },
+    {
+      "inicio": 1863,
+      "fin": 1884,
+      "palabras": [
+        {
+          "t": "los",
+          "f": 1864
+        },
+        {
+          "t": "tres",
+          "f": 1868
+        },
+        {
+          "t": "bloques,",
+          "f": 1875
+        }
+      ],
+      "texto": "los tres bloques,"
+    },
+    {
+      "inicio": 1885,
+      "fin": 1940,
+      "palabras": [
+        {
+          "t": "un",
+          "f": 1886
+        },
+        {
+          "t": "Agente",
+          "f": 1896
+        },
+        {
+          "t": "Auditor",
+          "f": 1908
+        },
+        {
+          "t": "consolida",
+          "f": 1919
+        }
+      ],
+      "texto": "un Agente Auditor consolida"
+    },
+    {
+      "inicio": 1941,
+      "fin": 1974,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 1942
+        },
+        {
+          "t": "dictamen",
+          "f": 1945
+        },
+        {
+          "t": "final.",
+          "f": 1957
+        }
+      ],
+      "texto": "el dictamen final."
+    },
+    {
+      "inicio": 2005,
+      "fin": 2046,
+      "palabras": [
+        {
+          "t": "Y",
+          "f": 2006
+        },
+        {
+          "t": "entrega",
+          "f": 2011
+        },
+        {
+          "t": "el",
+          "f": 2021
+        },
+        {
+          "t": "contrato",
+          "f": 2024
+        },
+        {
+          "t": "validado",
+          "f": 2034
+        }
+      ],
+      "texto": "Y entrega el contrato validado"
+    },
+    {
+      "inicio": 2047,
+      "fin": 2082,
+      "palabras": [
+        {
+          "t": "en",
+          "f": 2048
+        },
+        {
+          "t": "tu",
+          "f": 2051
+        },
+        {
+          "t": "consola",
+          "f": 2054
+        },
+        {
+          "t": "ejecutiva,",
+          "f": 2065
+        }
+      ],
+      "texto": "en tu consola ejecutiva,"
+    },
+    {
+      "inicio": 2083,
+      "fin": 2123,
+      "palabras": [
+        {
+          "t": "listo",
+          "f": 2084
+        },
+        {
+          "t": "para",
+          "f": 2097
+        },
+        {
+          "t": "la",
+          "f": 2104
+        },
+        {
+          "t": "firma.",
+          "f": 2107
+        }
+      ],
+      "texto": "listo para la firma."
+    },
+    {
+      "inicio": 2153,
+      "fin": 2182,
+      "palabras": [
+        {
+          "t": "Pasas",
+          "f": 2154
+        },
+        {
+          "t": "de",
+          "f": 2160
+        },
+        {
+          "t": "esperar",
+          "f": 2164
+        },
+        {
+          "t": "casi",
+          "f": 2174
+        },
+        {
+          "t": "un",
+          "f": 2180
+        }
+      ],
+      "texto": "Pasas de esperar casi un"
+    },
+    {
+      "inicio": 2183,
+      "fin": 2208,
+      "palabras": [
+        {
+          "t": "minuto",
+          "f": 2184
+        },
+        {
+          "t": "por",
+          "f": 2194
+        },
+        {
+          "t": "contrato",
+          "f": 2197
+        },
+        {
+          "t": "a",
+          "f": 2207
+        }
+      ],
+      "texto": "minuto por contrato a"
+    },
+    {
+      "inicio": 2209,
+      "fin": 2263,
+      "palabras": [
+        {
+          "t": "tenerlo",
+          "f": 2210
+        },
+        {
+          "t": "en",
+          "f": 2226
+        },
+        {
+          "t": "12",
+          "f": 2230
+        },
+        {
+          "t": "segundos...",
+          "f": 2243
+        }
+      ],
+      "texto": "tenerlo en 12 segundos..."
+    },
+    {
+      "inicio": 2293,
+      "fin": 2314,
+      "palabras": [
+        {
+          "t": "...y",
+          "f": 2294
+        },
+        {
+          "t": "hundes",
+          "f": 2297
+        },
+        {
+          "t": "el",
+          "f": 2305
+        },
+        {
+          "t": "coste",
+          "f": 2309
+        }
+      ],
+      "texto": "...y hundes el coste"
+    },
+    {
+      "inicio": 2315,
+      "fin": 2360,
+      "palabras": [
+        {
+          "t": "a",
+          "f": 2316
+        },
+        {
+          "t": "18",
+          "f": 2323
+        },
+        {
+          "t": "céntimos.",
+          "f": 2339
+        }
+      ],
+      "texto": "a 18 céntimos."
+    },
+    {
+      "inicio": 2361,
+      "fin": 2398,
+      "palabras": [
+        {
+          "t": "Un",
+          "f": 2362
+        },
+        {
+          "t": "90",
+          "f": 2366
+        },
+        {
+          "t": "%",
+          "f": 2381
+        },
+        {
+          "t": "de",
+          "f": 2385
+        },
+        {
+          "t": "ahorro",
+          "f": 2389
+        }
+      ],
+      "texto": "Un 90 % de ahorro"
+    },
+    {
+      "inicio": 2399,
+      "fin": 2426,
+      "palabras": [
+        {
+          "t": "con",
+          "f": 2400
+        },
+        {
+          "t": "control",
+          "f": 2404
+        },
+        {
+          "t": "total.",
+          "f": 2412
+        }
+      ],
+      "texto": "con control total."
+    }
+  ]
+}

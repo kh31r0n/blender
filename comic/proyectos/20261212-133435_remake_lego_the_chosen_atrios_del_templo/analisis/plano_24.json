@@ -1,0 +1,163 @@
+{
+  "n": 24,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "en_mano",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        350,
+        450,
+        650,
+        650
+      ],
+      "cara_mitad": [
+        150,
+        450,
+        650,
+        700
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.0,
+          "hacia": "abajo"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 1.0,
+          "fin": 13.35,
+          "hacia": "camara"
+        },
+        {
+          "accion": "gesticular",
+          "inicio": 3.57,
+          "fin": 13.35,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        150,
+        400,
+        750,
+        650
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 12.0,
+          "fin": 14.49,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 14.49,
+          "fin": 15.3,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "en_foco": false,
+      "cara_inicio": [
+        0,
+        0,
+        250,
+        150
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 3.0,
+          "hacia": "frente"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 65,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 66,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 67,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 68,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 69,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 70,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 71,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 72,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 73,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Jesús reprende duramente a los escribas y fariseos ante la multitud. El fariseo principal lo escucha indignado y le ordena detenerse.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,213 @@
+{
+  "n": 18,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "corta",
+  "contra_hombro": "fariseo_alto",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        420,
+        700,
+        650
+      ],
+      "cara_mitad": [
+        200,
+        460,
+        700,
+        650
+      ],
+      "cara_final": [
+        200,
+        440,
+        700,
+        630
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "izquierda",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 0.59,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.59,
+          "fin": 2.83,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        200,
+        0,
+        600,
+        100
+      ],
+      "cara_final": [
+        200,
+        0,
+        600,
+        80
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "perfil_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.83,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": false,
+      "cara_inicio": [
+        400,
+        240,
+        600,
+        340
+      ],
+      "cara_mitad": [
+        400,
+        280,
+        600,
+        380
+      ],
+      "cara_final": [
+        400,
+        260,
+        600,
+        360
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.83,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": false,
+      "cara_inicio": [
+        420,
+        180,
+        580,
+        260
+      ],
+      "cara_mitad": [
+        420,
+        180,
+        580,
+        260
+      ],
+      "cara_final": [
+        420,
+        160,
+        580,
+        240
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.83,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [
+        250,
+        280,
+        400,
+        380
+      ],
+      "cara_mitad": [
+        250,
+        280,
+        400,
+        380
+      ],
+      "cara_final": [
+        250,
+        280,
+        400,
+        380
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.83,
+          "hacia": "camara"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 52,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 53,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 54,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 55,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El fariseo principal escucha la acusación de Jesús y responde con orgullo y enfado, afirmando que sí son rabíes. El fondo está lleno de gente observando la escena.",
+  "_reparto": "a4933387ba79"
+}

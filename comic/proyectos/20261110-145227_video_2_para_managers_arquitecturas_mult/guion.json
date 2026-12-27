@@ -1,0 +1,1396 @@
+{
+  "estilo": "tecnico",
+  "titulo": "Arquitecturas Multi-Agente: Eficiencia y Ahorro",
+  "sinopsis": "Descubre cómo una arquitectura multi-agente supera a un modelo gigante al auditar un contrato complejo, reduciendo costes y tiempos drásticamente mediante paralelismo y especialización.",
+  "objeto": {
+    "nombre": "Arquitectura Multi-Agente",
+    "alto": 1.8
+  },
+  "suelo": "cemento",
+  "tema": "arcilla",
+  "piezas": [
+    {
+      "id": "peana_inbox",
+      "nombre": "Peana Inbox",
+      "forma": "peana",
+      "x": -0.88,
+      "y": -0.52,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.24,
+      "fondo": 0.24,
+      "alto": 0.04
+    },
+    {
+      "id": "inbox_base",
+      "nombre": "Base Portatil",
+      "forma": "caja",
+      "x": -0.88,
+      "y": -0.52,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_inbox",
+      "bisagra": "ninguna",
+      "ancho": 0.16,
+      "fondo": 0.12,
+      "alto": 0.02
+    },
+    {
+      "id": "inbox_pantalla",
+      "nombre": "Pantalla Portatil",
+      "forma": "panel",
+      "x": -0.88,
+      "y": -0.46,
+      "z": 0.06,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "gris_oscuro",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "inbox_base",
+      "bisagra": "ninguna",
+      "ancho": 0.16,
+      "alto": 0.12,
+      "grosor": 0.01
+    },
+    {
+      "id": "peana_orch",
+      "nombre": "Peana Orquestador",
+      "forma": "peana",
+      "x": -0.56,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "orch_server",
+      "nombre": "Servidor Orquestador",
+      "forma": "caja",
+      "x": -0.56,
+      "y": 0.0,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "rayado",
+      "padre": "peana_orch",
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.4
+    },
+    {
+      "id": "m_inbox_orch",
+      "nombre": "Cinta Entrada",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          -0.88,
+          -0.4,
+          0.085
+        ],
+        [
+          -0.88,
+          0.0,
+          0.085
+        ],
+        [
+          -0.71,
+          0.0,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "peana_fin",
+      "nombre": "Peana Finanzas",
+      "forma": "peana",
+      "x": 0.05,
+      "y": -0.52,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.2,
+      "alto": 0.04
+    },
+    {
+      "id": "fin_cube",
+      "nombre": "Agente Finanzas",
+      "forma": "caja",
+      "x": 0.0,
+      "y": -0.52,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_fin",
+      "bisagra": "ninguna",
+      "ancho": 0.12,
+      "fondo": 0.12,
+      "alto": 0.12
+    },
+    {
+      "id": "fin_cyl",
+      "nombre": "Datos Finanzas",
+      "forma": "cilindro",
+      "x": 0.13,
+      "y": -0.52,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "morado",
+      "material": "solido",
+      "detalle": "nervado",
+      "padre": "peana_fin",
+      "bisagra": "ninguna",
+      "radio": 0.05,
+      "alto": 0.15
+    },
+    {
+      "id": "m_orch_fin",
+      "nombre": "Cinta Finanzas",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          -0.56,
+          -0.15,
+          0.085
+        ],
+        [
+          -0.56,
+          -0.52,
+          0.085
+        ],
+        [
+          -0.1,
+          -0.52,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "peana_leg",
+      "nombre": "Peana Legal",
+      "forma": "peana",
+      "x": 0.05,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.04
+    },
+    {
+      "id": "leg_cube",
+      "nombre": "Agente Legal",
+      "forma": "caja",
+      "x": 0.05,
+      "y": 0.0,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_leg",
+      "bisagra": "ninguna",
+      "ancho": 0.12,
+      "fondo": 0.12,
+      "alto": 0.12
+    },
+    {
+      "id": "m_orch_leg",
+      "nombre": "Cinta Legal",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          -0.41,
+          0.0,
+          0.085
+        ],
+        [
+          -0.05,
+          0.0,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "peana_ops",
+      "nombre": "Peana Operaciones",
+      "forma": "peana",
+      "x": 0.05,
+      "y": 0.52,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.04
+    },
+    {
+      "id": "ops_cube",
+      "nombre": "Agente Operaciones",
+      "forma": "caja",
+      "x": 0.05,
+      "y": 0.52,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_ops",
+      "bisagra": "ninguna",
+      "ancho": 0.12,
+      "fondo": 0.12,
+      "alto": 0.12
+    },
+    {
+      "id": "m_orch_ops",
+      "nombre": "Cinta Operaciones",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          -0.56,
+          0.15,
+          0.085
+        ],
+        [
+          -0.56,
+          0.52,
+          0.085
+        ],
+        [
+          -0.05,
+          0.52,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "peana_aud",
+      "nombre": "Peana Auditor",
+      "forma": "peana",
+      "x": 0.65,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.25,
+      "fondo": 0.25,
+      "alto": 0.04
+    },
+    {
+      "id": "aud_caja",
+      "nombre": "Caja Auditor",
+      "forma": "caja",
+      "x": 0.65,
+      "y": 0.0,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_aud",
+      "bisagra": "ninguna",
+      "ancho": 0.15,
+      "fondo": 0.15,
+      "alto": 0.2
+    },
+    {
+      "id": "aud_barra",
+      "nombre": "Barra Auditor",
+      "forma": "caja",
+      "x": 0.65,
+      "y": 0.0,
+      "z": 0.24,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "amarillo",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "aud_caja",
+      "bisagra": "ninguna",
+      "ancho": 0.17,
+      "fondo": 0.17,
+      "alto": 0.02
+    },
+    {
+      "id": "m_fin_aud",
+      "nombre": "Cinta Finanzas a Auditor",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          0.2,
+          -0.52,
+          0.085
+        ],
+        [
+          0.65,
+          -0.52,
+          0.085
+        ],
+        [
+          0.65,
+          -0.125,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "m_leg_aud",
+      "nombre": "Cinta Legal a Auditor",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          0.15,
+          0.0,
+          0.085
+        ],
+        [
+          0.525,
+          0.0,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "m_ops_aud",
+      "nombre": "Cinta Operaciones a Auditor",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          0.15,
+          0.52,
+          0.085
+        ],
+        [
+          0.65,
+          0.52,
+          0.085
+        ],
+        [
+          0.65,
+          0.125,
+          0.085
+        ]
+      ]
+    },
+    {
+      "id": "peana_erp",
+      "nombre": "Peana ERP",
+      "forma": "peana",
+      "x": 0.95,
+      "y": 0.52,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.25,
+      "fondo": 0.2,
+      "alto": 0.04
+    },
+    {
+      "id": "erp_base",
+      "nombre": "Base Monitor ERP",
+      "forma": "caja",
+      "x": 0.91,
+      "y": 0.52,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_erp",
+      "bisagra": "ninguna",
+      "ancho": 0.08,
+      "fondo": 0.08,
+      "alto": 0.02
+    },
+    {
+      "id": "erp_pie",
+      "nombre": "Pie Monitor ERP",
+      "forma": "varilla",
+      "x": 0.91,
+      "y": 0.52,
+      "z": 0.06,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "gris_claro",
+      "material": "metal",
+      "detalle": "liso",
+      "padre": "erp_base",
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "alto": 0.1
+    },
+    {
+      "id": "erp_pantalla",
+      "nombre": "Pantalla Monitor ERP",
+      "forma": "panel",
+      "x": 0.91,
+      "y": 0.51,
+      "z": 0.1608,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "gris_oscuro",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "erp_pie",
+      "bisagra": "ninguna",
+      "ancho": 0.18,
+      "alto": 0.12,
+      "grosor": 0.01
+    },
+    {
+      "id": "erp_cyl",
+      "nombre": "Baliza ERP",
+      "forma": "cilindro",
+      "x": 1.03,
+      "y": 0.52,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "lima",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": "peana_erp",
+      "bisagra": "ninguna",
+      "radio": 0.03,
+      "alto": 0.1
+    },
+    {
+      "id": "m_aud_erp",
+      "nombre": "Cinta Auditor a ERP",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "turquesa",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.015,
+      "camino": [
+        [
+          0.775,
+          0.0,
+          0.085
+        ],
+        [
+          0.95,
+          0.0,
+          0.085
+        ],
+        [
+          0.95,
+          0.42,
+          0.085
+        ]
+      ]
+    }
+  ],
+  "accesorios": [],
+  "escenas": [
+    {
+      "id": 1,
+      "descripcion": "Aparece la bandeja de entrada con el contrato gigante. Se plantea el problema.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "¿Qué pasa cuando le pides a un único modelo de IA gigante que revise de golpe un contrato de 240.000 euros?",
+          "emocion": "misterioso"
+        }
+      ],
+      "aparecen": [
+        "peana_inbox",
+        "inbox_base",
+        "inbox_pantalla"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "inbox_pantalla"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "alerta",
+          "pieza": "inbox_pantalla",
+          "momento": 0.5,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_inbox",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "peana_inbox",
+          "etiqueta": "Expediente",
+          "valor": "45 págs",
+          "hasta": "",
+          "color": "blanco"
+        }
+      ],
+      "paso": 1,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 2,
+      "descripcion": "Se muestran los problemas del modelo gigante: lentitud, coste y errores.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Que tarda 45 segundos, te cuesta 1,80 euros por expediente y, entre 45 páginas, se traga una penalización oculta.",
+          "emocion": "enfadado"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "inbox_pantalla"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "reloj",
+          "pieza": "inbox_pantalla",
+          "momento": 0.1,
+          "duracion": 4.0
+        },
+        {
+          "tipo": "rechazo",
+          "pieza": "inbox_base",
+          "momento": 0.7,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "inbox_pantalla",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_inbox",
+          "etiqueta": "Coste IA",
+          "valor": "1,80 €",
+          "hasta": "",
+          "color": "rojo"
+        }
+      ],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 3,
+      "descripcion": "Se introduce el Agente Orquestador.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "La solución de las corporaciones es una Arquitectura Multi-Agente. Empezamos con un Agente Orquestador.",
+          "emocion": "emocionado"
+        }
+      ],
+      "aparecen": [
+        "peana_orch",
+        "orch_server",
+        "m_inbox_orch"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "orch_server"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "m_inbox_orch",
+          "momento": 0.5,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "orch_server",
+        "objetivos": [
+          "peana_inbox",
+          "peana_orch"
+        ],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 2,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 4,
+      "descripcion": "El orquestador divide el contrato en bloques manejables.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "En lugar de un prompt gigante, el Orquestador divide las 45 páginas en tres bloques manejables de 15 páginas.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "orch_server"
+      ],
+      "animaciones": [
+        {
+          "pieza": "orch_server",
+          "movimiento": "vibrar",
+          "inicio": 0.2,
+          "fin": 0.6,
+          "cantidad": 0.0
+        }
+      ],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "orch_server",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "peana_orch",
+          "etiqueta": "Bloques",
+          "valor": "3x15",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 2,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 5,
+      "descripcion": "Aparece el especialista financiero.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Y los reparte. El Agente Financiero cruza el presupuesto con tus tarifas usando un modelo ligero de 6 céntimos.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [
+        "peana_fin",
+        "fin_cube",
+        "fin_cyl",
+        "m_orch_fin"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "fin_cube"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "m_orch_fin",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "fin_cube",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_fin",
+          "etiqueta": "Coste",
+          "valor": "0,06 €",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 6,
+      "descripcion": "Aparece el especialista legal.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El Agente Legal analiza en paralelo solo las cláusulas y la letra pequeña.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_leg",
+        "leg_cube",
+        "m_orch_leg"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "leg_cube"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "m_orch_leg",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "leg_cube",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 7,
+      "descripcion": "Aparece el especialista de operaciones.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Y el Agente de Operaciones verifica el stock y los plazos de entrega.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_ops",
+        "ops_cube",
+        "m_orch_ops"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "ops_cube"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "m_orch_ops",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "ops_cube",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 8,
+      "descripcion": "Procesamiento en paralelo de los tres agentes.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Al trabajar a la vez, el tiempo total de revisión cae en picado: de 45 segundos a solo 12.",
+          "emocion": "emocionado"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "fin_cube",
+        "leg_cube",
+        "ops_cube"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "rayo",
+          "pieza": "fin_cube",
+          "momento": 0.3,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "rayo",
+          "pieza": "leg_cube",
+          "momento": 0.4,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "rayo",
+          "pieza": "ops_cube",
+          "momento": 0.5,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_leg",
+        "objetivos": [
+          "peana_fin",
+          "peana_ops"
+        ],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "orch_server",
+          "etiqueta": "Tiempo total",
+          "valor": "12 s",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 9,
+      "descripcion": "El agente legal detecta un error mientras los otros aprueban.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Finanzas y Operaciones aprueban, pero Legal detecta una cláusula abusiva del 15 %.",
+          "emocion": "sorprendido"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "leg_cube"
+      ],
+      "animaciones": [
+        {
+          "pieza": "leg_cube",
+          "movimiento": "vibrar",
+          "inicio": 0.4,
+          "fin": 0.8,
+          "cantidad": 0.0
+        }
+      ],
+      "efectos": [
+        {
+          "tipo": "aprobado",
+          "pieza": "fin_cube",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "aprobado",
+          "pieza": "ops_cube",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "rechazo",
+          "pieza": "leg_cube",
+          "momento": 0.5,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "alerta",
+          "pieza": "leg_cube",
+          "momento": 0.6,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "leg_cube",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_leg",
+          "etiqueta": "Problema",
+          "valor": "Cláusula 15%",
+          "hasta": "",
+          "color": "rojo"
+        }
+      ],
+      "paso": 4,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 10,
+      "descripcion": "Corrección modular solo en el bloque afectado.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Aquí está la magia: corriges ese anexo y solo el Agente Legal vuelve a procesar. No pagas todo de nuevo.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "leg_cube"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo_vuelta",
+          "pieza": "m_orch_leg",
+          "momento": 0.1,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "m_orch_leg",
+          "momento": 0.4,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "aprobado",
+          "pieza": "leg_cube",
+          "momento": 0.75,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "leg_cube",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 8.0,
+      "datos": [
+        {
+          "pieza": "peana_leg",
+          "etiqueta": "Corrección",
+          "valor": "OK",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 4,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 11,
+      "descripcion": "El auditor consolida el resultado de los especialistas.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Una vez aprobados los tres bloques, un Agente Auditor consolida el dictamen final.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_aud",
+        "aud_caja",
+        "aud_barra",
+        "m_fin_aud",
+        "m_leg_aud",
+        "m_ops_aud"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "aud_caja"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "m_fin_aud",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "m_leg_aud",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "m_ops_aud",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "aud_caja",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [],
+      "paso": 5,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 12,
+      "descripcion": "El contrato final llega al ERP listo para firmar.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Y entrega el contrato validado en tu consola ejecutiva, listo para la firma.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [
+        "peana_erp",
+        "erp_base",
+        "erp_pie",
+        "erp_pantalla",
+        "erp_cyl",
+        "m_aud_erp"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "erp_pantalla"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "m_aud_erp",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "aprobado",
+          "pieza": "erp_pantalla",
+          "momento": 0.7,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_erp",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "peana_erp",
+          "etiqueta": "Estado",
+          "valor": "Aprobado",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 6,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 13,
+      "descripcion": "Comparativa de tiempo.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Pasas de esperar casi un minuto por contrato a tenerlo en 12 segundos...",
+          "emocion": "emocionado"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_leg",
+        "objetivos": [],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 14,
+      "descripcion": "Comparativa final de coste y cierre.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "...y hundes el coste a 18 céntimos. Un 90 % de ahorro con control total.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "peana_erp"
+      ],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_leg",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 7.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    }
+  ],
+  "personajes": [],
+  "escenarios": [],
+  "caso": "Auditoría de un contrato de proveedor crítico de 240.000 € y 45 páginas, reduciendo el coste de 1,80 € a 0,18 € y el tiempo de 45 s a 12 s.",
+  "gancho": {
+    "pregunta": "¿Qué pasa cuando le pides a un único modelo de IA gigante que revise de golpe un contrato de 240.000 euros?",
+    "texto_pantalla": "¿Revisar contratos con IA gigante?"
+  },
+  "ciclo": [
+    {
+      "pieza": "inbox_pantalla",
+      "texto": "Recibe"
+    },
+    {
+      "pieza": "orch_server",
+      "texto": "Divide"
+    },
+    {
+      "pieza": "leg_cube",
+      "texto": "Analizan"
+    },
+    {
+      "pieza": "leg_cube",
+      "texto": "Corrige"
+    },
+    {
+      "pieza": "aud_caja",
+      "texto": "Consolida"
+    },
+    {
+      "pieza": "erp_pantalla",
+      "texto": "Firma"
+    }
+  ],
+  "comparativa": {
+    "escena": 14,
+    "titulo": "Coste por contrato auditado",
+    "a_etiqueta": "Modelo Gigante",
+    "a_valor": 1.8,
+    "b_etiqueta": "Multi-Agente",
+    "b_valor": 0.18,
+    "resultado": "-90 %",
+    "curva_titulo": ""
+  }
+}

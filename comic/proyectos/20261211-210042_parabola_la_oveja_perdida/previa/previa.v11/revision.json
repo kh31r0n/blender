@@ -1,0 +1,54 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 5,
+      "problema": "El encuadre es muy cerrado para ser un plano conjunto. El pastor no tiene la mano en la frente ni expresion de preocupacion, esta estatico.",
+      "cambio": "Abrir el encuadre a plano conjunto. Modificar la pose del pastor para que tenga una mano en la frente y cambiar su expresion a preocupada."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "No es un plano subjetivo, parece un plano general. La accion de comer no es clara y el fariseo al fondo no parece estar murmurando.",
+      "cambio": "Bajar la camara a la altura de los ojos para simular la vista desde la mesa. Animar al recaudador comiendo y al fariseo gesticulando en senal de queja."
+    },
+    {
+      "id": 3,
+      "nota": 4,
+      "problema": "Las ovejas estan cortadas en la parte inferior y no se percibe que desfilen. El pastor no hace el ademan de contar.",
+      "cambio": "Abrir el plano para mostrar el rebaño completo entrando. Cambiar la pose del pastor para que señale a las ovejas simulando que las cuenta."
+    },
+    {
+      "id": 4,
+      "nota": 5,
+      "problema": "El pastor esta completamente estatico, no transmite la accion de caminar por el pedregal ni la angustia de la busqueda.",
+      "cambio": "Articular las piernas del muñeco para simular la accion de caminar. Cambiar la expresion facial a una de preocupacion o cansancio."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "El encuadre es algo cerrado, lo que impide ver bien el contexto de la grieta o el pedregal del que fue rescatada la oveja.",
+      "cambio": "Alejar un poco la camara para mostrar mas el entorno rocoso y dar mayor dramatismo al rescate antes de la sonrisa."
+    },
+    {
+      "id": 6,
+      "nota": 6,
+      "problema": "El bloque de texto biblico es demasiado grande y tapa a los personajes. Falta el contexto de banquete, solo hay copas.",
+      "cambio": "Reducir el tamaño de la fuente del texto biblico. Añadir una mesa con elementos de comida para reforzar la idea de banquete."
+    },
+    {
+      "id": 7,
+      "nota": 5,
+      "problema": "Al reciclar el primer plano, repite los mismos errores: encuadre cerrado y falta de accion de busqueda con la mano.",
+      "cambio": "Aplicar las mismas correcciones de la escena 1: plano conjunto real, mano en la frente y expresion de busqueda."
+    }
+  ],
+  "gancho": 7,
+  "global": "La estetica LEGO esta bien lograda y la iluminacion es correcta, pero la animacion peca de estatismo. Las poses no reflejan las acciones del guion (caminar, buscar, contar) y los encuadres son sistematicamente demasiado cerrados, ahogando a los personajes y perdiendo el contexto del escenario.",
+  "cambios": [
+    "Abrir los encuadres para respetar los planos conjuntos y mostrar el entorno.",
+    "Modificar las poses de los muñecos para que las acciones (caminar, buscar, contar) se lean claramente sin sonido.",
+    "Ajustar el tamaño y posicion de los textos largos (como en la escena 6) para no tapar la accion.",
+    "Asegurar que las expresiones faciales coincidan con la emocion de cada escena."
+  ]
+}

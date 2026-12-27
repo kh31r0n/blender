@@ -1,8 +1,8 @@
 # Tema COBALTO del estilo tecnico (TEMA["piezas"] = "cobalto"; referencias en comic/referencias/cobalto/): diorama
 # isometrico blanco satinado con acentos azul cobalto, cristal esmerilado azulado y suelo claro con rejilla. Deriva del
 # tema arcilla (tema_arcilla.py: todo malla, Cycles, luz de estudio, plataforma) y cambia:
-#   - materiales de BlenderKit (TEMA["blenderkit"], blenderkit_mat.py): plastico blanco texturizado, plastico azul
-#     brillante para los colores vivos, cristal esmerilado para lo translucido y cristal claro para el vidrio;
+#   - superficies: las de maqueta fotografiada (superficies.py), con plastico lacado en los azules; de BlenderKit
+#     (TEMA["blenderkit"], blenderkit_mat.py) solo el neon de chispas y lineas de luz y el HDRI del fondo;
 #   - mangueras: con flujo, TUBOS DE CRISTAL por los que ruedan bolas azules y blancas (referencia 4); sin flujo,
 #     LINEAS DE LUZ incrustadas en la plataforma con un pulso que avanza (referencias 3 y 4);
 #   - tarjetas flotantes: PANELES DE DATOS de cristal con barras y una curva (referencias 1, 2 y 5);

@@ -1,0 +1,90 @@
+{
+  "n": 40,
+  "tipo": "general",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "puerta",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": true,
+      "cara_inicio": [
+        370,
+        760,
+        550,
+        850
+      ],
+      "cara_mitad": [
+        360,
+        750,
+        540,
+        840
+      ],
+      "cara_final": [
+        350,
+        770,
+        530,
+        860
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 3.467,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        380,
+        910,
+        560,
+        990
+      ],
+      "cara_mitad": [
+        370,
+        900,
+        550,
+        980
+      ],
+      "cara_final": [
+        360,
+        940,
+        540,
+        1000
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 3.467,
+          "hacia": "camara"
+        }
+      ]
+    }
+  ],
+  "frases": [],
+  "descripcion": "La multitud observa expectante mientras unos soldados romanos se alejan hacia la gran puerta del templo. La cámara hace un ligero zoom hacia adelante, manteniendo el foco en las personas del plano medio.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,134 @@
+{
+  "n": 20,
+  "tipo": "medio_corto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "fariseo_principal",
+  "multitud": "densa",
+  "fondo": [
+    "multitud",
+    "muro"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        450,
+        550,
+        650
+      ],
+      "cara_mitad": [
+        170,
+        350,
+        600,
+        550
+      ],
+      "cara_final": [
+        180,
+        480,
+        630,
+        680
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "fariseo_principal",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 0.92,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.92,
+          "fin": 2.9,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 2.9,
+          "fin": 5.16,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 5.26,
+          "fin": 7.2,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 7.2,
+          "fin": 8.02,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 8.02,
+          "fin": 9.38,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 9.38,
+          "fin": 10.28,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 10.28,
+          "fin": 11.02,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 11.02,
+          "fin": 11.53,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 57,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 58,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 59,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 60,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 61,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 62,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Jesús reprende duramente a los fariseos. La cámara se acerca lentamente a él, aislandolo de la multitud desenfocada en el fondo.",
+  "_reparto": "a4933387ba79"
+}

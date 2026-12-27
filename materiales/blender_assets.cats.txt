@@ -1,0 +1,15 @@
+VERSION 1
+
+6800e629-e87b-5507-aefe-b08e72cab835:Materiales pintados/Naturaleza:Materiales pintados-Naturaleza
+329df481-c246-50f2-89f6-84449b0ed331:Materiales pintados/Arquitectura:Materiales pintados-Arquitectura
+4d954ce3-bae9-5d13-8a42-9871bd1038c2:Materiales pintados/Agua y cielo:Materiales pintados-Agua y cielo
+d0d432b3-e2c2-51ea-bb27-d7883f547d3c:Materiales pintados/Playa y objetos:Materiales pintados-Playa y objetos
+fe170105-dd09-53ab-95eb-8183aab97361:Materiales pintados/Cielos (World):Materiales pintados-Cielos (World)
+5956b5b1-c5e3-5199-ae93-8d11fb49e912:Objetos de calle/Plantas:Objetos de calle-Plantas
+be74c6d1-7d7d-5db4-bd2a-8c40ecdc51e3:Objetos de calle/Árboles:Objetos de calle-Árboles
+71c082d6-fa79-5ebc-9883-1022d099007d:Objetos de calle/Tejas:Objetos de calle-Tejas
+aa3066ca-96fe-51f9-9f2e-3b6d9a5b2178:Objetos de calle/Arquitectura:Objetos de calle-Arquitectura
+c0364ad7-0eaf-5508-8371-5c8b4f6e45b9:Paleta pintada/Obra:Paleta pintada-Obra
+d96d06b1-3b74-5abe-b36c-a1e4aba79436:Paleta pintada/Tejas:Paleta pintada-Tejas
+9198ac0c-2f1f-5f5e-8fce-8f042172bddd:Paleta pintada/Hojas:Paleta pintada-Hojas
+5d791dca-bf74-53c6-90f3-1e85373414a0:Paleta pintada/Flores:Paleta pintada-Flores

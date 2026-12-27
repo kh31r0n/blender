@@ -1,0 +1,144 @@
+{
+  "n": 23,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "paneo_izquierda",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "jesus",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        181,
+        663,
+        482,
+        785
+      ],
+      "cara_mitad": [
+        181,
+        654,
+        482,
+        776
+      ],
+      "cara_final": [
+        181,
+        659,
+        482,
+        781
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.866,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        320,
+        316,
+        563,
+        434
+      ],
+      "cara_mitad": [
+        316,
+        356,
+        559,
+        474
+      ],
+      "cara_final": [
+        316,
+        296,
+        559,
+        414
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "cruzar_brazos",
+          "inicio": 0.0,
+          "fin": 1.866,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        60,
+        50,
+        300,
+        150
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 1.0,
+          "fin": 1.866,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "jesus",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "espaldas",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 1.09,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 1.09,
+          "fin": 1.866,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 64,
+      "quien": "jesus",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Plano medio de los fariseos escuchando a Jesús, vistos por encima del hombro de este. La cámara hace un leve paneo a la izquierda, revelando a otro fariseo en el borde del encuadre.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,441 @@
+{
+  "descripcion": "Vídeo 2 para Managers: Arquitecturas Multi-Agente (Multi-Agent Architectures) y por qué un equipo de especialistas digitales coordinados supera a un único modelo gigante, contado con UN caso concreto de principio a fin: homologar y auditar un contrato de proveedor crítico de 240.000 € y 45 páginas antes de firmarlo. Explicación ejecutiva sin código para directivos, de unos 100 segundos en formato VERTICAL 9:16 para LinkedIn móvil, con una maqueta isométrica en el TEMA ARCILLA: cada componente principal sobre su peana (forma 'peana', z=0, alto=0.04, componente encima en z=0.04) y unidos por cintas transportadoras (forma 'manguera') de borde a borde sin atravesar piezas.\n\nGANCHO: abre con una pregunta de DOLOR para el directivo sobre ese contrato de 240.000 € (qué pasa cuando le pides a un único modelo gigante de IA que revise de golpe 45 páginas de finanzas, cláusulas legales y plazos: tarda 45 segundos, cuesta 1,80 € por expediente y se traga una cláusula de penalización oculta). El cierre responde a la pregunta con el resultado del caso (de 45 s a 12 s y de 1,80 € a 0,18 € por contrato, un 90 % menos de coste).\n\nDISPOSICIÓN COMPACTA Y REGLAS PARA VERTICAL 9:16: coloca los componentes en un área compacta de x entre -0.95 y 0.95 m e y entre -0.85 y 0.85 m, con alturas de 0.35 a 0.70 m. NUNCA pongas bisagra ni movimiento 'abrir' o 'cerrar' en piezas de forma 'panel' (pantallas de portátiles o monitores: usa siempre bisagra='ninguna'). Ninguna manguera debe aparecer en una escena anterior a los dos componentes que conecta.\n\nCOMPONENTES (todos son parte del caso del contrato de 240.000 €) Y CÓMO DIBUJARLOS:\n1. Bandeja de Entrada de Compras (arriba-izquierda, x=-0.80, y=-0.65): un portátil sobre su peana (base caja blanca y pantalla panel fija con bisagra='ninguna') que recibe el contrato de proveedor de 240.000 € y 45 páginas.\n2. Agente Orquestador / Director de Tráfico (abajo-izquierda, x=-0.80, y=0.30): un servidor grande con acento turquesa sobre su peana. En lugar de procesar las 45 páginas en un solo prompt gigante, divide el expediente en 3 bloques de 15 páginas y los reparte por tres cintas hacia los tres especialistas.\n3. Tres Agentes Especialistas en Paralelo (columna central, x=0.05, separados en Y: y=-0.65, y=0.0, y=0.65):\n   - Especialista Financiero (y=-0.65): un cubo con acento naranja junto a un cilindro morado de tarifas sobre su peana (cruza el presupuesto de 240.000 € con las tablas contables usando un modelo ligero de 0,06 €).\n   - Especialista Legal y de Cumplimiento (y=0.0): un cubo con acento rojo sobre su peana (examina las 15 páginas de cláusulas y detecta una penalización oculta del 15 %).\n   - Especialista de Operaciones y SLA (y=0.65): un cubo con acento cian sobre su peana (verifica stock y plazos de entrega de 14 días).\n4. Agente Auditor / Consolidador (centro-derecha, x=0.80, y=-0.15): una garita con acento amarillo (caja con barra superior) sobre su peana que recibe los tres dictámenes por sus cintas y consolida el informe.\n5. Consola Ejecutiva / ERP Corporativo (abajo-derecha, x=0.80, y=0.65): un monitor sobre un pie en su peana junto a una baliza cilíndrica lima de confirmación, donde se aprueba el contrato listo para firma.\n\nRECORRIDO Y VENTAJAS PARA EL MANAGER:\nPrimero el problema: enviar las 45 páginas del contrato de 240.000 € a un único modelo gigante cuesta 1,80 €, tarda 45 segundos en serie y mezcla contextos. Después, tres bloques claros:\nA) Especialización y ahorro del 90 % en costes: el Orquestador reparte el contrato; cada especialista usa un modelo pequeño y económico solo con sus 15 páginas (0,06 € por agente, 0,18 € en total frente a 1,80 €).\nB) Velocidad por paralelismo: los tres flujos viajan a la vez por las cintas hacia Finanzas, Legal y Operaciones (flujo y rayo en los tres cubos), bajando el tiempo total de 45 segundos a solo 12 segundos.\nC) Control modular sin rehacer todo el trabajo: Finanzas y Operaciones dan aprobado (✓), pero Legal detecta una cláusula abusiva (alerta y rechazo ✗ en el cubo rojo); solo se corrige ese anexo legal sin repetir ni volver a pagar Finanzas ni Operaciones, hasta que el Auditor valida los tres (aprobado) y entrega el contrato en el ERP Ejecutivo.\n\nNARRACIÓN:\nTono ejecutivo, claro y directo para Managers y Directores. Siempre aterrizado en los números del caso (contrato de 240.000 €, 45 páginas divididas en 3 bloques de 15, tiempo de 45 s a 12 s, coste de 1,80 € a 0,18 €).",
+  "creado": "20261110-145227",
+  "parametros": {
+    "estilo": "tecnico",
+    "tema": "arcilla",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 100.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "largo_flujo": 0.35,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "objetos": "01_objetos.v5.blend",
+    "rig": "02_rig.v4.blend",
+    "audio": "tiempos.json",
+    "paneles": "paneles/fotogramas.v3",
+    "subtitulos": "subtitulos/fotogramas",
+    "animacion": "04_animacion.v4.blend",
+    "efectos": "04b_efectos.v4.blend",
+    "previa": "previa/iter_1.v6",
+    "render": "render/animacion.mp4",
+    "montaje": "final/final.mp4",
+    "miniatura": "miniaturas/miniaturas.v2",
+    "publicacion": "publicacion/publicacion/publicacion.md"
+  },
+  "historial": [
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-10T14:56:51",
+      "archivo": "guion.json",
+      "escenas": 14,
+      "avisos": [
+        "separo las peanas 0.48 m en Y (pasillo y=0.12) para que m_aud_erp mida 1 m: m_aud_erp 1.00, m_fin_aud 0.93, m_inbox_orch 0.62, m_leg_aud 0.63, m_ops_aud 1.76, m_orch_fin 1.84, m_orch_leg 1.24, m_orch_ops 0.81",
+        "separo las peanas 0.38 m en Y (pasillo y=-0.64) para que m_inbox_orch mida 1 m: m_aud_erp 1.00, m_fin_aud 1.31, m_inbox_orch 1.00, m_leg_aud 0.63, m_ops_aud 1.76, m_orch_fin 2.22, m_orch_leg 1.24, m_orch_ops 0.81",
+        "separo las peanas 0.37 m en X (pasillo x=0.39) para que m_leg_aud mida 1 m: m_aud_erp 1.00, m_fin_aud 1.68, m_inbox_orch 1.00, m_leg_aud 1.00, m_ops_aud 2.13, m_orch_fin 2.22, m_orch_leg 1.24, m_orch_ops 0.81",
+        "separo las peanas 0.19 m en X (pasillo x=-0.56) para que m_orch_ops mida 1 m: m_aud_erp 1.00, m_fin_aud 1.68, m_inbox_orch 1.00, m_leg_aud 1.00, m_ops_aud 2.13, m_orch_fin 2.41, m_orch_leg 1.43, m_orch_ops 1.00",
+        "cintas a z=0.085: m_inbox_orch, m_orch_fin, m_orch_leg, m_orch_ops, m_fin_aud, m_leg_aud, m_ops_aud, m_aud_erp"
+      ]
+    },
+    {
+      "etapa": "detalles",
+      "fecha": "2026-11-10T15:02:44",
+      "archivo": "adornos.json",
+      "adornos": 26,
+      "por_tipo": {
+        "teclado": 1,
+        "cartel": 7,
+        "pantalla": 6,
+        "ranuras": 1,
+        "leds": 3,
+        "franja": 5,
+        "rejilla": 1,
+        "barras": 1,
+        "boton": 1
+      },
+      "carpeta": "detalles"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-10T15:02:50",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 28,
+        "rayos_x": 20,
+        "adornos": 26,
+        "avisos_adornos": [
+          "inbox_base: el cartel chocaba con inbox_pantalla; movido a u=0.80 v=0.80, poste +0.12 m",
+          "aud_caja: el cartel chocaba con aud_barra y no hay sitio libre; se quita"
+        ],
+        "_segundos": 5.7
+      }
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-10T15:10:23",
+      "archivo": "01_objetos.v2.blend",
+      "informe": {
+        "piezas": 28,
+        "rayos_x": 20,
+        "adornos": 26,
+        "avisos_adornos": [
+          "inbox_base: el cartel chocaba con inbox_pantalla; movido a u=0.80 v=0.80, poste +0.12 m",
+          "aud_caja: el cartel chocaba con aud_barra y no hay sitio libre; se quita"
+        ],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-10T15:10:24",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 29,
+        "piezas": 28,
+        "desvio_max": 0.0,
+        "_segundos": 0.5
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-10T15:13:12",
+      "archivo": "tiempos.json",
+      "duracion": 102.137,
+      "fotogramas": 2451,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-10T15:17:09",
+      "archivo": "paneles/fotogramas",
+      "paneles": 13,
+      "origen": "gemini",
+      "fotogramas": 2451,
+      "segundos": 38.6
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-10T15:17:48",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 52,
+      "fotogramas": 2451,
+      "segundos": 38.5
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-10T15:17:49",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 2252,
+        "fotogramas": 2451,
+        "cambios_de_sombra": 24,
+        "piezas": 28,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-10T15:17:50",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 22,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-10T15:18:16",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-10T15:31:18",
+      "archivo": "paneles/fotogramas.v2",
+      "paneles": 13,
+      "origen": "gemini",
+      "fotogramas": 2451,
+      "segundos": 38.6
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-10T15:31:44",
+      "archivo": "previa/iter_1.v2",
+      "imagenes": 14
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-10T16:04:00",
+      "archivo": "paneles/fotogramas.v3",
+      "paneles": 13,
+      "origen": "gemini",
+      "fotogramas": 2451,
+      "segundos": 38.5
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-10T16:04:26",
+      "archivo": "previa/iter_1.v3",
+      "imagenes": 14
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-10T18:38:39",
+      "archivo": "01_objetos.v3.blend",
+      "informe": {
+        "piezas": 28,
+        "rayos_x": 20,
+        "adornos": 26,
+        "avisos_adornos": [
+          "inbox_base: el cartel chocaba con inbox_pantalla; movido a u=0.80 v=0.80, poste +0.12 m",
+          "aud_caja: el cartel chocaba con aud_barra y no hay sitio libre; se quita"
+        ],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-10T18:38:40",
+      "archivo": "02_rig.v2.blend",
+      "informe": {
+        "huesos": 29,
+        "piezas": 28,
+        "desvio_max": 0.0,
+        "_segundos": 0.5
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-10T18:38:41",
+      "archivo": "04_animacion.v2.blend",
+      "informe": {
+        "claves": 2252,
+        "fotogramas": 2451,
+        "cambios_de_sombra": 24,
+        "piezas": 28,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-10T18:38:42",
+      "archivo": "04b_efectos.v2.blend",
+      "informe": {
+        "efectos": 22,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-10T18:39:09",
+      "archivo": "previa/iter_1.v4",
+      "imagenes": 14
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-10T18:52:03",
+      "archivo": "01_objetos.v4.blend",
+      "informe": {
+        "piezas": 28,
+        "rayos_x": 20,
+        "adornos": 26,
+        "avisos_adornos": [
+          "inbox_base: el cartel chocaba con inbox_pantalla; movido a u=0.80 v=0.80, poste +0.12 m",
+          "aud_caja: el cartel chocaba con aud_barra y no hay sitio libre; se quita"
+        ],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-10T18:52:03",
+      "archivo": "02_rig.v3.blend",
+      "informe": {
+        "huesos": 29,
+        "piezas": 28,
+        "desvio_max": 0.0,
+        "_segundos": 0.5
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-10T18:52:04",
+      "archivo": "04_animacion.v3.blend",
+      "informe": {
+        "claves": 2251,
+        "fotogramas": 2451,
+        "cambios_de_sombra": 24,
+        "piezas": 28,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-10T18:52:05",
+      "archivo": "04b_efectos.v3.blend",
+      "informe": {
+        "efectos": 22,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-10T18:52:32",
+      "archivo": "previa/iter_1.v5",
+      "imagenes": 14
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-10T19:21:20",
+      "archivo": "01_objetos.v5.blend",
+      "informe": {
+        "piezas": 28,
+        "rayos_x": 20,
+        "adornos": 26,
+        "avisos_adornos": [
+          "inbox_base: el cartel chocaba con inbox_pantalla; movido a u=0.80 v=0.80, poste +0.12 m",
+          "aud_caja: el cartel chocaba con aud_barra y no hay sitio libre; se quita"
+        ],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-10T19:21:21",
+      "archivo": "02_rig.v4.blend",
+      "informe": {
+        "huesos": 29,
+        "piezas": 28,
+        "desvio_max": 0.0,
+        "_segundos": 0.5
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-10T19:21:22",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 2252,
+        "fotogramas": 2451,
+        "cambios_de_sombra": 24,
+        "piezas": 28,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-10T19:21:23",
+      "archivo": "04b_efectos.v4.blend",
+      "informe": {
+        "efectos": 22,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-10T19:21:51",
+      "archivo": "previa/iter_1.v6",
+      "imagenes": 14
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-10T22:43:21",
+      "archivo": "render/animacion.mp4",
+      "vinetas": "render/vinetas",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/vinetas/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/render/animacion.mp4",
+        "fotogramas": 2451,
+        "segundos": 12005.8,
+        "_segundos": 12006.4
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-11T04:09:56",
+      "archivo": "final/final.mp4",
+      "pagina": "final/pagina_comic.png",
+      "gif": "final/animacion.gif",
+      "srt": "final/final.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-11T04:28:47",
+      "archivo": "miniaturas/miniaturas",
+      "origen": "gemini",
+      "orden": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-11T04:29:29",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": []
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-11T04:33:51",
+      "archivo": "miniaturas/miniaturas.v2",
+      "origen": "gemini",
+      "orden": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "vinetas": "render/vinetas"
+}

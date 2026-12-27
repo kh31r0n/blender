@@ -1,0 +1,14 @@
+{
+  "norte_izquierda": "todos",
+  "origen": "Portal Tunal, Bogotá",
+  "paradas": "Terminal Satélite del Norte, Bogotá;Briceño, Sopó",
+  "destino": "Sopó, Cundinamarca",
+  "consulta": "[out:json][timeout:145];rel[route=bus][ref~\"^(B13|B18)$\"](4.55,-74.18,4.78,-74.01);out geom;",
+  "troncales": [
+    {"id":21250568,"desde":14244578242,"hasta":14240814802,"estacion":"Portal del Tunal"},
+    {"id":21244024,"desde":14240814804,"hasta":14240699728,"estacion":"Calle 127"}
+  ],
+  "estacion_final":"Terminal",
+  "referencia":{"nombre":"Parapente Paraíso","lonlat":[-73.9136318,4.9085906],"osm":"node/372384592"},
+  "fuente":"https://buscador-rutas.transmilenio.gov.co/paraderos/2202/2202/Calle%20127"
+}

@@ -1,0 +1,7 @@
+La velocidad de entrega no debe comprometer la seguridad de tu arquitectura.
+
+En @Vervux diseñamos flujos donde la IA no solo escribe código, sino que audita y corrige vulnerabilidades en un bucle cerrado. Así, los líderes técnicos solo revisan entregables limpios y listos para producción. Dejar que los ingenieros senior busquen errores manualmente es un desastre financiero.
+
+¿Estás optimizando el tiempo de tus ingenieros senior en tareas de alto valor?
+
+#DevSecOps #Ciberseguridad #Vervux

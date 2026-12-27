@@ -1,0 +1,89 @@
+{
+  "n": 34,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "corta",
+  "contra_hombro": "fariseo_principal",
+  "multitud": "densa",
+  "fondo": [
+    "multitud",
+    "muro"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        150,
+        250,
+        850,
+        650
+      ],
+      "cara_mitad": [
+        160,
+        300,
+        840,
+        610
+      ],
+      "cara_final": [
+        120,
+        190,
+        820,
+        510
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "fariseo_principal",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 0.26,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.32,
+          "fin": 1.34,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 1.56,
+          "fin": 2.167,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "gesticular",
+          "inicio": 0.32,
+          "fin": 2.167,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 104,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 105,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 106,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Primer plano de Jesús, muy enfadado, respondiendo al fariseo principal. Se inclina hacia adelante con intensidad mientras habla, con la multitud desenfocada al fondo.",
+  "_reparto": "a4933387ba79"
+}

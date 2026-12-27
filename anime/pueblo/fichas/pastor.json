@@ -1,0 +1,11 @@
+{
+  "nombre": "Pastor",
+  "descripcion": "Pastor mayor, de pelo cano: ejemplo de reutilización",
+  "cara": "pastor",
+  "peinado": "corto",
+  "dibujo": "pastor",
+  "barba": true,
+  "trama": 0.2,
+  "colores": {"piel": "Piel morena", "iris": "Gris pardo", "pelo": "Pelo cano", "barba": "Barba cana", "tunica": "Lino crudo", "faja": "Faja granate", "calzon": "Calzón de lana", "cordel": "Cordel", "sandalias": "Cuero crudo"},
+  "sin": []
+}

@@ -1,0 +1,55 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 8,
+      "problema": "El plano es correcto y el texto es llamativo, pero la pose del pastor es un poco estática para expresar búsqueda activa.",
+      "cambio": "Inclinar ligeramente el torso del pastor hacia adelante y levantar un poco más la cabeza para enfatizar la acción de buscar."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "No es un plano subjetivo (POV) desde los ojos de Jesús. Se ve a un personaje bebiendo de un objeto extraño (parece un hueso o cuerno gigante), no comiendo. El fariseo al fondo está desenfocado y no se lee su acción.",
+      "cambio": "Cambiar la cámara a primera persona (POV). Poner al recaudador en primer plano comiendo (pan o pescado LEGO) y al fariseo al fondo murmurando claramente."
+    },
+    {
+      "id": 3,
+      "nota": 5,
+      "problema": "La luz es de pleno día, no de atardecer (naranja). Las ovejas parecen piezas genéricas blancas (studs) desenfocadas, no figuras de animales. No se entiende que está contando.",
+      "cambio": "Cambiar la iluminación a un tono naranja cálido de atardecer. Usar figuras de ovejas LEGO reconocibles y poner al pastor con el brazo extendido señalando para contar."
+    },
+    {
+      "id": 4,
+      "nota": 6,
+      "problema": "El pastor está completamente estático, no parece estar caminando por el pedregal.",
+      "cambio": "Articular las piernas de la minifigura para simular el paso y girar la cabeza o inclinar el cuerpo para mostrar que avanza buscando."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La iluminación parece de mediodía, no del alba. La acción de cargar a la oveja está bien lograda.",
+      "cambio": "Ajustar la iluminación para que tenga tonos más suaves, rosados o azulados, típicos de la luz del amanecer."
+    },
+    {
+      "id": 6,
+      "nota": 7,
+      "problema": "El bloque de texto bíblico es demasiado largo y con letra pequeña para un formato vertical, lo que dificulta la lectura rápida. Faltan elementos de banquete.",
+      "cambio": "Dividir el texto bíblico en varias pantallas o resumirlo. Añadir copas o comida en las manos de los personajes para reforzar la idea de celebración."
+    },
+    {
+      "id": 7,
+      "nota": 9,
+      "problema": "Cumple su función de cierre cíclico repitiendo el plano inicial correctamente.",
+      "cambio": "Mantener el plano, asegurando que coincida exactamente con el inicio para el efecto de bucle."
+    }
+  ],
+  "gancho": 8,
+  "global": "El storyboard tiene una buena estética LEGO, pero falla en la ejecución de planos específicos (el POV de la escena 2 es incorrecto) y en la iluminación ambiental (faltan los tonos de atardecer y alba). Además, las poses de las minifiguras son demasiado estáticas en las escenas de acción (caminar, buscar).",
+  "cambios": [
+    "Corregir la escena 2 para que sea un verdadero plano subjetivo (POV).",
+    "Ajustar la iluminación en las escenas 3 (atardecer) y 5 (alba).",
+    "Mejorar las poses de las minifiguras para que las acciones (caminar, buscar, contar) sean dinámicas y evidentes.",
+    "Usar figuras de ovejas LEGO reales en lugar de bloques blancos genéricos en la escena 3.",
+    "Adaptar la longitud y tamaño de los textos largos para mejorar la legibilidad en dispositivos móviles."
+  ]
+}

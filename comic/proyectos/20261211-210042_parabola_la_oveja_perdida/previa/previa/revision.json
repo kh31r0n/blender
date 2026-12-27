@@ -1,0 +1,53 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 2,
+      "problema": "El texto principal tapa completamente el rostro del personaje. El encuadre lo corta por la izquierda y no se lee la accion de buscar.",
+      "cambio": "Plano medio frontal. Mover el texto para despejar la cara. Posicionar el brazo sobre los ojos simulando buscar."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "No se siente como un plano subjetivo. Las expresiones son neutras y no transmiten la queja o el murmullo.",
+      "cambio": "Acercar la camara para dar sensacion de primera persona. Cambiar la cara del fariseo a enojo y animar su brazo quejandose."
+    },
+    {
+      "id": 3,
+      "nota": 6,
+      "problema": "Iluminacion muy oscura para un atardecer. El pastor esta de espaldas y muy lejos, no se nota que esta contando.",
+      "cambio": "Mejorar la luz a naranja calido. Acercar a plano entero de perfil, con el pastor senalando a las ovejas con el baston."
+    },
+    {
+      "id": 4,
+      "nota": 4,
+      "problema": "El pastor esta de espaldas en la oscuridad, es imposible ver su expresion de preocupacion.",
+      "cambio": "Girar al pastor para que camine hacia la camara. Anadir luz para revelar su cara de preocupacion."
+    },
+    {
+      "id": 5,
+      "nota": 7,
+      "problema": "El pastor sostiene a la oveja frente a el, no sobre los hombros como indica el guion.",
+      "cambio": "Colocar la pieza de la oveja sobre los hombros del pastor. Mantener la sonrisa y la buena iluminacion."
+    },
+    {
+      "id": 6,
+      "nota": 5,
+      "problema": "El bloque de texto oscuro tapa gran parte de la escena y a los personajes. Se siente muy apretado.",
+      "cambio": "Hacer el fondo del texto mas pequeno y semitransparente. Abrir el plano para mostrar mejor la celebracion."
+    },
+    {
+      "id": 7,
+      "nota": 3,
+      "problema": "La imagen contradice la descripcion ya que esta con la oveja en lugar de buscando. El personaje esta cortado por la derecha.",
+      "cambio": "Centrar al personaje. Cambiar la accion para que coincida con el guion quitando la oveja y poniendolo en pose de buscar."
+    }
+  ],
+  "gancho": 2,
+  "global": "Hay problemas graves de composicion para formato vertical, con textos tapando rostros clave y personajes cortados o de espaldas perdiendo la expresividad necesaria en stop motion.",
+  "cambios": [
+    "Reubicar textos en los tercios superior o inferior para no tapar rostros.",
+    "Evitar planos de espaldas cuando la emocion del personaje es clave para la escena.",
+    "Ajustar los encuadres para mantener a los sujetos principales centrados y completos en el formato vertical."
+  ]
+}

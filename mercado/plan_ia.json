@@ -1,0 +1,170 @@
+{
+ "_que": "2026-12-12: autoservicio de video con IA y cursos de IA (demanda, segmentos y competidores en anuncios)",
+ "consultas": [
+  {
+   "tipo": "tendencias",
+   "q": "crear video con ia,video con ia,generador de videos,video animado con ia,crear video animado",
+   "geo": "CO"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "crear video con ia,video con ia,generador de videos,video animado con ia,crear video animado",
+   "geo": "MX"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "crear video con ia,video con ia,generador de videos,video animado con ia,crear video animado",
+   "geo": "ES"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "powtoon,heygen,synthesia,renderforest,vyond",
+   "geo": "MX"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "video educativo,presentación con ia,video para clase,crear curso con ia,video explicativo con ia",
+   "geo": "CO"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "video con ia",
+   "geo": "CO"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "video con ia",
+   "geo": "MX"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "crear video con ia",
+   "geo": "CO"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "video animado con ia",
+   "geo": "MX"
+  },
+  {
+   "tipo": "autocompletar",
+   "q": "video con ia para",
+   "pais": "co"
+  },
+  {
+   "tipo": "autocompletar",
+   "q": "crear video animado con ia",
+   "pais": "co"
+  },
+  {
+   "tipo": "autocompletar",
+   "q": "generador de videos con ia",
+   "pais": "co"
+  },
+  {
+   "tipo": "autocompletar",
+   "q": "video educativo con ia",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "heygen.com",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "synthesia.io",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "invideo.io",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "vyond.com",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "animaker.com",
+   "pais": "co"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "curso de inteligencia artificial,curso de ia,curso de chatgpt,curso de ia para empresas,curso de ia gratis",
+   "geo": "CO"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "curso de inteligencia artificial,curso de ia,curso de chatgpt,curso de ia para empresas,curso de ia gratis",
+   "geo": "MX"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "inteligencia artificial para docentes,inteligencia artificial para empresas,inteligencia artificial para abogados,inteligencia artificial para contadores,inteligencia artificial para marketing",
+   "geo": "CO"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "curso de inteligencia artificial",
+   "geo": "CO"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "curso de inteligencia artificial",
+   "geo": "MX"
+  },
+  {
+   "tipo": "relacionadas",
+   "q": "curso de ia",
+   "geo": "CO"
+  },
+  {
+   "tipo": "autocompletar",
+   "q": "curso de inteligencia artificial para",
+   "pais": "co"
+  },
+  {
+   "tipo": "autocompletar",
+   "q": "curso de ia para",
+   "pais": "co"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "curso de ia para empresas",
+   "pais": "co"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "curso de ia para empresas",
+   "pais": "mx"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "platzi.com",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "crehana.com",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "domestika.org",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "edutin.com",
+   "pais": "co"
+  },
+  {
+   "tipo": "transparencia",
+   "q": "uniandes.edu.co",
+   "pais": "co"
+  }
+ ]
+}

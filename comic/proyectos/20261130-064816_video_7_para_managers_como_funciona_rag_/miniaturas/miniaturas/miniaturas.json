@@ -1,0 +1,76 @@
+{
+  "origen": "gemini",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "Facturas sorpresa en IA",
+      "clave": [
+        "Facturas",
+        "sorpresa"
+      ],
+      "cifra": "65 %",
+      "etiqueta": "coste de corrección",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "RAG local sin sorpresas",
+      "clave": [
+        "sin",
+        "sorpresas"
+      ],
+      "cifra": "0 €",
+      "etiqueta": "por reimportar manuales",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "Por qué inventa datos",
+      "clave": [
+        "inventa",
+        "datos"
+      ],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "espera"
+    }
+  ],
+  "ranking": {
+    "orden": [
+      1,
+      3,
+      2
+    ],
+    "notas": [
+      {
+        "variante": 1,
+        "puntuacion": 9,
+        "motivo": "Apela directamente al miedo a los sobrecostes, un dolor clave para directivos, usando colores de urgencia y una métrica concreta.",
+        "mejora": "Aumentar el tamaño de la fuente en 'COSTE DE CORRECCIÓN' para garantizar que se lea sin esfuerzo en pantallas de móvil."
+      },
+      {
+        "variante": 3,
+        "puntuacion": 7,
+        "motivo": "Aborda el riesgo de las alucinaciones en la IA con un texto muy claro y legible, pero le falta el gancho del impacto financiero.",
+        "mejora": "Añadir una etiqueta visual o subtítulo corto con un porcentaje o coste asociado al error para aumentar el nivel de urgencia."
+      },
+      {
+        "variante": 2,
+        "puntuacion": 4,
+        "motivo": "Utiliza jerga técnica ('RAG LOCAL') que desconecta al perfil de negocio, y el texto del recuadro azul es demasiado pequeño y extenso.",
+        "mejora": "Sustituir el término técnico por un beneficio de negocio (ej. 'IA PRIVADA') y acortar el texto del recuadro a '0€ COSTES OCULTOS'."
+      }
+    ]
+  },
+  "orden": [
+    1,
+    3,
+    2
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/miniaturas/miniaturas/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/miniaturas/miniaturas/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

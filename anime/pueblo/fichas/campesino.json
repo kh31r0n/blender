@@ -1,0 +1,12 @@
+{
+  "nombre": "Campesino",
+  "descripcion": "Campesino joven, sin barba y descalzo: ejemplo de quitar piezas",
+  "cara": "pescador",
+  "peinado": "revuelto",
+  "dibujo": "campesino",
+  "barba": false,
+  "escote_roto": true,
+  "trama": 0.2,
+  "colores": {"piel": "Piel aceituna", "iris": "Avellana", "pelo": "Pelo pardo", "barba": "Barba parda", "tunica": "Lana añil", "faja": "Faja parda", "calzon": "Calzón de lana", "cordel": "Cordel", "sandalias": "Cuero crudo"},
+  "sin": ["Sandalias"]
+}

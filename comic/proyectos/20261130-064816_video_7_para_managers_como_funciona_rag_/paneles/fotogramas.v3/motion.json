@@ -1,0 +1,863 @@
+{
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 2412,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 768
+  },
+  "paleta": {
+    "fondo": "#F3F6FB",
+    "texto": "#1B2232",
+    "bueno": "#1F4FD6",
+    "problema": "#E5484D",
+    "espera": "#FF8A3D",
+    "neutro": "#1B2232",
+    "tenue": "#C9D4E6",
+    "acento": "#2F6BEA"
+  },
+  "icono_flujo": "sobre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 2411,
+      "entra": true,
+      "sale": false
+    }
+  ],
+  "paneles": [
+    {
+      "escena": 1,
+      "inicio": 0,
+      "fin": 288,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿IA",
+            "f": 20,
+            "clave": false
+          },
+          {
+            "t": "con",
+            "f": 23,
+            "clave": false
+          },
+          {
+            "t": "facturas",
+            "f": 60,
+            "clave": true
+          },
+          {
+            "t": "sorpresa?",
+            "f": 75,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "",
+        "valor": "0",
+        "hasta": "37",
+        "color": "neutro",
+        "f": 26,
+        "f_accion": 34,
+        "valor_num": {
+          "pre": "",
+          "v": 0.0,
+          "suf": "",
+          "dec": 0
+        },
+        "hasta_num": {
+          "pre": "",
+          "v": 37.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": null,
+      "pieza": "docs_in"
+    },
+    {
+      "escena": 2,
+      "inicio": 289,
+      "fin": 441,
+      "titular": {
+        "palabras": [
+          {
+            "t": "EN",
+            "f": 335,
+            "clave": false
+          },
+          {
+            "t": "TU",
+            "f": 338,
+            "clave": false
+          },
+          {
+            "t": "MÁQUINA",
+            "f": 342,
+            "clave": true
+          },
+          {
+            "t": "LOCAL",
+            "f": 352,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 327,
+        "f_accion": 335,
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 1,
+        "rapido": false,
+        "hechos": []
+      },
+      "cinta": null,
+      "pieza": "extractor"
+    },
+    {
+      "escena": 3,
+      "inicio": 442,
+      "fin": 606,
+      "titular": {
+        "palabras": [
+          {
+            "t": "CUESTA",
+            "f": 546,
+            "clave": false
+          },
+          {
+            "t": "CERO",
+            "f": 554,
+            "clave": true
+          },
+          {
+            "t": "EUROS",
+            "f": 561,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "huella-doc.sha256",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Existente",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Coste",
+            "valor": "0.00 €",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 0.0,
+              "suf": " €",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 483,
+        "f_accion": 491
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 1,
+        "hechos": [
+          1
+        ],
+        "rapido": false
+      },
+      "pieza": "hash_chip"
+    },
+    {
+      "escena": 4,
+      "inicio": 607,
+      "fin": 750,
+      "titular": {
+        "palabras": [
+          {
+            "t": "PROCESA",
+            "f": 669,
+            "clave": false
+          },
+          {
+            "t": "TODO",
+            "f": 678,
+            "clave": false
+          },
+          {
+            "t": "A",
+            "f": 684,
+            "clave": true
+          },
+          {
+            "t": "CIEGAS",
+            "f": 687,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 642,
+        "f_accion": 650
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 2,
+        "hechos": [
+          1
+        ],
+        "rapido": false
+      },
+      "pieza": "gate_console"
+    },
+    {
+      "escena": 5,
+      "inicio": 751,
+      "fin": 904,
+      "titular": {
+        "palabras": [
+          {
+            "t": "VE",
+            "f": 827,
+            "clave": false
+          },
+          {
+            "t": "EL",
+            "f": 831,
+            "clave": false
+          },
+          {
+            "t": "PRESUPUESTO",
+            "f": 835,
+            "clave": true
+          },
+          {
+            "t": "ANTES",
+            "f": 850,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "",
+        "valor": "$0.00",
+        "hasta": "$19.75",
+        "color": "neutro",
+        "f": 789,
+        "f_accion": 797,
+        "valor_num": {
+          "pre": "$",
+          "v": 0.0,
+          "suf": "",
+          "dec": 0
+        },
+        "hasta_num": {
+          "pre": "$",
+          "v": 1975.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 2,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "gate_screen"
+    },
+    {
+      "escena": 6,
+      "inicio": 905,
+      "fin": 1078,
+      "titular": {
+        "palabras": [
+          {
+            "t": "PUEDES",
+            "f": 915,
+            "clave": false
+          },
+          {
+            "t": "APAGAR",
+            "f": 922,
+            "clave": true
+          },
+          {
+            "t": "ETAPAS",
+            "f": 934,
+            "clave": false
+          },
+          {
+            "t": "CARAS",
+            "f": 945,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "cifras",
+        "items": [
+          {
+            "etiqueta": "Corrección LLM",
+            "valor": "65%",
+            "color": "problema",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 65.0,
+              "suf": "%",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Apagado",
+            "valor": "0%",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 0.0,
+              "suf": "%",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 921,
+        "f_accion": 1033
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 2,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "gate_console"
+    },
+    {
+      "escena": 7,
+      "inicio": 1079,
+      "fin": 1222,
+      "titular": {
+        "palabras": [
+          {
+            "t": "APRUEBAS",
+            "f": 1141,
+            "clave": true
+          },
+          {
+            "t": "Y",
+            "f": 1152,
+            "clave": false
+          },
+          {
+            "t": "SIGUE",
+            "f": 1172,
+            "clave": false
+          },
+          {
+            "t": "SEGURO",
+            "f": 1179,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1114,
+        "f_accion": 1122,
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 2,
+        "rapido": false,
+        "hechos": [
+          1,
+          2
+        ]
+      },
+      "cinta": null,
+      "pieza": "gate_console"
+    },
+    {
+      "escena": 8,
+      "inicio": 1223,
+      "fin": 1366,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BUSCA",
+            "f": 1289,
+            "clave": false
+          },
+          {
+            "t": "POR",
+            "f": 1295,
+            "clave": false
+          },
+          {
+            "t": "SIGNIFICADO",
+            "f": 1305,
+            "clave": true
+          },
+          {
+            "t": "PURO",
+            "f": 1321,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1258,
+        "f_accion": 1266
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "db_qdrant"
+    },
+    {
+      "escena": 9,
+      "inicio": 1367,
+      "fin": 1531,
+      "titular": {
+        "palabras": [
+          {
+            "t": "FRENA",
+            "f": 1466,
+            "clave": true
+          },
+          {
+            "t": "LAS",
+            "f": 1484,
+            "clave": false
+          },
+          {
+            "t": "ALUCINACIONES",
+            "f": 1488,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "verificacion.log",
+        "items": [
+          {
+            "etiqueta": "Match",
+            "valor": "Fuera de corpus",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Acción",
+            "valor": "Frenar",
+            "color": "bueno",
+            "puntos": []
+          }
+        ],
+        "f": 1408,
+        "f_accion": 1416
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "db_qdrant"
+    },
+    {
+      "escena": 10,
+      "inicio": 1532,
+      "fin": 1712,
+      "titular": {
+        "palabras": [
+          {
+            "t": "GRAFO",
+            "f": 1561,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 1568,
+            "clave": false
+          },
+          {
+            "t": "CONCEPTOS",
+            "f": 1572,
+            "clave": false
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1567,
+        "f_accion": 1575,
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 3,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "db_memgraph"
+    },
+    {
+      "escena": 11,
+      "inicio": 1713,
+      "fin": 1881,
+      "titular": {
+        "palabras": [
+          {
+            "t": "NO",
+            "f": 1809,
+            "clave": false
+          },
+          {
+            "t": "TE",
+            "f": 1813,
+            "clave": false
+          },
+          {
+            "t": "COBRA",
+            "f": 1817,
+            "clave": true
+          },
+          {
+            "t": "DOS",
+            "f": 1824,
+            "clave": true
+          },
+          {
+            "t": "VECES",
+            "f": 1828,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1755,
+        "f_accion": 1763
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "db_postgres"
+    },
+    {
+      "escena": 12,
+      "inicio": 1882,
+      "fin": 2042,
+      "titular": {
+        "palabras": [
+          {
+            "t": "ADUANA",
+            "f": 1998,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 2008,
+            "clave": false
+          },
+          {
+            "t": "CÓDIGO",
+            "f": 2011,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1922,
+        "f_accion": 1930,
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 4,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "llm_core"
+    },
+    {
+      "escena": 13,
+      "inicio": 2043,
+      "fin": 2217,
+      "titular": {
+        "palabras": [
+          {
+            "t": "VERIFICA",
+            "f": 2066,
+            "clave": true
+          },
+          {
+            "t": "CADA",
+            "f": 2082,
+            "clave": false
+          },
+          {
+            "t": "CITA",
+            "f": 2089,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "65",
+        "etiqueta": "",
+        "color": "bueno",
+        "f": 2072,
+        "f_accion": 2080,
+        "valor_num": {
+          "pre": "",
+          "v": 65.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 5,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "verifier"
+    },
+    {
+      "escena": 14,
+      "inicio": 2218,
+      "fin": 2411,
+      "titular": {
+        "palabras": [
+          {
+            "t": "PRESUPUESTO",
+            "f": 2257,
+            "clave": false
+          },
+          {
+            "t": "CONTROLADO",
+            "f": 2283,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Dónde se va el coste",
+        "resultado": "65 % vs 6 ",
+        "items": [
+          {
+            "etiqueta": "Corrección",
+            "valor": "65",
+            "color": "espera",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 65.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Embeddings",
+            "valor": "6",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 6.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 2263,
+        "f_accion": 2271
+      },
+      "cinta": {
+        "pasos": [
+          "Extrae",
+          "Presupuesta",
+          "Almacena",
+          "Genera",
+          "Verifica"
+        ],
+        "activo": 5,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "out_screen"
+    }
+  ]
+}

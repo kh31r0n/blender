@@ -1,0 +1,113 @@
+{
+  "n": 12,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "jesus",
+  "multitud": "densa",
+  "fondo": [
+    "muro"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [
+        180,
+        440,
+        560,
+        620
+      ],
+      "cara_mitad": [
+        50,
+        0,
+        380,
+        130
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.5,
+          "hacia": ""
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        260,
+        360,
+        680,
+        490
+      ],
+      "cara_final": [
+        260,
+        340,
+        690,
+        480
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.5,
+          "hacia": ""
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        100,
+        690,
+        480,
+        830
+      ],
+      "cara_final": [
+        100,
+        670,
+        490,
+        810
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.5,
+          "hacia": ""
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 35,
+      "quien": "jesus",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Plano medio de los fariseos escuchando atentamente a Jesús. La cámara realiza un leve paneo hacia la derecha, revelando a más miembros del grupo entre la multitud.",
+  "_reparto": "a4933387ba79"
+}

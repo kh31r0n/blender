@@ -1,0 +1,106 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "El estándar MCP está redefiniendo cómo la inteligencia artificial interactúa con la infraestructura empresarial.",
+    "texto": "Este protocolo no reemplaza a las APIs tradicionales, sino que las envuelve para centralizar la auditoría. En un caso tipo, permite pasar de 9 conectores a medida a solo 3 servidores reutilizables con un control de acceso estricto. Descubre cómo esta arquitectura reduce los puntos de falla en tus operaciones de seguridad.",
+    "cta": "¿Está tu arquitectura preparada para auditar las decisiones automatizadas de la IA?",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#ArquitecturaTI",
+      "#InteligenciaArtificial"
+    ],
+    "primer_comentario": "Profundiza en el diseño de arquitecturas seguras para modelos de IA en vervux.com."
+  },
+  "linkedin_perfil": {
+    "primera_linea": "El protocolo MCP no va a jubilar a tus APIs. Pensar lo contrario es abrir una brecha de seguridad en tu arquitectura.",
+    "texto": "La inteligencia artificial necesita conectarse a tus sistemas, pero darle acceso directo a cada herramienta es insostenible. En un caso tipo, pasamos de gestionar 9 conectores frágiles a solo 3 servidores centralizados. Esto no solo simplifica la integración, sino que concentra la auditoría en un único punto de control. En este análisis con @Vervux explico por qué este nuevo estándar cambia las reglas del juego para los líderes de tecnología.",
+    "cta": "¿Cómo estás auditando actualmente las acciones que toman los modelos de IA en tu infraestructura?",
+    "hashtags": [
+      "#CISO",
+      "#Ciberseguridad",
+      "#ArquitecturaTI"
+    ],
+    "primer_comentario": "Conoce más sobre cómo estructurar integraciones seguras de IA en vervux.com."
+  },
+  "shorts": {
+    "titulo": "Por qué el protocolo MCP no va a jubilar a tus APIs 🤖",
+    "descripcion": "Descubre cómo el Model Context Protocol envuelve tus APIs para escalar la seguridad en operaciones de IA.",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#IA",
+      "#MCP",
+      "#API",
+      "#ArquitecturaTI",
+      "#CISO"
+    ]
+  },
+  "youtube": {
+    "titulo": "Model Context Protocol (MCP) vs API: Arquitectura de IA explicada",
+    "descripcion": "El protocolo MCP no reemplaza a las APIs, las envuelve. Aprende cómo pasar de 9 conectores frágiles a 3 servidores MCP auditables en un entorno SOC. Más recursos de arquitectura en vervux.com.",
+    "hashtags": [
+      "#ModelContextProtocol",
+      "#Ciberseguridad",
+      "#ArquitecturaTI",
+      "#CISO"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Está tu arquitectura de seguridad lista para el protocolo MCP?",
+    "De 9 conectores a 3 servidores: la evolución de las APIs con IA.",
+    "APIs para integraciones deterministas, MCP para decisiones de IA.",
+    "El error de creer que MCP reemplazará toda tu infraestructura API.",
+    "El riesgo de no gobernar el acceso de la IA a tus sistemas críticos."
+  ],
+  "corte": [
+    1,
+    5,
+    13,
+    14
+  ],
+  "carrusel": [
+    1,
+    3,
+    5,
+    13,
+    14
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 7,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 9
+    },
+    "fortalezas": [
+      "Excelente uso de la metáfora de 'envolver' la API en lugar de reemplazarla, aclarando una confusión técnica muy común.",
+      "El caso de uso del agente SOC es altamente relevante y aterriza el concepto abstracto para la audiencia de CISOs y líderes de TI.",
+      "La miniatura es muy atractiva, con un contraste de colores fuerte y una pregunta directa que genera curiosidad."
+    ],
+    "cambios": [
+      "En la escena 1, el texto en pantalla aparece palabra por palabra de forma algo lenta para los primeros 3 segundos; mostrar la frase completa más rápido para retener la atención inmediata.",
+      "En la escena 13, añadir una señal visual clara (como un escudo o un candado) al mencionar 'auditoría en un solo punto' para reforzar el concepto de gobernanza."
+    ]
+  },
+  "avisos": [],
+  "miniatura": "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/miniaturas/miniaturas/mejor_vertical.png",
+  "corte_linkedin": {
+    "archivo": "publicacion/publicacion/corte_linkedin.mp4",
+    "escenas": [
+      1,
+      5,
+      13,
+      14
+    ],
+    "duracion": 43.765000000000015
+  },
+  "carrusel_linkedin": {
+    "archivo": "publicacion/publicacion/carrusel_linkedin.pdf",
+    "escenas": [
+      1,
+      3,
+      5,
+      13,
+      14
+    ],
+    "laminas": 7
+  }
+}

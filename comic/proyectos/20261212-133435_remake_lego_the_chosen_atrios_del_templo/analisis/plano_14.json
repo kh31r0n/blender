@@ -1,0 +1,330 @@
+{
+  "n": 14,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "paneo_izquierda",
+  "intensidad": "marcada",
+  "profundidad_campo": "media",
+  "contra_hombro": "jesus",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        310,
+        470,
+        480,
+        550
+      ],
+      "cara_final": [
+        290,
+        460,
+        480,
+        540
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 1.02,
+          "hacia": "multitud"
+        },
+        {
+          "accion": "avanzar",
+          "inicio": 1.02,
+          "fin": 4.1,
+          "hacia": "camara"
+        },
+        {
+          "accion": "gesticular",
+          "inicio": 4.1,
+          "fin": 6.1,
+          "hacia": "multitud"
+        },
+        {
+          "accion": "avanzar",
+          "inicio": 6.1,
+          "fin": 9.92,
+          "hacia": "camara"
+        },
+        {
+          "accion": "girar",
+          "inicio": 9.92,
+          "fin": 10.26,
+          "hacia": "derecha"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 10.26,
+          "fin": 12.3,
+          "hacia": "derecha"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        210,
+        720,
+        490,
+        880
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "sorprendido",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 0.26,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.26,
+          "fin": 0.46,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 0.46,
+          "fin": 12.3,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        280,
+        520,
+        520,
+        660
+      ],
+      "cara_mitad": [
+        230,
+        400,
+        330,
+        450
+      ],
+      "cara_final": [
+        150,
+        370,
+        260,
+        430
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "sorprendido",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 0.46,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.46,
+          "fin": 1.02,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 1.02,
+          "fin": 12.3,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        400,
+        50,
+        530,
+        120
+      ],
+      "cara_final": [
+        330,
+        40,
+        460,
+        110
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 12.3,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        290,
+        5,
+        420,
+        60
+      ],
+      "cara_final": [
+        230,
+        0,
+        350,
+        50
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 12.3,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        260,
+        650,
+        380,
+        700
+      ],
+      "cara_final": [
+        200,
+        630,
+        310,
+        680
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 12.3,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        330,
+        740,
+        460,
+        800
+      ],
+      "cara_final": [
+        270,
+        720,
+        400,
+        780
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 12.3,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 38,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 39,
+      "quien": "fariseo_principal",
+      "emocion": "sorprendido"
+    },
+    {
+      "i": 40,
+      "quien": "fariseo_barba_gris",
+      "emocion": "sorprendido"
+    },
+    {
+      "i": 41,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 42,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 43,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 44,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 45,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 46,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 47,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El plano inicia con la reacción de los fariseos a las palabras de Jesús. Luego pasa a Jesús, quien avanza entre la multitud criticándolos y se gira al final para mirarlos.",
+  "_reparto": "a4933387ba79"
+}

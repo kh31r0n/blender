@@ -1,0 +1,55 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 6,
+      "problema": "El pastor tiene una expresion neutra y estatica, no refleja la preocupacion ni tiene la mano en la frente buscando como pide el guion.",
+      "cambio": "Cambiar la cara del LEGO a una expresion de angustia y articular el brazo para que ponga la mano sobre los ojos a modo de visera."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "No se siente como un plano subjetivo (POV) y los personajes estan muy lejos, tapados por elementos desenfocados en primer plano.",
+      "cambio": "Acercar la camara para simular la vista desde los ojos de Jesus, enfocando directamente a un fariseo con cara de enfado interactuando con otro."
+    },
+    {
+      "id": 3,
+      "nota": 6,
+      "problema": "El plano es demasiado general para formato vertical; el pastor se ve minusculo y no se lee la accion de contar las ovejas.",
+      "cambio": "Cerrar el encuadre a un plano medio del pastor, articulando su brazo para que senale con el dedo a las ovejas que pasan por delante de el."
+    },
+    {
+      "id": 4,
+      "nota": 5,
+      "problema": "El pastor esta sonriendo en medio de la oscuridad en lugar de verse preocupado, y su pose es totalmente estatica, no de caminata.",
+      "cambio": "Cambiar la expresion a una de preocupacion, inclinar el torso ligeramente hacia adelante y adelantar una pierna para simular que camina."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La accion se entiende y la luz es buena, pero la oveja parece flotar detras de la cabeza del pastor en lugar de estar apoyada.",
+      "cambio": "Ajustar la posicion de la oveja para que sus patas rodeen el cuello del pastor de forma natural y se sienta el peso."
+    },
+    {
+      "id": 6,
+      "nota": 4,
+      "problema": "No hay banquete, ni copas, ni celebracion real. Ademas, el bloque de texto biblico es masivo y tapa casi por completo a los personajes.",
+      "cambio": "Anadir una mesa con comida y copas, cambiar las poses a celebracion (brazos arriba) y reducir drasticamente el tamano del texto."
+    },
+    {
+      "id": 7,
+      "nota": 6,
+      "problema": "Es un reciclaje exacto del plano 1, arrastrando el mismo problema de falta de emocion y pose de busqueda estatica.",
+      "cambio": "Aplicar la pose de busqueda (mano en la frente) pero con una leve sonrisa de satisfaccion o esperanza para diferenciarlo del inicio."
+    }
+  ],
+  "gancho": 7,
+  "global": "La narrativa visual falla principalmente en la actuacion de los personajes: las expresiones faciales y poses de los LEGO son demasiado neutras y no coinciden con las emociones del guion (preocupacion, busqueda, celebracion). Los encuadres necesitan adaptarse mejor al formato vertical 9:16, acercando la camara a la accion principal para no perder detalle. El manejo de textos debe ser mas cuidadoso para no asfixiar la imagen.",
+  "cambios": [
+    "Asegurar que las expresiones faciales coincidan con la emocion de la escena (usar cabezas de LEGO preocupadas en las escenas 1, 4 y 7).",
+    "Cerrar los planos generales (especialmente en la escena 3) para que los personajes destaquen en el formato vertical.",
+    "Mejorar el lenguaje corporal (body language) articulando brazos y piernas para que no se vean como munecos estaticos.",
+    "Redisenar la escena 6 para incluir elementos de utileria (mesa, comida, copas) que transmitan la idea de banquete.",
+    "Ajustar los bloques de texto largos para que no tapen a los personajes, reduciendo su tamano o dividiendolos en varias partes."
+  ]
+}

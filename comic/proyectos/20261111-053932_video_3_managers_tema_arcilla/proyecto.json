@@ -1,0 +1,458 @@
+{
+  "descripcion": "Vídeo 3 para Managers: Cómo funcionan los Asistentes de Chat con IA (How AI Chat Assistants Work) por dentro y cómo generan retorno de inversión seguro en la empresa. Explicación ejecutiva sin código para directivos, de unos 100 segundos en formato VERTICAL 9:16 para LinkedIn móvil, con una maqueta isométrica en el TEMA ARCILLA: cada componente principal sobre su peana luminosa (forma 'peana', z=0, alto=0.04, componente encima en z=0.04) y unidos por mangueras de neón de borde a borde sin atravesar piezas.\n\nDISPOSICIÓN COMPACTA Y ENCUADRE PARA VERTICAL 9:16: coloca los componentes en un área muy compacta de x entre -0.9 y 0.9 m e y entre -0.9 y 0.9 m, con alturas de 0.4 a 0.75 m. En las escenas usa preferentemente plano 'medio' y 'detalle' con camara.objetivos apuntando a los componentes activos para que la maqueta llene siempre la pantalla vertical sin dejar suelo vacío.\n\nCOMPONENTES Y CÓMO DIBUJARLOS:\n1. Terminal del Empleado o Cliente (arriba-izquierda, x=-0.65, y=-0.55): un portátil azul cielo (base y pantalla panel) sobre su peana que envía una consulta de soporte o de recursos humanos.\n2. Escudo de Privacidad y DLP Corporativo (abajo-izquierda, x=-0.65, y=0.45): una garita roja (caja roja con barra superior en bisagra) sobre su peana. Filtra y enmascara datos personales o confidenciales antes de que salgan hacia el modelo de IA.\n3. Ensamblador de Contexto y Memoria de Sesión (centro, x=0.0, y=-0.05): una repisa metálica sobre su peana junto a una base de datos morada (cilindro morado) de historial. Sobre la repisa se apilan tres fichas de colores: reglas de la empresa (lima), resumen de la conversación previa (cielo) y la pregunta actual (naranja). Explica al manager que el modelo no tiene memoria propia: lee esta bandeja en cada turno, y resumir el historial ahorra costes de tokens.\n4. Cerebro LLM Corporativo (arriba-derecha, x=0.65, y=-0.55): una esfera azul grande sobre un pedestal de metal en su peana, que procesa la bandeja y redacta la respuesta al instante.\n5. Verificador de Políticas y Entrega (abajo-derecha, x=0.65, y=0.45): un servidor verde con una baliza lima encima sobre su peana, que comprueba que la respuesta cumple las normas de la empresa y la devuelve al usuario.\n\nRECORRIDO Y VENTAJAS PARA EL MANAGER:\nA) Privacidad y Cero Fuga de Datos: entra la consulta del usuario; si lleva datos sensibles sin permiso, la garita DLP actúa (alerta/aprobado al anonimizar), garantizando que la información confidencial nunca entrene modelos públicos.\nB) Cómo recuerda el Chat y cómo controlar la factura: en el Ensamblador central se apilan las tres fichas (reglas lima, resumen cielo de la base de datos morada y pregunta naranja). Compactar el historial evita pagar por conversaciones eternas.\nC) Velocidad 24/7 y Cumplimiento de Marca: el paquete viaja al LLM (flujo, ondas, rayo) y pasa por el Verificador verde (aprobado, flujo_vuelta), absorbiendo hasta el 80 % de consultas repetitivas en segundos con total consistencia normativa.\n\nNARRACIÓN:\nTono ejecutivo, claro y enfocado a negocio para Managers. Explica qué ocurre detrás de la ventana de chat y cada una de sus ventajas: atención 24/7 con coste marginal mínimo, protección de datos confidenciales con pasarela DLP, ahorro de factura compactando el historial de conversación y control de calidad corporativo.",
+  "creado": "20261111-053932",
+  "parametros": {
+    "estilo": "tecnico",
+    "tema": "arcilla",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 100.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 0.35,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "audio": "tiempos.json",
+    "objetos": "01_objetos.v4.blend",
+    "rig": "02_rig.v4.blend",
+    "paneles": "paneles/fotogramas.v3",
+    "subtitulos": "subtitulos/fotogramas.v2",
+    "animacion": "04_animacion.v4.blend",
+    "efectos": "04b_efectos.v4.blend",
+    "previa": "previa/iter_1.v4",
+    "render": "render/animacion.v2.mp4",
+    "montaje": "final/final.v2.mp4",
+    "miniatura": "miniaturas/miniaturas.v2",
+    "publicacion": "publicacion/publicacion.v3/publicacion.md"
+  },
+  "historial": [
+    {
+      "etapa": "copia",
+      "fecha": "2026-11-11T05:39:32",
+      "archivo": null,
+      "origen": "proyectos/20261108-194337_video_3_para_managers_como_funcionan_los",
+      "nota": "copia del video 3 para managers (guion, adornos y voz en cache) adaptada al tema arcilla con cintas compactas"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-11T05:42:12",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.20 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-11T05:42:13",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.6
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-11T05:42:13",
+      "archivo": "tiempos.json",
+      "duracion": 94.802,
+      "fotogramas": 2275,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-11T05:43:48",
+      "archivo": "paneles/fotogramas",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2275,
+      "segundos": 36.8
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-11T05:44:26",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 48,
+      "fotogramas": 2275,
+      "segundos": 37.2
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-11T05:44:26",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 1878,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-11T05:44:27",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-11T05:45:00",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-11T06:44:38",
+      "archivo": "01_objetos.v2.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-11T06:44:39",
+      "archivo": "02_rig.v2.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.6
+      }
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-11T06:45:16",
+      "archivo": "paneles/fotogramas.v2",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2275,
+      "segundos": 37.1
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-11T06:45:17",
+      "archivo": "04_animacion.v2.blend",
+      "informe": {
+        "claves": 1878,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-11T06:45:18",
+      "archivo": "04b_efectos.v2.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-11T06:45:49",
+      "archivo": "previa/iter_1.v2",
+      "imagenes": 14
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-11T10:19:40",
+      "archivo": "render/animacion.mp4",
+      "vinetas": "render/vinetas",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/animacion.mp4",
+        "fotogramas": 2275,
+        "segundos": 12581.2,
+        "_segundos": 12581.8
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-11T10:23:31",
+      "archivo": "final/final.mp4",
+      "pagina": "final/pagina_comic.png",
+      "gif": "final/animacion.gif",
+      "srt": "final/final.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-11T10:26:40",
+      "archivo": "miniaturas/miniaturas",
+      "origen": "gemini",
+      "orden": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-11T10:27:28",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": []
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-11T18:35:52",
+      "archivo": "01_objetos.v3.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-11T18:35:53",
+      "archivo": "02_rig.v3.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.5
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-11T18:35:53",
+      "archivo": "tiempos.json",
+      "duracion": 94.802,
+      "fotogramas": 2275,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-11T18:36:30",
+      "archivo": "paneles/fotogramas.v3",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2275,
+      "segundos": 36.3
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-11T18:37:06",
+      "archivo": "subtitulos/fotogramas.v2",
+      "bloques": 48,
+      "fotogramas": 2275,
+      "segundos": 36.2
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-11T18:37:07",
+      "archivo": "04_animacion.v3.blend",
+      "informe": {
+        "claves": 1878,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-11T18:37:08",
+      "archivo": "04b_efectos.v3.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-11T18:37:37",
+      "archivo": "previa/iter_1.v3",
+      "imagenes": 14
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-11T19:24:51",
+      "archivo": "01_objetos.v4.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-11T19:24:51",
+      "archivo": "02_rig.v4.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.5
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-11T19:24:52",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 1878,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-11T19:24:53",
+      "archivo": "04b_efectos.v4.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-11T19:25:22",
+      "archivo": "previa/iter_1.v4",
+      "imagenes": 14
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-11T22:47:10",
+      "archivo": "render/animacion.v2.mp4",
+      "vinetas": "render/vinetas.v2",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/vinetas.v2/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/render/animacion.v2.mp4",
+        "fotogramas": 2275,
+        "segundos": 11749.6,
+        "_segundos": 11751.6
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-11T22:48:29",
+      "archivo": "final/final.v2.mp4",
+      "pagina": "final/pagina_comic.v2.png",
+      "gif": "final/animacion.v2.gif",
+      "srt": "final/final.v2.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-12T04:35:15",
+      "archivo": "miniaturas/miniaturas.v2",
+      "origen": "gemini",
+      "orden": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-12T04:37:45",
+      "archivo": "publicacion/publicacion.v2/publicacion.md",
+      "avisos": []
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-12T21:45:45",
+      "archivo": "publicacion/publicacion.v3/publicacion.md",
+      "avisos": []
+    }
+  ],
+  "vinetas": "render/vinetas.v2"
+}

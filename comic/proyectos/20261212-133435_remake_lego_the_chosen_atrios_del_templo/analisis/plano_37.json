@@ -1,0 +1,62 @@
+{
+  "n": 37,
+  "tipo": "gran_general",
+  "angulo": "picado",
+  "altura": "por_encima",
+  "lente": "angular",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "larga",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "puerta"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        480,
+        530,
+        510,
+        550
+      ],
+      "cara_mitad": [
+        470,
+        525,
+        500,
+        545
+      ],
+      "cara_final": [
+        460,
+        520,
+        490,
+        540
+      ],
+      "cuerpo_visible": "entero",
+      "orientacion": "espaldas",
+      "mira": "frente",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "caminar",
+          "inicio": 0.0,
+          "fin": 2.53,
+          "hacia": "frente"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 108,
+      "quien": "fariseo_barba_gris",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Plano gran general picado sobre una multitud muy densa congregada ante un edificio monumental de piedra. Jesús, visto de espaldas y a lo lejos, camina abriéndose paso entre la gente hacia la puerta principal.",
+  "_reparto": "a4933387ba79"
+}

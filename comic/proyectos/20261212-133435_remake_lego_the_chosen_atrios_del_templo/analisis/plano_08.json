@@ -1,0 +1,118 @@
+{
+  "n": 8,
+  "tipo": "medio_corto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        180,
+        780,
+        480
+      ],
+      "cara_mitad": [
+        200,
+        100,
+        780,
+        350
+      ],
+      "cara_final": [
+        200,
+        120,
+        780,
+        380
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "mujer_panuelo_naranja",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 0.5,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 0.68,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "volverse",
+          "inicio": 0.5,
+          "fin": 1.5,
+          "hacia": "mujer_panuelo_naranja"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.9,
+          "fin": 2.4,
+          "hacia": "mujer_panuelo_naranja"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": true,
+      "cara_inicio": [
+        100,
+        650,
+        650,
+        900
+      ],
+      "cara_mitad": [
+        100,
+        650,
+        650,
+        900
+      ],
+      "cara_final": [
+        100,
+        630,
+        650,
+        880
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "hombre_barba_gris",
+      "emocion": "alegre",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.4,
+          "hacia": "hombre_barba_gris"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 22,
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 23,
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Un hombre con barba gris, inicialmente mirando hacia la izquierda, se gira hacia una mujer con pañuelo naranja en medio de la multitud para hacerle un comentario. La mujer le escucha atentamente con una sonrisa.",
+  "_reparto": "a4933387ba79"
+}

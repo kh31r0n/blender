@@ -1,0 +1,100 @@
+{
+  "n": 16,
+  "tipo": "medio_corto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "corta",
+  "contra_hombro": "jesus",
+  "multitud": "media",
+  "fondo": [
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        221,
+        412,
+        574,
+        550
+      ],
+      "cara_mitad": [
+        221,
+        426,
+        574,
+        564
+      ],
+      "cara_final": [
+        221,
+        440,
+        574,
+        578
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "abajo",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.5,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [
+        235,
+        670,
+        588,
+        808
+      ],
+      "cara_mitad": [
+        235,
+        670,
+        588,
+        808
+      ],
+      "cara_final": [
+        235,
+        670,
+        588,
+        808
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.5,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 50,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 51,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Plano medio corto de dos fariseos escuchando a Jesús, vistos por encima del hombro de este. El fariseo principal mira hacia abajo con desdén, mientras el fariseo alto mira fijamente a Jesús con expresión severa.",
+  "_reparto": "a4933387ba79"
+}

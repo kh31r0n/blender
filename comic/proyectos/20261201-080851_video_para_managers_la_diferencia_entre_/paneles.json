@@ -1,0 +1,225 @@
+{
+  "origen": "gemini",
+  "paneles": [
+    {
+      "escena": 1,
+      "pieza": "puerto_siem",
+      "titular": {
+        "texto": "¿MCP jubilará a las APIs?",
+        "clave": [
+          "APIs?"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 3,
+      "pieza": "cerebro_agente",
+      "titular": {
+        "texto": "NUEVE CONECTORES A MEDIDA",
+        "clave": [
+          "NUEVE",
+          "CONECTORES"
+        ],
+        "color": "problema",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "",
+        "valor": "9",
+        "hasta": "",
+        "color": "problema"
+      }
+    },
+    {
+      "escena": 4,
+      "pieza": "cerebro_agente",
+      "titular": {
+        "texto": "TODO SE ROMPE",
+        "clave": [
+          "ROMPE"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "estado.json",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Roto",
+            "color": "problema",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 5,
+      "pieza": "peana_mcp",
+      "titular": {
+        "texto": "SIMPLEMENTE LA ENVUELVE",
+        "clave": [
+          "ENVUELVE"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "mcp-status.json",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Activo",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 7,
+      "pieza": "panel_tools",
+      "titular": {
+        "texto": "EL MODELO LAS DESCUBRE",
+        "clave": [
+          "DESCUBRE"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Servidores",
+        "valor": "3",
+        "hasta": "",
+        "color": "espera"
+      }
+    },
+    {
+      "escena": 9,
+      "pieza": "alerta_biohazard",
+      "titular": {
+        "texto": "ENTRA UNA ALERTA CRÍTICA",
+        "clave": [
+          "ALERTA",
+          "CRÍTICA"
+        ],
+        "color": "problema",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 10,
+      "pieza": "mcp_siem",
+      "titular": {
+        "texto": "EXTRAE LOS EVENTOS SOSPECHOSOS",
+        "clave": [
+          "EXTRAE"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 11,
+      "pieza": "mcp_edr",
+      "titular": {
+        "texto": "DECIDE AISLAR EL EQUIPO",
+        "clave": [
+          "AISLAR"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 12,
+      "pieza": "mcp_jira",
+      "titular": {
+        "texto": "ABRIR UN TICKET",
+        "clave": [
+          "TICKET"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 13,
+      "pieza": "peana_mcp",
+      "titular": {
+        "texto": "DA PERMISOS MÍNIMOS",
+        "clave": [
+          "PERMISOS",
+          "MÍNIMOS"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "auditoria.log",
+        "items": [
+          {
+            "etiqueta": "Permisos",
+            "valor": "Mínimos",
+            "color": "espera",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 14,
+      "pieza": "peana_mcp",
+      "titular": {
+        "texto": "TRES SERVIDORES REUTILIZABLES",
+        "clave": [
+          "TRES",
+          "SERVIDORES"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Conexiones necesarias",
+        "resultado": "3× menos",
+        "items": [
+          {
+            "etiqueta": "A medida",
+            "valor": "9",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Servidores MCP",
+            "valor": "3",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "La automatización segura requiere arquitecturas con límites estrictos.",
+    "texto": "Desplegar agentes de IA sin controles de acceso ni presupuestos acotados expone a su organización a riesgos innecesarios. Compartimos las claves para alinear la inteligencia artificial con sus políticas de cumplimiento y seguridad corporativa. Proteger su infraestructura es el primer paso antes de innovar.",
+    "cta": "¿Cómo audita su equipo los permisos de las nuevas integraciones tecnológicas?",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#InteligenciaArtificial",
+      "#GobernanzaTI"
+    ],
+    "primer_comentario": "Descubra nuestras soluciones de arquitectura segura en vervux.com."
+  },
+  "linkedin_perfil": {
+    "primera_linea": "Dar acceso total a un agente de IA corporativo es un desastre financiero esperando a ocurrir. La automatización exige límites técnicos.",
+    "texto": "Implementar inteligencia artificial sin salvaguardas no es innovar, es exponer los datos críticos de su empresa. Muchos proyectos fracasan porque el entusiasmo supera a la gestión del riesgo. Limitar el alcance, los permisos y el presupuesto por tarea es innegociable para cualquier líder de TI. En @Vervux diseñamos arquitecturas donde el control humano y las reglas de negocio mandan sobre el algoritmo. Este análisis detalla por qué la seguridad debe ser el núcleo desde el día uno.",
+    "cta": "¿Qué controles de acceso considera indispensables al implementar nuevas herramientas en su infraestructura?",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#GobernanzaIA",
+      "#RiesgoTecnologico"
+    ],
+    "primer_comentario": "Conozca cómo estructurar estos controles en sus proyectos corporativos visitando vervux.com."
+  },
+  "shorts": {
+    "titulo": "Cómo Diseñar un Agente de IA Seguro",
+    "descripcion": "Evite que su agente de IA consuma su presupuesto. Descubra los 4 pilares de seguridad corporativa. 🛡️📉",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#IA",
+      "#RiesgoTI",
+      "#Gobernanza",
+      "#Tecnologia"
+    ]
+  },
+  "youtube": {
+    "titulo": "Agentes de IA Seguros: Controles y Gestión de Riesgos TI",
+    "descripcion": "Aprenda a diseñar agentes de IA con límites de permisos y presupuesto. Proteja la infraestructura de su empresa implementando controles estrictos. Visite vervux.com para más detalles.",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#InteligenciaArtificial",
+      "#GobernanzaIA",
+      "#RiesgoTI"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Quién audita las decisiones de su nuevo agente de IA?",
+    "Cómo reducir el riesgo financiero de su IA un 80 %",
+    "Gasto descontrolado vs. Presupuesto acotado en IA",
+    "El error de dar acceso total a su IA corporativa",
+    "Riesgos de implementar IA sin un firewall de presupuesto"
+  ],
+  "corte": [
+    1,
+    6,
+    7,
+    12,
+    14
+  ],
+  "carrusel": [
+    1,
+    3,
+    6,
+    8,
+    12,
+    14
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 4,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 9
+    },
+    "fortalezas": [
+      "Metáforas visuales excelentes para ilustrar conceptos técnicos complejos.",
+      "La miniatura resume perfectamente el beneficio financiero y de seguridad.",
+      "El caso de uso del reembolso es fácil de entender para el nivel directivo."
+    ],
+    "cambios": [
+      "Acelerar la aparición del texto en la escena 1; los primeros 1.5 segundos están casi vacíos y perderán audiencia.",
+      "En el segundo 0.5, hacer que el modelo del cerebro y el panel de riesgo ya estén visibles para retener la atención desde el primer fotograma."
+    ]
+  },
+  "avisos": [
+    "cifra '4' que no esta en el guion, en: Evite que su agente de IA consuma su presupuesto. Descubra los 4 pilares de segu"
+  ],
+  "miniatura": "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/miniaturas/miniaturas.v2/mejor_vertical.png",
+  "corte_linkedin": {
+    "archivo": "publicacion/publicacion/corte_linkedin.mp4",
+    "escenas": [
+      1,
+      6,
+      7,
+      12,
+      14
+    ],
+    "duracion": 39.0
+  },
+  "carrusel_linkedin": {
+    "archivo": "publicacion/publicacion/carrusel_linkedin.pdf",
+    "escenas": [
+      1,
+      3,
+      6,
+      8,
+      12,
+      14
+    ],
+    "laminas": 8
+  }
+}

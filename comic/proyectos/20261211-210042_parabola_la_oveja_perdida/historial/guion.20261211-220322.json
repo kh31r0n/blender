@@ -1,0 +1,496 @@
+{
+  "estilo": "parabola",
+  "parabola": "oveja_perdida",
+  "titulo": "La oveja perdida",
+  "gancho": {
+    "texto_pantalla": "¿Dejarías 99 por 1?",
+    "clave": [
+      "99",
+      "Oveja"
+    ]
+  },
+  "personajes": [
+    {
+      "id": "pastor",
+      "papel": "pastor",
+      "nombre": "Elías",
+      "voz": "Iapetus",
+      "edad": "adulto",
+      "piel": "nougat_medio",
+      "ropa": "tan",
+      "piernas": "piernas",
+      "color_piernas": "tan",
+      "tocado": "tela",
+      "color_tocado": "tan_oscuro",
+      "pelo": "ninguno",
+      "color_pelo": "negro",
+      "manto": "ninguno",
+      "color_manto": "blanco",
+      "cara": "barba_corta",
+      "objeto": "cayado"
+    },
+    {
+      "id": "fariseo",
+      "papel": "fariseo",
+      "nombre": "Simeón",
+      "voz": "Orus",
+      "edad": "mayor",
+      "piel": "nougat_claro",
+      "ropa": "blanco",
+      "piernas": "tunica",
+      "color_piernas": "blanco",
+      "tocado": "ninguno",
+      "color_tocado": "blanco",
+      "pelo": "corto_raya",
+      "color_pelo": "gris",
+      "manto": "ninguno",
+      "color_manto": "blanco",
+      "cara": "barba_gris",
+      "objeto": "ninguno"
+    },
+    {
+      "id": "recaudador",
+      "papel": "recaudador",
+      "nombre": "Leví",
+      "voz": "Zubenelgenubi",
+      "edad": "adulto",
+      "piel": "nougat",
+      "ropa": "rojo_oscuro",
+      "piernas": "tunica",
+      "color_piernas": "rojo_oscuro",
+      "tocado": "ninguno",
+      "color_tocado": "blanco",
+      "pelo": "despeinado",
+      "color_pelo": "negro",
+      "manto": "ninguno",
+      "color_manto": "blanco",
+      "cara": "barba_oscura",
+      "objeto": "pan"
+    },
+    {
+      "id": "vecina",
+      "papel": "vecina",
+      "nombre": "Ana",
+      "voz": "Kore",
+      "edad": "adulto",
+      "piel": "nougat",
+      "ropa": "azul_arena",
+      "piernas": "tunica",
+      "color_piernas": "azul_arena",
+      "tocado": "tela",
+      "color_tocado": "azul_arena",
+      "pelo": "ninguno",
+      "color_pelo": "negro",
+      "manto": "ninguno",
+      "color_manto": "blanco",
+      "cara": "vacia",
+      "objeto": "ninguno"
+    }
+  ],
+  "animales": [
+    {
+      "id": "rebano",
+      "tipo": "oveja",
+      "cantidad": 99
+    },
+    {
+      "id": "perdida",
+      "tipo": "oveja",
+      "cantidad": 1
+    }
+  ],
+  "escenas": [
+    {
+      "id": 1,
+      "proposito": "gancho",
+      "escenario": "campo",
+      "momento": "dia",
+      "plano": "conjunto",
+      "movimiento": "fijo",
+      "objetivo": "pastor",
+      "duracion": 3.0,
+      "presentes": [
+        {
+          "actor": "pastor",
+          "sitio": "camino",
+          "mira": "camara",
+          "emocion": "sorprendido"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "pastor",
+          "accion": "buscar",
+          "hacia": "lejos",
+          "inicio": 0.0,
+          "fin": 1.0
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Noventa y nueve a salvo... ¿y una sola perdida?",
+          "emocion": "misterioso"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "sheep field birds",
+        "efectos": [
+          {
+            "busqueda": "wind rustle",
+            "momento": 0.5
+          }
+        ]
+      },
+      "descripcion": "El pastor mira preocupado hacia el horizonte, buscando algo con la mano en la frente."
+    },
+    {
+      "id": 2,
+      "proposito": "contexto",
+      "escenario": "aldea",
+      "momento": "dia",
+      "plano": "subjetivo",
+      "movimiento": "fijo",
+      "objetivo": "grupo",
+      "duracion": 7.0,
+      "presentes": [
+        {
+          "actor": "fariseo",
+          "sitio": "oyentes",
+          "mira": "maestro",
+          "emocion": "enfadado"
+        },
+        {
+          "actor": "recaudador",
+          "sitio": "comensal",
+          "mira": "maestro",
+          "emocion": "alegre"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "fariseo",
+          "accion": "murmurar",
+          "hacia": "recaudador",
+          "inicio": 0.2,
+          "fin": 0.9
+        },
+        {
+          "actor": "recaudador",
+          "accion": "comer",
+          "hacia": "",
+          "inicio": 0.0,
+          "fin": 1.0
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Los religiosos criticaban a Jesús porque comía con gente de mala fama.",
+          "emocion": "neutral"
+        },
+        {
+          "quien": "fariseo",
+          "texto": "Mira con quiénes se junta...",
+          "emocion": "enfadado"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "village crowd murmur",
+        "efectos": [
+          {
+            "busqueda": "whisper chatter",
+            "momento": 0.2
+          }
+        ]
+      },
+      "descripcion": "Desde los ojos de Jesús, sentado a la mesa: el recaudador come con él en primer término; al fondo, el fariseo murmura."
+    },
+    {
+      "id": 3,
+      "proposito": "historia",
+      "escenario": "campo",
+      "momento": "atardecer",
+      "plano": "conjunto",
+      "movimiento": "paneo",
+      "objetivo": "pastor",
+      "duracion": 8.0,
+      "presentes": [
+        {
+          "actor": "pastor",
+          "sitio": "puerta_redil",
+          "mira": "prado",
+          "emocion": "sorprendido"
+        },
+        {
+          "actor": "rebano",
+          "sitio": "prado",
+          "mira": "pastor",
+          "emocion": "neutral"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "pastor",
+          "accion": "contar",
+          "hacia": "rebano",
+          "inicio": 0.0,
+          "fin": 0.8
+        },
+        {
+          "actor": "rebano",
+          "accion": "desfilar",
+          "hacia": "puerta_redil",
+          "inicio": 0.0,
+          "fin": 1.0
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Él les respondió: Si un pastor tiene cien ovejas y pierde una...",
+          "emocion": "neutral"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "sheep field birds",
+        "efectos": [
+          {
+            "busqueda": "sheep bleat",
+            "momento": 0.3
+          }
+        ]
+      },
+      "descripcion": "El pastor cuenta las ovejas que entran al redil bajo la luz naranja del atardecer."
+    },
+    {
+      "id": 4,
+      "proposito": "historia",
+      "escenario": "pedregal",
+      "momento": "noche",
+      "plano": "conjunto",
+      "movimiento": "acercar",
+      "objetivo": "pastor",
+      "duracion": 10.0,
+      "presentes": [
+        {
+          "actor": "pastor",
+          "sitio": "sendero",
+          "mira": "rocas",
+          "emocion": "asustado"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "pastor",
+          "accion": "caminar",
+          "hacia": "rocas",
+          "inicio": 0.0,
+          "fin": 1.0
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "...deja a las noventa y nueve en el campo, y va a buscar a la perdida hasta encontrarla.",
+          "emocion": "emocionado"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "night crickets wind",
+        "efectos": [
+          {
+            "busqueda": "footsteps gravel",
+            "momento": 0.1
+          }
+        ]
+      },
+      "descripcion": "En la oscuridad, el pastor camina por el sendero rocoso, preocupado y buscando sin descanso."
+    },
+    {
+      "id": 5,
+      "proposito": "giro",
+      "escenario": "pedregal",
+      "momento": "manana",
+      "plano": "conjunto",
+      "movimiento": "seguir",
+      "objetivo": "pastor",
+      "duracion": 9.0,
+      "presentes": [
+        {
+          "actor": "pastor",
+          "sitio": "grieta",
+          "mira": "perdida",
+          "emocion": "alegre"
+        },
+        {
+          "actor": "perdida",
+          "sitio": "grieta",
+          "mira": "pastor",
+          "emocion": "alegre"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "pastor",
+          "accion": "cargar",
+          "hacia": "perdida",
+          "inicio": 0.2,
+          "fin": 1.0
+        },
+        {
+          "actor": "perdida",
+          "accion": "balar",
+          "hacia": "pastor",
+          "inicio": 0.0,
+          "fin": 0.3
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Y al encontrarla, la pone sobre sus hombros con gran alegría.",
+          "emocion": "alegre"
+        },
+        {
+          "quien": "pastor",
+          "texto": "¡Ya estás a salvo, pequeña!",
+          "emocion": "alegre"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "morning birds wind",
+        "efectos": [
+          {
+            "busqueda": "happy sheep bleat",
+            "momento": 0.1
+          }
+        ]
+      },
+      "descripcion": "Con la luz del alba, el pastor rescata a la oveja de la grieta y se la echa a los hombros sonriendo."
+    },
+    {
+      "id": 6,
+      "proposito": "ensenanza",
+      "escenario": "aldea",
+      "momento": "dia",
+      "plano": "conjunto",
+      "movimiento": "alejar",
+      "objetivo": "grupo",
+      "duracion": 11.0,
+      "presentes": [
+        {
+          "actor": "pastor",
+          "sitio": "mesa",
+          "mira": "vecina",
+          "emocion": "alegre"
+        },
+        {
+          "actor": "vecina",
+          "sitio": "mesa",
+          "mira": "pastor",
+          "emocion": "alegre"
+        },
+        {
+          "actor": "recaudador",
+          "sitio": "mesa",
+          "mira": "pastor",
+          "emocion": "alegre"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "pastor",
+          "accion": "celebrar",
+          "hacia": "vecina",
+          "inicio": 0.1,
+          "fin": 1.0
+        },
+        {
+          "actor": "vecina",
+          "accion": "brindar",
+          "hacia": "pastor",
+          "inicio": 0.3,
+          "fin": 1.0
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.",
+          "emocion": "alegre",
+          "tipo": "cita",
+          "ref": "Lucas 15:7",
+          "version": "RV1909"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "feast celebration cheers",
+        "efectos": [
+          {
+            "busqueda": "clinking cups",
+            "momento": 0.4
+          }
+        ]
+      },
+      "descripcion": "El pastor celebra un gran banquete en la plaza con sus amigos, riendo y levantando copas."
+    },
+    {
+      "id": 7,
+      "proposito": "cierre",
+      "escenario": "campo",
+      "momento": "dia",
+      "plano": "conjunto",
+      "movimiento": "fijo",
+      "objetivo": "pastor",
+      "duracion": 4.0,
+      "presentes": [
+        {
+          "actor": "pastor",
+          "sitio": "camino",
+          "mira": "camara",
+          "emocion": "sorprendido"
+        }
+      ],
+      "acciones": [
+        {
+          "actor": "pastor",
+          "accion": "buscar",
+          "hacia": "lejos",
+          "inicio": 0.0,
+          "fin": 1.0
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Así de valioso eres tú.",
+          "emocion": "emocionado"
+        }
+      ],
+      "sonidos": {
+        "ambiente": "sheep field birds",
+        "efectos": [
+          {
+            "busqueda": "wind rustle",
+            "momento": 0.5
+          }
+        ]
+      },
+      "descripcion": "Mismo plano del inicio. El pastor buscando en la distancia."
+    }
+  ],
+  "cita": {
+    "ref": "Lucas 15:7",
+    "texto": "Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.",
+    "version": "RV1909",
+    "verificado": false,
+    "aviso": "Reina-Valera 1909 (dominio público)."
+  },
+  "ensenanza": "Dios no descansa hasta rescatar a quien se ha alejado, y celebra su regreso con gran fiesta.",
+  "cta": "Sigue la serie de parábolas",
+  "musica": {
+    "prompt": "Ancient Middle Eastern ambient, soft frame drum, ney flute, starts calm, transitions to tense searching, resolves to joyful upbeat celebration, fades out peacefully",
+    "ambiente": "calm to joyful"
+  }
+}

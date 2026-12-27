@@ -1,0 +1,34 @@
+schema_version = "1.0.0"
+
+id = "lipsync_lego"
+version = "0.3.1"
+name = "LipSync & Expresiones"
+tagline = "LipSync y expresiones para LEGO, Kontari y personajes anime"
+maintainer = "kh31r0n"
+type = "add-on"
+tags = ["Animation", "Sequencer"]
+
+blender_version_min = "5.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+platforms = ["linux-x64"]
+
+wheels = [
+  "./wheels/vosk-0.3.45-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl",
+  "./wheels/cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+  "./wheels/pycparser-3.12-py3-none-any.whl",
+  "./wheels/srt-3.5.3-py3-none-any.whl",
+  "./wheels/tqdm-4.70.1-py3-none-any.whl",
+]
+
+[permissions]
+files = "Leer audios y escribir análisis y decals limpios"
+network = "Descargar el modelo de Vosk en español si se pide"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+]

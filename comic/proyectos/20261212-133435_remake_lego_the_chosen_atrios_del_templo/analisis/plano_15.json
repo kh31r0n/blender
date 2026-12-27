@@ -1,0 +1,126 @@
+{
+  "n": 15,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "normal",
+  "movimiento": "paneo_izquierda",
+  "intensidad": "marcada",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        178,
+        563,
+        735,
+        874
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "perfil_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.28,
+          "fin": 1.16,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [
+        415,
+        280,
+        856,
+        521
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.16,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        282,
+        532,
+        638,
+        663
+      ],
+      "cara_final": [
+        115,
+        381,
+        497,
+        525
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "multitud",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 1.16,
+          "fin": 3.767,
+          "hacia": "multitud"
+        },
+        {
+          "accion": "girar",
+          "inicio": 1.88,
+          "fin": 3.65,
+          "hacia": "espaldas"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 47,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 48,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 49,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 50,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El fariseo principal se queja indignado. La cámara hace un paneo rápido hacia la izquierda para mostrar a Jesús, que continúa su discurso mientras se gira hacia la multitud.",
+  "_reparto": "a4933387ba79"
+}

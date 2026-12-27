@@ -1,0 +1,68 @@
+{
+  "n": 36,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "normal",
+  "movimiento": "alejar",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "ninguna",
+  "fondo": [
+    "muro",
+    "puerta",
+    "antorchas"
+  ],
+  "personajes": [
+    {
+      "id": "joven_tunica_amarilla",
+      "en_foco": true,
+      "cara_inicio": [
+        210,
+        440,
+        540,
+        650
+      ],
+      "cara_mitad": [
+        210,
+        480,
+        540,
+        660
+      ],
+      "cara_final": [
+        210,
+        480,
+        540,
+        660
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 1.6,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 1.6,
+          "fin": 3.33,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 108,
+      "quien": "joven_tunica_amarilla",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Plano medio del joven de túnica amarilla mirando hacia la izquierda. La cámara se aleja muy lentamente mientras él observa en silencio y luego comienza a hablar con expresión seria.",
+  "_reparto": "a4933387ba79"
+}

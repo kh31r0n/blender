@@ -1,0 +1,109 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "La velocidad de entrega no debe comprometer la seguridad de tu arquitectura.",
+    "texto": "En @Vervux diseñamos flujos donde la IA no solo escribe código, sino que audita y corrige vulnerabilidades en un bucle cerrado. Así, los líderes técnicos solo revisan entregables limpios y listos para producción. Dejar que los ingenieros senior busquen errores manualmente es un desastre financiero.",
+    "cta": "¿Estás optimizando el tiempo de tus ingenieros senior en tareas de alto valor?",
+    "hashtags": [
+      "#DevSecOps",
+      "#Ciberseguridad",
+      "#Vervux"
+    ],
+    "primer_comentario": "Conoce más sobre nuestros agentes de software seguro en vervux.com."
+  },
+  "linkedin_perfil": {
+    "primera_linea": "Pagar a ingenieros senior para que busquen vulnerabilidades de seguridad a mano es un desastre financiero.",
+    "texto": "En un caso tipo, un equipo pasa de tardar 4 semanas a solo 1 en lanzar un producto. El secreto no es escribir más rápido, sino automatizar la corrección de errores antes de que lleguen al líder técnico. Si el código vuelve al humano cada vez que falla una prueba, el cuello de botella sigue existiendo. Delegar la autocorrección a un agente de @Vervux elimina esa fricción y asegura 0 deuda técnica.",
+    "cta": "¿Qué porcentaje del tiempo de tu equipo se va en revisar y parchear código antiguo?",
+    "hashtags": [
+      "#Ciberseguridad",
+      "#DesarrolloDeSoftware",
+      "#InteligenciaArtificial"
+    ],
+    "primer_comentario": "Descubre cómo implementar este flujo de trabajo seguro en vervux.com."
+  },
+  "shorts": {
+    "titulo": "Multiplica tu velocidad de entrega con IA 🚀",
+    "descripcion": "Deja de quemar el tiempo de tus ingenieros senior arreglando código roto. Automatiza la calidad y seguridad al instante.",
+    "hashtags": [
+      "#InteligenciaArtificial",
+      "#DevOps",
+      "#Ciberseguridad",
+      "#TechLead",
+      "#Software"
+    ]
+  },
+  "youtube": {
+    "titulo": "Flujo de Desarrollo con IA: Cero Deuda Técnica y Más Velocidad",
+    "descripcion": "Descubre cómo un Agente Codificador de IA puede reducir el tiempo de entrega automatizando la autocorrección de vulnerabilidades. Protege tu arquitectura y libera a tus ingenieros senior. Visita vervux.com para más detalles.",
+    "hashtags": [
+      "#DesarrolloDeSoftware",
+      "#InteligenciaArtificial",
+      "#Ciberseguridad"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Estás quemando dinero pagando a seniors por buscar comas perdidas?",
+    "De 4 a 1 semana: cómo la IA acelera tu Time-to-Market.",
+    "El error de usar IA solo para escribir código y no para auditarlo.",
+    "Velocidad vs. Seguridad: por qué el flujo tradicional está obsoleto.",
+    "El riesgo oculto de saturar a tu Tech Lead con revisiones manuales."
+  ],
+  "corte": [
+    1,
+    7,
+    8,
+    9,
+    11,
+    14
+  ],
+  "carrusel": [
+    1,
+    4,
+    7,
+    9,
+    11,
+    14
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 8,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 7
+    },
+    "fortalezas": [
+      "El gancho visual del texto apareciendo palabra por palabra retiene la atención de inmediato.",
+      "La metáfora isométrica de la bandeja y estación hace tangible un concepto abstracto de software."
+    ],
+    "cambios": [
+      "En la escena 1, el texto rojo superior compite visualmente con el texto inferior; unificar el foco de lectura en un solo bloque central.",
+      "En la escena 7, asegurar que la advertencia de vulnerabilidad en la maqueta sea de un color rojo muy contrastado para destacar visualmente el riesgo."
+    ]
+  },
+  "avisos": [],
+  "miniatura": null,
+  "corte_linkedin": {
+    "archivo": "publicacion/publicacion/corte_linkedin.mp4",
+    "escenas": [
+      1,
+      7,
+      8,
+      9,
+      11,
+      14
+    ],
+    "duracion": 46.48500000000001
+  },
+  "carrusel_linkedin": {
+    "archivo": "publicacion/publicacion/carrusel_linkedin.pdf",
+    "escenas": [
+      1,
+      4,
+      7,
+      9,
+      11,
+      14
+    ],
+    "laminas": 7
+  }
+}

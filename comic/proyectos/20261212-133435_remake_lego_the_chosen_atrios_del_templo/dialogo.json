@@ -1,0 +1,1060 @@
+{
+  "frases": [
+    {
+      "i": 0,
+      "t0": 1.079,
+      "t1": 1.639,
+      "texto": "Disculpe,",
+      "quien": "fariseo_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 1,
+      "t0": 1.639,
+      "t1": 2.339,
+      "texto": "Rabí,",
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 2,
+      "t0": 3.328,
+      "t1": 4.028,
+      "texto": "[risas]",
+      "quien": "multitud",
+      "emocion": "alegre"
+    },
+    {
+      "i": 3,
+      "t0": 4.519,
+      "t1": 5.659,
+      "texto": "¿qué no te cansas?",
+      "quien": "jesus",
+      "emocion": "alegre"
+    },
+    {
+      "i": 4,
+      "t0": 6.399,
+      "t1": 8.0,
+      "texto": "Tenemos una última pregunta.",
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 5,
+      "t0": 8.0,
+      "t1": 8.16,
+      "texto": "¿Qué?",
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 6,
+      "t0": 8.16,
+      "t1": 11.18,
+      "texto": "Nunca sabremos lo que pasó con el hombre que enterró su talento.",
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 7,
+      "t0": 11.188,
+      "t1": 11.888,
+      "texto": "[risas]",
+      "quien": "multitud",
+      "emocion": "alegre"
+    },
+    {
+      "i": 8,
+      "t0": 13.16,
+      "t1": 14.58,
+      "texto": "No, yo creo que no.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 9,
+      "t0": 17.48,
+      "t1": 18.18,
+      "texto": "¿Cuál?",
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 10,
+      "t0": 18.72,
+      "t1": 19.659,
+      "texto": "Es el mandamiento",
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 11,
+      "t0": 19.72,
+      "t1": 21.42,
+      "texto": "más grande de la ley.",
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 12,
+      "t0": 21.839,
+      "t1": 22.74,
+      "texto": "Qué sencillo.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 13,
+      "t0": 23.279,
+      "t1": 25.899,
+      "texto": "Amarás al Señor tu Dios con todo tu corazón,",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 14,
+      "t0": 26.24,
+      "t1": 27.659,
+      "texto": "con toda tu alma",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 15,
+      "t0": 27.68,
+      "t1": 29.18,
+      "texto": "y con toda tu mente.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 16,
+      "t0": 29.519,
+      "t1": 31.94,
+      "texto": "Ese es el más grande, el primer mandamiento.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 17,
+      "t0": 33.079,
+      "t1": 34.18,
+      "texto": "Y el segundo",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 18,
+      "t0": 34.199,
+      "t1": 35.14,
+      "texto": "es similar.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 19,
+      "t0": 36.24,
+      "t1": 38.539,
+      "texto": "Amarás a tu prójimo como a ti mismo.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 20,
+      "t0": 39.04,
+      "t1": 40.36,
+      "texto": "De estos dos mandamientos",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 21,
+      "t0": 40.36,
+      "t1": 42.659,
+      "texto": "dependen toda la ley y los profetas.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 22,
+      "t0": 43.04,
+      "t1": 44.18,
+      "texto": "Nadie lo diría",
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 23,
+      "t0": 44.399,
+      "t1": 46.18,
+      "texto": "por todo lo que parecen exigirnos.",
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 24,
+      "t0": 46.8,
+      "t1": 47.5,
+      "texto": "¿Quiénes?",
+      "quien": "multitud",
+      "emocion": "neutral"
+    },
+    {
+      "i": 25,
+      "t0": 47.72,
+      "t1": 48.86,
+      "texto": "Sí, ellos",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 26,
+      "t0": 49.04,
+      "t1": 49.72,
+      "texto": "es verdad.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 27,
+      "t0": 49.72,
+      "t1": 50.519,
+      "texto": "Está bien,",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 28,
+      "t0": 50.519,
+      "t1": 51.5,
+      "texto": "está bien.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 29,
+      "t0": 51.88,
+      "t1": 52.58,
+      "texto": "Escuchen.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 30,
+      "t0": 53.04,
+      "t1": 53.899,
+      "texto": "Los fariseos",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 31,
+      "t0": 54.04,
+      "t1": 55.04,
+      "texto": "tienen la responsabilidad",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 32,
+      "t0": 55.04,
+      "t1": 56.46,
+      "texto": "de interpretar a Moisés,",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 33,
+      "t0": 56.76,
+      "t1": 57.72,
+      "texto": "así que deben",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 34,
+      "t0": 57.72,
+      "t1": 58.42,
+      "texto": "obedecerlos",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 35,
+      "t0": 58.92,
+      "t1": 60.74,
+      "texto": "y hacer todo lo que les digan.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 36,
+      "t0": 64.44,
+      "t1": 66.339,
+      "texto": "Pero no hagan lo que hacen",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 37,
+      "t0": 67.44,
+      "t1": 68.5,
+      "texto": "porque predican,",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 38,
+      "t0": 68.92,
+      "t1": 70.36,
+      "texto": "pero no con el ejemplo.",
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 39,
+      "t0": 70.36,
+      "t1": 70.56,
+      "texto": "¿Qué?",
+      "quien": "fariseo_principal",
+      "emocion": "sorprendido"
+    },
+    {
+      "i": 40,
+      "t0": 70.56,
+      "t1": 71.12,
+      "texto": "¿Qué?",
+      "quien": "fariseo_barba_gris",
+      "emocion": "sorprendido"
+    },
+    {
+      "i": 41,
+      "t0": 71.12,
+      "t1": 72.7,
+      "texto": "Nos atan cargas pesadas",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 42,
+      "t0": 72.839,
+      "t1": 73.399,
+      "texto": "difíciles",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 43,
+      "t0": 73.399,
+      "t1": 74.199,
+      "texto": "de soportar.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 44,
+      "t0": 74.199,
+      "t1": 76.199,
+      "texto": "Las ponen sobre los hombros del pueblo,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 45,
+      "t0": 76.199,
+      "t1": 77.399,
+      "texto": "pero ellos mismos",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 46,
+      "t0": 77.399,
+      "t1": 80.02,
+      "texto": "no están dispuestos a mover ni un dedo.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 47,
+      "t0": 80.36,
+      "t1": 82.68,
+      "texto": "Hacen todas sus acciones para que los otros las vean.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 48,
+      "t0": 82.68,
+      "t1": 83.56,
+      "texto": "Esto es indignante",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 49,
+      "t0": 83.56,
+      "t1": 85.14,
+      "texto": "porque agrandan sus filacterias",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 50,
+      "t0": 85.24,
+      "t1": 87.399,
+      "texto": "y alargan los adornos de sus mantos.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 51,
+      "t0": 87.399,
+      "t1": 89.68,
+      "texto": "Y adoran el asiento de honor en las fiestas",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 52,
+      "t0": 89.68,
+      "t1": 91.86,
+      "texto": "y adoran que los llamen rabíes.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 53,
+      "t0": 91.92,
+      "t1": 92.62,
+      "texto": "Sí,",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 54,
+      "t0": 92.759,
+      "t1": 93.459,
+      "texto": "somos",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 55,
+      "t0": 93.519,
+      "t1": 94.199,
+      "texto": "rabíes.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 56,
+      "t0": 94.199,
+      "t1": 95.339,
+      "texto": "Dej de interrumpirlo.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 57,
+      "t0": 96.04,
+      "t1": 97.82,
+      "texto": "Ya lo había dicho en Capernaum,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 58,
+      "t0": 99.8,
+      "t1": 102.06,
+      "texto": "pero ahora se los digo aquí en Jerusalén,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 59,
+      "t0": 102.16,
+      "t1": 104.099,
+      "texto": "en los atrios del templo mismo.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 60,
+      "t0": 104.92,
+      "t1": 106.279,
+      "texto": "Hay de ustedes, escribas",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 61,
+      "t0": 106.279,
+      "t1": 107.18,
+      "texto": "y fariseos,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 62,
+      "t0": 107.92,
+      "t1": 108.62,
+      "texto": "hipócritas,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 63,
+      "t0": 109.519,
+      "t1": 114.68,
+      "texto": "porque cierran el reino de los cielos en la cara de la gente, aunque ustedes mismos no entren.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 64,
+      "t0": 114.68,
+      "t1": 117.26,
+      "texto": "Tampoco quieren dejar que otros lo hagan.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 65,
+      "t0": 118.0,
+      "t1": 119.079,
+      "texto": "Hay de ustedes,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 66,
+      "t0": 119.079,
+      "t1": 120.339,
+      "texto": "escribas y fariseos,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 67,
+      "t0": 120.399,
+      "t1": 121.099,
+      "texto": "hipócritas,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 68,
+      "t0": 121.6,
+      "t1": 123.56,
+      "texto": "porque viajan por mar y tierra",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 69,
+      "t0": 123.56,
+      "t1": 125.3,
+      "texto": "para hacer un solo prosélito",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 70,
+      "t0": 125.32,
+      "t1": 127.26,
+      "texto": "y cuando se convierte en prosélito,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 71,
+      "t0": 127.44,
+      "t1": 128.24,
+      "texto": "lo transforman",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 72,
+      "t0": 128.24,
+      "t1": 131.38,
+      "texto": "en hijo del infierno dos veces peor que ustedes.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 73,
+      "t0": 132.519,
+      "t1": 133.56,
+      "texto": "Detende de inmediato.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 74,
+      "t0": 133.56,
+      "t1": 134.6,
+      "texto": "Hay de ustedes,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 75,
+      "t0": 134.6,
+      "t1": 135.16,
+      "texto": "escribas",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 76,
+      "t0": 135.16,
+      "t1": 136.06,
+      "texto": "y fariseos,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 77,
+      "t0": 136.24,
+      "t1": 136.94,
+      "texto": "hipócritas,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 78,
+      "t0": 137.279,
+      "t1": 138.759,
+      "texto": "porque son como sepulcros",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 79,
+      "t0": 138.759,
+      "t1": 139.459,
+      "texto": "blanqueados",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 80,
+      "t0": 139.56,
+      "t1": 141.219,
+      "texto": "que por fuera parecen",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 81,
+      "t0": 141.519,
+      "t1": 142.219,
+      "texto": "hermosos,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 82,
+      "t0": 142.44,
+      "t1": 143.68,
+      "texto": "pero por dentro",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 83,
+      "t0": 143.68,
+      "t1": 145.74,
+      "texto": "están llenos de huesos, de muertos",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 84,
+      "t0": 145.759,
+      "t1": 146.94,
+      "texto": "y de impurezas,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 85,
+      "t0": 147.44,
+      "t1": 150.82,
+      "texto": "porque también por fuera parecen justos hacia los demás,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 86,
+      "t0": 151.04,
+      "t1": 153.42,
+      "texto": "pero por dentro están llenos de hipocresía",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 87,
+      "t0": 153.92,
+      "t1": 155.06,
+      "texto": "y maldad.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 88,
+      "t0": 155.279,
+      "t1": 155.959,
+      "texto": "construyen",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 89,
+      "t0": 155.959,
+      "t1": 157.58,
+      "texto": "las tumbas de los profetas",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 90,
+      "t0": 157.88,
+      "t1": 160.58,
+      "texto": "y decoran los monumentos de los justos, diciendo,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 91,
+      "t0": 160.639,
+      "t1": 163.44,
+      "texto": "\"Si hubiéramos vivido en los días de nuestros padres,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 92,
+      "t0": 163.44,
+      "t1": 164.16,
+      "texto": "no habríamos",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 93,
+      "t0": 164.16,
+      "t1": 164.839,
+      "texto": "participado",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 94,
+      "t0": 164.839,
+      "t1": 167.459,
+      "texto": "con ellos en masacrar a los profetas.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 95,
+      "t0": 168.199,
+      "t1": 169.58,
+      "texto": "Pero con sus acciones,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 96,
+      "t0": 170.12,
+      "t1": 172.14,
+      "texto": "ahora mismo nos han revelado",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 97,
+      "t0": 172.36,
+      "t1": 174.839,
+      "texto": "que sí son hijos de quienes masacraron",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 98,
+      "t0": 174.839,
+      "t1": 175.86,
+      "texto": "a los profetas.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 99,
+      "t0": 176.839,
+      "t1": 177.539,
+      "texto": "Serpientes,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 100,
+      "t0": 178.519,
+      "t1": 179.979,
+      "texto": "broles de víboras.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 101,
+      "t0": 180.72,
+      "t1": 182.6,
+      "texto": "¿Cómo es capazán de ser condenados",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 102,
+      "t0": 182.6,
+      "t1": 183.36,
+      "texto": "al infierno?",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 103,
+      "t0": 183.36,
+      "t1": 185.099,
+      "texto": "Cada una de tus palabras",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 104,
+      "t0": 185.16,
+      "t1": 187.459,
+      "texto": "será comunicada al sumo sacerdote.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 105,
+      "t0": 187.519,
+      "t1": 188.539,
+      "texto": "Desde luego,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 106,
+      "t0": 188.759,
+      "t1": 191.099,
+      "texto": "vayan y sigan los pasos de sus antepasados.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 107,
+      "t0": 193.28,
+      "t1": 193.98,
+      "texto": "[música]",
+      "quien": "multitud",
+      "emocion": "neutral"
+    },
+    {
+      "i": 108,
+      "t0": 197.399,
+      "t1": 199.459,
+      "texto": "los está invitando a matarlo.",
+      "quien": "joven_tunica_amarilla",
+      "emocion": "neutral"
+    },
+    {
+      "i": 109,
+      "t0": 218.826,
+      "t1": 219.526,
+      "texto": "[música]",
+      "quien": "multitud",
+      "emocion": "neutral"
+    },
+    {
+      "i": 110,
+      "t0": 220.759,
+      "t1": 221.779,
+      "texto": "Oh, Jerusalén.",
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 111,
+      "t0": 221.88,
+      "t1": 222.58,
+      "texto": "Jerusalén.",
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 112,
+      "t0": 223.959,
+      "t1": 227.0,
+      "texto": "Ciudad que mata a los profetas y apedrea a quien Dios le envía.",
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 113,
+      "t0": 227.0,
+      "t1": 228.3,
+      "texto": "No podemos oírte.",
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 114,
+      "t0": 229.6,
+      "t1": 233.0,
+      "texto": "Cuántas veces quise juntar a tus hijos como la gallina que junta",
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 115,
+      "t0": 233.0,
+      "t1": 235.14,
+      "texto": "a sus polluelos bajo sus alas",
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 116,
+      "t0": 235.24,
+      "t1": 236.62,
+      "texto": "y nunca quisiste.",
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 117,
+      "t0": 236.759,
+      "t1": 238.339,
+      "texto": "Tenemos que sacarlo de aquí.",
+      "quien": "hombre_pelo_rizado",
+      "emocion": "asustado"
+    },
+    {
+      "i": 118,
+      "t0": 238.48,
+      "t1": 239.779,
+      "texto": "Algo no está bien.",
+      "quien": "hombre_tunica_rayas",
+      "emocion": "asustado"
+    },
+    {
+      "i": 119,
+      "t0": 239.88,
+      "t1": 240.58,
+      "texto": "Vámonos.",
+      "quien": "hombre_pelo_rizado",
+      "emocion": "asustado"
+    },
+    {
+      "i": 120,
+      "t0": 241.279,
+      "t1": 243.26,
+      "texto": "Por tanto, tu casa queda desierta.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 121,
+      "t0": 244.279,
+      "t1": 245.5,
+      "texto": "Porque les digo,",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 122,
+      "t0": 245.56,
+      "t1": 247.079,
+      "texto": "no volverán a verme",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 123,
+      "t0": 247.079,
+      "t1": 250.74,
+      "texto": "hasta que digan, \"Bendito el que viene en el nombre del Señor.",
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 124,
+      "t0": 251.12,
+      "t1": 251.82,
+      "texto": "¡Hosanna!",
+      "quien": "multitud",
+      "emocion": "emocionado"
+    },
+    {
+      "i": 125,
+      "t0": 253.72,
+      "t1": 255.019,
+      "texto": "al hijo de David.",
+      "quien": "multitud",
+      "emocion": "emocionado"
+    },
+    {
+      "i": 126,
+      "t0": 264.72,
+      "t1": 265.94,
+      "texto": "No es el Mesías.",
+      "quien": "hombre_barba_gris",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 127,
+      "t0": 266.12,
+      "t1": 267.219,
+      "texto": "No es el Mesías.",
+      "quien": "hombre_barba_gris",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 128,
+      "t0": 276.6,
+      "t1": 277.3,
+      "texto": "Permiso,",
+      "quien": "hombre_pelo_rizado",
+      "emocion": "neutral"
+    },
+    {
+      "i": 129,
+      "t0": 277.6,
+      "t1": 278.739,
+      "texto": "no habrán paso.",
+      "quien": "multitud",
+      "emocion": "neutral"
+    },
+    {
+      "i": 130,
+      "t0": 279.319,
+      "t1": 280.019,
+      "texto": "Permiso.",
+      "quien": "joven_tunica_amarilla",
+      "emocion": "neutral"
+    },
+    {
+      "i": 131,
+      "t0": 280.039,
+      "t1": 280.639,
+      "texto": "Disculpen,",
+      "quien": "joven_tunica_amarilla",
+      "emocion": "neutral"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 8,
+      "problema": "La accion de contar no es evidente, el pastor parece estar solo de pie.",
+      "cambio": "Hacer que el pastor levante el brazo o el baston senalando a las ovejas para simular que las esta contando."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "No se siente como un plano subjetivo (POV) y falta la accion del recaudador comiendo.",
+      "cambio": "Bajar la camara a la altura de los ojos para dar sensacion de POV y anadir una mesa con comida frente al recaudador."
+    },
+    {
+      "id": 3,
+      "nota": 2,
+      "problema": "El plano es un macro extremo totalmente desenfocado, es imposible leer la expresion del pastor.",
+      "cambio": "Alejar la camara a un primer plano estandar y enfocar correctamente el rostro para mostrar su preocupacion."
+    },
+    {
+      "id": 4,
+      "nota": 4,
+      "problema": "La iluminacion es diurna en lugar de nocturna y la oveja perdida no aparece en el encuadre.",
+      "cambio": "Cambiar la iluminacion a tonos azules oscuros de noche y colocar a la oveja visible sobre unas rocas."
+    },
+    {
+      "id": 5,
+      "nota": 5,
+      "problema": "El encuadre corta a la oveja por la parte inferior, perdiendo el impacto visual de la accion principal.",
+      "cambio": "Inclinar la camara hacia abajo o abrir un poco el plano para que la oveja se vea completa en los brazos del pastor."
+    },
+    {
+      "id": 6,
+      "nota": 7,
+      "problema": "Los personajes se ven muy estaticos, no transmiten la emocion de celebracion.",
+      "cambio": "Levantar los brazos de los vecinos y girar sus cabezas hacia el pastor para dar dinamismo y sensacion de festejo."
+    },
+    {
+      "id": 7,
+      "nota": 4,
+      "problema": "El bloque de texto es demasiado grande y tapa la escena, ademas falta la oveja.",
+      "cambio": "Reducir el tamano del cuadro de texto y colocar a la oveja al lado del pastor con iluminacion calida de atardecer."
+    },
+    {
+      "id": 8,
+      "nota": 6,
+      "problema": "El pastor tiene a la oveja en los brazos, no en los hombros como pide el guion, y el cartel superior distrae.",
+      "cambio": "Colocar la pieza de la oveja sobre los hombros/cuello del pastor y eliminar o reubicar el cartel superior."
+    }
+  ],
+  "gancho": 8,
+  "global": "El storyboard tiene una buena base narrativa, pero sufre de problemas tecnicos en la composicion vertical. Hay errores graves de enfoque, elementos clave ausentes (como la oveja en varias escenas) y la iluminacion no siempre acompana al guion.",
+  "cambios": [
+    "Ajustar la distancia focal en los primeros planos para evitar el desenfoque extremo.",
+    "Asegurar que la oveja este siempre visible dentro del formato vertical cuando el guion lo requiera.",
+    "Corregir la iluminacion en las escenas nocturnas para que el paso del tiempo sea evidente.",
+    "Revisar el tamano y posicion de los bloques de texto para que no oculten la accion principal."
+  ]
+}

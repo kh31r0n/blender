@@ -1,0 +1,611 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 9,
+      "fin": 40,
+      "palabras": [
+        {
+          "t": "Noventa",
+          "f": 10
+        },
+        {
+          "t": "y",
+          "f": 19
+        },
+        {
+          "t": "nueve",
+          "f": 23
+        },
+        {
+          "t": "a",
+          "f": 29
+        },
+        {
+          "t": "salvo...",
+          "f": 32
+        }
+      ],
+      "texto": "Noventa y nueve a salvo..."
+    },
+    {
+      "inicio": 41,
+      "fin": 84,
+      "palabras": [
+        {
+          "t": "¿y",
+          "f": 42
+        },
+        {
+          "t": "una",
+          "f": 53
+        },
+        {
+          "t": "sola",
+          "f": 59
+        },
+        {
+          "t": "perdida?",
+          "f": 66
+        }
+      ],
+      "texto": "¿y una sola perdida?"
+    },
+    {
+      "inicio": 105,
+      "fin": 145,
+      "palabras": [
+        {
+          "t": "Los",
+          "f": 106
+        },
+        {
+          "t": "religiosos",
+          "f": 110
+        },
+        {
+          "t": "criticaban",
+          "f": 130
+        }
+      ],
+      "texto": "Los religiosos criticaban"
+    },
+    {
+      "inicio": 146,
+      "fin": 177,
+      "palabras": [
+        {
+          "t": "a",
+          "f": 147
+        },
+        {
+          "t": "Jesús",
+          "f": 151
+        },
+        {
+          "t": "porque",
+          "f": 159
+        },
+        {
+          "t": "comía",
+          "f": 171
+        }
+      ],
+      "texto": "a Jesús porque comía"
+    },
+    {
+      "inicio": 178,
+      "fin": 222,
+      "palabras": [
+        {
+          "t": "con",
+          "f": 179
+        },
+        {
+          "t": "gente",
+          "f": 183
+        },
+        {
+          "t": "de",
+          "f": 192
+        },
+        {
+          "t": "mala",
+          "f": 196
+        },
+        {
+          "t": "fama.",
+          "f": 205
+        }
+      ],
+      "texto": "con gente de mala fama."
+    },
+    {
+      "inicio": 227,
+      "fin": 267,
+      "palabras": [
+        {
+          "t": "Mira",
+          "f": 228
+        },
+        {
+          "t": "con",
+          "f": 235
+        },
+        {
+          "t": "quiénes",
+          "f": 239
+        },
+        {
+          "t": "se",
+          "f": 247
+        },
+        {
+          "t": "junta...",
+          "f": 251
+        }
+      ],
+      "texto": "Mira con quiénes se junta..."
+    },
+    {
+      "inicio": 286,
+      "fin": 320,
+      "palabras": [
+        {
+          "t": "Él",
+          "f": 287
+        },
+        {
+          "t": "les",
+          "f": 290
+        },
+        {
+          "t": "respondió:",
+          "f": 293
+        }
+      ],
+      "texto": "Él les respondió:"
+    },
+    {
+      "inicio": 321,
+      "fin": 344,
+      "palabras": [
+        {
+          "t": "Si",
+          "f": 322
+        },
+        {
+          "t": "un",
+          "f": 326
+        },
+        {
+          "t": "pastor",
+          "f": 329
+        },
+        {
+          "t": "tiene",
+          "f": 336
+        },
+        {
+          "t": "cien",
+          "f": 343
+        }
+      ],
+      "texto": "Si un pastor tiene cien"
+    },
+    {
+      "inicio": 345,
+      "fin": 385,
+      "palabras": [
+        {
+          "t": "ovejas",
+          "f": 346
+        },
+        {
+          "t": "y",
+          "f": 357
+        },
+        {
+          "t": "pierde",
+          "f": 365
+        },
+        {
+          "t": "una...",
+          "f": 372
+        }
+      ],
+      "texto": "ovejas y pierde una..."
+    },
+    {
+      "inicio": 442,
+      "fin": 462,
+      "palabras": [
+        {
+          "t": "...deja",
+          "f": 443
+        },
+        {
+          "t": "a",
+          "f": 449
+        },
+        {
+          "t": "las",
+          "f": 452
+        },
+        {
+          "t": "noventa",
+          "f": 455
+        }
+      ],
+      "texto": "...deja a las noventa"
+    },
+    {
+      "inicio": 463,
+      "fin": 492,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 464
+        },
+        {
+          "t": "nueve",
+          "f": 467
+        },
+        {
+          "t": "en",
+          "f": 473
+        },
+        {
+          "t": "el",
+          "f": 476
+        },
+        {
+          "t": "campo,",
+          "f": 479
+        }
+      ],
+      "texto": "y nueve en el campo,"
+    },
+    {
+      "inicio": 493,
+      "fin": 510,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 494
+        },
+        {
+          "t": "va",
+          "f": 497
+        },
+        {
+          "t": "a",
+          "f": 500
+        },
+        {
+          "t": "buscar",
+          "f": 503
+        },
+        {
+          "t": "a",
+          "f": 509
+        }
+      ],
+      "texto": "y va a buscar a"
+    },
+    {
+      "inicio": 511,
+      "fin": 528,
+      "palabras": [
+        {
+          "t": "la",
+          "f": 512
+        },
+        {
+          "t": "perdida",
+          "f": 515
+        },
+        {
+          "t": "hasta",
+          "f": 524
+        }
+      ],
+      "texto": "la perdida hasta"
+    },
+    {
+      "inicio": 529,
+      "fin": 551,
+      "palabras": [
+        {
+          "t": "encontrarla.",
+          "f": 530
+        }
+      ],
+      "texto": "encontrarla."
+    },
+    {
+      "inicio": 633,
+      "fin": 669,
+      "palabras": [
+        {
+          "t": "Y",
+          "f": 634
+        },
+        {
+          "t": "al",
+          "f": 640
+        },
+        {
+          "t": "encontrarla,",
+          "f": 644
+        }
+      ],
+      "texto": "Y al encontrarla,"
+    },
+    {
+      "inicio": 670,
+      "fin": 703,
+      "palabras": [
+        {
+          "t": "la",
+          "f": 671
+        },
+        {
+          "t": "pone",
+          "f": 675
+        },
+        {
+          "t": "sobre",
+          "f": 684
+        },
+        {
+          "t": "sus",
+          "f": 693
+        },
+        {
+          "t": "hombros",
+          "f": 697
+        }
+      ],
+      "texto": "la pone sobre sus hombros"
+    },
+    {
+      "inicio": 704,
+      "fin": 734,
+      "palabras": [
+        {
+          "t": "con",
+          "f": 705
+        },
+        {
+          "t": "gran",
+          "f": 710
+        },
+        {
+          "t": "alegría.",
+          "f": 714
+        }
+      ],
+      "texto": "con gran alegría."
+    },
+    {
+      "inicio": 739,
+      "fin": 783,
+      "palabras": [
+        {
+          "t": "¡Ya",
+          "f": 740
+        },
+        {
+          "t": "estás",
+          "f": 743
+        },
+        {
+          "t": "a",
+          "f": 751
+        },
+        {
+          "t": "salvo,",
+          "f": 754
+        },
+        {
+          "t": "pequeña!",
+          "f": 765
+        }
+      ],
+      "texto": "¡Ya estás a salvo, pequeña!"
+    },
+    {
+      "inicio": 807,
+      "fin": 834,
+      "palabras": [
+        {
+          "t": "«Les",
+          "f": 808
+        },
+        {
+          "t": "digo",
+          "f": 812
+        },
+        {
+          "t": "que",
+          "f": 820
+        },
+        {
+          "t": "así",
+          "f": 824
+        },
+        {
+          "t": "es",
+          "f": 832
+        }
+      ],
+      "texto": "«Les digo que así es"
+    },
+    {
+      "inicio": 835,
+      "fin": 873,
+      "palabras": [
+        {
+          "t": "también",
+          "f": 836
+        },
+        {
+          "t": "en",
+          "f": 844
+        },
+        {
+          "t": "el",
+          "f": 848
+        },
+        {
+          "t": "cielo:",
+          "f": 852
+        }
+      ],
+      "texto": "también en el cielo:"
+    },
+    {
+      "inicio": 874,
+      "fin": 905,
+      "palabras": [
+        {
+          "t": "habrá",
+          "f": 875
+        },
+        {
+          "t": "más",
+          "f": 883
+        },
+        {
+          "t": "alegría",
+          "f": 887
+        },
+        {
+          "t": "por",
+          "f": 899
+        },
+        {
+          "t": "un",
+          "f": 903
+        }
+      ],
+      "texto": "habrá más alegría por un"
+    },
+    {
+      "inicio": 906,
+      "fin": 934,
+      "palabras": [
+        {
+          "t": "solo",
+          "f": 907
+        },
+        {
+          "t": "pecador",
+          "f": 915
+        },
+        {
+          "t": "que",
+          "f": 928
+        },
+        {
+          "t": "se",
+          "f": 932
+        }
+      ],
+      "texto": "solo pecador que se"
+    },
+    {
+      "inicio": 935,
+      "fin": 973,
+      "palabras": [
+        {
+          "t": "arrepienta",
+          "f": 936
+        },
+        {
+          "t": "que",
+          "f": 952
+        },
+        {
+          "t": "por",
+          "f": 959
+        },
+        {
+          "t": "noventa",
+          "f": 963
+        }
+      ],
+      "texto": "arrepienta que por noventa"
+    },
+    {
+      "inicio": 974,
+      "fin": 1005,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 975
+        },
+        {
+          "t": "nueve",
+          "f": 979
+        },
+        {
+          "t": "justos",
+          "f": 988
+        },
+        {
+          "t": "que",
+          "f": 996
+        },
+        {
+          "t": "no",
+          "f": 1003
+        }
+      ],
+      "texto": "y nueve justos que no"
+    },
+    {
+      "inicio": 1006,
+      "fin": 1050,
+      "palabras": [
+        {
+          "t": "necesitan",
+          "f": 1007
+        },
+        {
+          "t": "arrepentirse.»",
+          "f": 1023
+        }
+      ],
+      "texto": "necesitan arrepentirse.»"
+    },
+    {
+      "inicio": 1071,
+      "fin": 1118,
+      "palabras": [
+        {
+          "t": "Así",
+          "f": 1072
+        },
+        {
+          "t": "de",
+          "f": 1080
+        },
+        {
+          "t": "valioso",
+          "f": 1084
+        },
+        {
+          "t": "eres",
+          "f": 1096
+        },
+        {
+          "t": "tú.",
+          "f": 1104
+        }
+      ],
+      "texto": "Así de valioso eres tú."
+    }
+  ]
+}

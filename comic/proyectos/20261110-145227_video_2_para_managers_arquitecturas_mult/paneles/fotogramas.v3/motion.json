@@ -1,0 +1,910 @@
+{
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 2451,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 768
+  },
+  "paleta": {
+    "fondo": "#F4F7F9",
+    "texto": "#1F2A33",
+    "bueno": "#139C98",
+    "problema": "#E5484D",
+    "espera": "#F07F2E",
+    "neutro": "#1F2A33",
+    "tenue": "#C7D2DA",
+    "acento": "#16A9A5"
+  },
+  "icono_flujo": "sobre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 2138,
+      "entra": true,
+      "sale": true
+    },
+    {
+      "inicio": 2283,
+      "fin": 2450,
+      "entra": true,
+      "sale": false
+    }
+  ],
+  "paneles": [
+    {
+      "escena": 1,
+      "inicio": 0,
+      "fin": 199,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿Revisar",
+            "f": 87,
+            "clave": false
+          },
+          {
+            "t": "contratos",
+            "f": 116,
+            "clave": false
+          },
+          {
+            "t": "con",
+            "f": 119,
+            "clave": false
+          },
+          {
+            "t": "IA",
+            "f": 122,
+            "clave": true
+          },
+          {
+            "t": "gigante?",
+            "f": 125,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "contrato_240k.pdf",
+        "items": [
+          {
+            "etiqueta": "Páginas",
+            "valor": "45",
+            "color": "neutro",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 45.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Valor",
+            "valor": "240.000 €",
+            "color": "neutro",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 240000.0,
+              "suf": " €",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 49,
+        "f_accion": 129
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 1,
+        "hechos": [],
+        "rapido": false
+      },
+      "pieza": "inbox_pantalla"
+    },
+    {
+      "escena": 2,
+      "inicio": 200,
+      "fin": 411,
+      "titular": {
+        "palabras": [
+          {
+            "t": "SE",
+            "f": 343,
+            "clave": false
+          },
+          {
+            "t": "TRAGA",
+            "f": 352,
+            "clave": false
+          },
+          {
+            "t": "UNA",
+            "f": 359,
+            "clave": false
+          },
+          {
+            "t": "PENALIZACIÓN",
+            "f": 365,
+            "clave": true
+          },
+          {
+            "t": "OCULTA",
+            "f": 381,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "cifras",
+        "items": [
+          {
+            "etiqueta": "Tiempo",
+            "valor": "45 s",
+            "color": "problema",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 45.0,
+              "suf": " s",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Coste",
+            "valor": "1,80 €",
+            "color": "problema",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 1.8,
+              "suf": " €",
+              "dec": 2
+            }
+          }
+        ],
+        "f": 219,
+        "f_accion": 223
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 0,
+        "hechos": [
+          1
+        ],
+        "rapido": false
+      },
+      "pieza": "inbox_pantalla"
+    },
+    {
+      "escena": 3,
+      "inicio": 412,
+      "fin": 583,
+      "titular": {
+        "palabras": [
+          {
+            "t": "UNA",
+            "f": 461,
+            "clave": false
+          },
+          {
+            "t": "ARQUITECTURA",
+            "f": 468,
+            "clave": false
+          },
+          {
+            "t": "MULTI-AGENTE",
+            "f": 487,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 454,
+        "f_accion": 462,
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 2,
+        "rapido": false,
+        "hechos": [
+          1
+        ]
+      },
+      "cinta": null,
+      "pieza": "orch_server"
+    },
+    {
+      "escena": 4,
+      "inicio": 584,
+      "fin": 766,
+      "titular": {
+        "palabras": [
+          {
+            "t": "DIVIDE",
+            "f": 649,
+            "clave": true
+          },
+          {
+            "t": "LAS",
+            "f": 659,
+            "clave": false
+          },
+          {
+            "t": "45",
+            "f": 662,
+            "clave": false
+          },
+          {
+            "t": "PÁGINAS",
+            "f": 676,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "cifras",
+        "items": [
+          {
+            "etiqueta": "Bloques",
+            "valor": "3",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 3.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Páginas / bloque",
+            "valor": "15",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 15.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 629,
+        "f_accion": 719
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 2,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "orch_server"
+    },
+    {
+      "escena": 5,
+      "inicio": 767,
+      "fin": 968,
+      "titular": {
+        "palabras": [
+          {
+            "t": "UN",
+            "f": 909,
+            "clave": false
+          },
+          {
+            "t": "MODELO",
+            "f": 912,
+            "clave": false
+          },
+          {
+            "t": "LIGERO",
+            "f": 921,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Coste",
+        "valor": "0,06 €",
+        "hasta": "",
+        "color": "bueno",
+        "f": 817,
+        "f_accion": 825,
+        "valor_num": {
+          "pre": "",
+          "v": 0.06,
+          "suf": " €",
+          "dec": 2
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "fin_cube"
+    },
+    {
+      "escena": 6,
+      "inicio": 969,
+      "fin": 1112,
+      "titular": {
+        "palabras": [
+          {
+            "t": "ANALIZA",
+            "f": 1002,
+            "clave": false
+          },
+          {
+            "t": "EN",
+            "f": 1017,
+            "clave": false
+          },
+          {
+            "t": "PARALELO",
+            "f": 1020,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1004,
+        "f_accion": 1012,
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 3,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "leg_cube"
+    },
+    {
+      "escena": 7,
+      "inicio": 1113,
+      "fin": 1256,
+      "titular": {
+        "palabras": [
+          {
+            "t": "VERIFICA",
+            "f": 1167,
+            "clave": true
+          },
+          {
+            "t": "EL",
+            "f": 1180,
+            "clave": false
+          },
+          {
+            "t": "STOCK",
+            "f": 1183,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1148,
+        "f_accion": 1156
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "ops_cube"
+    },
+    {
+      "escena": 8,
+      "inicio": 1257,
+      "fin": 1454,
+      "titular": {
+        "palabras": [
+          {
+            "t": "CAE",
+            "f": 1333,
+            "clave": false
+          },
+          {
+            "t": "EN",
+            "f": 1340,
+            "clave": false
+          },
+          {
+            "t": "PICADO",
+            "f": 1343,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tiempo total",
+        "valor": "45 s",
+        "hasta": "12 s",
+        "color": "bueno",
+        "f": 1306,
+        "f_accion": 1372,
+        "valor_num": {
+          "pre": "",
+          "v": 45.0,
+          "suf": " s",
+          "dec": 0
+        },
+        "hasta_num": {
+          "pre": "",
+          "v": 12.0,
+          "suf": " s",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "fin_cube"
+    },
+    {
+      "escena": 9,
+      "inicio": 1455,
+      "fin": 1634,
+      "titular": {
+        "palabras": [
+          {
+            "t": "DETECTA",
+            "f": 1542,
+            "clave": false
+          },
+          {
+            "t": "UNA",
+            "f": 1553,
+            "clave": false
+          },
+          {
+            "t": "CLÁUSULA",
+            "f": 1564,
+            "clave": false
+          },
+          {
+            "t": "ABUSIVA",
+            "f": 1576,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "15",
+        "etiqueta": "Cláusula",
+        "color": "problema",
+        "f": 1499,
+        "f_accion": 1595,
+        "valor_num": {
+          "pre": "",
+          "v": 15.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "leg_cube"
+    },
+    {
+      "escena": 10,
+      "inicio": 1635,
+      "fin": 1826,
+      "titular": {
+        "palabras": [
+          {
+            "t": "NO",
+            "f": 1777,
+            "clave": true
+          },
+          {
+            "t": "PAGAS",
+            "f": 1780,
+            "clave": true
+          },
+          {
+            "t": "TODO",
+            "f": 1786,
+            "clave": false
+          },
+          {
+            "t": "DE",
+            "f": 1793,
+            "clave": false
+          },
+          {
+            "t": "NUEVO",
+            "f": 1796,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "anexo_corregido.doc",
+        "items": [
+          {
+            "etiqueta": "Corrección",
+            "valor": "OK",
+            "color": "bueno",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Procesado",
+            "valor": "Solo Legal",
+            "color": "bueno",
+            "puntos": []
+          }
+        ],
+        "f": 1682,
+        "f_accion": 1690
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "leg_cube"
+    },
+    {
+      "escena": 11,
+      "inicio": 1827,
+      "fin": 1994,
+      "titular": {
+        "palabras": [
+          {
+            "t": "CONSOLIDA",
+            "f": 1918,
+            "clave": true
+          },
+          {
+            "t": "EL",
+            "f": 1941,
+            "clave": false
+          },
+          {
+            "t": "DICTAMEN",
+            "f": 1944,
+            "clave": false
+          },
+          {
+            "t": "FINAL",
+            "f": 1956,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1868,
+        "f_accion": 1876,
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 5,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "cinta": null,
+      "pieza": "aud_caja"
+    },
+    {
+      "escena": 12,
+      "inicio": 1995,
+      "fin": 2138,
+      "titular": {
+        "palabras": [
+          {
+            "t": "LISTO",
+            "f": 2083,
+            "clave": true
+          },
+          {
+            "t": "PARA",
+            "f": 2096,
+            "clave": false
+          },
+          {
+            "t": "LA",
+            "f": 2103,
+            "clave": false
+          },
+          {
+            "t": "FIRMA",
+            "f": 2106,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "contrato_final.pdf",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Aprobado",
+            "color": "bueno",
+            "puntos": []
+          }
+        ],
+        "f": 2030,
+        "f_accion": 2038
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 6,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "erp_pantalla"
+    },
+    {
+      "escena": 14,
+      "inicio": 2283,
+      "fin": 2450,
+      "titular": {
+        "palabras": [
+          {
+            "t": "UN",
+            "f": 2361,
+            "clave": false
+          },
+          {
+            "t": "90",
+            "f": 2365,
+            "clave": true
+          },
+          {
+            "t": "%",
+            "f": 2380,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 2384,
+            "clave": false
+          },
+          {
+            "t": "AHORRO",
+            "f": 2388,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Coste por contrato auditado",
+        "resultado": "-90 %",
+        "items": [
+          {
+            "etiqueta": "Modelo Gigante",
+            "valor": "1,80 €",
+            "color": "problema",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 1.8,
+              "suf": " €",
+              "dec": 2
+            }
+          },
+          {
+            "etiqueta": "Multi-Agente",
+            "valor": "0,18 €",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 0.18,
+              "suf": " €",
+              "dec": 2
+            }
+          }
+        ],
+        "f": 2324,
+        "f_accion": 2332
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Divide",
+          "Analizan",
+          "Corrige",
+          "Consolida",
+          "Firma"
+        ],
+        "activo": 0,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rapido": false
+      },
+      "pieza": "peana_erp"
+    }
+  ]
+}

@@ -1,0 +1,992 @@
+{
+ "Rojo colonial": {
+  "familia": "Obra",
+  "tonos": [
+   "#A8432D",
+   "#C9583C",
+   "#FB8762",
+   "#FCA47C"
+  ]
+ },
+ "Amarillo sol": {
+  "familia": "Obra",
+  "tonos": [
+   "#BD8322",
+   "#D9A233",
+   "#FED04C",
+   "#FED45C"
+  ]
+ },
+ "Blanco cal": {
+  "familia": "Obra",
+  "tonos": [
+   "#C6B9B4",
+   "#DCCFC6",
+   "#FDF0E1",
+   "#FEF6E9"
+  ]
+ },
+ "Verde puerta": {
+  "familia": "Obra",
+  "tonos": [
+   "#11493C",
+   "#205A4A",
+   "#4C885C",
+   "#5E9A68"
+  ]
+ },
+ "Verde salvia": {
+  "familia": "Obra",
+  "tonos": [
+   "#3D6E5D",
+   "#688F7C",
+   "#86A892",
+   "#B4CBA8"
+  ]
+ },
+ "Naranja teja": {
+  "familia": "Obra",
+  "tonos": [
+   "#B5583C",
+   "#D87451",
+   "#F08A62",
+   "#F6A27C"
+  ]
+ },
+ "Crema casa": {
+  "familia": "Obra",
+  "tonos": [
+   "#A98A68",
+   "#C9A67C",
+   "#F3D7A9",
+   "#FBE6C4"
+  ]
+ },
+ "Crema tapia": {
+  "familia": "Obra",
+  "tonos": [
+   "#AA9C87",
+   "#F2E1BB",
+   "#FCF2D8",
+   "#FDF4DB"
+  ]
+ },
+ "Rojo zócalo": {
+  "familia": "Obra",
+  "tonos": [
+   "#79412A",
+   "#DB7D59",
+   "#EE926B",
+   "#F7AF89"
+  ]
+ },
+ "Barro": {
+  "familia": "Obra",
+  "tonos": [
+   "#76411F",
+   "#8F4E28",
+   "#C4662F",
+   "#EE9150"
+  ]
+ },
+ "Barro viejo": {
+  "familia": "Obra",
+  "tonos": [
+   "#472C14",
+   "#643D22",
+   "#A15B2C",
+   "#ECA163"
+  ]
+ },
+ "Caoba": {
+  "familia": "Obra",
+  "tonos": [
+   "#2B1709",
+   "#402C20",
+   "#7E4C2D",
+   "#BF8461"
+  ]
+ },
+ "Madera de portón": {
+  "familia": "Obra",
+  "tonos": [
+   "#5D3D30",
+   "#7F5747",
+   "#9B6E5B",
+   "#AC806D"
+  ]
+ },
+ "Corteza cálida": {
+  "familia": "Obra",
+  "tonos": [
+   "#2C2210",
+   "#5A4024",
+   "#A9804A",
+   "#E8C078"
+  ]
+ },
+ "Corteza gris": {
+  "familia": "Obra",
+  "tonos": [
+   "#292517",
+   "#4F432E",
+   "#927A54",
+   "#EFCC88"
+  ]
+ },
+ "Piedra rosada": {
+  "familia": "Obra",
+  "tonos": [
+   "#A07A62",
+   "#BE9276",
+   "#EBC09A",
+   "#F6D4B0"
+  ]
+ },
+ "Rosa buganvilla": {
+  "familia": "Obra",
+  "tonos": [
+   "#AA3C6C",
+   "#CE5181",
+   "#F2709C",
+   "#F7ADB6"
+  ]
+ },
+ "Rosa palo": {
+  "familia": "Obra",
+  "tonos": [
+   "#AD8182",
+   "#D29E98",
+   "#F6BFB2",
+   "#F9D3C2"
+  ]
+ },
+ "Coral": {
+  "familia": "Obra",
+  "tonos": [
+   "#B6463C",
+   "#DC5D4E",
+   "#FF7D68",
+   "#FFB29E"
+  ]
+ },
+ "Granate": {
+  "familia": "Obra",
+  "tonos": [
+   "#731824",
+   "#932732",
+   "#B8404A",
+   "#D49F94"
+  ]
+ },
+ "Mostaza": {
+  "familia": "Obra",
+  "tonos": [
+   "#986910",
+   "#BB831B",
+   "#E0A52F",
+   "#EBC58E"
+  ]
+ },
+ "Melocotón": {
+  "familia": "Obra",
+  "tonos": [
+   "#B6825B",
+   "#DC9F6F",
+   "#FFC08A",
+   "#FFD4AD"
+  ]
+ },
+ "Verde menta": {
+  "familia": "Obra",
+  "tonos": [
+   "#669F93",
+   "#84BEA9",
+   "#A9DEC2",
+   "#CDE6CC"
+  ]
+ },
+ "Verde oliva": {
+  "familia": "Obra",
+  "tonos": [
+   "#616A28",
+   "#7E8437",
+   "#A3A650",
+   "#CAC695"
+  ]
+ },
+ "Turquesa": {
+  "familia": "Obra",
+  "tonos": [
+   "#198589",
+   "#2AA29F",
+   "#45C3B9",
+   "#A7D5C6"
+  ]
+ },
+ "Verde mar": {
+  "familia": "Obra",
+  "tonos": [
+   "#0C6163",
+   "#187A78",
+   "#2F9C93",
+   "#A3C0B1"
+  ]
+ },
+ "Azul cielo": {
+  "familia": "Obra",
+  "tonos": [
+   "#4987C3",
+   "#63A4D9",
+   "#86C5EE",
+   "#BCD7E8"
+  ]
+ },
+ "Azul cobalto": {
+  "familia": "Obra",
+  "tonos": [
+   "#0C3FA8",
+   "#1854BF",
+   "#2F74D6",
+   "#A3AFD8"
+  ]
+ },
+ "Añil": {
+  "familia": "Obra",
+  "tonos": [
+   "#1D2E95",
+   "#2F41AB",
+   "#4B5FC4",
+   "#A9A7CD"
+  ]
+ },
+ "Lila": {
+  "familia": "Obra",
+  "tonos": [
+   "#7A6ABA",
+   "#9A84D0",
+   "#BFA6E6",
+   "#D8C6E3"
+  ]
+ },
+ "Violeta": {
+  "familia": "Obra",
+  "tonos": [
+   "#4F3499",
+   "#6948B0",
+   "#8D66C8",
+   "#BFAACF"
+  ]
+ },
+ "Gris piedra": {
+  "familia": "Obra",
+  "tonos": [
+   "#74777C",
+   "#949292",
+   "#B9B4AC",
+   "#D5CDBF"
+  ]
+ },
+ "Carbón": {
+  "familia": "Obra",
+  "tonos": [
+   "#1D202F",
+   "#2E313F",
+   "#4A4C58",
+   "#A9A298"
+  ]
+ },
+ "Cielo alpino": {
+  "familia": "Obra",
+  "tonos": [
+   "#05619C",
+   "#0E7AB3",
+   "#219CCB",
+   "#A2C0D1"
+  ]
+ },
+ "Cielo de mañana": {
+  "familia": "Obra",
+  "tonos": [
+   "#5889B2",
+   "#74A6C9",
+   "#98C7DF",
+   "#C4D8DE"
+  ]
+ },
+ "Bruma azul": {
+  "familia": "Obra",
+  "tonos": [
+   "#7F9DBA",
+   "#A0BCD0",
+   "#C5DCE6",
+   "#DCE4E3"
+  ]
+ },
+ "Azul de sombra": {
+  "familia": "Obra",
+  "tonos": [
+   "#2A5578",
+   "#3F6D8E",
+   "#5E8EA8",
+   "#AEBABC"
+  ]
+ },
+ "Noche azul": {
+  "familia": "Obra",
+  "tonos": [
+   "#16274E",
+   "#253961",
+   "#3F557C",
+   "#A6A4A6"
+  ]
+ },
+ "Niebla": {
+  "familia": "Obra",
+  "tonos": [
+   "#646F81",
+   "#828A97",
+   "#A7ACB1",
+   "#CCC9C1"
+  ]
+ },
+ "Atardecer": {
+  "familia": "Obra",
+  "tonos": [
+   "#8D4534",
+   "#AF5C44",
+   "#D47C5E",
+   "#E4B29A"
+  ]
+ },
+ "Trigo": {
+  "familia": "Obra",
+  "tonos": [
+   "#8E7912",
+   "#B0951D",
+   "#D5B732",
+   "#E5CF8E"
+  ]
+ },
+ "Durazno": {
+  "familia": "Obra",
+  "tonos": [
+   "#9F6245",
+   "#C37B57",
+   "#E79D72",
+   "#F0C1A2"
+  ]
+ },
+ "Luz de vela": {
+  "familia": "Obra",
+  "tonos": [
+   "#A88471",
+   "#CCA186",
+   "#F0C2A1",
+   "#F5D5B8"
+  ]
+ },
+ "Crema cálida": {
+  "familia": "Obra",
+  "tonos": [
+   "#AEA39A",
+   "#D3C2B1",
+   "#F7E2C9",
+   "#FAE8D0"
+  ]
+ },
+ "Madera dorada": {
+  "familia": "Obra",
+  "tonos": [
+   "#6C5748",
+   "#8B705B",
+   "#B09176",
+   "#D0BBA3"
+  ]
+ },
+ "Lavanda clara": {
+  "familia": "Obra",
+  "tonos": [
+   "#8084AF",
+   "#A1A1C5",
+   "#C6C2DC",
+   "#DCD5DC"
+  ]
+ },
+ "Lavanda": {
+  "familia": "Obra",
+  "tonos": [
+   "#6A689C",
+   "#8882B3",
+   "#ADA4CB",
+   "#CFC4D1"
+  ]
+ },
+ "Violeta tarde": {
+  "familia": "Obra",
+  "tonos": [
+   "#3C397C",
+   "#544E92",
+   "#766DAC",
+   "#B6ACBF"
+  ]
+ },
+ "Violeta noche": {
+  "familia": "Obra",
+  "tonos": [
+   "#2F2367",
+   "#44347C",
+   "#645097",
+   "#B0A3B3"
+  ]
+ },
+ "Nieve lila": {
+  "familia": "Obra",
+  "tonos": [
+   "#B1B9D1",
+   "#D6D8E7",
+   "#FAF7FA",
+   "#FCF6F0"
+  ]
+ },
+ "Luz de claro": {
+  "familia": "Obra",
+  "tonos": [
+   "#CEC981",
+   "#E4DC90",
+   "#F4EFAE",
+   "#FEFDDB"
+  ]
+ },
+ "Tronco rojizo": {
+  "familia": "Obra",
+  "tonos": [
+   "#4A2118",
+   "#6A3322",
+   "#A35A34",
+   "#D9925C"
+  ]
+ },
+ "Índigo de selva": {
+  "familia": "Obra",
+  "tonos": [
+   "#3B3A66",
+   "#54558A",
+   "#7C7FC0",
+   "#B4B9EA"
+  ]
+ },
+ "Naranja rana": {
+  "familia": "Obra",
+  "tonos": [
+   "#B5641C",
+   "#D9822A",
+   "#F6A63A",
+   "#FFD98A"
+  ]
+ },
+ "Amarillo caracol": {
+  "familia": "Obra",
+  "tonos": [
+   "#7D5A1F",
+   "#B07F2E",
+   "#DDB64C",
+   "#F8E58A"
+  ]
+ },
+ "Concha dorada": {
+  "familia": "Obra",
+  "tonos": [
+   "#6B3F18",
+   "#A0662A",
+   "#D8973A",
+   "#FAD76A"
+  ]
+ },
+ "Pardo oso": {
+  "familia": "Obra",
+  "tonos": [
+   "#4A2B1C",
+   "#6B4028",
+   "#96633E",
+   "#D09A68"
+  ]
+ },
+ "Zorro": {
+  "familia": "Obra",
+  "tonos": [
+   "#8E3A18",
+   "#C05A24",
+   "#EE7E35",
+   "#FFBE80"
+  ]
+ },
+ "Gris luna": {
+  "familia": "Obra",
+  "tonos": [
+   "#3E4A66",
+   "#5D6C8C",
+   "#8FA0BE",
+   "#D5DEEE"
+  ]
+ },
+ "Teja roja": {
+  "familia": "Tejas",
+  "tonos": [
+   "#63301F",
+   "#A0553A",
+   "#E08F6C",
+   "#F2BFA0"
+  ]
+ },
+ "Teja vieja": {
+  "familia": "Tejas",
+  "tonos": [
+   "#4A281A",
+   "#7F4B32",
+   "#D1805B",
+   "#F6AF88"
+  ]
+ },
+ "Teja miel": {
+  "familia": "Tejas",
+  "tonos": [
+   "#A3713A",
+   "#C78C4C",
+   "#EBAE66",
+   "#F2CA9D"
+  ]
+ },
+ "Teja verde vidriada": {
+  "familia": "Tejas",
+  "tonos": [
+   "#206740",
+   "#328151",
+   "#4FA36C",
+   "#AAC49F"
+  ]
+ },
+ "Teja azul vidriada": {
+  "familia": "Tejas",
+  "tonos": [
+   "#16489C",
+   "#255FB3",
+   "#3F7FCB",
+   "#A6B3D1"
+  ]
+ },
+ "Teja pizarra": {
+  "familia": "Tejas",
+  "tonos": [
+   "#4A5673",
+   "#646F88",
+   "#8790A3",
+   "#BDBBBA"
+  ]
+ },
+ "Follaje lima": {
+  "familia": "Hojas",
+  "tonos": [
+   "#6E8C1F",
+   "#A0B72C",
+   "#EEF25B",
+   "#FBFD90"
+  ]
+ },
+ "Follaje fresco": {
+  "familia": "Hojas",
+  "tonos": [
+   "#56751A",
+   "#648523",
+   "#809A2D",
+   "#C5D532"
+  ]
+ },
+ "Follaje bosque": {
+  "familia": "Hojas",
+  "tonos": [
+   "#2C4F12",
+   "#436B1E",
+   "#8CAA3C",
+   "#D2E57A"
+  ]
+ },
+ "Follaje banano": {
+  "familia": "Hojas",
+  "tonos": [
+   "#375A0E",
+   "#5F8A1B",
+   "#9DC32D",
+   "#CEE572"
+  ]
+ },
+ "Follaje cocotero": {
+  "familia": "Hojas",
+  "tonos": [
+   "#1D4024",
+   "#3A5F36",
+   "#95AE48",
+   "#CBDB76"
+  ]
+ },
+ "Follaje lejano": {
+  "familia": "Hojas",
+  "tonos": [
+   "#22533C",
+   "#497545",
+   "#8DB464",
+   "#ADD37F"
+  ]
+ },
+ "Follaje en sombra": {
+  "familia": "Hojas",
+  "tonos": [
+   "#1E3904",
+   "#33560A",
+   "#7F9A16",
+   "#C4CF4A"
+  ]
+ },
+ "Musgo": {
+  "familia": "Hojas",
+  "tonos": [
+   "#303312",
+   "#45471B",
+   "#7A7421",
+   "#CEBA48"
+  ]
+ },
+ "Arce naranja": {
+  "familia": "Hojas",
+  "tonos": [
+   "#9B3611",
+   "#C24C16",
+   "#EB7521",
+   "#FBAF45"
+  ]
+ },
+ "Arce rojo": {
+  "familia": "Hojas",
+  "tonos": [
+   "#5E321D",
+   "#983D17",
+   "#D0592A",
+   "#F18D43"
+  ]
+ },
+ "Otoño amarillo": {
+  "familia": "Hojas",
+  "tonos": [
+   "#D98819",
+   "#E69C27",
+   "#FBD952",
+   "#FCE46F"
+  ]
+ },
+ "Hoja seca": {
+  "familia": "Hojas",
+  "tonos": [
+   "#563810",
+   "#AD751A",
+   "#BF8837",
+   "#C89650"
+  ]
+ },
+ "Follaje granate": {
+  "familia": "Hojas",
+  "tonos": [
+   "#65131A",
+   "#86232C",
+   "#C2454A",
+   "#D9A482"
+  ]
+ },
+ "Follaje ciruelo": {
+  "familia": "Hojas",
+  "tonos": [
+   "#481F4B",
+   "#653265",
+   "#9A5A8E",
+   "#C4AAA1"
+  ]
+ },
+ "Follaje eucalipto": {
+  "familia": "Hojas",
+  "tonos": [
+   "#406765",
+   "#5C8682",
+   "#8FC4AE",
+   "#BFD9B4"
+  ]
+ },
+ "Follaje olivo": {
+  "familia": "Hojas",
+  "tonos": [
+   "#5A634E",
+   "#7A8169",
+   "#B4BE92",
+   "#D1D6A3"
+  ]
+ },
+ "Prado alpino": {
+  "familia": "Hojas",
+  "tonos": [
+   "#44601E",
+   "#617F31",
+   "#95BB50",
+   "#C1D484"
+  ]
+ },
+ "Prado dorado": {
+  "familia": "Hojas",
+  "tonos": [
+   "#766F16",
+   "#998E27",
+   "#D9CE43",
+   "#E6DF80"
+  ]
+ },
+ "Abeto": {
+  "familia": "Hojas",
+  "tonos": [
+   "#0A3623",
+   "#184E38",
+   "#347F58",
+   "#A2B787"
+  ]
+ },
+ "Abeto profundo": {
+  "familia": "Hojas",
+  "tonos": [
+   "#061711",
+   "#112821",
+   "#2A4C3B",
+   "#A1A67E"
+  ]
+ },
+ "Salvia pálida": {
+  "familia": "Hojas",
+  "tonos": [
+   "#656B4F",
+   "#878A6A",
+   "#C3C993",
+   "#D9DCA4"
+  ]
+ },
+ "Selva sol": {
+  "familia": "Hojas",
+  "tonos": [
+   "#9DBA54",
+   "#C6D264",
+   "#E9F08A",
+   "#FEFDDB"
+  ]
+ },
+ "Selva tierna": {
+  "familia": "Hojas",
+  "tonos": [
+   "#5D8A3E",
+   "#7EA84A",
+   "#A9C85C",
+   "#E0EC94"
+  ]
+ },
+ "Selva hoja": {
+  "familia": "Hojas",
+  "tonos": [
+   "#2F5D40",
+   "#4F8048",
+   "#689A49",
+   "#B8D063"
+  ]
+ },
+ "Selva jade": {
+  "familia": "Hojas",
+  "tonos": [
+   "#14533F",
+   "#2D7A5C",
+   "#4FA27E",
+   "#B1D9A0"
+  ]
+ },
+ "Selva turquesa": {
+  "familia": "Hojas",
+  "tonos": [
+   "#12504F",
+   "#256B62",
+   "#40A99A",
+   "#A8E0B4"
+  ]
+ },
+ "Selva honda": {
+  "familia": "Hojas",
+  "tonos": [
+   "#0C2E2C",
+   "#184F4B",
+   "#256B55",
+   "#6FA86A"
+  ]
+ },
+ "Selva noche": {
+  "familia": "Hojas",
+  "tonos": [
+   "#061F24",
+   "#0B3543",
+   "#154E5B",
+   "#3F8A86"
+  ]
+ },
+ "Menta de claro": {
+  "familia": "Hojas",
+  "tonos": [
+   "#54A0A0",
+   "#75C2A2",
+   "#ABEDC3",
+   "#E4FBE0"
+  ]
+ },
+ "Trigo tierno": {
+  "familia": "Hojas",
+  "tonos": [
+   "#7EA057",
+   "#AEC77A",
+   "#D1DE92",
+   "#F0F1D3"
+  ]
+ },
+ "Flor de cerezo": {
+  "familia": "Flores",
+  "tonos": [
+   "#C2877F",
+   "#E6AC9C",
+   "#F5CDBE",
+   "#FDE8DD"
+  ]
+ },
+ "Flor rosa pálido": {
+  "familia": "Flores",
+  "tonos": [
+   "#A6797E",
+   "#D8A6AB",
+   "#F1C9C9",
+   "#FDE9E8"
+  ]
+ },
+ "Flor blanca": {
+  "familia": "Flores",
+  "tonos": [
+   "#A2A888",
+   "#CECCAD",
+   "#F8F6E0",
+   "#FEFEEE"
+  ]
+ },
+ "Flor de hibisco": {
+  "familia": "Flores",
+  "tonos": [
+   "#C22616",
+   "#E64735",
+   "#F1614D",
+   "#FB7963"
+  ]
+ },
+ "Flor coral": {
+  "familia": "Flores",
+  "tonos": [
+   "#9C5227",
+   "#C26834",
+   "#E28548",
+   "#F59D61"
+  ]
+ },
+ "Rosa nenúfar": {
+  "familia": "Flores",
+  "tonos": [
+   "#B8566A",
+   "#DC7C84",
+   "#F5A7A0",
+   "#FFE0D4"
+  ]
+ },
+ "Flor de buganvilla": {
+  "familia": "Flores",
+  "tonos": [
+   "#AC2358",
+   "#D13677",
+   "#EE4F9A",
+   "#F4A6BE"
+  ]
+ },
+ "Flor fucsia": {
+  "familia": "Flores",
+  "tonos": [
+   "#98154E",
+   "#BB256B",
+   "#D83A8C",
+   "#E7A1B7"
+  ]
+ },
+ "Flor de jacaranda": {
+  "familia": "Flores",
+  "tonos": [
+   "#6A4E9A",
+   "#896AC1",
+   "#A48BEA",
+   "#CABBEC"
+  ]
+ },
+ "Flor de lavanda": {
+  "familia": "Flores",
+  "tonos": [
+   "#856CA1",
+   "#A68DC8",
+   "#C3B2F2",
+   "#DACEF1"
+  ]
+ },
+ "Flor de hortensia": {
+  "familia": "Flores",
+  "tonos": [
+   "#4B649F",
+   "#6684C6",
+   "#7FA8F0",
+   "#B9C9F0"
+  ]
+ },
+ "Flor de guayacán": {
+  "familia": "Flores",
+  "tonos": [
+   "#BC8A15",
+   "#E2AE25",
+   "#FFD63A",
+   "#FFE39C"
+  ]
+ },
+ "Flor de flamboyán": {
+  "familia": "Flores",
+  "tonos": [
+   "#BC3510",
+   "#E24D1F",
+   "#FF6A32",
+   "#FFAE9B"
+  ]
+ },
+ "Flor melocotón": {
+  "familia": "Flores",
+  "tonos": [
+   "#BC7F5D",
+   "#E2A27D",
+   "#FFC9A0",
+   "#FFDBC1"
+  ]
+ },
+ "Flor crema": {
+  "familia": "Flores",
+  "tonos": [
+   "#BCA078",
+   "#E2C69C",
+   "#FFF0C2",
+   "#FFF3D4"
+  ]
+ }
+}

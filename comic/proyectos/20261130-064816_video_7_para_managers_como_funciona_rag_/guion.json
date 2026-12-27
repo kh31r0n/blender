@@ -1,0 +1,1177 @@
+{
+ "estilo": "tecnico",
+ "titulo": "RAG en el Mundo Real: Control de Costes y Citas",
+ "sinopsis": "Descubre cómo la arquitectura Company Brain soluciona los problemas de los RAG tradicionales: presupuestos descontrolados y alucinaciones, mediante procesamiento local, compuertas de aprobación y verificación por código.",
+ "objeto": {
+  "nombre": "Arquitectura Company Brain",
+  "alto": 1.2
+ },
+ "suelo": "cemento",
+ "tema": "cobalto",
+ "piezas": [
+  {
+   "id": "peana_docs",
+   "nombre": "Peana Documentos",
+   "forma": "peana",
+   "x": -0.7515,
+   "y": -0.7705,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul_base",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "ancho": 0.3,
+   "fondo": 0.3,
+   "alto": 0.04
+  },
+  {
+   "id": "docs_in",
+   "nombre": "Manuales Técnicos",
+   "forma": "caja",
+   "x": -0.7515,
+   "y": -0.7705,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "gris_claro",
+   "material": "solido",
+   "detalle": "rayado",
+   "padre": "peana_docs",
+   "bisagra": "ninguna",
+   "ancho": 0.2,
+   "fondo": 0.2,
+   "alto": 0.15
+  },
+  {
+   "id": "peana_ext",
+   "nombre": "Peana Extracción",
+   "forma": "peana",
+   "x": 0.7515,
+   "y": -0.7705,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul_base",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "ancho": 0.4,
+   "fondo": 0.3,
+   "alto": 0.04
+  },
+  {
+   "id": "extractor",
+   "nombre": "Motor de Extracción",
+   "forma": "caja",
+   "x": 0.6515,
+   "y": -0.7705,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "blanco",
+   "material": "solido",
+   "detalle": "nervado",
+   "padre": "peana_ext",
+   "bisagra": "ninguna",
+   "ancho": 0.15,
+   "fondo": 0.2,
+   "alto": 0.2
+  },
+  {
+   "id": "hash_chip",
+   "nombre": "Procesador SHA-256",
+   "forma": "caja",
+   "x": 0.8515,
+   "y": -0.7705,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "naranja",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": "peana_ext",
+   "bisagra": "ninguna",
+   "ancho": 0.1,
+   "fondo": 0.1,
+   "alto": 0.05
+  },
+  {
+   "id": "peana_gate",
+   "nombre": "Peana Compuerta",
+   "forma": "peana",
+   "x": 0.7515,
+   "y": -0.2205,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul_base",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "ancho": 0.4,
+   "fondo": 0.3,
+   "alto": 0.04
+  },
+  {
+   "id": "gate_console",
+   "nombre": "Compuerta de Aprobación",
+   "forma": "caja",
+   "x": 0.6515,
+   "y": -0.2205,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "rojo",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": "peana_gate",
+   "bisagra": "ninguna",
+   "ancho": 0.15,
+   "fondo": 0.2,
+   "alto": 0.15
+  },
+  {
+   "id": "gate_screen",
+   "nombre": "Pantalla Manager",
+   "forma": "panel",
+   "x": 0.8515,
+   "y": -0.2205,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "gris_oscuro",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": "peana_gate",
+   "bisagra": "ninguna",
+   "ancho": 0.15,
+   "alto": 0.15,
+   "grosor": 0.02
+  },
+  {
+   "id": "peana_dbs",
+   "nombre": "Peana Bases de Datos",
+   "forma": "peana",
+   "x": -0.3515,
+   "y": -0.2205,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul_base",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "ancho": 0.6,
+   "fondo": 0.3,
+   "alto": 0.04
+  },
+  {
+   "id": "db_qdrant",
+   "nombre": "Base Vectorial Qdrant",
+   "forma": "cilindro",
+   "x": -0.5515,
+   "y": -0.2205,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "naranja",
+   "material": "solido",
+   "detalle": "nervado",
+   "padre": "peana_dbs",
+   "bisagra": "ninguna",
+   "radio": 0.08,
+   "alto": 0.2
+  },
+  {
+   "id": "db_memgraph",
+   "nombre": "Grafo Memgraph",
+   "forma": "caja",
+   "x": -0.3515,
+   "y": -0.2205,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul",
+   "material": "solido",
+   "detalle": "rejilla",
+   "padre": "peana_dbs",
+   "bisagra": "ninguna",
+   "ancho": 0.15,
+   "fondo": 0.15,
+   "alto": 0.2
+  },
+  {
+   "id": "db_postgres",
+   "nombre": "Catálogo Postgres",
+   "forma": "cilindro",
+   "x": -0.1515,
+   "y": -0.2205,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "blanco",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": "peana_dbs",
+   "bisagra": "ninguna",
+   "radio": 0.08,
+   "alto": 0.2
+  },
+  {
+   "id": "peana_llm",
+   "nombre": "Peana Generación",
+   "forma": "peana",
+   "x": -0.7515,
+   "y": 0.7705,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul_base",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "ancho": 0.5,
+   "fondo": 0.3,
+   "alto": 0.04
+  },
+  {
+   "id": "llm_core",
+   "nombre": "Motor LLM Local",
+   "forma": "cerebro",
+   "x": -0.8515,
+   "y": 0.7705,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "naranja",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": "peana_llm",
+   "bisagra": "ninguna",
+   "radio": 0.1
+  },
+  {
+   "id": "verifier",
+   "nombre": "Aduana de Verificación",
+   "forma": "caja",
+   "x": -0.6015,
+   "y": 0.7705,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "blanco",
+   "material": "solido",
+   "detalle": "perforado",
+   "padre": "peana_llm",
+   "bisagra": "ninguna",
+   "ancho": 0.15,
+   "fondo": 0.15,
+   "alto": 0.2
+  },
+  {
+   "id": "peana_out",
+   "nombre": "Peana Respuesta",
+   "forma": "peana",
+   "x": 0.7515,
+   "y": 0.7705,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "azul_base",
+   "material": "solido",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "ancho": 0.4,
+   "fondo": 0.3,
+   "alto": 0.04
+  },
+  {
+   "id": "out_screen",
+   "nombre": "Respuesta Auditable",
+   "forma": "panel",
+   "x": 0.7515,
+   "y": 0.7705,
+   "z": 0.0408,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "cian",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": "peana_out",
+   "bisagra": "ninguna",
+   "ancho": 0.3,
+   "alto": 0.2,
+   "grosor": 0.02
+  },
+  {
+   "id": "tubo_1",
+   "nombre": "Conexión Docs-Extractor",
+   "forma": "manguera",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "hielo",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "radio": 0.02,
+   "camino": [
+    [
+     -0.5755,
+     -0.7705,
+     0.052
+    ],
+    [
+     0.5255,
+     -0.7705,
+     0.052
+    ]
+   ]
+  },
+  {
+   "id": "tubo_2",
+   "nombre": "Conexión Extractor-Compuerta",
+   "forma": "manguera",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "hielo",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "radio": 0.02,
+   "camino": [
+    [
+     0.6515,
+     -0.5945,
+     0.052
+    ],
+    [
+     0.6515,
+     -0.3965,
+     0.052
+    ]
+   ]
+  },
+  {
+   "id": "tubo_3",
+   "nombre": "Conexión Compuerta-DBs",
+   "forma": "manguera",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "hielo",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "radio": 0.02,
+   "camino": [
+    [
+     0.5315,
+     -0.2205,
+     0.052
+    ],
+    [
+     0.0385,
+     -0.2205,
+     0.052
+    ],
+    [
+     0.0385,
+     0.0295,
+     0.052
+    ],
+    [
+     -0.3515,
+     0.0295,
+     0.052
+    ],
+    [
+     -0.3515,
+     -0.0505,
+     0.052
+    ]
+   ]
+  },
+  {
+   "id": "tubo_4",
+   "nombre": "Conexión DBs-LLM",
+   "forma": "manguera",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "hielo",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "radio": 0.02,
+   "camino": [
+    [
+     -0.6715,
+     -0.2205,
+     0.052
+    ],
+    [
+     -0.8515,
+     -0.2205,
+     0.052
+    ],
+    [
+     -0.8515,
+     0.6005,
+     0.052
+    ]
+   ]
+  },
+  {
+   "id": "tubo_5",
+   "nombre": "Conexión Aduana-Respuesta",
+   "forma": "manguera",
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0,
+   "rot_x": 0.0,
+   "rot_y": 0.0,
+   "rot_z": 0.0,
+   "color": "hielo",
+   "material": "transparente",
+   "detalle": "liso",
+   "padre": null,
+   "bisagra": "ninguna",
+   "radio": 0.02,
+   "camino": [
+    [
+     -0.4755,
+     0.7705,
+     0.052
+    ],
+    [
+     0.5255,
+     0.7705,
+     0.052
+    ]
+   ]
+  }
+ ],
+ "accesorios": [],
+ "escenas": [
+  {
+   "id": 1,
+   "descripcion": "Introducción al problema con los manuales de la empresa.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "¿Por qué tu IA corporativa te da facturas sorpresa y se inventa datos?",
+     "emocion": "misterioso"
+    },
+    {
+     "quien": "narrador",
+     "texto": "Un RAG de juguete sube miles de manuales a ciegas. Company Brain lo cambia todo.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [
+    "peana_docs",
+    "docs_in"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "docs_in"
+   ],
+   "animaciones": [
+    {
+     "pieza": "docs_in",
+     "movimiento": "subir",
+     "inicio": 0,
+     "fin": 0.3,
+     "cantidad": 0.02
+    }
+   ],
+   "efectos": [],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "docs_in",
+    "objetivos": [],
+    "movimiento": "acercar"
+   },
+   "duracion_minima": 6.0,
+   "datos": [
+    {
+     "pieza": "docs_in",
+     "etiqueta": "Manuales",
+     "valor": "37",
+     "hasta": "",
+     "color": "blanco"
+    }
+   ],
+   "paso": 0,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 2,
+   "descripcion": "Extracción local sin coste.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Primero, todo corre en tu máquina local. La extracción y el troceado son gratis.",
+     "emocion": "alegre"
+    }
+   ],
+   "aparecen": [
+    "peana_ext",
+    "extractor",
+    "tubo_1"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "extractor"
+   ],
+   "animaciones": [
+    {
+     "pieza": "extractor",
+     "movimiento": "vibrar",
+     "inicio": 0.2,
+     "fin": 0.8,
+     "cantidad": 0.0
+    }
+   ],
+   "efectos": [
+    {
+     "tipo": "flujo",
+     "pieza": "tubo_1",
+     "momento": 0.2,
+     "duracion": 3.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "extractor",
+    "objetivos": [],
+    "movimiento": "fijo"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 1,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 3,
+   "descripcion": "Huella única para evitar duplicados.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Calcula una huella única. Si un manual ya existe, cuesta cero euros reimportarlo.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [
+    "hash_chip"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "hash_chip"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "rayo",
+     "pieza": "hash_chip",
+     "momento": 0.4,
+     "duracion": 2.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "detalle",
+    "objetivo": "hash_chip",
+    "objetivos": [],
+    "movimiento": "acercar"
+   },
+   "duracion_minima": 5.0,
+   "datos": [],
+   "paso": 1,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 4,
+   "descripcion": "El problema de los RAG normales y la compuerta.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "En un RAG normal, aquí el modelo procesa todo a ciegas y te cobra.",
+     "emocion": "enfadado"
+    }
+   ],
+   "aparecen": [
+    "peana_gate",
+    "gate_console",
+    "tubo_2"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "gate_console"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "alerta",
+     "pieza": "gate_console",
+     "momento": 0.2,
+     "duracion": 3.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "gate_console",
+    "objetivos": [],
+    "movimiento": "alejar"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 2,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 5,
+   "descripcion": "El manager ve el presupuesto antes de gastar.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Company Brain pone una compuerta. El manager ve el presupuesto antes de gastar un céntimo.",
+     "emocion": "alegre"
+    }
+   ],
+   "aparecen": [
+    "gate_screen"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "gate_screen"
+   ],
+   "animaciones": [
+    {
+     "pieza": "gate_screen",
+     "movimiento": "subir",
+     "inicio": 0,
+     "fin": 0.3,
+     "cantidad": 0.02
+    }
+   ],
+   "efectos": [],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "detalle",
+    "objetivo": "gate_screen",
+    "objetivos": [],
+    "movimiento": "fijo"
+   },
+   "duracion_minima": 6.0,
+   "datos": [
+    {
+     "pieza": "gate_screen",
+     "etiqueta": "Coste estimado",
+     "valor": "$19.75",
+     "hasta": "",
+     "color": "blanco"
+    }
+   ],
+   "paso": 2,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 6,
+   "descripcion": "Apagar etapas caras.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Puedes apagar etapas caras, como la corrección del modelo, que se lleva el 65% del coste.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "gate_console"
+   ],
+   "animaciones": [],
+   "efectos": [],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "gate_console",
+    "objetivos": [],
+    "movimiento": "fijo"
+   },
+   "duracion_minima": 6.0,
+   "datos": [
+    {
+     "pieza": "gate_console",
+     "etiqueta": "Corrección LLM",
+     "valor": "65%",
+     "hasta": "0%",
+     "color": "azul"
+    }
+   ],
+   "paso": 2,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 7,
+   "descripcion": "Aprobación y paso a las bases de datos.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "¿Conforme con los 19 dólares? Apruebas y el proceso sigue seguro.",
+     "emocion": "emocionado"
+    }
+   ],
+   "aparecen": [],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "gate_console"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "aprobado",
+     "pieza": "gate_console",
+     "momento": 0.1,
+     "duracion": 2.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "gate_console",
+    "objetivos": [],
+    "movimiento": "alejar"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 2,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 8,
+   "descripcion": "Llegada a Qdrant.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Los datos van a tres bases locales. Qdrant busca por significado puro.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [
+    "peana_dbs",
+    "db_qdrant",
+    "db_memgraph",
+    "db_postgres",
+    "tubo_3"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "db_qdrant"
+   ],
+   "animaciones": [
+    {
+     "pieza": "db_qdrant",
+     "movimiento": "girar",
+     "inicio": 0.2,
+     "fin": 0.8,
+     "cantidad": 1.0
+    }
+   ],
+   "efectos": [
+    {
+     "tipo": "flujo",
+     "pieza": "tubo_3",
+     "momento": 0.5,
+     "duracion": 3.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "detalle",
+    "objetivo": "db_qdrant",
+    "objetivos": [],
+    "movimiento": "acercar"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 3,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 9,
+   "descripcion": "Suelo de similitud contra alucinaciones.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Si la pregunta no está en los manuales, declara 'fuera de corpus' y frena las alucinaciones.",
+     "emocion": "alegre"
+    }
+   ],
+   "aparecen": [],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "db_qdrant"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "rechazo",
+     "pieza": "db_qdrant",
+     "momento": 0.3,
+     "duracion": 3.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "db_qdrant",
+    "objetivos": [],
+    "movimiento": "fijo"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 3,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 10,
+   "descripcion": "Grafo de conceptos en Memgraph.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Memgraph crea un grafo de conceptos. Sabe exactamente qué documentos afirman o rechazan una idea.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "db_memgraph"
+   ],
+   "animaciones": [
+    {
+     "pieza": "db_memgraph",
+     "movimiento": "vibrar",
+     "inicio": 0.1,
+     "fin": 0.9,
+     "cantidad": 0.0
+    }
+   ],
+   "efectos": [
+    {
+     "tipo": "ondas",
+     "pieza": "db_memgraph",
+     "momento": 0.2,
+     "duracion": 4.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "detalle",
+    "objetivo": "db_memgraph",
+    "objetivos": [],
+    "movimiento": "rodear"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 3,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 11,
+   "descripcion": "Catálogo seguro en Postgres.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Y Postgres guarda el catálogo. Si hay un corte, no te cobra dos veces por el mismo trabajo.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [],
+   "desaparecen": [],
+   "rayos_x": [
+    "db_postgres"
+   ],
+   "resaltar": [
+    "db_postgres"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "burbujas",
+     "pieza": "db_postgres",
+     "momento": 0.1,
+     "duracion": 4.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "detalle",
+    "objetivo": "db_postgres",
+    "objetivos": [],
+    "movimiento": "fijo"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 3,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 12,
+   "descripcion": "Generación y verificación de citas.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "El modelo propone una respuesta, pero no te fías a ciegas. Pasa por la aduana de código.",
+     "emocion": "neutral"
+    }
+   ],
+   "aparecen": [
+    "peana_llm",
+    "llm_core",
+    "verifier",
+    "tubo_4"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "llm_core",
+    "verifier"
+   ],
+   "animaciones": [
+    {
+     "pieza": "llm_core",
+     "movimiento": "oscilar",
+     "inicio": 0.2,
+     "fin": 0.8,
+     "cantidad": 10.0
+    }
+   ],
+   "efectos": [
+    {
+     "tipo": "flujo",
+     "pieza": "tubo_4",
+     "momento": 0.1,
+     "duracion": 3.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "medio",
+    "objetivo": "peana_llm",
+    "objetivos": [
+     "llm_core",
+     "verifier"
+    ],
+    "movimiento": "acercar"
+   },
+   "duracion_minima": 6.0,
+   "datos": [],
+   "paso": 4,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 13,
+   "descripcion": "El código descarta citas inventadas.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "El código verifica cada cita contra los textos originales. Si es inventada, la descarta en el acto.",
+     "emocion": "emocionado"
+    }
+   ],
+   "aparecen": [],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "verifier"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "aprobado",
+     "pieza": "verifier",
+     "momento": 0.3,
+     "duracion": 2.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "detalle",
+    "objetivo": "verifier",
+    "objetivos": [],
+    "movimiento": "fijo"
+   },
+   "duracion_minima": 6.0,
+   "datos": [
+    {
+     "pieza": "verifier",
+     "etiqueta": "Citas válidas",
+     "valor": "100%",
+     "hasta": "",
+     "color": "lima"
+    }
+   ],
+   "paso": 5,
+   "ciclo_rapido": false
+  },
+  {
+   "id": 14,
+   "descripcion": "Respuesta final y conclusión.",
+   "lineas": [
+    {
+     "quien": "narrador",
+     "texto": "Respuesta auditable. Presupuesto controlado y citas reales. Así funciona RAG en el mundo real.",
+     "emocion": "alegre"
+    }
+   ],
+   "aparecen": [
+    "peana_out",
+    "out_screen",
+    "tubo_5"
+   ],
+   "desaparecen": [],
+   "rayos_x": [],
+   "resaltar": [
+    "out_screen"
+   ],
+   "animaciones": [],
+   "efectos": [
+    {
+     "tipo": "aprobado",
+     "pieza": "out_screen",
+     "momento": 0.2,
+     "duracion": 3.0
+    },
+    {
+     "tipo": "flujo",
+     "pieza": "tubo_5",
+     "momento": 0.6,
+     "duracion": 3.0
+    }
+   ],
+   "acciones": [],
+   "presentes": [],
+   "camara": {
+    "plano": "general",
+    "objetivo": "peana_out",
+    "objetivos": [],
+    "movimiento": "alejar"
+   },
+   "duracion_minima": 7.0,
+   "datos": [],
+   "paso": 5,
+   "ciclo_rapido": false
+  }
+ ],
+ "personajes": [],
+ "escenarios": [],
+ "caso": "Consultoría de ingeniería que procesa 37 manuales técnicos complejos para un nuevo proyecto sin perder el control del presupuesto ni arriesgarse a datos falsos.",
+ "gancho": {
+  "pregunta": "¿Por qué tu IA corporativa te da facturas sorpresa y se inventa datos?",
+  "texto_pantalla": "¿IA con facturas sorpresa?"
+ },
+ "ciclo": [
+  {
+   "pieza": "extractor",
+   "texto": "Extrae"
+  },
+  {
+   "pieza": "gate_console",
+   "texto": "Presupuesta"
+  },
+  {
+   "pieza": "db_qdrant",
+   "texto": "Almacena"
+  },
+  {
+   "pieza": "llm_core",
+   "texto": "Genera"
+  },
+  {
+   "pieza": "verifier",
+   "texto": "Verifica"
+  }
+ ],
+ "comparativa": {
+  "escena": 14,
+  "titulo": "Dónde se va el coste",
+  "a_etiqueta": "Corrección",
+  "a_valor": 65.0,
+  "b_etiqueta": "Embeddings",
+  "b_valor": 6.0,
+  "resultado": "65 % vs 6 %",
+  "curva_titulo": "Reparto del coste"
+ }
+}

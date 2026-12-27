@@ -1,0 +1,142 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_c61a7e7f8575.wav",
+  "huella": "8c0d2185e687056aff07f9e7188d85548708cdfb",
+  "duracion": 0.93
+ },
+ "texto": "¿Qué?",
+ "transcripcion": "qué",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "qué",
+   "t0": 0.0,
+   "t1": 0.54,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.0,
+   "t1": 0.11,
+   "palabra": 0
+  },
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.11,
+   "t1": 0.54,
+   "palabra": 0
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.11,
+   "C"
+  ],
+  [
+   0.11,
+   0.56,
+   "E"
+  ],
+  [
+   0.56,
+   0.59,
+   "reposo"
+  ],
+  [
+   0.59,
+   0.85,
+   "E"
+  ],
+  [
+   0.85,
+   0.87,
+   "A"
+  ],
+  [
+   0.87,
+   0.88,
+   "E"
+  ],
+  [
+   0.88,
+   0.93,
+   "reposo"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   1691,
+   "C"
+  ],
+  [
+   1693,
+   "E"
+  ],
+  [
+   1695,
+   "E"
+  ],
+  [
+   1697,
+   "E"
+  ],
+  [
+   1699,
+   "E"
+  ],
+  [
+   1701,
+   "E"
+  ],
+  [
+   1703,
+   "E"
+  ],
+  [
+   1705,
+   "E"
+  ],
+  [
+   1707,
+   "E"
+  ],
+  [
+   1709,
+   "E"
+  ],
+  [
+   1711,
+   "reposo"
+  ],
+  [
+   1713,
+   "reposo"
+  ],
+  [
+   1715,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 1692,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "n": 1,
+  "tipo": "medio_corto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "corta",
+  "contra_hombro": "fariseo_alto",
+  "multitud": "poca",
+  "fondo": [
+    "muro"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        250,
+        600,
+        450
+      ],
+      "cara_mitad": [
+        200,
+        250,
+        600,
+        450
+      ],
+      "cara_final": [
+        200,
+        200,
+        600,
+        400
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "girar",
+          "inicio": 0.0,
+          "fin": 0.3,
+          "hacia": "izquierda"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": false,
+      "cara_inicio": [
+        50,
+        730,
+        400,
+        900
+      ],
+      "cara_mitad": [
+        50,
+        730,
+        400,
+        900
+      ],
+      "cara_final": [
+        50,
+        730,
+        400,
+        900
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "perfil_izquierda",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 0.3,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    }
+  ],
+  "frases": [],
+  "descripcion": "El fariseo principal gira la cabeza rápidamente hacia la izquierda.",
+  "_reparto": "a4933387ba79"
+}

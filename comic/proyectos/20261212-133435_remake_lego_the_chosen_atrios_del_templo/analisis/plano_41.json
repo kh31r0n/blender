@@ -1,0 +1,194 @@
+{
+  "n": 41,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "normal",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud",
+    "escalinata"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        350,
+        600,
+        650
+      ],
+      "cara_mitad": [
+        150,
+        450,
+        550,
+        650
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "triste",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 2.29,
+          "fin": 8.53,
+          "hacia": "camara"
+        },
+        {
+          "accion": "girar",
+          "inicio": 9.83,
+          "fin": 11.0,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 11.13,
+          "fin": 18.15,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "caminar",
+          "inicio": 22.11,
+          "fin": 23.6,
+          "hacia": "fondo"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 8.53,
+          "fin": 9.83,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "hombre_tunica_rayas",
+      "emocion": "asustado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 18.29,
+          "fin": 19.87,
+          "hacia": "hombre_tunica_rayas"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 21.41,
+          "fin": 22.11,
+          "hacia": "hombre_tunica_rayas"
+        }
+      ]
+    },
+    {
+      "id": "hombre_tunica_rayas",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "hombre_pelo_rizado",
+      "emocion": "asustado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 20.01,
+          "fin": 21.31,
+          "hacia": "hombre_pelo_rizado"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 109,
+      "quien": "multitud",
+      "emocion": "neutral"
+    },
+    {
+      "i": 110,
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 111,
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 112,
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 113,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 114,
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 115,
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 116,
+      "quien": "jesus",
+      "emocion": "triste"
+    },
+    {
+      "i": 117,
+      "quien": "hombre_pelo_rizado",
+      "emocion": "asustado"
+    },
+    {
+      "i": 118,
+      "quien": "hombre_tunica_rayas",
+      "emocion": "asustado"
+    },
+    {
+      "i": 119,
+      "quien": "hombre_pelo_rizado",
+      "emocion": "asustado"
+    },
+    {
+      "i": 120,
+      "quien": "jesus",
+      "emocion": "triste"
+    }
+  ],
+  "descripcion": "Jesús se lamenta por Jerusalén ante la multitud. Un fariseo lo interrumpe quejándose de que no se le oye. Los discípulos, notando la tensión, deciden que es mejor retirarse y se alejan hacia las puertas del templo.",
+  "_reparto": "a4933387ba79"
+}

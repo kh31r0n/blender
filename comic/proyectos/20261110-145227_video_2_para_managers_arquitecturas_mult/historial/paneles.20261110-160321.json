@@ -1,0 +1,307 @@
+{
+  "origen": "gemini",
+  "paneles": [
+    {
+      "escena": 1,
+      "pieza": "inbox_pantalla",
+      "titular": {
+        "texto": "¿Revisar contratos con IA gigante?",
+        "clave": [
+          "IA",
+          "gigante?"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "contrato_240k.pdf",
+        "items": [
+          {
+            "etiqueta": "Páginas",
+            "valor": "45",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Valor",
+            "valor": "240.000 €",
+            "color": "neutro",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 2,
+      "pieza": "inbox_pantalla",
+      "titular": {
+        "texto": "SE TRAGA UNA PENALIZACIÓN OCULTA",
+        "clave": [
+          "PENALIZACIÓN",
+          "OCULTA"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "cifras",
+        "items": [
+          {
+            "etiqueta": "Tiempo",
+            "valor": "45 s",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Coste",
+            "valor": "1,80 €",
+            "color": "problema",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 3,
+      "pieza": "orch_server",
+      "titular": {
+        "texto": "UNA ARQUITECTURA MULTI-AGENTE",
+        "clave": [
+          "MULTI-AGENTE"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 4,
+      "pieza": "orch_server",
+      "titular": {
+        "texto": "DIVIDE LAS 45 PÁGINAS",
+        "clave": [
+          "DIVIDE"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Bloques manejables",
+        "resultado": "",
+        "items": [
+          {
+            "etiqueta": "Bloque 1",
+            "valor": "15",
+            "color": "bueno",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Bloque 2",
+            "valor": "15",
+            "color": "bueno",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Bloque 3",
+            "valor": "15",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 5,
+      "pieza": "fin_cube",
+      "titular": {
+        "texto": "UN MODELO LIGERO",
+        "clave": [
+          "LIGERO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Coste",
+        "valor": "0,06 €",
+        "hasta": "",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 6,
+      "pieza": "leg_cube",
+      "titular": {
+        "texto": "ANALIZA EN PARALELO",
+        "clave": [
+          "PARALELO"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 7,
+      "pieza": "ops_cube",
+      "titular": {
+        "texto": "VERIFICA EL STOCK",
+        "clave": [
+          "VERIFICA"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 8,
+      "pieza": "fin_cube",
+      "titular": {
+        "texto": "CAE EN PICADO",
+        "clave": [
+          "PICADO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tiempo total",
+        "valor": "45 s",
+        "hasta": "12 s",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 9,
+      "pieza": "leg_cube",
+      "titular": {
+        "texto": "DETECTA UNA CLÁUSULA ABUSIVA",
+        "clave": [
+          "ABUSIVA"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "15",
+        "etiqueta": "Cláusula",
+        "color": "problema"
+      }
+    },
+    {
+      "escena": 10,
+      "pieza": "leg_cube",
+      "titular": {
+        "texto": "NO PAGAS TODO DE NUEVO",
+        "clave": [
+          "NO",
+          "PAGAS"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "anexo_corregido.doc",
+        "items": [
+          {
+            "etiqueta": "Corrección",
+            "valor": "OK",
+            "color": "bueno",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Procesado",
+            "valor": "Solo Legal",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 11,
+      "pieza": "aud_caja",
+      "titular": {
+        "texto": "CONSOLIDA EL DICTAMEN FINAL",
+        "clave": [
+          "CONSOLIDA"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 12,
+      "pieza": "erp_pantalla",
+      "titular": {
+        "texto": "LISTO PARA LA FIRMA",
+        "clave": [
+          "LISTO",
+          "FIRMA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "contrato_final.pdf",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Listo para fir",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 14,
+      "pieza": "peana_erp",
+      "titular": {
+        "texto": "UN 90 % DE AHORRO",
+        "clave": [
+          "90",
+          "%"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Coste por contrato auditado",
+        "resultado": "-90 %",
+        "items": [
+          {
+            "etiqueta": "Un Modelo Gigante",
+            "valor": "1,80 €",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Multi-Agente Modul",
+            "valor": "0,18 €",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    }
+  ]
+}

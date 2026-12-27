@@ -1,0 +1,67 @@
+{
+  "tipo": "parabola",
+  "ancho": 1440,
+  "alto": 2560,
+  "fps": 24,
+  "frames": 1140,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+  },
+  "paleta": {
+    "fondo": "#F4F7F9",
+    "texto": "#1F2A33",
+    "bueno": "#139C98",
+    "problema": "#E5484D",
+    "espera": "#F07F2E",
+    "neutro": "#1F2A33",
+    "tenue": "#C7D2DA",
+    "acento": "#16A9A5"
+  },
+  "icono_flujo": "",
+  "tramos": [],
+  "paneles": [],
+  "parabola": {
+    "gancho": {
+      "inicio": 2,
+      "fin": 96,
+      "texto": "¿Dejarías 99 por 1?",
+      "clave": [
+        "99",
+        "Oveja"
+      ]
+    },
+    "cita": {
+      "inicio": 802,
+      "fin": 1062,
+      "texto": "Les digo que así es también en el cielo: habrá más alegría por un solo pecador que se arrepienta que por noventa y nueve justos que no necesitan arrepentirse.",
+      "ref": "Lucas 15:7",
+      "version": "NVI",
+      "x": 670,
+      "y": 1789,
+      "alto": 185,
+      "fs": 81
+    },
+    "cta": {
+      "inicio": 1071,
+      "fin": 1140,
+      "texto": "Sigue la serie de parábolas"
+    },
+    "colores": {
+      "texto": "#FFFFFF",
+      "clave": "#F6C445",
+      "sombra": "rgba(20,12,4,0.85)",
+      "tarjeta": "rgba(20,12,4,0.78)",
+      "tarjeta_borde": "rgba(246,196,69,0.55)",
+      "ref": "#F6C445"
+    },
+    "seguro": {
+      "arriba": 0.12,
+      "abajo": 0.2,
+      "derecha": 0.16
+    }
+  }
+}

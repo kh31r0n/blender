@@ -1,0 +1,385 @@
+{
+  "descripcion": "Vídeo 6 para Managers: Cómo Funcionan las Bases de Datos Vectoriales (How Vector Databases Work). Explica a un directivo por qué el buscador tradicional por palabras exactas ('Ctrl+F') hace perder horas a los equipos cuando cada persona escribe un problema con palabras distintas, y cómo una Base de Datos Vectorial busca por significado real ahorrando tiempo, detectando duplicados ocultos y frenando respuestas inventadas antes de gastar en el LLM. Diseña una maqueta compacta para formato VERTICAL 9:16 (todas las peanas dentro de x entre -0.75 y 0.75 e y entre -0.75 y 0.75): 1) Bandeja de Consultas y Documentos (peana en x=-0.55, y=-0.55 con módulo de entrada e icono 'documento'), 2) Traductor de Significado / Motor de Embeddings (peana en x=0.55, y=-0.55 con procesador que convierte texto en coordenadas numéricas), 3) Cámara Vectorial 3D tipo Qdrant (peana central en x=0.0, y=0.0 con carcasa transparente en rayos_x y esferas internas separadas en X representando clústeres de significado), 4) Filtro de Umbral y Permisos (peana en x=-0.55, y=0.55 que bloquea con 'rechazo' consultas fuera de umbral o sin permiso antes de llamar al LLM), y 5) Consola de Resultado Relevante al Instante (peana en x=0.55, y=0.55 con pantalla 'panel' fija con bisagra='ninguna' e icono 'aprobado'). Muestra primero cómo falla una búsqueda literal por usar sinónimos, luego cómo el motor de embeddings y la cámara vectorial encuentran el documento exacto en milisegundos y detectan duplicados, cómo el filtro descarta una consulta fuera de tema ahorrando tokens, y cierra con comparativa del tiempo de búsqueda o tasa de acierto. REGLA CRÍTICA DE GEOMETRÍA: NUNCA pongas bisagra ('bisagra': 'ninguna') ni movimiento 'abrir' o 'cerrar' en piezas de forma 'panel'. Si dos piezas comparten peana, sepáralas en el eje X para que no se tapen. No pongas datos sobre carcasas en rayos_x.",
+  "creado": "20261114-061301",
+  "parametros": {
+    "estilo": "tecnico",
+    "tema": "cobalto",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 100.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "caso": "auto",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 0.35,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea"
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "objetos": "01_objetos.v3.blend",
+    "rig": "02_rig.v3.blend",
+    "audio": "tiempos.json",
+    "paneles": "paneles/fotogramas.v2",
+    "subtitulos": "subtitulos/fotogramas",
+    "animacion": "04_animacion.v4.blend",
+    "efectos": "04b_efectos.v4.blend",
+    "previa": "previa/iter_1.v2",
+    "render": "render/animacion.v2.mp4",
+    "vinetas": "render/vinetas.v3",
+    "montaje": "final/final.v2.mp4",
+    "miniatura": "miniaturas/miniaturas.v2",
+    "publicacion": "publicacion/publicacion/publicacion.md"
+  },
+  "historial": [
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-14T06:15:39",
+      "archivo": "guion.json",
+      "escenas": 14,
+      "avisos": [
+        "cintas a z=0.052: tubo_in_emb, tubo_emb_vec, tubo_vec_fil, tubo_fil_out"
+      ]
+    },
+    {
+      "etapa": "detalles",
+      "fecha": "2026-11-14T06:17:16",
+      "archivo": "adornos.json",
+      "adornos": 18,
+      "por_tipo": {
+        "cartel": 5,
+        "rejilla": 2,
+        "franja": 1,
+        "icono": 4,
+        "ranuras": 2,
+        "leds": 1,
+        "barras": 1,
+        "teclado": 1,
+        "pantalla": 1
+      },
+      "carpeta": "detalles"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-14T06:17:36",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 21,
+        "rayos_x": 15,
+        "adornos": 18,
+        "avisos_adornos": [
+          "bandeja: el cartel chocaba con ticket_1; movido a u=0.30 v=0.80, poste +0.12 m",
+          "motor: el cartel chocaba con procesador; movido a u=0.20 v=0.80",
+          "filtro_base: el cartel chocaba con filtro_anillo; movido a u=0.30 v=0.80, poste +0.12 m",
+          "consola_base: el cartel chocaba con pantalla; movido a u=0.80 v=0.80, poste +0.18 m"
+        ],
+        "_segundos": 18.5
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-14T06:17:52",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 22,
+        "piezas": 21,
+        "desvio_max": 0.0,
+        "_segundos": 0.7
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-14T06:20:37",
+      "archivo": "tiempos.json",
+      "duracion": 106.133,
+      "fotogramas": 2547,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-14T06:22:24",
+      "archivo": "paneles/fotogramas",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2547,
+      "segundos": 40.8
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-14T06:23:19",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 56,
+      "fotogramas": 2547,
+      "segundos": 40
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-14T06:23:34",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 2023,
+        "fotogramas": 2547,
+        "cambios_de_sombra": 24,
+        "piezas": 21,
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-14T06:23:35",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 10,
+        "avisos": [],
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-14T06:25:13",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-14T06:30:40",
+      "archivo": "paneles/fotogramas.v2",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2547,
+      "segundos": 40.4
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-14T06:32:19",
+      "archivo": "previa/iter_1.v2",
+      "imagenes": 14
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-14T06:42:24",
+      "archivo": "04_animacion.v2.blend",
+      "informe": {
+        "claves": 2315,
+        "fotogramas": 2547,
+        "cambios_de_sombra": 24,
+        "piezas": 21,
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-14T06:42:25",
+      "archivo": "04b_efectos.v2.blend",
+      "informe": {
+        "efectos": 10,
+        "avisos": [],
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-14T22:19:09",
+      "archivo": "render/animacion.mp4",
+      "vinetas": "render/vinetas.v2",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/vinetas.v2/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/render/animacion.mp4",
+        "fotogramas": 2547,
+        "segundos": 55735.6,
+        "_segundos": 55736.4
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-15T05:51:14",
+      "archivo": "final/final.mp4",
+      "pagina": "final/pagina_comic.png",
+      "gif": "final/animacion.gif",
+      "srt": "final/final.srt"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-15T06:34:41",
+      "archivo": "01_objetos.v2.blend",
+      "informe": {
+        "piezas": 21,
+        "rayos_x": 15,
+        "adornos": 18,
+        "avisos_adornos": [
+          "bandeja: el cartel chocaba con ticket_1; movido a u=0.30 v=0.80, poste +0.12 m",
+          "motor: el cartel chocaba con procesador; movido a u=0.20 v=0.80",
+          "filtro_base: el cartel chocaba con filtro_anillo; movido a u=0.30 v=0.80, poste +0.12 m",
+          "consola_base: el cartel chocaba con pantalla; movido a u=0.80 v=0.60, poste +0.18 m"
+        ],
+        "_segundos": 121.0
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-15T06:36:42",
+      "archivo": "02_rig.v2.blend",
+      "informe": {
+        "huesos": 22,
+        "piezas": 21,
+        "desvio_max": 0.0,
+        "_segundos": 120.8
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-15T06:38:43",
+      "archivo": "04_animacion.v3.blend",
+      "informe": {
+        "claves": 2336,
+        "fotogramas": 2547,
+        "cambios_de_sombra": 24,
+        "piezas": 21,
+        "_segundos": 121.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-15T06:40:44",
+      "archivo": "04b_efectos.v3.blend",
+      "informe": {
+        "efectos": 10,
+        "avisos": [],
+        "_segundos": 121.0
+      }
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-15T06:46:29",
+      "archivo": "01_objetos.v3.blend",
+      "informe": {
+        "piezas": 21,
+        "rayos_x": 15,
+        "adornos": 18,
+        "avisos_adornos": [
+          "bandeja: el cartel chocaba con ticket_1; movido a u=0.30 v=0.80, poste +0.12 m",
+          "motor: el cartel chocaba con procesador; movido a u=0.20 v=0.80",
+          "filtro_base: el cartel chocaba con filtro_anillo; movido a u=0.30 v=0.80, poste +0.12 m",
+          "consola_base: el cartel chocaba con pantalla; movido a u=0.08 v=0.70, poste +0.24 m"
+        ],
+        "_segundos": 120.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-15T06:48:29",
+      "archivo": "02_rig.v3.blend",
+      "informe": {
+        "huesos": 22,
+        "piezas": 21,
+        "desvio_max": 0.0,
+        "_segundos": 120.7
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-15T06:50:30",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 2336,
+        "fotogramas": 2547,
+        "cambios_de_sombra": 24,
+        "piezas": 21,
+        "_segundos": 121.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-15T06:52:31",
+      "archivo": "04b_efectos.v4.blend",
+      "informe": {
+        "efectos": 10,
+        "avisos": [],
+        "_segundos": 121.0
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-15T18:39:41",
+      "archivo": "final/final.v2.mp4",
+      "pagina": "final/pagina_comic.v2.png",
+      "gif": "final/animacion.v2.gif",
+      "srt": "final/final.v2.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-26T08:17:07",
+      "archivo": "miniaturas/miniaturas",
+      "origen": "reglas",
+      "orden": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-26T08:19:40",
+      "archivo": "miniaturas/miniaturas.v2",
+      "origen": "gemini",
+      "orden": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-26T08:23:15",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": []
+    }
+  ],
+  "vinetas": "render/vinetas.v2"
+}

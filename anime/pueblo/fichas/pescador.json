@@ -1,0 +1,9 @@
+{
+  "nombre": "Pescador",
+  "descripcion": "Pescador robusto, de la hoja referencia/pescador_lamina.jpeg",
+  "cara": "pescador",
+  "peinado": "rizado",
+  "barba": true,
+  "colores": {"piel": "Piel curtida", "iris": "Avellana", "pelo": "Pelo pardo", "barba": "Barba parda", "tunica": "Lino ocre", "faja": "Faja parda", "calzon": "Calzón de lana", "cordel": "Cordel", "sandalias": "Cuero crudo"},
+  "sin": []
+}

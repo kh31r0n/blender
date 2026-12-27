@@ -1,0 +1,5 @@
+Por qué el protocolo MCP no va a jubilar a tus APIs 🤖
+
+Descubre cómo el Model Context Protocol envuelve tus APIs para escalar la seguridad en operaciones de IA.
+
+#Ciberseguridad #IA #MCP #API #ArquitecturaTI #CISO

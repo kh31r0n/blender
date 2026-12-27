@@ -1,0 +1,74 @@
+{
+  "origen": "gemini",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "Pierdes horas buscando",
+      "clave": [
+        "Pierdes",
+        "horas"
+      ],
+      "cifra": "500",
+      "etiqueta": "tickets diarios",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "Búsqueda por significado",
+      "clave": [
+        "significado"
+      ],
+      "cifra": "3",
+      "etiqueta": "segundos de búsqueda",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "Adiós al Control F",
+      "clave": [
+        "Adiós"
+      ],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "espera"
+    }
+  ],
+  "ranking": {
+    "orden": [
+      1,
+      3,
+      2
+    ],
+    "notas": [
+      {
+        "variante": 1,
+        "puntuacion": 9,
+        "motivo": "Ataca un punto de dolor operativo directo (pérdida de tiempo) con una métrica de volumen clara que resuena perfectamente en la mentalidad de un directivo.",
+        "mejora": "Aumentar el grosor de la fuente en '500 TICKETS' y ajustar la posición del cartel rojo para no solapar el diagrama central."
+      },
+      {
+        "variante": 3,
+        "puntuacion": 8,
+        "motivo": "Usa una analogía universal y muy visual ('Control F') que genera curiosidad inmediata y es extremadamente rápida de leer en pantallas pequeñas.",
+        "mejora": "Añadir una pequeña etiqueta flotante con una métrica de impacto en negocio (ej. 'Ahorra 10h/semana') para anclar el valor hacia el manager."
+      },
+      {
+        "variante": 2,
+        "puntuacion": 6,
+        "motivo": "El texto principal se centra en una característica técnica ('significado') en lugar del problema, perdiendo el gancho emocional para un perfil de negocio.",
+        "mejora": "Cambiar el color del cartel azul a uno cálido (naranja o rojo) para generar contraste visual con el diagrama y el fondo."
+      }
+    ]
+  },
+  "orden": [
+    1,
+    3,
+    2
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/miniaturas/miniaturas.v2/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/miniaturas/miniaturas.v2/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

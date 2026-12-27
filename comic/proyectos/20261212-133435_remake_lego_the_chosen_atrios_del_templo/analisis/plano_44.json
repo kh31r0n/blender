@@ -1,0 +1,139 @@
+{
+  "n": 44,
+  "tipo": "conjunto",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "normal",
+  "movimiento": "seguir",
+  "intensidad": "marcada",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        300,
+        380,
+        620,
+        540
+      ],
+      "cara_mitad": [],
+      "cara_final": [
+        240,
+        540,
+        410,
+        640
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "frente",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "caminar",
+          "inicio": 0.0,
+          "fin": 6.0,
+          "hacia": "camara"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 6.0,
+          "fin": 8.867,
+          "hacia": "frente"
+        }
+      ]
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "en_foco": true,
+      "cara_inicio": [
+        330,
+        620,
+        690,
+        800
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "caminar",
+          "inicio": 0.0,
+          "fin": 4.0,
+          "hacia": "camara"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 1.47,
+          "fin": 2.17,
+          "hacia": "frente"
+        }
+      ]
+    },
+    {
+      "id": "joven_tunica_amarilla",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        290,
+        210,
+        550,
+        320
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 6.0,
+          "fin": 8.867,
+          "hacia": "frente"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 4.19,
+          "fin": 5.51,
+          "hacia": "frente"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 128,
+      "quien": "hombre_pelo_rizado",
+      "emocion": "neutral"
+    },
+    {
+      "i": 129,
+      "quien": "multitud",
+      "emocion": "neutral"
+    },
+    {
+      "i": 130,
+      "quien": "joven_tunica_amarilla",
+      "emocion": "neutral"
+    },
+    {
+      "i": 131,
+      "quien": "joven_tunica_amarilla",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Jesús y sus discípulos avanzan abriéndose paso entre una multitud muy densa. La cámara los sigue de cerca con movimiento marcado hasta que el grupo se detiene en un espacio más abierto frente a un edificio.",
+  "_reparto": "a4933387ba79"
+}

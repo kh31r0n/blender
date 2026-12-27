@@ -1,0 +1,457 @@
+{
+  "tipo": "subtitulos",
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 1118,
+  "orientacion": "vertical",
+  "paleta": {
+    "fondo": "#1E1408",
+    "texto": "#FFFFFF",
+    "bueno": "#F6C445",
+    "problema": "#E5484D",
+    "espera": "#F07F2E",
+    "neutro": "#FFFFFF",
+    "tenue": "#5A4A35",
+    "acento": "#F6C445"
+  },
+  "icono_flujo": "sobre",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+  },
+  "tramos": [],
+  "paneles": [],
+  "subtitulos": {
+    "fs": 60,
+    "ancho": 842,
+    "x": 502,
+    "y": 1343,
+    "bloques": [
+      {
+        "inicio": 8,
+        "fin": 39,
+        "palabras": [
+          {
+            "t": "Noventa",
+            "f": 9
+          },
+          {
+            "t": "y",
+            "f": 18
+          },
+          {
+            "t": "nueve",
+            "f": 22
+          },
+          {
+            "t": "a",
+            "f": 28
+          },
+          {
+            "t": "salvo...",
+            "f": 31
+          }
+        ]
+      },
+      {
+        "inicio": 40,
+        "fin": 83,
+        "palabras": [
+          {
+            "t": "¿y",
+            "f": 41
+          },
+          {
+            "t": "una",
+            "f": 52
+          },
+          {
+            "t": "sola",
+            "f": 58
+          },
+          {
+            "t": "perdida?",
+            "f": 65
+          }
+        ]
+      },
+      {
+        "inicio": 104,
+        "fin": 144,
+        "palabras": [
+          {
+            "t": "Los",
+            "f": 105
+          },
+          {
+            "t": "religiosos",
+            "f": 109
+          },
+          {
+            "t": "criticaban",
+            "f": 129
+          }
+        ]
+      },
+      {
+        "inicio": 145,
+        "fin": 176,
+        "palabras": [
+          {
+            "t": "a",
+            "f": 146
+          },
+          {
+            "t": "Jesús",
+            "f": 150
+          },
+          {
+            "t": "porque",
+            "f": 158
+          },
+          {
+            "t": "comía",
+            "f": 170
+          }
+        ]
+      },
+      {
+        "inicio": 177,
+        "fin": 221,
+        "palabras": [
+          {
+            "t": "con",
+            "f": 178
+          },
+          {
+            "t": "gente",
+            "f": 182
+          },
+          {
+            "t": "de",
+            "f": 191
+          },
+          {
+            "t": "mala",
+            "f": 195
+          },
+          {
+            "t": "fama.",
+            "f": 204
+          }
+        ]
+      },
+      {
+        "inicio": 226,
+        "fin": 266,
+        "palabras": [
+          {
+            "t": "Mira",
+            "f": 227
+          },
+          {
+            "t": "con",
+            "f": 234
+          },
+          {
+            "t": "quiénes",
+            "f": 238
+          },
+          {
+            "t": "se",
+            "f": 246
+          },
+          {
+            "t": "junta...",
+            "f": 250
+          }
+        ]
+      },
+      {
+        "inicio": 285,
+        "fin": 319,
+        "palabras": [
+          {
+            "t": "Él",
+            "f": 286
+          },
+          {
+            "t": "les",
+            "f": 289
+          },
+          {
+            "t": "respondió:",
+            "f": 292
+          }
+        ]
+      },
+      {
+        "inicio": 320,
+        "fin": 343,
+        "palabras": [
+          {
+            "t": "Si",
+            "f": 321
+          },
+          {
+            "t": "un",
+            "f": 325
+          },
+          {
+            "t": "pastor",
+            "f": 328
+          },
+          {
+            "t": "tiene",
+            "f": 335
+          },
+          {
+            "t": "cien",
+            "f": 342
+          }
+        ]
+      },
+      {
+        "inicio": 344,
+        "fin": 384,
+        "palabras": [
+          {
+            "t": "ovejas",
+            "f": 345
+          },
+          {
+            "t": "y",
+            "f": 356
+          },
+          {
+            "t": "pierde",
+            "f": 364
+          },
+          {
+            "t": "una...",
+            "f": 371
+          }
+        ]
+      },
+      {
+        "inicio": 441,
+        "fin": 461,
+        "palabras": [
+          {
+            "t": "...deja",
+            "f": 442
+          },
+          {
+            "t": "a",
+            "f": 448
+          },
+          {
+            "t": "las",
+            "f": 451
+          },
+          {
+            "t": "noventa",
+            "f": 454
+          }
+        ]
+      },
+      {
+        "inicio": 462,
+        "fin": 491,
+        "palabras": [
+          {
+            "t": "y",
+            "f": 463
+          },
+          {
+            "t": "nueve",
+            "f": 466
+          },
+          {
+            "t": "en",
+            "f": 472
+          },
+          {
+            "t": "el",
+            "f": 475
+          },
+          {
+            "t": "campo,",
+            "f": 478
+          }
+        ]
+      },
+      {
+        "inicio": 492,
+        "fin": 509,
+        "palabras": [
+          {
+            "t": "y",
+            "f": 493
+          },
+          {
+            "t": "va",
+            "f": 496
+          },
+          {
+            "t": "a",
+            "f": 499
+          },
+          {
+            "t": "buscar",
+            "f": 502
+          },
+          {
+            "t": "a",
+            "f": 508
+          }
+        ]
+      },
+      {
+        "inicio": 510,
+        "fin": 527,
+        "palabras": [
+          {
+            "t": "la",
+            "f": 511
+          },
+          {
+            "t": "perdida",
+            "f": 514
+          },
+          {
+            "t": "hasta",
+            "f": 523
+          }
+        ]
+      },
+      {
+        "inicio": 528,
+        "fin": 550,
+        "palabras": [
+          {
+            "t": "encontrarla.",
+            "f": 529
+          }
+        ]
+      },
+      {
+        "inicio": 632,
+        "fin": 668,
+        "palabras": [
+          {
+            "t": "Y",
+            "f": 633
+          },
+          {
+            "t": "al",
+            "f": 639
+          },
+          {
+            "t": "encontrarla,",
+            "f": 643
+          }
+        ]
+      },
+      {
+        "inicio": 669,
+        "fin": 702,
+        "palabras": [
+          {
+            "t": "la",
+            "f": 670
+          },
+          {
+            "t": "pone",
+            "f": 674
+          },
+          {
+            "t": "sobre",
+            "f": 683
+          },
+          {
+            "t": "sus",
+            "f": 692
+          },
+          {
+            "t": "hombros",
+            "f": 696
+          }
+        ]
+      },
+      {
+        "inicio": 703,
+        "fin": 733,
+        "palabras": [
+          {
+            "t": "con",
+            "f": 704
+          },
+          {
+            "t": "gran",
+            "f": 709
+          },
+          {
+            "t": "alegría.",
+            "f": 713
+          }
+        ]
+      },
+      {
+        "inicio": 738,
+        "fin": 782,
+        "palabras": [
+          {
+            "t": "¡Ya",
+            "f": 739
+          },
+          {
+            "t": "estás",
+            "f": 742
+          },
+          {
+            "t": "a",
+            "f": 750
+          },
+          {
+            "t": "salvo,",
+            "f": 753
+          },
+          {
+            "t": "pequeña!",
+            "f": 764
+          }
+        ]
+      },
+      {
+        "inicio": 1048,
+        "fin": 1095,
+        "palabras": [
+          {
+            "t": "Así",
+            "f": 1049
+          },
+          {
+            "t": "de",
+            "f": 1057
+          },
+          {
+            "t": "valioso",
+            "f": 1061
+          },
+          {
+            "t": "eres",
+            "f": 1073
+          },
+          {
+            "t": "tú.",
+            "f": 1081
+          }
+        ]
+      }
+    ]
+  }
+}

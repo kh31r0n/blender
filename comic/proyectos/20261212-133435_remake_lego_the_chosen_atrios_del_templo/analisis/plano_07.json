@@ -1,0 +1,293 @@
+{
+  "n": 7,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "paneo_izquierda",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        350,
+        550,
+        550,
+        680
+      ],
+      "cara_mitad": [
+        300,
+        510,
+        480,
+        620
+      ],
+      "cara_final": [
+        320,
+        450,
+        500,
+        560
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "multitud",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "volverse",
+          "inicio": 0.0,
+          "fin": 2.0,
+          "hacia": "camara"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "multitud"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": false,
+      "cara_inicio": [
+        180,
+        220,
+        300,
+        280
+      ],
+      "cara_mitad": [
+        160,
+        200,
+        280,
+        260
+      ],
+      "cara_final": [
+        180,
+        300,
+        300,
+        360
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": false,
+      "cara_inicio": [
+        180,
+        360,
+        300,
+        420
+      ],
+      "cara_mitad": [
+        170,
+        340,
+        290,
+        400
+      ],
+      "cara_final": [
+        190,
+        410,
+        310,
+        470
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": false,
+      "cara_inicio": [
+        380,
+        10,
+        500,
+        80
+      ],
+      "cara_mitad": [
+        380,
+        0,
+        500,
+        60
+      ],
+      "cara_final": [
+        390,
+        80,
+        510,
+        150
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [
+        350,
+        760,
+        460,
+        830
+      ],
+      "cara_mitad": [
+        320,
+        680,
+        430,
+        750
+      ],
+      "cara_final": [
+        340,
+        760,
+        450,
+        830
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": false,
+      "cara_inicio": [
+        360,
+        890,
+        470,
+        950
+      ],
+      "cara_mitad": [
+        330,
+        870,
+        440,
+        930
+      ],
+      "cara_final": [
+        350,
+        940,
+        460,
+        1000
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 10.367,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 17,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 18,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 19,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 20,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 21,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 22,
+      "quien": "multitud",
+      "emocion": "susurro"
+    }
+  ],
+  "descripcion": "Jesús, inicialmente de espaldas, se gira hacia la multitud para continuar su enseñanza. La cámara realiza un leve paneo para mantenerlo en el centro mientras la multitud lo escucha atentamente.",
+  "_reparto": "a4933387ba79"
+}

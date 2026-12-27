@@ -1,0 +1,52 @@
+{
+  "youtube": {
+    "texto": "A veces nos sentimos como esa única oveja que se alejó del rebaño. (Lucas 15:3-7)\n¿Alguna vez alguien te buscó cuando más lo necesitabas? 👇",
+    "hashtags": [
+      "#Animacion",
+      "#Parabolas",
+      "#Vervux"
+    ],
+    "titulo": "¿Dejarías 99 por 1? 🐑 La oveja perdida #Shorts"
+  },
+  "instagram": {
+    "texto": "¿Dejarías a 99 a salvo para buscar a una sola que se perdió? 🐑\n\nJesús contó esta historia para mostrar que nadie es invisible ni sobra. (Lucas 15:3-7)\n\n¿Qué harías tú en el lugar del pastor? Te leemos en los comentarios 👇",
+    "hashtags": [
+      "#parabolas",
+      "#biblia",
+      "#fe",
+      "#animacion",
+      "#stopmotion",
+      "#oveja",
+      "#reflexion",
+      "#vervux"
+    ]
+  },
+  "tiktok": {
+    "texto": "El pastor no se rinde hasta encontrarla. 🐑 ¿Tú dejarías a las 99?",
+    "hashtags": [
+      "#animacion",
+      "#parabolas",
+      "#reflexion",
+      "#vervux"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿A quién le importa una?",
+    "El pastor que no se rinde",
+    "¿Vales más que 99?",
+    "La oveja que se perdió"
+  ],
+  "revision": {
+    "gancho": 9,
+    "claridad": 8,
+    "bucle": 10,
+    "cambios": [
+      "Escena 2: Asegurar que la transición visual entre la mesa de Jesús y el campo sea fluida para no confundir al espectador.",
+      "Escena 6: Añadir sonido ambiente de fiesta y risas para enfatizar la alegría del rescate."
+    ]
+  },
+  "decisiones": [
+    "YouTube: Marcar 'No es contenido creado para niños'. Aunque es animación apta para todo público, el enfoque es reflexivo y busca interacción en comentarios de una audiencia general.",
+    "TikTok: Activar la etiqueta de 'Contenido generado con IA' debido al uso de voces sintéticas para el narrador y los personajes."
+  ]
+}

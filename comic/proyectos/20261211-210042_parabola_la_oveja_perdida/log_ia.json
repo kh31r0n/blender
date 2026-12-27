@@ -1,0 +1,185 @@
+[
+  {
+    "etapa": "guion",
+    "fecha": "2026-12-11T21:02:20",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 98.0,
+      "tokens_entrada": 6336,
+      "tokens_salida": 3907,
+      "tokens_razonamiento": 5790
+    },
+    "avisos": [
+      "la cita Lucas 15:7 va en RV1909: copia el texto NVI en citas_nvi.json y pon verificado: true"
+    ]
+  },
+  {
+    "etapa": "fidelidad",
+    "fecha": "2026-12-11T21:03:11",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 51.1,
+      "tokens_entrada": 1641,
+      "tokens_salida": 905,
+      "tokens_razonamiento": 3634
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:10:53",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 39.2,
+      "tokens_entrada": 2025,
+      "tokens_salida": 767,
+      "tokens_razonamiento": 2447
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:21:34",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 46.7,
+      "tokens_entrada": 2027,
+      "tokens_salida": 653,
+      "tokens_razonamiento": 3163
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:27:19",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 41.1,
+      "tokens_entrada": 2027,
+      "tokens_salida": 987,
+      "tokens_razonamiento": 1728
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:31:36",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 38.0,
+      "tokens_entrada": 2027,
+      "tokens_salida": 939,
+      "tokens_razonamiento": 2025
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:35:05",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 30.3,
+      "tokens_entrada": 2027,
+      "tokens_salida": 872,
+      "tokens_razonamiento": 2033
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:39:28",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 44.6,
+      "tokens_entrada": 2027,
+      "tokens_salida": 1022,
+      "tokens_razonamiento": 2304
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T21:42:50",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 38.4,
+      "tokens_entrada": 2027,
+      "tokens_salida": 810,
+      "tokens_razonamiento": 2633
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T22:02:12",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 29.9,
+      "tokens_entrada": 2043,
+      "tokens_salida": 742,
+      "tokens_razonamiento": 1774
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T22:07:11",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 57.2,
+      "tokens_entrada": 2043,
+      "tokens_salida": 675,
+      "tokens_razonamiento": 4609
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T22:10:48",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 41.7,
+      "tokens_entrada": 2043,
+      "tokens_salida": 948,
+      "tokens_razonamiento": 2147
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T22:15:21",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 48.6,
+      "tokens_entrada": 2043,
+      "tokens_salida": 722,
+      "tokens_razonamiento": 3660
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-12-12T01:54:06",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 35.3,
+      "tokens_entrada": 2842,
+      "tokens_salida": 560,
+      "tokens_razonamiento": 2379
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-12-12T01:56:24",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 26.7,
+      "tokens_entrada": 2839,
+      "tokens_salida": 580,
+      "tokens_razonamiento": 1315
+    }
+  }
+]

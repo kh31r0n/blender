@@ -1,0 +1,1234 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 9,
+      "fin": 38,
+      "palabras": [
+        {
+          "t": "¿Teme",
+          "f": 10
+        },
+        {
+          "t": "que",
+          "f": 16
+        },
+        {
+          "t": "su",
+          "f": 20
+        },
+        {
+          "t": "nuevo",
+          "f": 23
+        },
+        {
+          "t": "agente",
+          "f": 30
+        }
+      ],
+      "texto": "¿Teme que su nuevo agente"
+    },
+    {
+      "inicio": 39,
+      "fin": 88,
+      "palabras": [
+        {
+          "t": "de",
+          "f": 40
+        },
+        {
+          "t": "IA",
+          "f": 44
+        },
+        {
+          "t": "alucine",
+          "f": 59
+        },
+        {
+          "t": "y",
+          "f": 73
+        },
+        {
+          "t": "funda",
+          "f": 79
+        },
+        {
+          "t": "su",
+          "f": 86
+        }
+      ],
+      "texto": "de IA alucine y funda su"
+    },
+    {
+      "inicio": 89,
+      "fin": 127,
+      "palabras": [
+        {
+          "t": "presupuesto",
+          "f": 90
+        },
+        {
+          "t": "en",
+          "f": 104
+        },
+        {
+          "t": "una",
+          "f": 107
+        },
+        {
+          "t": "noche?",
+          "f": 114
+        }
+      ],
+      "texto": "presupuesto en una noche?"
+    },
+    {
+      "inicio": 153,
+      "fin": 184,
+      "palabras": [
+        {
+          "t": "Para",
+          "f": 154
+        },
+        {
+          "t": "automatizar",
+          "f": 160
+        },
+        {
+          "t": "reembolsos",
+          "f": 176
+        }
+      ],
+      "texto": "Para automatizar reembolsos"
+    },
+    {
+      "inicio": 185,
+      "fin": 213,
+      "palabras": [
+        {
+          "t": "en",
+          "f": 186
+        },
+        {
+          "t": "su",
+          "f": 189
+        },
+        {
+          "t": "tienda",
+          "f": 192
+        },
+        {
+          "t": "online,",
+          "f": 199
+        }
+      ],
+      "texto": "en su tienda online,"
+    },
+    {
+      "inicio": 214,
+      "fin": 235,
+      "palabras": [
+        {
+          "t": "darle",
+          "f": 215
+        },
+        {
+          "t": "acceso",
+          "f": 221
+        },
+        {
+          "t": "total",
+          "f": 231
+        }
+      ],
+      "texto": "darle acceso total"
+    },
+    {
+      "inicio": 236,
+      "fin": 269,
+      "palabras": [
+        {
+          "t": "es",
+          "f": 237
+        },
+        {
+          "t": "quemar",
+          "f": 241
+        },
+        {
+          "t": "el",
+          "f": 247
+        },
+        {
+          "t": "dinero.",
+          "f": 250
+        }
+      ],
+      "texto": "es quemar el dinero."
+    },
+    {
+      "inicio": 273,
+      "fin": 295,
+      "palabras": [
+        {
+          "t": "Necesita",
+          "f": 274
+        },
+        {
+          "t": "cuatro",
+          "f": 287
+        }
+      ],
+      "texto": "Necesita cuatro"
+    },
+    {
+      "inicio": 296,
+      "fin": 333,
+      "palabras": [
+        {
+          "t": "pilares",
+          "f": 297
+        },
+        {
+          "t": "de",
+          "f": 307
+        },
+        {
+          "t": "seguridad.",
+          "f": 311
+        }
+      ],
+      "texto": "pilares de seguridad."
+    },
+    {
+      "inicio": 391,
+      "fin": 405,
+      "palabras": [
+        {
+          "t": "Pilar",
+          "f": 392
+        },
+        {
+          "t": "uno:",
+          "f": 398
+        }
+      ],
+      "texto": "Pilar uno:"
+    },
+    {
+      "inicio": 406,
+      "fin": 436,
+      "palabras": [
+        {
+          "t": "Misión",
+          "f": 407
+        },
+        {
+          "t": "acotada.",
+          "f": 422
+        }
+      ],
+      "texto": "Misión acotada."
+    },
+    {
+      "inicio": 437,
+      "fin": 471,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 438
+        },
+        {
+          "t": "agente",
+          "f": 441
+        },
+        {
+          "t": "tiene",
+          "f": 463
+        },
+        {
+          "t": "un",
+          "f": 470
+        }
+      ],
+      "texto": "El agente tiene un"
+    },
+    {
+      "inicio": 472,
+      "fin": 518,
+      "palabras": [
+        {
+          "t": "único",
+          "f": 473
+        },
+        {
+          "t": "objetivo",
+          "f": 486
+        },
+        {
+          "t": "medible.",
+          "f": 499
+        }
+      ],
+      "texto": "único objetivo medible."
+    },
+    {
+      "inicio": 523,
+      "fin": 556,
+      "palabras": [
+        {
+          "t": "Solo",
+          "f": 524
+        },
+        {
+          "t": "procesa",
+          "f": 530
+        },
+        {
+          "t": "devoluciones",
+          "f": 541
+        }
+      ],
+      "texto": "Solo procesa devoluciones"
+    },
+    {
+      "inicio": 557,
+      "fin": 612,
+      "palabras": [
+        {
+          "t": "menores",
+          "f": 558
+        },
+        {
+          "t": "a",
+          "f": 568
+        },
+        {
+          "t": "500",
+          "f": 572
+        },
+        {
+          "t": "dólares.",
+          "f": 592
+        }
+      ],
+      "texto": "menores a 500 dólares."
+    },
+    {
+      "inicio": 633,
+      "fin": 644,
+      "palabras": [
+        {
+          "t": "Pilar",
+          "f": 634
+        },
+        {
+          "t": "dos:",
+          "f": 640
+        }
+      ],
+      "texto": "Pilar dos:"
+    },
+    {
+      "inicio": 645,
+      "fin": 669,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 646
+        },
+        {
+          "t": "cerebro.",
+          "f": 659
+        }
+      ],
+      "texto": "El cerebro."
+    },
+    {
+      "inicio": 670,
+      "fin": 725,
+      "palabras": [
+        {
+          "t": "Usamos",
+          "f": 671
+        },
+        {
+          "t": "un",
+          "f": 697
+        },
+        {
+          "t": "modelo",
+          "f": 701
+        },
+        {
+          "t": "potente",
+          "f": 711
+        },
+        {
+          "t": "para",
+          "f": 721
+        }
+      ],
+      "texto": "Usamos un modelo potente para"
+    },
+    {
+      "inicio": 726,
+      "fin": 768,
+      "palabras": [
+        {
+          "t": "entender",
+          "f": 727
+        },
+        {
+          "t": "el",
+          "f": 737
+        },
+        {
+          "t": "problema",
+          "f": 741
+        },
+        {
+          "t": "del",
+          "f": 751
+        },
+        {
+          "t": "cliente.",
+          "f": 754
+        }
+      ],
+      "texto": "entender el problema del cliente."
+    },
+    {
+      "inicio": 789,
+      "fin": 810,
+      "palabras": [
+        {
+          "t": "Pero",
+          "f": 790
+        },
+        {
+          "t": "lo",
+          "f": 795
+        },
+        {
+          "t": "anclamos",
+          "f": 798
+        },
+        {
+          "t": "a",
+          "f": 806
+        },
+        {
+          "t": "sus",
+          "f": 809
+        }
+      ],
+      "texto": "Pero lo anclamos a sus"
+    },
+    {
+      "inicio": 811,
+      "fin": 828,
+      "palabras": [
+        {
+          "t": "reglas",
+          "f": 812
+        },
+        {
+          "t": "de",
+          "f": 817
+        },
+        {
+          "t": "negocio.",
+          "f": 820
+        }
+      ],
+      "texto": "reglas de negocio."
+    },
+    {
+      "inicio": 829,
+      "fin": 890,
+      "palabras": [
+        {
+          "t": "Si",
+          "f": 830
+        },
+        {
+          "t": "el",
+          "f": 855
+        },
+        {
+          "t": "pedido",
+          "f": 858
+        },
+        {
+          "t": "ya",
+          "f": 866
+        },
+        {
+          "t": "fue",
+          "f": 869
+        },
+        {
+          "t": "entregado,",
+          "f": 872
+        }
+      ],
+      "texto": "Si el pedido ya fue entregado,"
+    },
+    {
+      "inicio": 891,
+      "fin": 919,
+      "palabras": [
+        {
+          "t": "no",
+          "f": 892
+        },
+        {
+          "t": "hay",
+          "f": 895
+        },
+        {
+          "t": "devolución.",
+          "f": 900
+        }
+      ],
+      "texto": "no hay devolución."
+    },
+    {
+      "inicio": 940,
+      "fin": 961,
+      "palabras": [
+        {
+          "t": "Pilar",
+          "f": 941
+        },
+        {
+          "t": "tres:",
+          "f": 946
+        }
+      ],
+      "texto": "Pilar tres:"
+    },
+    {
+      "inicio": 962,
+      "fin": 1001,
+      "palabras": [
+        {
+          "t": "Permisos",
+          "f": 963
+        },
+        {
+          "t": "mínimos.",
+          "f": 972
+        }
+      ],
+      "texto": "Permisos mínimos."
+    },
+    {
+      "inicio": 1002,
+      "fin": 1028,
+      "palabras": [
+        {
+          "t": "Puede",
+          "f": 1003
+        },
+        {
+          "t": "usar",
+          "f": 1009
+        },
+        {
+          "t": "la",
+          "f": 1015
+        },
+        {
+          "t": "herramienta",
+          "f": 1018
+        }
+      ],
+      "texto": "Puede usar la herramienta"
+    },
+    {
+      "inicio": 1029,
+      "fin": 1071,
+      "palabras": [
+        {
+          "t": "para",
+          "f": 1030
+        },
+        {
+          "t": "leer",
+          "f": 1036
+        },
+        {
+          "t": "la",
+          "f": 1039
+        },
+        {
+          "t": "base",
+          "f": 1042
+        },
+        {
+          "t": "de",
+          "f": 1048
+        },
+        {
+          "t": "pedidos.",
+          "f": 1051
+        }
+      ],
+      "texto": "para leer la base de pedidos."
+    },
+    {
+      "inicio": 1108,
+      "fin": 1134,
+      "palabras": [
+        {
+          "t": "Pero",
+          "f": 1109
+        },
+        {
+          "t": "le",
+          "f": 1116
+        },
+        {
+          "t": "bloqueamos",
+          "f": 1119
+        },
+        {
+          "t": "por",
+          "f": 1133
+        }
+      ],
+      "texto": "Pero le bloqueamos por"
+    },
+    {
+      "inicio": 1135,
+      "fin": 1162,
+      "palabras": [
+        {
+          "t": "completo",
+          "f": 1136
+        },
+        {
+          "t": "el",
+          "f": 1147
+        },
+        {
+          "t": "acceso",
+          "f": 1150
+        },
+        {
+          "t": "a",
+          "f": 1161
+        }
+      ],
+      "texto": "completo el acceso a"
+    },
+    {
+      "inicio": 1163,
+      "fin": 1215,
+      "palabras": [
+        {
+          "t": "nóminas",
+          "f": 1164
+        },
+        {
+          "t": "o",
+          "f": 1175
+        },
+        {
+          "t": "borrado",
+          "f": 1182
+        },
+        {
+          "t": "de",
+          "f": 1192
+        },
+        {
+          "t": "datos.",
+          "f": 1196
+        }
+      ],
+      "texto": "nóminas o borrado de datos."
+    },
+    {
+      "inicio": 1252,
+      "fin": 1278,
+      "palabras": [
+        {
+          "t": "Pilar",
+          "f": 1253
+        },
+        {
+          "t": "cuatro:",
+          "f": 1260
+        }
+      ],
+      "texto": "Pilar cuatro:"
+    },
+    {
+      "inicio": 1279,
+      "fin": 1304,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1280
+        },
+        {
+          "t": "firewall.",
+          "f": 1283
+        }
+      ],
+      "texto": "El firewall."
+    },
+    {
+      "inicio": 1305,
+      "fin": 1332,
+      "palabras": [
+        {
+          "t": "Le",
+          "f": 1306
+        },
+        {
+          "t": "damos",
+          "f": 1309
+        },
+        {
+          "t": "un",
+          "f": 1316
+        },
+        {
+          "t": "límite",
+          "f": 1320
+        },
+        {
+          "t": "de",
+          "f": 1330
+        }
+      ],
+      "texto": "Le damos un límite de"
+    },
+    {
+      "inicio": 1333,
+      "fin": 1357,
+      "palabras": [
+        {
+          "t": "cinco",
+          "f": 1334
+        },
+        {
+          "t": "pasos",
+          "f": 1341
+        },
+        {
+          "t": "por",
+          "f": 1348
+        },
+        {
+          "t": "tarea",
+          "f": 1352
+        }
+      ],
+      "texto": "cinco pasos por tarea"
+    },
+    {
+      "inicio": 1358,
+      "fin": 1392,
+      "palabras": [
+        {
+          "t": "para",
+          "f": 1359
+        },
+        {
+          "t": "evitar",
+          "f": 1366
+        },
+        {
+          "t": "bucles.",
+          "f": 1377
+        }
+      ],
+      "texto": "para evitar bucles."
+    },
+    {
+      "inicio": 1420,
+      "fin": 1452,
+      "palabras": [
+        {
+          "t": "Y",
+          "f": 1421
+        },
+        {
+          "t": "un",
+          "f": 1426
+        },
+        {
+          "t": "panel",
+          "f": 1429
+        },
+        {
+          "t": "de",
+          "f": 1436
+        },
+        {
+          "t": "supervisión",
+          "f": 1440
+        }
+      ],
+      "texto": "Y un panel de supervisión"
+    },
+    {
+      "inicio": 1453,
+      "fin": 1487,
+      "palabras": [
+        {
+          "t": "para",
+          "f": 1454
+        },
+        {
+          "t": "que",
+          "f": 1461
+        },
+        {
+          "t": "un",
+          "f": 1465
+        },
+        {
+          "t": "humano",
+          "f": 1468
+        },
+        {
+          "t": "revise",
+          "f": 1479
+        }
+      ],
+      "texto": "para que un humano revise"
+    },
+    {
+      "inicio": 1488,
+      "fin": 1519,
+      "palabras": [
+        {
+          "t": "los",
+          "f": 1489
+        },
+        {
+          "t": "casos",
+          "f": 1493
+        },
+        {
+          "t": "dudosos.",
+          "f": 1500
+        }
+      ],
+      "texto": "los casos dudosos."
+    },
+    {
+      "inicio": 1564,
+      "fin": 1593,
+      "palabras": [
+        {
+          "t": "Llega",
+          "f": 1565
+        },
+        {
+          "t": "un",
+          "f": 1571
+        },
+        {
+          "t": "reembolso",
+          "f": 1575
+        },
+        {
+          "t": "normal.",
+          "f": 1585
+        }
+      ],
+      "texto": "Llega un reembolso normal."
+    },
+    {
+      "inicio": 1594,
+      "fin": 1625,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1595
+        },
+        {
+          "t": "agente",
+          "f": 1610
+        },
+        {
+          "t": "lee,",
+          "f": 1620
+        }
+      ],
+      "texto": "El agente lee,"
+    },
+    {
+      "inicio": 1626,
+      "fin": 1660,
+      "palabras": [
+        {
+          "t": "aplica",
+          "f": 1627
+        },
+        {
+          "t": "la",
+          "f": 1648
+        },
+        {
+          "t": "regla",
+          "f": 1651
+        },
+        {
+          "t": "y",
+          "f": 1658
+        }
+      ],
+      "texto": "aplica la regla y"
+    },
+    {
+      "inicio": 1661,
+      "fin": 1704,
+      "palabras": [
+        {
+          "t": "aprueba",
+          "f": 1662
+        },
+        {
+          "t": "al",
+          "f": 1678
+        },
+        {
+          "t": "instante.",
+          "f": 1681
+        }
+      ],
+      "texto": "aprueba al instante."
+    },
+    {
+      "inicio": 1732,
+      "fin": 1777,
+      "palabras": [
+        {
+          "t": "Pero",
+          "f": 1733
+        },
+        {
+          "t": "llega",
+          "f": 1739
+        },
+        {
+          "t": "un",
+          "f": 1745
+        },
+        {
+          "t": "caso",
+          "f": 1748
+        },
+        {
+          "t": "extraño.",
+          "f": 1755
+        }
+      ],
+      "texto": "Pero llega un caso extraño."
+    },
+    {
+      "inicio": 1778,
+      "fin": 1815,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1779
+        },
+        {
+          "t": "agente",
+          "f": 1782
+        },
+        {
+          "t": "se",
+          "f": 1792
+        },
+        {
+          "t": "confunde",
+          "f": 1795
+        },
+        {
+          "t": "y",
+          "f": 1805
+        },
+        {
+          "t": "empieza",
+          "f": 1808
+        }
+      ],
+      "texto": "El agente se confunde y empieza"
+    },
+    {
+      "inicio": 1816,
+      "fin": 1849,
+      "palabras": [
+        {
+          "t": "a",
+          "f": 1817
+        },
+        {
+          "t": "pedir",
+          "f": 1821
+        },
+        {
+          "t": "datos",
+          "f": 1827
+        },
+        {
+          "t": "en",
+          "f": 1833
+        },
+        {
+          "t": "bucle.",
+          "f": 1837
+        }
+      ],
+      "texto": "a pedir datos en bucle."
+    },
+    {
+      "inicio": 1900,
+      "fin": 1937,
+      "palabras": [
+        {
+          "t": "En",
+          "f": 1901
+        },
+        {
+          "t": "un",
+          "f": 1904
+        },
+        {
+          "t": "sistema",
+          "f": 1908
+        },
+        {
+          "t": "abierto,",
+          "f": 1919
+        }
+      ],
+      "texto": "En un sistema abierto,"
+    },
+    {
+      "inicio": 1938,
+      "fin": 1959,
+      "palabras": [
+        {
+          "t": "gastaría",
+          "f": 1939
+        },
+        {
+          "t": "miles",
+          "f": 1950
+        },
+        {
+          "t": "de",
+          "f": 1957
+        }
+      ],
+      "texto": "gastaría miles de"
+    },
+    {
+      "inicio": 1960,
+      "fin": 2000,
+      "palabras": [
+        {
+          "t": "dólares",
+          "f": 1961
+        },
+        {
+          "t": "en",
+          "f": 1973
+        },
+        {
+          "t": "la",
+          "f": 1976
+        },
+        {
+          "t": "nube.",
+          "f": 1980
+        }
+      ],
+      "texto": "dólares en la nube."
+    },
+    {
+      "inicio": 2001,
+      "fin": 2048,
+      "palabras": [
+        {
+          "t": "Aquí,",
+          "f": 2002
+        },
+        {
+          "t": "el",
+          "f": 2015
+        },
+        {
+          "t": "firewall",
+          "f": 2019
+        },
+        {
+          "t": "lo",
+          "f": 2030
+        },
+        {
+          "t": "corta.",
+          "f": 2034
+        }
+      ],
+      "texto": "Aquí, el firewall lo corta."
+    },
+    {
+      "inicio": 2092,
+      "fin": 2127,
+      "palabras": [
+        {
+          "t": "La",
+          "f": 2093
+        },
+        {
+          "t": "tarea",
+          "f": 2096
+        },
+        {
+          "t": "se",
+          "f": 2104
+        },
+        {
+          "t": "detiene",
+          "f": 2108
+        },
+        {
+          "t": "y",
+          "f": 2122
+        }
+      ],
+      "texto": "La tarea se detiene y"
+    },
+    {
+      "inicio": 2128,
+      "fin": 2176,
+      "palabras": [
+        {
+          "t": "pasa",
+          "f": 2129
+        },
+        {
+          "t": "al",
+          "f": 2137
+        },
+        {
+          "t": "supervisor.",
+          "f": 2140
+        }
+      ],
+      "texto": "pasa al supervisor."
+    },
+    {
+      "inicio": 2177,
+      "fin": 2228,
+      "palabras": [
+        {
+          "t": "Riesgo",
+          "f": 2178
+        },
+        {
+          "t": "financiero",
+          "f": 2185
+        },
+        {
+          "t": "neutralizado.",
+          "f": 2200
+        }
+      ],
+      "texto": "Riesgo financiero neutralizado."
+    },
+    {
+      "inicio": 2252,
+      "fin": 2297,
+      "palabras": [
+        {
+          "t": "Diseñar",
+          "f": 2253
+        },
+        {
+          "t": "agentes",
+          "f": 2263
+        },
+        {
+          "t": "con",
+          "f": 2274
+        },
+        {
+          "t": "límites",
+          "f": 2278
+        },
+        {
+          "t": "reduce",
+          "f": 2289
+        }
+      ],
+      "texto": "Diseñar agentes con límites reduce"
+    },
+    {
+      "inicio": 2298,
+      "fin": 2336,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 2299
+        },
+        {
+          "t": "riesgo",
+          "f": 2303
+        },
+        {
+          "t": "un",
+          "f": 2310
+        },
+        {
+          "t": "ochenta",
+          "f": 2314
+        },
+        {
+          "t": "por",
+          "f": 2325
+        },
+        {
+          "t": "ciento.",
+          "f": 2328
+        }
+      ],
+      "texto": "el riesgo un ochenta por ciento."
+    },
+    {
+      "inicio": 2337,
+      "fin": 2417,
+      "palabras": [
+        {
+          "t": "Automatice,",
+          "f": 2338
+        },
+        {
+          "t": "pero",
+          "f": 2372
+        },
+        {
+          "t": "con",
+          "f": 2380
+        },
+        {
+          "t": "seguridad.",
+          "f": 2395
+        }
+      ],
+      "texto": "Automatice, pero con seguridad."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "n": 10,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "media",
+  "fondo": [
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        168,
+        224,
+        521,
+        370
+      ],
+      "cara_mitad": [
+        168,
+        211,
+        521,
+        357
+      ],
+      "cara_final": [
+        168,
+        134,
+        521,
+        280
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 2.967,
+          "hacia": "izquierda"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [
+        115,
+        680,
+        568,
+        835
+      ],
+      "cara_mitad": [
+        115,
+        680,
+        568,
+        835
+      ],
+      "cara_final": [
+        115,
+        607,
+        568,
+        762
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.967,
+          "hacia": "izquierda"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [
+        136,
+        860,
+        600,
+        1000
+      ],
+      "cara_mitad": [
+        136,
+        833,
+        600,
+        986
+      ],
+      "cara_final": [
+        136,
+        760,
+        600,
+        913
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.967,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 25,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 26,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 27,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 28,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El fariseo principal responde a Jesús con tono condescendiente. La cámara hace un leve paneo a la derecha mientras él habla.",
+  "_reparto": "a4933387ba79"
+}

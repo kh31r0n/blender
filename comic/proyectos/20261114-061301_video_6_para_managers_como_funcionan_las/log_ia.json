@@ -1,0 +1,100 @@
+[
+  {
+    "etapa": "guion",
+    "fecha": "2026-11-14T06:15:39",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 157.6,
+      "tokens_entrada": 9018,
+      "tokens_salida": 8668,
+      "tokens_razonamiento": 8086
+    },
+    "avisos": [
+      "cintas a z=0.052: tubo_in_emb, tubo_emb_vec, tubo_vec_fil, tubo_fil_out"
+    ]
+  },
+  {
+    "etapa": "detalles",
+    "fecha": "2026-11-14T06:17:16",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 34.0,
+      "tokens_entrada": 4689,
+      "tokens_salida": 1641,
+      "tokens_razonamiento": 2439
+    },
+    "avisos": [],
+    "adornos": 18
+  },
+  {
+    "etapa": "paneles",
+    "fecha": "2026-11-14T06:21:43",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 51.5,
+      "tokens_entrada": 5281,
+      "tokens_salida": 1940,
+      "tokens_razonamiento": 4217
+    },
+    "avisos": [
+      "escena 14: visual barras no valido (cifra que no esta en el guion o faltan campos): por reglas"
+    ],
+    "paneles": 14
+  },
+  {
+    "etapa": "revision",
+    "fecha": "2026-11-14T06:26:08",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 55.5,
+      "tokens_entrada": 31263,
+      "tokens_salida": 28,
+      "tokens_razonamiento": 5916
+    },
+    "iteracion": 1,
+    "problemas": [],
+    "puntuacion": 10
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-11-26T08:18:01",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 25.4,
+      "tokens_entrada": 1640,
+      "tokens_salida": 120,
+      "tokens_razonamiento": 2236
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura_ranking",
+    "fecha": "2026-11-26T08:19:40",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 32.2,
+      "tokens_entrada": 3641,
+      "tokens_salida": 347,
+      "tokens_razonamiento": 1636
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-26T08:23:15",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 63.8,
+      "tokens_entrada": 12347,
+      "tokens_salida": 987,
+      "tokens_razonamiento": 4275
+    },
+    "avisos": []
+  }
+]

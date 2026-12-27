@@ -1,0 +1,326 @@
+{
+  "descripcion": "prueba del tema cobalto con el guion del video 3 para managers",
+  "creado": "2026-11-12T05:03:27",
+  "parametros": {
+    "estilo": "tecnico",
+    "tema": "cobalto",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 100.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "largo_flujo": 0.35,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "audio": "tiempos.json",
+    "objetos": "01_objetos.v6.blend",
+    "rig": "02_rig.v4.blend",
+    "animacion": "04_animacion.v4.blend",
+    "efectos": "04b_efectos.v5.blend",
+    "paneles": "paneles/fotogramas",
+    "subtitulos": "subtitulos/fotogramas",
+    "previa": "previa/iter_1"
+  },
+  "historial": [
+    {
+      "etapa": "copia",
+      "fecha": "2026-11-12T05:03:27",
+      "archivo": null,
+      "origen": "proyectos/20261111-053932_video_3_managers_tema_arcilla",
+      "nota": "guion, adornos y voz del video 3 (arcilla) para probar el tema cobalto"
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-12T05:03:27",
+      "archivo": "guion.json",
+      "origen": "ajuste de maqueta",
+      "avisos": [
+        "colores del tema cobalto: dlp_barra amarillo->naranja, ctx_db morado->cobalto, ficha_reglas lima->azul, llm_esfera turquesa->azul, chk_server lima->azul, chk_baliza lima->azul",
+        "cintas a z=0.052: mang_term_dlp, mang_dlp_ctx, mang_ctx_llm, mang_llm_chk, mang_chk_term"
+      ]
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:03:38",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:04:30",
+      "archivo": "01_objetos.v2.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:05:03",
+      "archivo": "01_objetos.v3.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T05:05:15",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-12T05:05:16",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 1776,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 1.2
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:07:34",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 47,
+        "avisos": [],
+        "_segundos": 137.6
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:11:00",
+      "archivo": "04b_efectos.v2.blend",
+      "informe": {
+        "efectos": 47,
+        "avisos": [],
+        "_segundos": 138.8
+      }
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:31:01",
+      "archivo": "01_objetos.v4.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T05:31:02",
+      "archivo": "02_rig.v2.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-12T05:31:39",
+      "archivo": "paneles/fotogramas",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2275,
+      "segundos": 36.6
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-12T05:32:16",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 48,
+      "fotogramas": 2275,
+      "segundos": 36.8
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-12T05:32:17",
+      "archivo": "04_animacion.v2.blend",
+      "informe": {
+        "claves": 1776,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:32:18",
+      "archivo": "04b_efectos.v3.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-12T05:33:22",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:34:07",
+      "archivo": "01_objetos.v5.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T05:34:08",
+      "archivo": "02_rig.v3.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-12T05:34:09",
+      "archivo": "04_animacion.v3.blend",
+      "informe": {
+        "claves": 1776,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:34:10",
+      "archivo": "04b_efectos.v4.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:39:04",
+      "archivo": "01_objetos.v6.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 22,
+        "adornos": 31,
+        "avisos_adornos": [
+          "llm_base: el cartel chocaba con llm_esfera y no hay sitio libre; se quita",
+          "chk_server: el cartel chocaba con chk_baliza; movido a u=0.40 v=0.80, poste +0.06 m"
+        ],
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T05:39:05",
+      "archivo": "02_rig.v4.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-12T05:39:06",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 1776,
+        "fotogramas": 2275,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:39:07",
+      "archivo": "04b_efectos.v5.blend",
+      "informe": {
+        "efectos": 15,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    }
+  ],
+  "vinetas": "render/vinetas.v2"
+}

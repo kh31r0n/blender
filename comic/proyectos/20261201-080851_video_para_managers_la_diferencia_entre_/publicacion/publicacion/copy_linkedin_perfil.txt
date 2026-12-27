@@ -1,0 +1,7 @@
+El protocolo MCP no va a jubilar a tus APIs. Pensar lo contrario es abrir una brecha de seguridad en tu arquitectura.
+
+La inteligencia artificial necesita conectarse a tus sistemas, pero darle acceso directo a cada herramienta es insostenible. En un caso tipo, pasamos de gestionar 9 conectores frágiles a solo 3 servidores centralizados. Esto no solo simplifica la integración, sino que concentra la auditoría en un único punto de control. En este análisis con @Vervux explico por qué este nuevo estándar cambia las reglas del juego para los líderes de tecnología.
+
+¿Cómo estás auditando actualmente las acciones que toman los modelos de IA en tu infraestructura?
+
+#CISO #Ciberseguridad #ArquitecturaTI

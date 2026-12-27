@@ -1,0 +1,268 @@
+{
+ "regla": {
+  "obra": {
+   "sombra": {
+    "k": [
+     0.47,
+     0.535,
+     0.6767
+    ],
+    "p": 1.3653
+   },
+   "medio": {
+    "k": [
+     0.7137,
+     0.7529,
+     0.8434
+    ],
+    "p": 1.2206
+   },
+   "claro": {
+    "k": [
+     1.0589,
+     0.8576,
+     0.6589
+    ],
+    "p": 0.4029
+   }
+  },
+  "hoja": {
+   "sombra": {
+    "k": [
+     0.3016,
+     0.3083,
+     1.0469
+    ],
+    "p": 1.3728
+   },
+   "medio": {
+    "k": [
+     0.4956,
+     0.4837,
+     0.8342
+    ],
+    "p": 1.19
+   },
+   "claro": {
+    "k": [
+     1.0253,
+     0.9862,
+     0.6374
+    ],
+    "p": 0.4156
+   }
+  },
+  "flor": {
+   "sombra": {
+    "k": [
+     0.5025,
+     0.4191,
+     0.4137
+    ],
+    "p": 1.2686
+   },
+   "medio": {
+    "k": [
+     0.7598,
+     0.6633,
+     0.6632
+    ],
+    "p": 1.1287
+   },
+   "claro": {
+    "k": [
+     1.0575,
+     1.1316,
+     1.1728
+    ],
+    "p": 0.8291
+   }
+  }
+ },
+ "medidas": {
+  "Rosa cerezo": [
+   "#C2877F",
+   "#E6AC9C",
+   "#F5CDBE",
+   "#FDE8DD"
+  ],
+  "Rosa pálido": [
+   "#A6797E",
+   "#D8A6AB",
+   "#F1C9C9",
+   "#FDE9E8"
+  ],
+  "Blanco flor": [
+   "#A2A888",
+   "#CECCAD",
+   "#F8F6E0",
+   "#FEFEEE"
+  ],
+  "Lima": [
+   "#779721",
+   "#A0B72C",
+   "#EEF25B",
+   "#FBFD70"
+  ],
+  "Verde fresco": [
+   "#56751A",
+   "#648523",
+   "#809A2D",
+   "#C5D532"
+  ],
+  "Verde bosque": [
+   "#355B13",
+   "#436B1E",
+   "#789834",
+   "#CCE071"
+  ],
+  "Naranja arce": [
+   "#9B3611",
+   "#C24C16",
+   "#EB7521",
+   "#FBAF45"
+  ],
+  "Rojo arce": [
+   "#5E321D",
+   "#983D17",
+   "#AE491D",
+   "#F18D43"
+  ],
+  "Amarillo otoño": [
+   "#D98819",
+   "#E69C27",
+   "#FBD952",
+   "#FCE46F"
+  ],
+  "Corteza cálida": [
+   "#2C2210",
+   "#42321B",
+   "#6A4F2C",
+   "#DFB168"
+  ],
+  "Corteza gris": [
+   "#292517",
+   "#403725",
+   "#5A4B34",
+   "#EFCC88"
+  ],
+  "Crema": [
+   "#886641",
+   "#916E47",
+   "#A48F7B",
+   "#F1CA98"
+  ],
+  "Tapia": [
+   "#AA9C87",
+   "#F2E1BB",
+   "#FCF2D8",
+   "#FDF4DB"
+  ],
+  "Rojo zócalo": [
+   "#79412A",
+   "#DB7D59",
+   "#EE926B",
+   "#F7AF89"
+  ],
+  "Teja vieja": [
+   "#2B1A10",
+   "#6B3F2B",
+   "#D1805B",
+   "#F6AF88"
+  ],
+  "Caoba": [
+   "#2B1709",
+   "#3D2313",
+   "#5D3A26",
+   "#B67F60"
+  ],
+  "Portón": [
+   "#5D3D30",
+   "#7F5747",
+   "#9B6E5B",
+   "#AC806D"
+  ],
+  "Hibisco": [
+   "#C22616",
+   "#E64735",
+   "#F1614D",
+   "#FB7963"
+  ],
+  "Coral": [
+   "#9C5227",
+   "#C26834",
+   "#E28548",
+   "#F59D61"
+  ],
+  "Banano": [
+   "#375A0E",
+   "#5F8A1B",
+   "#9DC32D",
+   "#CEE572"
+  ],
+  "Cocotero": [
+   "#1D4024",
+   "#3A5F36",
+   "#95AE48",
+   "#CBDB76"
+  ],
+  "Copa lejana": [
+   "#22533C",
+   "#497545",
+   "#8DB464",
+   "#ADD37F"
+  ],
+  "Hoja de sombra": [
+   "#1E3904",
+   "#2D4D07",
+   "#51710A",
+   "#9BB51A"
+  ],
+  "Musgo": [
+   "#303312",
+   "#45471B",
+   "#7A7421",
+   "#CEBA48"
+  ],
+  "Barro viejo": [
+   "#472C14",
+   "#643D22",
+   "#A15B2C",
+   "#ECA163"
+  ],
+  "Hoja seca": [
+   "#563810",
+   "#AD751A",
+   "#BF8837",
+   "#C89650"
+  ]
+ },
+ "familia": {
+  "Rosa cerezo": "flor",
+  "Rosa pálido": "flor",
+  "Blanco flor": "flor",
+  "Lima": "hoja",
+  "Verde fresco": "hoja",
+  "Verde bosque": "hoja",
+  "Naranja arce": "hoja",
+  "Rojo arce": "hoja",
+  "Amarillo otoño": "hoja",
+  "Corteza cálida": "obra",
+  "Corteza gris": "obra",
+  "Crema": "obra",
+  "Tapia": "obra",
+  "Rojo zócalo": "obra",
+  "Teja vieja": "obra",
+  "Caoba": "obra",
+  "Portón": "obra",
+  "Hibisco": "flor",
+  "Coral": "flor",
+  "Banano": "hoja",
+  "Cocotero": "hoja",
+  "Copa lejana": "hoja",
+  "Hoja de sombra": "hoja",
+  "Musgo": "hoja",
+  "Barro viejo": "obra",
+  "Hoja seca": "hoja"
+ }
+}

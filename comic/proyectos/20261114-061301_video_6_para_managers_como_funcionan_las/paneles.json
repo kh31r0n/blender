@@ -1,0 +1,290 @@
+{
+  "origen": "gemini",
+  "paneles": [
+    {
+      "escena": 1,
+      "pieza": "bandeja",
+      "titular": {
+        "texto": "¿Pierdes horas buscando soluciones?",
+        "clave": [
+          "¿Pierdes",
+          "horas"
+        ],
+        "color": "problema",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 2,
+      "pieza": "ticket_1",
+      "titular": {
+        "texto": "NO ENCUENTRA NADA",
+        "clave": [
+          "NADA"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Resultados",
+        "valor": "0",
+        "hasta": "",
+        "color": "problema"
+      }
+    },
+    {
+      "escena": 3,
+      "pieza": "motor",
+      "titular": {
+        "texto": "BASE DE DATOS VECTORIAL",
+        "clave": [
+          "VECTORIAL"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 4,
+      "pieza": "procesador",
+      "titular": {
+        "texto": "TRADUCE EL SIGNIFICADO REAL",
+        "clave": [
+          "SIGNIFICADO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Coordenadas",
+        "valor": "Calculando",
+        "hasta": "1536",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 5,
+      "pieza": "camara_vec",
+      "titular": {
+        "texto": "MAPA ESPACIAL",
+        "clave": [
+          "MAPA"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 6,
+      "pieza": "cluster_2",
+      "titular": {
+        "texto": "SE AGRUPAN EN CLÚSTERES",
+        "clave": [
+          "AGRUPAN"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "agrupacion.json",
+        "items": [
+          {
+            "etiqueta": "Agrupación",
+            "valor": "Hardware",
+            "color": "espera",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Usuario",
+            "valor": "Pantalla rota",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Manual",
+            "valor": "Display dañado",
+            "color": "neutro",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 7,
+      "pieza": "cluster_2",
+      "titular": {
+        "texto": "BUSCA POR CONTEXTO",
+        "clave": [
+          "CONTEXTO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "98",
+        "etiqueta": "Precisión",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 8,
+      "pieza": "cluster_2",
+      "titular": {
+        "texto": "DETECTA DUPLICADOS OCULTOS",
+        "clave": [
+          "DUPLICADOS"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "etiqueta": "Duplicados",
+        "valor": "1",
+        "hasta": "10",
+        "color": "neutro"
+      }
+    },
+    {
+      "escena": 9,
+      "pieza": "filtro_base",
+      "titular": {
+        "texto": "NO TIENE SENTIDO",
+        "clave": [
+          "SENTIDO"
+        ],
+        "color": "problema",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 10,
+      "pieza": "filtro_anillo",
+      "titular": {
+        "texto": "BLOQUEA LA PETICIÓN",
+        "clave": [
+          "BLOQUEA"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "filtro-umbral.log",
+        "items": [
+          {
+            "etiqueta": "Relevancia",
+            "valor": "Baja",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Acción",
+            "valor": "Bloqueo",
+            "color": "problema",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 11,
+      "pieza": "filtro_base",
+      "titular": {
+        "texto": "AHORRA DINERO",
+        "clave": [
+          "AHORRA",
+          "DINERO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tokens Ahorrados",
+        "valor": "0",
+        "hasta": "450",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 12,
+      "pieza": "pantalla",
+      "titular": {
+        "texto": "SOLUCIÓN CORRECTA",
+        "clave": [
+          "CORRECTA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 13,
+      "pieza": "pantalla",
+      "titular": {
+        "texto": "RESPUESTA EN MILISEGUNDOS",
+        "clave": [
+          "MILISEGUNDOS"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tiempo",
+        "valor": "12 ms",
+        "hasta": "",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 14,
+      "pieza": "motor",
+      "titular": {
+        "texto": "BUSCA POR SIGNIFICADO",
+        "clave": [
+          "SIGNIFICADO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Tiempo medio de búsqueda (segundos)",
+        "resultado": "-93 %",
+        "items": [
+          {
+            "etiqueta": "Ctrl+F",
+            "valor": "45",
+            "color": "espera"
+          },
+          {
+            "etiqueta": "Vectorial",
+            "valor": "3",
+            "color": "bueno"
+          }
+        ]
+      }
+    }
+  ]
+}

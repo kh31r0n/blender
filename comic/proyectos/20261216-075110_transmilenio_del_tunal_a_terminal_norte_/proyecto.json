@@ -1,0 +1,891 @@
+{
+  "descripcion": "TransMilenio del Tunal a Terminal Norte y bus a Sopó para Alas para Volar",
+  "creado": "20261216-075110",
+  "parametros": {
+    "estilo": "ruta",
+    "tema": "menta",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 52.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.5,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "caso": "auto",
+    "datos_vivos": true,
+    "escala_rotulos": 1.0,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea",
+    "parabola": "oveja_perdida",
+    "muestras": 256,
+    "render_en_dos": true,
+    "resolucion_render": "1440x2560",
+    "formato_render": "exr",
+    "carpeta_render": "/run/media/kheiron/64144b0a-0679-402b-8c7a-fd783cc25fcd/vervux_render",
+    "carga_cordero": "auto",
+    "ducking_db": 12.0,
+    "logo_ancho": 0.26,
+    "lufs": -14.0,
+    "efectos_sonido": true,
+    "lipsync": true,
+    "video": "",
+    "tramo": "",
+    "umbral_cortes": 0.3,
+    "figuras_mecabricks": "~/blender/anim/Minifigures_rig.blend",
+    "resolucion_remake": "1920x864",
+    "origen": "Portal Tunal, Bogotá",
+    "destino": "Sopó, Cundinamarca",
+    "paradas": "Terminal Satélite del Norte, Bogotá;Briceño, Sopó",
+    "countrycodes": "co",
+    "vehiculo": "bus",
+    "ancho_mapa": 10.0,
+    "trazado": "/home/kheiron/blender/comic/trazados/tunal_sopo.json",
+    "color_bus": "#F5C518"
+  },
+  "archivos": {
+    "datos": "mapa/datos.v4.json",
+    "mapa": "mapa/mapa.v4.blend",
+    "guion": "guion.v2.json",
+    "escena": "escena/escena.v7.blend",
+    "km_por_fotograma": "escena/km_por_fotograma.v7.json",
+    "animacion": "escena/animacion.v7.blend",
+    "previa": "previa/ruta.v6.png",
+    "render": "render/ruta.mp4"
+  },
+  "historial": [
+    {
+      "etapa": "datos",
+      "fecha": "2026-12-16T07:51:11",
+      "archivo": "mapa/datos.json"
+    },
+    {
+      "etapa": "mapa",
+      "fecha": "2026-12-16T07:53:45",
+      "archivo": "mapa/mapa.blend",
+      "informe": {
+        "edificios": 1481,
+        "arboles": 12181,
+        "parcelas": 185,
+        "sobre_via_o_agua": 0,
+        "separacion_max_mm": 1.5999999999999903,
+        "terreno": "mapa.npy",
+        "general": {
+          "archivo": "mapa.general.png",
+          "segundos": 3.51
+        },
+        "detalle": {
+          "archivo": "mapa.detalle.png",
+          "segundos": 2.34
+        },
+        "_segundos": 12.0
+      }
+    },
+    {
+      "etapa": "datos",
+      "fecha": "2026-12-16T07:55:39",
+      "archivo": "mapa/datos.v2.json"
+    },
+    {
+      "etapa": "mapa",
+      "fecha": "2026-12-16T07:56:21",
+      "archivo": "mapa/mapa.v2.blend",
+      "informe": {
+        "edificios": 2924,
+        "arboles": 11046,
+        "parcelas": 354,
+        "sobre_via_o_agua": 0,
+        "separacion_max_mm": 1.74796846161962,
+        "terreno": "mapa.v2.npy",
+        "general": {
+          "archivo": "mapa.v2.general.png",
+          "segundos": 3.63
+        },
+        "detalle": {
+          "archivo": "mapa.v2.detalle.png",
+          "segundos": 2.99
+        },
+        "_segundos": 15.3
+      }
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-12-16T07:58:10",
+      "archivo": "guion.json"
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-16T08:04:02",
+      "archivo": "escena/escena.v3.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 2.1
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-16T08:04:04",
+      "archivo": "escena/km_por_fotograma.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-16T08:04:04",
+      "archivo": "escena/animacion.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.09518869235203634,
+        "margen_camara_m": 0.3903197931860275,
+        "tarjetas_fuera": 0,
+        "_segundos": 1.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-16T08:04:50",
+      "archivo": "previa/ruta.png",
+      "informe": {
+        "fotos": [
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/00.png",
+            1.5,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/01.png",
+            4.6,
+            "Portal del Tunal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/02.png",
+            8.1,
+            "TransMilenio B13"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/03.png",
+            12.9,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/04.png",
+            17.3,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/05.png",
+            20.5,
+            "Terminal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/06.png",
+            23.2,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/07.png",
+            25.8,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/08.png",
+            29.5,
+            "Bus intermunicipal a Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/09.png",
+            35.2,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/10.png",
+            40.1,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/11.png",
+            43.2,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/12.png",
+            46.3,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta/13.png",
+            49.9,
+            "Parapente Paraíso"
+          ]
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 45.6
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-16T08:05:45",
+      "archivo": "escena/escena.v4.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 2.0
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-16T08:05:47",
+      "archivo": "escena/km_por_fotograma.v2.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-16T08:05:47",
+      "archivo": "escena/animacion.v2.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.09518869235203634,
+        "margen_camara_m": 0.34592307024771074,
+        "tarjetas_fuera": 0,
+        "_segundos": 1.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-16T08:06:34",
+      "archivo": "previa/ruta.v2.png",
+      "informe": {
+        "fotos": [
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/00.png",
+            1.5,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/01.png",
+            4.6,
+            "Portal del Tunal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/02.png",
+            8.1,
+            "TransMilenio B13"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/03.png",
+            12.9,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/04.png",
+            17.3,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/05.png",
+            20.5,
+            "Terminal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/06.png",
+            23.2,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/07.png",
+            25.8,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/08.png",
+            29.5,
+            "Bus intermunicipal a Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/09.png",
+            35.2,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/10.png",
+            40.1,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/11.png",
+            43.2,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/12.png",
+            46.3,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v2/13.png",
+            49.9,
+            "Parapente Paraíso"
+          ]
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 46.1
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-16T08:08:12",
+      "archivo": "escena/escena.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 2.0
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-16T08:08:14",
+      "archivo": "escena/km_por_fotograma.v3.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-16T08:08:14",
+      "archivo": "escena/animacion.v3.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.09518869235203634,
+        "margen_camara_m": 0.34592307024771074,
+        "tarjetas_fuera": 0,
+        "_segundos": 1.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-16T08:08:59",
+      "archivo": "previa/ruta.v3.png",
+      "informe": {
+        "fotos": [
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/00.png",
+            1.5,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/01.png",
+            4.6,
+            "Portal del Tunal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/02.png",
+            8.1,
+            "TransMilenio B13"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/03.png",
+            12.9,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/04.png",
+            17.3,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/05.png",
+            20.5,
+            "Terminal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/06.png",
+            23.2,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/07.png",
+            25.8,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/08.png",
+            29.5,
+            "Bus intermunicipal a Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/09.png",
+            35.2,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/10.png",
+            40.1,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/11.png",
+            43.2,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/12.png",
+            46.3,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v3/13.png",
+            49.9,
+            "Parapente Paraíso"
+          ]
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 44.1
+      }
+    },
+    {
+      "etapa": "datos",
+      "fecha": "2026-12-16T08:18:00",
+      "archivo": "mapa/datos.v3.json"
+    },
+    {
+      "etapa": "mapa",
+      "fecha": "2026-12-16T08:18:22",
+      "archivo": "mapa/mapa.v3.blend",
+      "informe": {
+        "edificios": 2924,
+        "arboles": 11046,
+        "parcelas": 354,
+        "sobre_via_o_agua": 0,
+        "separacion_max_mm": 1.74796846161962,
+        "terreno": "mapa.v3.npy",
+        "general": {
+          "archivo": "mapa.v3.general.png",
+          "segundos": 3.38
+        },
+        "detalle": {
+          "archivo": "mapa.v3.detalle.png",
+          "segundos": 3.01
+        },
+        "_segundos": 15.0
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-16T08:18:24",
+      "archivo": "escena/escena.v2.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 2.3
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-16T08:18:26",
+      "archivo": "escena/km_por_fotograma.v4.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-16T08:18:26",
+      "archivo": "escena/animacion.v4.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.09518869235203634,
+        "margen_camara_m": 0.4183680431625722,
+        "tarjetas_fuera": 0,
+        "norte_izquierda": 1248,
+        "_segundos": 1.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-16T08:19:11",
+      "archivo": "previa/ruta.v4.png",
+      "informe": {
+        "fotos": [
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/00.png",
+            1.5,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/01.png",
+            4.6,
+            "Portal del Tunal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/02.png",
+            8.1,
+            "TransMilenio B13"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/03.png",
+            12.9,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/04.png",
+            17.3,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/05.png",
+            20.5,
+            "Terminal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/06.png",
+            23.2,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/07.png",
+            25.8,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/08.png",
+            29.5,
+            "Bus intermunicipal a Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/09.png",
+            35.2,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/10.png",
+            40.1,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/11.png",
+            43.2,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/12.png",
+            46.3,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v4/13.png",
+            49.9,
+            "Parapente Paraíso"
+          ]
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 44.2
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-19T19:54:43",
+      "archivo": "escena/escena.v5.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 3.0
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-19T19:54:45",
+      "archivo": "escena/km_por_fotograma.v5.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-19T19:54:45",
+      "archivo": "escena/animacion.v5.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.09518869235203634,
+        "margen_camara_m": 0.4183680431625722,
+        "tarjetas_fuera": 0,
+        "norte_izquierda": 1248,
+        "_segundos": 1.9
+      }
+    },
+    {
+      "etapa": "mapa",
+      "fecha": "2026-12-19T20:27:14",
+      "archivo": "mapa/mapa.v4.blend",
+      "informe": {
+        "edificios": 2924,
+        "arboles": 11059,
+        "parcelas": 358,
+        "sobre_via_o_agua": 0,
+        "separacion_max_mm": 1.7436507964915249,
+        "terreno": "mapa.v4.npy",
+        "general": {
+          "archivo": "mapa.v4.general.png",
+          "segundos": 3.32
+        },
+        "detalle": {
+          "archivo": "mapa.v4.detalle.png",
+          "segundos": 2.86
+        },
+        "_segundos": 15.4
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-19T20:27:16",
+      "archivo": "escena/escena.v6.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 2.0
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-19T20:27:18",
+      "archivo": "escena/km_por_fotograma.v6.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-19T20:27:18",
+      "archivo": "escena/animacion.v6.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.06802468218342145,
+        "margen_camara_m": 0.4194626228592275,
+        "tarjetas_fuera": 0,
+        "norte_izquierda": 1248,
+        "_segundos": 1.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-19T20:28:02",
+      "archivo": "previa/ruta.v5.png",
+      "informe": {
+        "fotos": [
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/00.png",
+            1.5,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/01.png",
+            4.6,
+            "Portal del Tunal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/02.png",
+            8.1,
+            "TransMilenio B13"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/03.png",
+            12.9,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/04.png",
+            17.3,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/05.png",
+            20.5,
+            "Terminal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/06.png",
+            23.2,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/07.png",
+            25.8,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/08.png",
+            29.5,
+            "Bus intermunicipal a Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/09.png",
+            35.2,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/10.png",
+            40.1,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/11.png",
+            43.2,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/12.png",
+            46.3,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v5/13.png",
+            49.9,
+            "Alas para Volar"
+          ]
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 43.5
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-19T20:28:26",
+      "archivo": "escena/escena.v7.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "planos": 14,
+        "_segundos": 2.0
+      }
+    },
+    {
+      "etapa": "km_por_fotograma",
+      "fecha": "2026-12-19T20:28:28",
+      "archivo": "escena/km_por_fotograma.v7.json"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-19T20:28:28",
+      "archivo": "escena/animacion.v7.blend",
+      "informe": {
+        "fotogramas": 1248,
+        "km_monotono": true,
+        "desvio_mm": 0.06802468218342145,
+        "margen_camara_m": 0.4194626228592275,
+        "tarjetas_fuera": 0,
+        "norte_izquierda": 1248,
+        "_segundos": 1.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-19T20:29:19",
+      "archivo": "previa/ruta.v6.png",
+      "informe": {
+        "fotos": [
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/00.png",
+            1.5,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/01.png",
+            4.6,
+            "Portal del Tunal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/02.png",
+            8.1,
+            "TransMilenio B13"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/03.png",
+            12.9,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/04.png",
+            17.3,
+            "Calle 127"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/05.png",
+            20.5,
+            "Terminal"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/06.png",
+            23.2,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/07.png",
+            25.8,
+            "Terminal del Norte"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/08.png",
+            29.5,
+            "Bus intermunicipal a Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/09.png",
+            35.2,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/10.png",
+            40.1,
+            "Briceño"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/11.png",
+            43.2,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/12.png",
+            46.3,
+            "Sopó"
+          ],
+          [
+            "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/previa/ruta.v6/13.png",
+            49.9,
+            "Alas para Volar"
+          ]
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 43.6
+      }
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-12-19T21:49:01",
+      "archivo": "render/ruta.mp4",
+      "informe": {
+        "video": "/home/kheiron/blender/comic/proyectos/20261216-075110_transmilenio_del_tunal_a_terminal_norte_/render/ruta.mp4",
+        "fotogramas": 1248,
+        "fps": 24,
+        "duracion": 52.0,
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "_segundos": 4770.2
+      }
+    }
+  ]
+}

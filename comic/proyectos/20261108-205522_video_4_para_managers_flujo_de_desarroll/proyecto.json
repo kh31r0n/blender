@@ -3,7 +3,7 @@
   "creado": "20261108-205522",
   "parametros": {
     "estilo": "tecnico",
-    "tema": "cyberpunk",
+    "tema": "cobalto",
     "formato": "3d",
     "orientacion": "vertical",
     "fps": 24,
@@ -17,11 +17,19 @@
     "ritmo_voz": 2.6,
     "icono_flujo": "sobre",
     "gancho": "dolor",
+    "caso": "auto",
     "datos_vivos": true,
     "pasos_ciclo": true,
     "comparativa": true,
     "paneles_mc": true,
     "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
     "grosor_tinta": 1.0,
     "temblor_linea": 0.4,
     "semitono": true,
@@ -34,15 +42,17 @@
   "archivos": {
     "guion": "guion.json",
     "detalles": "adornos.json",
-    "objetos": "01_objetos.v2.blend",
-    "rig": "02_rig.v2.blend",
+    "objetos": "01_objetos.v4.blend",
+    "rig": "02_rig.v4.blend",
     "audio": "tiempos.json",
-    "animacion": "04_animacion.v3.blend",
-    "efectos": "04b_efectos.v3.blend",
-    "previa": "previa/iter_1.v3",
-    "render": "render/animacion.mp4",
-    "montaje": "final/final.mp4",
-    "paneles": "paneles/fotogramas"
+    "animacion": "04_animacion.v5.blend",
+    "efectos": "04b_efectos.v5.blend",
+    "previa": "previa/iter_1.v5",
+    "render": "render/animacion.v2.mp4",
+    "montaje": "final/final.v2.mp4",
+    "paneles": "paneles/fotogramas.v3",
+    "subtitulos": "subtitulos/fotogramas.v2",
+    "publicacion": "publicacion/publicacion/publicacion.md"
   },
   "historial": [
     {
@@ -267,7 +277,227 @@
       "fecha": "2026-11-08T21:38:49",
       "archivo": "previa/iter_1.v3",
       "imagenes": 14
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-12T05:48:29",
+      "archivo": "guion.json",
+      "origen": "ajuste de maqueta",
+      "avisos": [
+        "separo las peanas 0.75 m en X (pasillo x=0.32) para que manguera_tunel_tech mida 1 m: manguera_agente_tunel 0.49, manguera_req_agente 0.60, manguera_tech_prod 0.60, manguera_tunel_agente 0.49, manguera_tunel_tech 1.00",
+        "separo las peanas 0.69 m en X (pasillo x=-0.73) para que manguera_tunel_agente mida 1 m: manguera_agente_tunel 1.00, manguera_req_agente 0.60, manguera_tech_prod 0.60, manguera_tunel_agente 1.00, manguera_tunel_tech 1.00",
+        "manguera manguera_tech_prod: mide 0.60 m y no hay pasillo libre que cruce para alargarla a 1 m"
+      ]
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:48:30",
+      "archivo": "01_objetos.v3.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 21,
+        "adornos": 33,
+        "avisos_adornos": [
+          "repisa_req: el cartel chocaba con bloque_negocio (lo tapa); movido a u=0.50 v=0.80, poste +0.06 m",
+          "servidor_agente: el cartel chocaba con esfera_agente y no hay sitio libre; se quita",
+          "servidor_prod: el cartel chocaba con baliza_prod; movido a u=0.80 v=0.20"
+        ],
+        "_segundos": 0.6
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T05:48:30",
+      "archivo": "02_rig.v3.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.6
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-12T05:48:31",
+      "archivo": "tiempos.json",
+      "duracion": 95.309,
+      "fotogramas": 2287,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-12T05:49:08",
+      "archivo": "paneles/fotogramas.v2",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2287,
+      "segundos": 36.7
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-12T05:49:44",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 48,
+      "fotogramas": 2287,
+      "segundos": 36.5
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-12T05:49:45",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 2660,
+        "fotogramas": 2287,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:49:46",
+      "archivo": "04b_efectos.v4.blend",
+      "informe": {
+        "efectos": 14,
+        "avisos": [],
+        "_segundos": 0.7
+      }
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-12T05:58:27",
+      "archivo": "guion.json",
+      "origen": "ajuste de maqueta",
+      "avisos": [
+        "manguera manguera_tech_prod: mide 0.60 m y no hay pasillo libre que cruce para alargarla a 1 m",
+        "colores del tema cobalto: repisa_req metal->gris_claro, bloque_criterios amarillo->naranja, servidor_agente cielo->cian, esfera_agente cielo->cian, carcasa_tunel morado->cobalto, garita_tech amarillo->naranja, portatil_base metal->gris_claro, portatil_pantalla cielo->cian, servidor_prod verde->azul, baliza_prod lima->azul",
+        "cintas a z=0.052: manguera_req_agente, manguera_agente_tunel, manguera_tunel_agente, manguera_tunel_tech, manguera_tech_prod"
+      ]
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T05:58:30",
+      "archivo": "01_objetos.v4.blend",
+      "informe": {
+        "piezas": 23,
+        "rayos_x": 21,
+        "adornos": 33,
+        "avisos_adornos": [
+          "repisa_req: el cartel chocaba con bloque_negocio (lo tapa); movido a u=0.50 v=0.80, poste +0.06 m",
+          "servidor_agente: el cartel chocaba con esfera_agente y no hay sitio libre; se quita",
+          "servidor_prod: el cartel chocaba con baliza_prod; movido a u=0.80 v=0.20"
+        ],
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T05:58:31",
+      "archivo": "02_rig.v4.blend",
+      "informe": {
+        "huesos": 24,
+        "piezas": 23,
+        "desvio_max": 0.0,
+        "_segundos": 0.7
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-12T05:58:31",
+      "archivo": "tiempos.json",
+      "duracion": 95.309,
+      "fotogramas": 2287,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-12T05:59:08",
+      "archivo": "paneles/fotogramas.v3",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2287,
+      "segundos": 37
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-12T05:59:45",
+      "archivo": "subtitulos/fotogramas.v2",
+      "bloques": 48,
+      "fotogramas": 2287,
+      "segundos": 36.8
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-12T05:59:47",
+      "archivo": "04_animacion.v5.blend",
+      "informe": {
+        "claves": 2594,
+        "fotogramas": 2287,
+        "cambios_de_sombra": 26,
+        "piezas": 23,
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-12T05:59:48",
+      "archivo": "04b_efectos.v5.blend",
+      "informe": {
+        "efectos": 14,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-12T06:00:45",
+      "archivo": "previa/iter_1.v5",
+      "imagenes": 14
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-12T13:12:50",
+      "archivo": "render/animacion.v2.mp4",
+      "vinetas": "render/vinetas.v2",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/vinetas.v2/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261108-205522_video_4_para_managers_flujo_de_desarroll/render/animacion.v2.mp4",
+        "fotogramas": 2287,
+        "segundos": 25524.2,
+        "_segundos": 25525.0
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-12T13:14:08",
+      "archivo": "final/final.v2.mp4",
+      "pagina": "final/pagina_comic.v2.png",
+      "gif": "final/animacion.v2.gif",
+      "srt": "final/final.v2.srt"
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-19T11:40:15",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": []
     }
   ],
-  "vinetas": "render/vinetas"
+  "vinetas": "render/vinetas.v2"
 }

@@ -1,0 +1,53 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 6,
+      "problema": "El pastor tiene una expresión neutral/sonriente y no tiene la mano en la frente como pide el guion, perdiendo la urgencia de la búsqueda.",
+      "cambio": "Cambiar la cabeza por una con expresión de preocupación y articular el brazo para que la mano haga de visera sobre los ojos."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "No se siente como un plano subjetivo (POV) desde Jesús. Además, el encuadre es extraño y corta al personaje de la derecha.",
+      "cambio": "Situar la cámara a la altura de los ojos (simulando ser Jesús) mirando de frente al fariseo mientras este gesticula quejándose."
+    },
+    {
+      "id": 3,
+      "nota": 8,
+      "problema": "La luz es bonita, pero el pastor está estático y no se percibe claramente la acción de 'contar'.",
+      "cambio": "Levantar el brazo libre del pastor con el dedo extendido, señalando a las ovejas para simular que las está contando una a una."
+    },
+    {
+      "id": 4,
+      "nota": 7,
+      "problema": "El personaje está de pie y estático; no transmite la acción de caminar por el sendero rocoso.",
+      "cambio": "Poner las piernas del muñeco en posición de caminar (una adelantada) y añadirle una lámpara de aceite en la mano libre para justificar la búsqueda nocturna."
+    },
+    {
+      "id": 5,
+      "nota": 9,
+      "problema": "Muy buena composición y luz de alba, pero la oveja parece flotar ligeramente sobre los hombros.",
+      "cambio": "Ajustar la posición de la oveja para que encaje mejor alrededor del cuello del pastor y se sienta el peso."
+    },
+    {
+      "id": 6,
+      "nota": 4,
+      "problema": "El enorme cuadro de texto con el versículo bíblico tapa casi por completo a los personajes y la acción de celebración.",
+      "cambio": "Reducir significativamente el tamaño del texto, quitarle el fondo opaco oscuro y colocarlo en el tercio inferior sin tapar las copas ni las caras."
+    },
+    {
+      "id": 7,
+      "nota": 6,
+      "problema": "Al reciclar el plano 1, arrastra el mismo problema: falta la pose de búsqueda y la expresión adecuada.",
+      "cambio": "Aplicar la misma corrección del plano 1 (mano en la frente y cara de preocupación) para mantener la coherencia visual del bucle."
+    }
+  ],
+  "gancho": 7,
+  "global": "El estilo visual de LEGO y la iluminación están muy bien logrados, especialmente en los planos de atardecer y amanecer. Sin embargo, la animación stop-motion requiere poses más exageradas para que las acciones (caminar, contar, buscar) se lean claramente en un solo fotograma. El mayor problema técnico es la superposición de textos masivos que arruinan la composición en el clímax de la historia.",
+  "cambios": [
+    "Exagerar las poses de los muñecos LEGO (brazos levantados, piernas en paso) para que las acciones se entiendan sin movimiento.",
+    "Asegurar que las expresiones faciales (cabezas intercambiables) coincidan con la emoción de la escena (preocupación vs. alegría).",
+    "Revisar el diseño de los subtítulos y cuadros de texto para que nunca tapen las caras ni las acciones principales de los personajes."
+  ]
+}

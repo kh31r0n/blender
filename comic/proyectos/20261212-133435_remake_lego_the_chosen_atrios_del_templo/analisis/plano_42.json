@@ -1,0 +1,165 @@
+{
+  "n": 42,
+  "tipo": "general",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "normal",
+  "movimiento": "alejar",
+  "intensidad": "marcada",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        282,
+        451,
+        461,
+        545
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "rodillas",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 8.67,
+          "hacia": "camara"
+        },
+        {
+          "accion": "volverse",
+          "inicio": 8.67,
+          "fin": 10.0,
+          "hacia": "fondo"
+        },
+        {
+          "accion": "caminar",
+          "inicio": 10.0,
+          "fin": 15.0,
+          "hacia": "fondo"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        233,
+        168,
+        807,
+        365
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "mujer_panuelo_naranja",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 22.65,
+          "hacia": "ninguno"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 22.65,
+          "fin": 25.15,
+          "hacia": "mujer_panuelo_naranja"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 25.15,
+          "fin": 29.366,
+          "hacia": "mujer_panuelo_naranja"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        142,
+        755,
+        631,
+        960
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "hombre_barba_gris",
+      "emocion": "sorprendido",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 22.65,
+          "hacia": "ninguno"
+        },
+        {
+          "accion": "escuchar",
+          "inicio": 22.65,
+          "fin": 29.366,
+          "hacia": "hombre_barba_gris"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 120,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 121,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 122,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 123,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 124,
+      "quien": "multitud",
+      "emocion": "emocionado"
+    },
+    {
+      "i": 125,
+      "quien": "multitud",
+      "emocion": "emocionado"
+    },
+    {
+      "i": 126,
+      "quien": "hombre_barba_gris",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 127,
+      "quien": "hombre_barba_gris",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Jesús termina su discurso y se da la vuelta para marcharse. La cámara se aleja y se eleva, revelando a la inmensa multitud que lo aclama con los brazos en alto. Finalmente, la atención se centra en un hombre de barba gris que, con gesto severo, le dice a una mujer que Jesús no es el Mesías.",
+  "_reparto": "a4933387ba79"
+}

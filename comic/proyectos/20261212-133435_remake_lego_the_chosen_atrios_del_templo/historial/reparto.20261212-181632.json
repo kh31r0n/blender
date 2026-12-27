@@ -1,0 +1,340 @@
+{
+  "personajes": [
+    {
+      "id": "jesus",
+      "nombre": "Jesús",
+      "descripcion": "Hombre con pelo largo y barba, vistiendo túnica clara.",
+      "papel": "principal",
+      "habla": true,
+      "planos": [
+        3,
+        6,
+        7,
+        9,
+        11,
+        14,
+        15,
+        17,
+        20,
+        22,
+        24,
+        25,
+        27,
+        32,
+        34,
+        39,
+        41
+      ],
+      "figura": "Barbudo",
+      "motivo": "La figura 'Barbudo' tiene el pelo, la barba y la ropa muy similares a los de Jesús en la escena.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat",
+        "ropa": "tan",
+        "piernas": "tunica",
+        "color_piernas": "tan",
+        "tocado": "ninguno",
+        "color_tocado": "negro",
+        "pelo": "largo_ondulado",
+        "color_pelo": "marron_oscuro",
+        "cara": "barba_corta"
+      }
+    },
+    {
+      "id": "fariseo_principal",
+      "nombre": "",
+      "descripcion": "Fariseo con barba oscura y tocado negro y blanco.",
+      "papel": "principal",
+      "habla": true,
+      "planos": [
+        1,
+        2,
+        5,
+        10,
+        13,
+        16,
+        18,
+        19,
+        21,
+        29,
+        31,
+        33
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay una figura de Mecabricks que represente adecuadamente la vestimenta de los fariseos.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat_medio",
+        "ropa": "negro",
+        "piernas": "tunica",
+        "color_piernas": "negro",
+        "tocado": "tela",
+        "color_tocado": "negro",
+        "pelo": "corto",
+        "color_pelo": "negro",
+        "cara": "barba_oscura"
+      }
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "nombre": "",
+      "descripcion": "Fariseo con barba gris y tocado marrón/tan.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        2,
+        10,
+        12,
+        13,
+        19,
+        23,
+        30,
+        33
+      ],
+      "figura": "ldraw",
+      "motivo": "Vestimenta específica no disponible en Mecabricks.",
+      "ldraw": {
+        "edad": "mayor",
+        "piel": "nougat",
+        "ropa": "marron_oscuro",
+        "piernas": "tunica",
+        "color_piernas": "marron_oscuro",
+        "tocado": "tela",
+        "color_tocado": "tan_oscuro",
+        "pelo": "corto",
+        "color_pelo": "gris",
+        "cara": "barba_gris"
+      }
+    },
+    {
+      "id": "fariseo_alto",
+      "nombre": "",
+      "descripcion": "Fariseo alto con barba gris y tocado negro y blanco.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        1,
+        10,
+        12,
+        13,
+        19,
+        23,
+        33
+      ],
+      "figura": "ldraw",
+      "motivo": "Vestimenta específica no disponible en Mecabricks.",
+      "ldraw": {
+        "edad": "mayor",
+        "piel": "nougat",
+        "ropa": "negro",
+        "piernas": "tunica",
+        "color_piernas": "negro",
+        "tocado": "tela",
+        "color_tocado": "negro",
+        "pelo": "corto",
+        "color_pelo": "gris",
+        "cara": "barba_gris"
+      }
+    },
+    {
+      "id": "hombre_barba_gris",
+      "nombre": "Pedro",
+      "descripcion": "Hombre mayor con barba gris y túnica clara a rayas.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        4,
+        8
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "mayor",
+        "piel": "nougat",
+        "ropa": "tan",
+        "piernas": "tunica",
+        "color_piernas": "tan",
+        "tocado": "ninguno",
+        "color_tocado": "negro",
+        "pelo": "corto_raya",
+        "color_pelo": "gris",
+        "cara": "barba_gris"
+      }
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "nombre": "María Magdalena",
+      "descripcion": "Mujer con pañuelo naranja en la cabeza.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        4,
+        8
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat_claro",
+        "ropa": "gris_claro",
+        "piernas": "tunica",
+        "color_piernas": "gris_claro",
+        "tocado": "capucha",
+        "color_tocado": "naranja_oscuro",
+        "pelo": "ninguno",
+        "color_pelo": "negro",
+        "cara": "vacia"
+      }
+    },
+    {
+      "id": "joven_tunica_amarilla",
+      "nombre": "",
+      "descripcion": "Joven con pelo rizado y túnica amarilla.",
+      "papel": "secundario",
+      "habla": true,
+      "planos": [
+        36
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "joven",
+        "piel": "nougat",
+        "ropa": "amarillo_claro",
+        "piernas": "tunica",
+        "color_piernas": "amarillo_claro",
+        "tocado": "ninguno",
+        "color_tocado": "negro",
+        "pelo": "rizos_largos",
+        "color_pelo": "negro",
+        "cara": "barba_corta"
+      }
+    },
+    {
+      "id": "hombre_escribiendo",
+      "nombre": "Mateo",
+      "descripcion": "Hombre tomando notas, con túnica marrón.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        38
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat",
+        "ropa": "marron_rojizo",
+        "piernas": "tunica",
+        "color_piernas": "marron_rojizo",
+        "tocado": "ninguno",
+        "color_tocado": "negro",
+        "pelo": "corto",
+        "color_pelo": "negro",
+        "cara": "barba_corta"
+      }
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "nombre": "",
+      "descripcion": "Hombre con pelo oscuro rizado y túnica marrón.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        28
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat",
+        "ropa": "marron_oscuro",
+        "piernas": "tunica",
+        "color_piernas": "marron_oscuro",
+        "tocado": "ninguno",
+        "color_tocado": "negro",
+        "pelo": "media_melena",
+        "color_pelo": "negro",
+        "cara": "barba_corta"
+      }
+    },
+    {
+      "id": "hombre_tunica_rayas",
+      "nombre": "",
+      "descripcion": "Hombre con barba corta y túnica a rayas.",
+      "papel": "secundario",
+      "habla": true,
+      "planos": [
+        26
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat",
+        "ropa": "tan_oscuro",
+        "piernas": "tunica",
+        "color_piernas": "tan_oscuro",
+        "tocado": "ninguno",
+        "color_tocado": "negro",
+        "pelo": "rizos_largos",
+        "color_pelo": "negro",
+        "cara": "barba_corta"
+      }
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "nombre": "",
+      "descripcion": "Mujer con pañuelo rojo en la cabeza.",
+      "papel": "secundario",
+      "habla": false,
+      "planos": [
+        26
+      ],
+      "figura": "ldraw",
+      "motivo": "No hay figura exacta.",
+      "ldraw": {
+        "edad": "adulto",
+        "piel": "nougat",
+        "ropa": "blanco",
+        "piernas": "tunica",
+        "color_piernas": "blanco",
+        "tocado": "capucha",
+        "color_tocado": "rojo_oscuro",
+        "pelo": "ninguno",
+        "color_pelo": "negro",
+        "cara": "vacia"
+      }
+    }
+  ],
+  "lugar": "Atrios del templo en Jerusalén",
+  "multitud": {
+    "cuantos": 30,
+    "ropa": [
+      "tan",
+      "tan_oscuro",
+      "marron_rojizo",
+      "marron_oscuro",
+      "blanco",
+      "gris_claro",
+      "gris_oscuro",
+      "azul_arena",
+      "verde_oliva",
+      "rojo_oscuro",
+      "azul_oscuro"
+    ],
+    "descripcion": "Gran multitud de personas escuchando a Jesús, vestidos con túnicas y pañuelos de diversos colores."
+  },
+  "avisos": [
+    "Asegurar que los fariseos destaquen con sus vestimentas oscuras y tocados característicos.",
+    "La multitud debe verse densa y atenta a las palabras de Jesús.",
+    "El tono de la escena pasa de la enseñanza a la confrontación directa."
+  ],
+  "fichas": {
+    "Barbudo": "reparto/figuras/figura_Barbudo.png",
+    "Chaleco": "reparto/figuras/figura_Chaleco.png",
+    "Cicatriz": "reparto/figuras/figura_Cicatriz.png",
+    "Panuelo": "reparto/figuras/figura_Panuelo.png",
+    "TunicaBlanca": "reparto/figuras/figura_TunicaBlanca.png"
+  }
+}

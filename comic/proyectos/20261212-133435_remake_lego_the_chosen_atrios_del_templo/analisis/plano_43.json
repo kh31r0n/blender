@@ -1,0 +1,58 @@
+{
+  "n": 43,
+  "tipo": "gran_general",
+  "angulo": "picado",
+  "altura": "por_encima",
+  "lente": "angular",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "larga",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "escalinata",
+    "puerta",
+    "ventanas",
+    "antorchas"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        450,
+        650,
+        490,
+        680
+      ],
+      "cara_mitad": [
+        450,
+        700,
+        490,
+        730
+      ],
+      "cara_final": [
+        370,
+        740,
+        410,
+        760
+      ],
+      "cuerpo_visible": "entero",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "caminar",
+          "inicio": 0.0,
+          "fin": 3.7,
+          "hacia": "derecha"
+        }
+      ]
+    }
+  ],
+  "frases": [],
+  "descripcion": "Plano general picado de una gran multitud aclamando y levantando los brazos. Jesús camina entre la gente dirigiéndose hacia la derecha del patio mientras la cámara se acerca lentamente.",
+  "_reparto": "a4933387ba79"
+}

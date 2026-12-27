@@ -1,0 +1,118 @@
+{
+  "n": 38,
+  "tipo": "conjunto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "normal",
+  "movimiento": "paneo_derecha",
+  "intensidad": "marcada",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        350,
+        450,
+        750,
+        650
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 10.53,
+          "hacia": "derecha"
+        }
+      ]
+    },
+    {
+      "id": "hombre_escribiendo",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        100,
+        520,
+        350,
+        620
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "pensar",
+          "inicio": 0.0,
+          "fin": 10.53,
+          "hacia": "izquierda"
+        }
+      ]
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        150,
+        380,
+        550,
+        520
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 10.53,
+          "hacia": "izquierda"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        320,
+        830,
+        750,
+        1000
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 10.53,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [],
+  "descripcion": "La cámara hace un paneo a la derecha, comenzando en Jesús sentado y revelando a la multitud que lo observa. Entre la gente, un hombre toma notas apoyado en un muro y otros observan atentamente en silencio.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,652 @@
+{
+ "version": 2,
+ "celda": [
+  1024,
+  512
+ ],
+ "r_cabeza_ldu": 12.0,
+ "ancho_ldu": 37.69911184307752,
+ "alto_ldu": 18.84955592153876,
+ "y0_ldu": 0.6,
+ "ojo_x_ldu": 4.3,
+ "ojo_y_ldu": 8.7,
+ "ceja_y_ldu": 5.7,
+ "boca_y_ldu": 13.7,
+ "cejas": [
+  "neutras",
+  "alegres",
+  "tristes",
+  "enfadadas",
+  "sorprendidas",
+  "preocupadas",
+  "escepticas",
+  "furia",
+  "bajas_serias",
+  "altas_suaves",
+  "contraidas"
+ ],
+ "ojos": [
+  "normales",
+  "cerrados",
+  "felices",
+  "grandes",
+  "entornados",
+  "medio",
+  "cansados",
+  "apretados",
+  "brillantes",
+  "pequenos",
+  "guino",
+  "furia"
+ ],
+ "bocas": [
+  "neutral_cerrada",
+  "neutral_media",
+  "neutral_abierta",
+  "sonrisa_cerrada",
+  "sonrisa_media",
+  "sonrisa_abierta",
+  "triste_cerrada",
+  "triste_media",
+  "triste_abierta",
+  "enfado_cerrada",
+  "enfado_media",
+  "enfado_abierta",
+  "o_pequena",
+  "o_media",
+  "o_grande",
+  "sonrisa_ladeada",
+  "ondulada",
+  "risa_abierta",
+  "dientes_apretados",
+  "puchero",
+  "llanto_abierto",
+  "mueca_asco",
+  "recta_seria",
+  "suspiro",
+  "sonrisa_tierna",
+  "sonrisa_izquierda",
+  "lengua_fuera"
+ ],
+ "extras": [
+  "ninguno",
+  "rubor",
+  "rubor_intenso",
+  "lagrimas",
+  "llanto",
+  "sudor",
+  "ojeras",
+  "furia_marca"
+ ],
+ "bases": [
+  "vacia",
+  "barba_corta",
+  "barba_oscura",
+  "barba_gris",
+  "barba_blanca",
+  "arrugas"
+ ],
+ "emociones": {
+  "neutral": {
+   "etiqueta": "Neutral",
+   "categoria": "basicas",
+   "cejas": "neutras",
+   "ojos": "normales",
+   "bocas": [
+    "neutral_cerrada",
+    "neutral_media",
+    "neutral_abierta"
+   ],
+   "familia_visema": "neutral",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "alegre": {
+   "etiqueta": "Alegre",
+   "categoria": "basicas",
+   "cejas": "alegres",
+   "ojos": "normales",
+   "bocas": [
+    "sonrisa_cerrada",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "alegre",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "triste": {
+   "etiqueta": "Triste",
+   "categoria": "basicas",
+   "cejas": "tristes",
+   "ojos": "normales",
+   "bocas": [
+    "triste_cerrada",
+    "triste_media",
+    "triste_abierta"
+   ],
+   "familia_visema": "triste",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "enfadado": {
+   "etiqueta": "Enfadado",
+   "categoria": "basicas",
+   "cejas": "enfadadas",
+   "ojos": "normales",
+   "bocas": [
+    "enfado_cerrada",
+    "enfado_media",
+    "enfado_abierta"
+   ],
+   "familia_visema": "enfadado",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "sorprendido": {
+   "etiqueta": "Sorprendido",
+   "categoria": "basicas",
+   "cejas": "sorprendidas",
+   "ojos": "grandes",
+   "bocas": [
+    "o_pequena",
+    "o_media",
+    "o_grande"
+   ],
+   "familia_visema": "sorprendido",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "asustado": {
+   "etiqueta": "Asustado",
+   "categoria": "basicas",
+   "cejas": "preocupadas",
+   "ojos": "grandes",
+   "bocas": [
+    "triste_cerrada",
+    "o_media",
+    "o_grande"
+   ],
+   "familia_visema": "asustado",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "emocionado": {
+   "etiqueta": "Emocionado",
+   "categoria": "basicas",
+   "cejas": "alegres",
+   "ojos": "felices",
+   "bocas": [
+    "sonrisa_cerrada",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "emocionado",
+   "extra": "rubor",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "susurro": {
+   "etiqueta": "Susurro",
+   "categoria": "basicas",
+   "cejas": "neutras",
+   "ojos": "entornados",
+   "bocas": [
+    "neutral_cerrada",
+    "o_pequena",
+    "neutral_media"
+   ],
+   "familia_visema": "susurro",
+   "extra": "ninguno",
+   "mirada": [
+    0.22,
+    0.0
+   ]
+  },
+  "misterioso": {
+   "etiqueta": "Misterioso",
+   "categoria": "basicas",
+   "cejas": "neutras",
+   "ojos": "entornados",
+   "bocas": [
+    "sonrisa_ladeada",
+    "neutral_media",
+    "neutral_abierta"
+   ],
+   "familia_visema": "misterioso",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ],
+   "ceja_der": "sorprendidas"
+  },
+  "risa": {
+   "etiqueta": "Risa",
+   "categoria": "alegria",
+   "cejas": "alegres",
+   "ojos": "apretados",
+   "bocas": [
+    "sonrisa_abierta",
+    "risa_abierta",
+    "risa_abierta"
+   ],
+   "familia_visema": "risa",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "guino": {
+   "etiqueta": "Guiño alegre",
+   "categoria": "alegria",
+   "cejas": "alegres",
+   "ojos": "guino",
+   "bocas": [
+    "sonrisa_cerrada",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "alegre",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ],
+   "ceja_der": "sorprendidas",
+   "ojo_der": "normales"
+  },
+  "guino_complice": {
+   "etiqueta": "Guiño cómplice",
+   "categoria": "alegria",
+   "cejas": "sorprendidas",
+   "ojos": "normales",
+   "bocas": [
+    "sonrisa_ladeada",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "misterioso",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ],
+   "ceja_der": "alegres",
+   "ojo_der": "guino"
+  },
+  "ternura": {
+   "etiqueta": "Ternura",
+   "categoria": "alegria",
+   "cejas": "altas_suaves",
+   "ojos": "brillantes",
+   "bocas": [
+    "sonrisa_tierna",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "ternura",
+   "extra": "rubor",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "timido": {
+   "etiqueta": "Tímido",
+   "categoria": "alegria",
+   "cejas": "preocupadas",
+   "ojos": "medio",
+   "bocas": [
+    "sonrisa_tierna",
+    "neutral_media",
+    "sonrisa_media"
+   ],
+   "familia_visema": "ternura",
+   "extra": "rubor_intenso",
+   "mirada": [
+    -0.32,
+    -0.22
+   ]
+  },
+  "orgulloso": {
+   "etiqueta": "Orgulloso",
+   "categoria": "alegria",
+   "cejas": "altas_suaves",
+   "ojos": "felices",
+   "bocas": [
+    "sonrisa_ladeada",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "alegre",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "picaro": {
+   "etiqueta": "Pícaro",
+   "categoria": "alegria",
+   "cejas": "bajas_serias",
+   "ojos": "entornados",
+   "bocas": [
+    "lengua_fuera",
+    "sonrisa_media",
+    "sonrisa_abierta"
+   ],
+   "familia_visema": "alegre",
+   "extra": "ninguno",
+   "mirada": [
+    0.25,
+    0.0
+   ],
+   "ceja_der": "alegres"
+  },
+  "llanto": {
+   "etiqueta": "Llanto",
+   "categoria": "tristeza_miedo",
+   "cejas": "contraidas",
+   "ojos": "apretados",
+   "bocas": [
+    "puchero",
+    "llanto_abierto",
+    "llanto_abierto"
+   ],
+   "familia_visema": "llanto",
+   "extra": "llanto",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "suplica": {
+   "etiqueta": "Súplica",
+   "categoria": "tristeza_miedo",
+   "cejas": "tristes",
+   "ojos": "brillantes",
+   "bocas": [
+    "puchero",
+    "triste_media",
+    "triste_abierta"
+   ],
+   "familia_visema": "triste",
+   "extra": "lagrimas",
+   "mirada": [
+    0.0,
+    0.18
+   ]
+  },
+  "panico": {
+   "etiqueta": "Pánico",
+   "categoria": "tristeza_miedo",
+   "cejas": "sorprendidas",
+   "ojos": "pequenos",
+   "bocas": [
+    "ondulada",
+    "o_grande",
+    "llanto_abierto"
+   ],
+   "familia_visema": "asustado",
+   "extra": "sudor",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "dolor": {
+   "etiqueta": "Dolor",
+   "categoria": "tristeza_miedo",
+   "cejas": "contraidas",
+   "ojos": "apretados",
+   "bocas": [
+    "dientes_apretados",
+    "enfado_media",
+    "llanto_abierto"
+   ],
+   "familia_visema": "llanto",
+   "extra": "sudor",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "furia": {
+   "etiqueta": "Furia",
+   "categoria": "enfado_tension",
+   "cejas": "furia",
+   "ojos": "furia",
+   "bocas": [
+    "dientes_apretados",
+    "enfado_media",
+    "enfado_abierta"
+   ],
+   "familia_visema": "furia",
+   "extra": "furia_marca",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "asco": {
+   "etiqueta": "Asco",
+   "categoria": "enfado_tension",
+   "cejas": "contraidas",
+   "ojos": "entornados",
+   "bocas": [
+    "mueca_asco",
+    "enfado_media",
+    "triste_abierta"
+   ],
+   "familia_visema": "asco",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ],
+   "ceja_der": "enfadadas",
+   "ojo_der": "medio"
+  },
+  "serio": {
+   "etiqueta": "Serio",
+   "categoria": "enfado_tension",
+   "cejas": "bajas_serias",
+   "ojos": "normales",
+   "bocas": [
+    "recta_seria",
+    "neutral_media",
+    "neutral_abierta"
+   ],
+   "familia_visema": "serio",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "concentrado": {
+   "etiqueta": "Concentrado",
+   "categoria": "enfado_tension",
+   "cejas": "bajas_serias",
+   "ojos": "entornados",
+   "bocas": [
+    "recta_seria",
+    "neutral_media",
+    "enfado_media"
+   ],
+   "familia_visema": "serio",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "duda": {
+   "etiqueta": "Duda",
+   "categoria": "duda_ironia",
+   "cejas": "bajas_serias",
+   "ojos": "entornados",
+   "bocas": [
+    "sonrisa_izquierda",
+    "neutral_media",
+    "neutral_abierta"
+   ],
+   "familia_visema": "misterioso",
+   "extra": "ninguno",
+   "mirada": [
+    0.35,
+    0.12
+   ],
+   "ceja_der": "sorprendidas",
+   "ojo_der": "normales"
+  },
+  "sarcasmo": {
+   "etiqueta": "Sarcasmo",
+   "categoria": "duda_ironia",
+   "cejas": "neutras",
+   "ojos": "cansados",
+   "bocas": [
+    "sonrisa_ladeada",
+    "neutral_media",
+    "sonrisa_media"
+   ],
+   "familia_visema": "misterioso",
+   "extra": "ninguno",
+   "mirada": [
+    0.28,
+    0.08
+   ],
+   "ceja_der": "altas_suaves"
+  },
+  "confundido": {
+   "etiqueta": "Confundido",
+   "categoria": "duda_ironia",
+   "cejas": "enfadadas",
+   "ojos": "medio",
+   "bocas": [
+    "ondulada",
+    "o_pequena",
+    "o_media"
+   ],
+   "familia_visema": "asustado",
+   "extra": "ninguno",
+   "mirada": [
+    -0.22,
+    0.25
+   ],
+   "ceja_der": "sorprendidas",
+   "ojo_der": "grandes"
+  },
+  "curioso": {
+   "etiqueta": "Curioso",
+   "categoria": "duda_ironia",
+   "cejas": "neutras",
+   "ojos": "grandes",
+   "bocas": [
+    "o_pequena",
+    "o_media",
+    "neutral_abierta"
+   ],
+   "familia_visema": "sorprendido",
+   "extra": "ninguno",
+   "mirada": [
+    0.18,
+    0.12
+   ],
+   "ceja_der": "sorprendidas"
+  },
+  "cansado": {
+   "etiqueta": "Cansado",
+   "categoria": "estado",
+   "cejas": "tristes",
+   "ojos": "cansados",
+   "bocas": [
+    "suspiro",
+    "neutral_media",
+    "o_media"
+   ],
+   "familia_visema": "cansado",
+   "extra": "ojeras",
+   "mirada": [
+    0.0,
+    -0.18
+   ]
+  },
+  "dormido": {
+   "etiqueta": "Dormido",
+   "categoria": "estado",
+   "cejas": "altas_suaves",
+   "ojos": "cerrados",
+   "bocas": [
+    "suspiro",
+    "o_pequena",
+    "neutral_cerrada"
+   ],
+   "familia_visema": "cansado",
+   "extra": "ninguno",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  },
+  "aliviado": {
+   "etiqueta": "Aliviado",
+   "categoria": "estado",
+   "cejas": "altas_suaves",
+   "ojos": "cerrados",
+   "bocas": [
+    "sonrisa_tierna",
+    "suspiro",
+    "sonrisa_media"
+   ],
+   "familia_visema": "ternura",
+   "extra": "sudor",
+   "mirada": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "parpadeo": "cerrados",
+ "familias_visema": [
+  "neutral",
+  "alegre",
+  "triste",
+  "enfadado",
+  "sorprendido",
+  "asustado",
+  "emocionado",
+  "susurro",
+  "misterioso",
+  "risa",
+  "llanto",
+  "furia",
+  "cansado",
+  "ternura",
+  "asco",
+  "serio"
+ ],
+ "nota": "u: -90..+90 grados (u=0 a la izquierda del espectador, u<0.5 mitad izq, u>=0.5 mitad der); v: fila 0 arriba"
+}

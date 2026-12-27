@@ -1,0 +1,82 @@
+[
+  {
+    "etapa": "paneles",
+    "fecha": "2026-11-11T05:43:11",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 57.8,
+      "tokens_entrada": 5246,
+      "tokens_salida": 1870,
+      "tokens_razonamiento": 4445
+    },
+    "avisos": [
+      "escena 14: visual barras no valido (cifra que no esta en el guion o faltan campos): por reglas"
+    ],
+    "paneles": 14
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-11-11T10:25:52",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 30.9,
+      "tokens_entrada": 1610,
+      "tokens_salida": 126,
+      "tokens_razonamiento": 2843
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura_ranking",
+    "fecha": "2026-11-11T10:26:40",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 25.6,
+      "tokens_entrada": 3642,
+      "tokens_salida": 238,
+      "tokens_razonamiento": 1742
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-11T10:27:28",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 46.6,
+      "tokens_entrada": 11252,
+      "tokens_salida": 988,
+      "tokens_razonamiento": 3884
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-12T04:37:45",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 48.1,
+      "tokens_entrada": 11252,
+      "tokens_salida": 916,
+      "tokens_razonamiento": 3749
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-12T21:45:45",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 49.3,
+      "tokens_entrada": 12203,
+      "tokens_salida": 772,
+      "tokens_razonamiento": 4322
+    },
+    "avisos": []
+  }
+]

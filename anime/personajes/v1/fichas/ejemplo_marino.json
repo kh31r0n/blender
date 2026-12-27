@@ -1,0 +1,7 @@
+{
+  "nombre": "Ejemplo marino",
+  "descripcion": "Ejemplo de reutilización: el mismo cuerpo, esqueleto y traje del antagonista, con otra cara, pelo corto, sin barba y en azul marino",
+  "cara": "sereno", "peinado": "raso", "barba": false,
+  "colores": {"piel": "Piel clara", "iris": "Acero", "pelo": "Pelo ceniza", "traje": "Paño marino", "camisa": "Algodón blanco", "corbata": "Seda negra", "metal": "Acero", "boton": "Paño negro", "panuelo": "Algodón blanco", "cuero": "Cuero negro"},
+  "sin": ["Pañuelo", "Pisacorbatas"]
+}

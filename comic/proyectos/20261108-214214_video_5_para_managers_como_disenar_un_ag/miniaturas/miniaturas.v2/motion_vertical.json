@@ -1,0 +1,65 @@
+{
+  "tipo": "miniatura",
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 3,
+  "orientacion": "vertical",
+  "paleta": {
+    "fondo": "#F3F6FB",
+    "texto": "#1B2232",
+    "bueno": "#1F4FD6",
+    "problema": "#E5484D",
+    "espera": "#FF8A3D",
+    "neutro": "#1B2232",
+    "tenue": "#C9D4E6",
+    "acento": "#2F6BEA"
+  },
+  "icono_flujo": "sobre",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+  },
+  "tramos": [],
+  "paneles": [],
+  "miniaturas": {
+    "fondo": "/@fs/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/miniaturas/miniaturas.v2/fondo_vertical.png",
+    "variantes": [
+      {
+        "enfoque": "dolor",
+        "titular": "IA gastando sin control",
+        "clave": [
+          "sin",
+          "control"
+        ],
+        "cifra": "",
+        "etiqueta": "",
+        "color": "problema"
+      },
+      {
+        "enfoque": "cifra",
+        "titular": "Agentes de IA seguros",
+        "clave": [
+          "IA",
+          "seguros"
+        ],
+        "cifra": "-80 %",
+        "etiqueta": "riesgo financiero",
+        "color": "bueno"
+      },
+      {
+        "enfoque": "curiosidad",
+        "titular": "Límites para tu IA",
+        "clave": [
+          "Límites"
+        ],
+        "cifra": "5",
+        "etiqueta": "pasos por tarea",
+        "color": "espera"
+      }
+    ],
+    "logo": "/@fs/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/miniaturas/miniaturas.v2/logo.png"
+  }
+}

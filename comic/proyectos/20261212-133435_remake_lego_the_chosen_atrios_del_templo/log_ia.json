@@ -1,0 +1,559 @@
+[
+  {
+    "etapa": "reparto",
+    "fecha": "2026-12-12T13:37:16",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 68.2,
+      "tokens_entrada": 55749,
+      "tokens_salida": 2836,
+      "tokens_razonamiento": 5930
+    },
+    "avisos": [
+      "Asegurar que los fariseos destaquen con sus vestimentas oscuras y tocados característicos.",
+      "La multitud debe verse densa y atenta a las palabras de Jesús.",
+      "El tono de la escena pasa de la enseñanza a la confrontación directa."
+    ]
+  },
+  {
+    "etapa": "plano_01",
+    "fecha": "2026-12-12T13:38:04",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 33.9,
+      "tokens_entrada": 5551,
+      "tokens_salida": 614,
+      "tokens_razonamiento": 2548
+    }
+  },
+  {
+    "etapa": "plano_03",
+    "fecha": "2026-12-12T13:38:17",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 46.7,
+      "tokens_entrada": 5679,
+      "tokens_salida": 593,
+      "tokens_razonamiento": 3634
+    }
+  },
+  {
+    "etapa": "plano_02",
+    "fecha": "2026-12-12T13:38:21",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 51.1,
+      "tokens_entrada": 5677,
+      "tokens_salida": 960,
+      "tokens_razonamiento": 3208
+    }
+  },
+  {
+    "etapa": "plano_05",
+    "fecha": "2026-12-12T13:38:35",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 30.9,
+      "tokens_entrada": 6051,
+      "tokens_salida": 577,
+      "tokens_razonamiento": 2066
+    }
+  },
+  {
+    "etapa": "plano_04",
+    "fecha": "2026-12-12T13:38:44",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 73.3,
+      "tokens_entrada": 6575,
+      "tokens_salida": 2295,
+      "tokens_razonamiento": 5473
+    }
+  },
+  {
+    "etapa": "plano_06",
+    "fecha": "2026-12-12T13:38:54",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 36.7,
+      "tokens_entrada": 6670,
+      "tokens_salida": 812,
+      "tokens_razonamiento": 2269
+    }
+  },
+  {
+    "etapa": "plano_07",
+    "fecha": "2026-12-12T13:39:13",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 51.7,
+      "tokens_entrada": 6475,
+      "tokens_salida": 1922,
+      "tokens_razonamiento": 3297
+    }
+  },
+  {
+    "etapa": "plano_09",
+    "fecha": "2026-12-12T13:39:18",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 34.1,
+      "tokens_entrada": 5716,
+      "tokens_salida": 869,
+      "tokens_razonamiento": 2249
+    }
+  },
+  {
+    "etapa": "plano_08",
+    "fecha": "2026-12-12T13:39:20",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 45.3,
+      "tokens_entrada": 5697,
+      "tokens_salida": 896,
+      "tokens_razonamiento": 3549
+    }
+  },
+  {
+    "etapa": "plano_10",
+    "fecha": "2026-12-12T13:39:35",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 41.6,
+      "tokens_entrada": 5817,
+      "tokens_salida": 1034,
+      "tokens_razonamiento": 3326
+    }
+  },
+  {
+    "etapa": "plano_11",
+    "fecha": "2026-12-12T13:39:47",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 34.1,
+      "tokens_entrada": 6413,
+      "tokens_salida": 794,
+      "tokens_razonamiento": 2285
+    }
+  },
+  {
+    "etapa": "plano_13",
+    "fecha": "2026-12-12T13:40:18",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 57.8,
+      "tokens_entrada": 6226,
+      "tokens_salida": 1338,
+      "tokens_razonamiento": 4635
+    }
+  },
+  {
+    "etapa": "plano_15",
+    "fecha": "2026-12-12T13:40:19",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 31.6,
+      "tokens_entrada": 5919,
+      "tokens_salida": 948,
+      "tokens_razonamiento": 2431
+    }
+  },
+  {
+    "etapa": "plano_16",
+    "fecha": "2026-12-12T13:40:43",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 24.9,
+      "tokens_entrada": 5693,
+      "tokens_salida": 732,
+      "tokens_razonamiento": 1738
+    }
+  },
+  {
+    "etapa": "plano_12",
+    "fecha": "2026-12-12T13:40:54",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 96.5,
+      "tokens_entrada": 5749,
+      "tokens_salida": 800,
+      "tokens_razonamiento": 9011
+    }
+  },
+  {
+    "etapa": "plano_17",
+    "fecha": "2026-12-12T13:41:17",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 57.8,
+      "tokens_entrada": 5866,
+      "tokens_salida": 1455,
+      "tokens_razonamiento": 3821
+    }
+  },
+  {
+    "etapa": "plano_18",
+    "fecha": "2026-12-12T13:41:27",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 43.9,
+      "tokens_entrada": 5818,
+      "tokens_salida": 1529,
+      "tokens_razonamiento": 3561
+    }
+  },
+  {
+    "etapa": "plano_14",
+    "fecha": "2026-12-12T13:41:39",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 123.4,
+      "tokens_entrada": 6734,
+      "tokens_salida": 2416,
+      "tokens_razonamiento": 10601
+    }
+  },
+  {
+    "etapa": "plano_20",
+    "fecha": "2026-12-12T13:41:44",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 27.9,
+      "tokens_entrada": 6640,
+      "tokens_salida": 1037,
+      "tokens_razonamiento": 1627
+    }
+  },
+  {
+    "etapa": "plano_22",
+    "fecha": "2026-12-12T13:42:05",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 26.2,
+      "tokens_entrada": 6058,
+      "tokens_salida": 495,
+      "tokens_razonamiento": 2107
+    }
+  },
+  {
+    "etapa": "plano_19",
+    "fecha": "2026-12-12T13:42:05",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 71.2,
+      "tokens_entrada": 5777,
+      "tokens_salida": 1532,
+      "tokens_razonamiento": 7114
+    }
+  },
+  {
+    "etapa": "plano_21",
+    "fecha": "2026-12-12T13:42:12",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 45.0,
+      "tokens_entrada": 5704,
+      "tokens_salida": 1151,
+      "tokens_razonamiento": 2900
+    }
+  },
+  {
+    "etapa": "plano_23",
+    "fecha": "2026-12-12T13:42:34",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 50.0,
+      "tokens_entrada": 5676,
+      "tokens_salida": 1020,
+      "tokens_razonamiento": 3903
+    }
+  },
+  {
+    "etapa": "plano_24",
+    "fecha": "2026-12-12T13:42:46",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 40.9,
+      "tokens_entrada": 6978,
+      "tokens_salida": 1217,
+      "tokens_razonamiento": 2776
+    }
+  },
+  {
+    "etapa": "plano_25",
+    "fecha": "2026-12-12T13:42:51",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 45.6,
+      "tokens_entrada": 6136,
+      "tokens_salida": 724,
+      "tokens_razonamiento": 3403
+    }
+  },
+  {
+    "etapa": "plano_27",
+    "fecha": "2026-12-12T13:42:57",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 22.2,
+      "tokens_entrada": 5701,
+      "tokens_salida": 490,
+      "tokens_razonamiento": 1437
+    }
+  },
+  {
+    "etapa": "plano_26",
+    "fecha": "2026-12-12T13:43:07",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 54.5,
+      "tokens_entrada": 6092,
+      "tokens_salida": 1868,
+      "tokens_razonamiento": 3838
+    }
+  },
+  {
+    "etapa": "plano_29",
+    "fecha": "2026-12-12T13:43:27",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 35.7,
+      "tokens_entrada": 5712,
+      "tokens_salida": 868,
+      "tokens_razonamiento": 3125
+    }
+  },
+  {
+    "etapa": "plano_28",
+    "fecha": "2026-12-12T13:43:29",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 42.9,
+      "tokens_entrada": 6250,
+      "tokens_salida": 869,
+      "tokens_razonamiento": 3147
+    }
+  },
+  {
+    "etapa": "plano_31",
+    "fecha": "2026-12-12T13:43:42",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 35.1,
+      "tokens_entrada": 5590,
+      "tokens_salida": 951,
+      "tokens_razonamiento": 2568
+    }
+  },
+  {
+    "etapa": "plano_30",
+    "fecha": "2026-12-12T13:43:53",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 56.1,
+      "tokens_entrada": 7358,
+      "tokens_salida": 1409,
+      "tokens_razonamiento": 4094
+    }
+  },
+  {
+    "etapa": "plano_32",
+    "fecha": "2026-12-12T13:43:55",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 28.5,
+      "tokens_entrada": 6088,
+      "tokens_salida": 729,
+      "tokens_razonamiento": 1879
+    }
+  },
+  {
+    "etapa": "plano_34",
+    "fecha": "2026-12-12T13:44:14",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 32.2,
+      "tokens_entrada": 5730,
+      "tokens_salida": 690,
+      "tokens_razonamiento": 2316
+    }
+  },
+  {
+    "etapa": "plano_33",
+    "fecha": "2026-12-12T13:44:18",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 49.5,
+      "tokens_entrada": 5894,
+      "tokens_salida": 1522,
+      "tokens_razonamiento": 3708
+    }
+  },
+  {
+    "etapa": "plano_36",
+    "fecha": "2026-12-12T13:44:32",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 36.3,
+      "tokens_entrada": 5763,
+      "tokens_salida": 503,
+      "tokens_razonamiento": 2703
+    }
+  },
+  {
+    "etapa": "plano_35",
+    "fecha": "2026-12-12T13:44:39",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 46.3,
+      "tokens_entrada": 6046,
+      "tokens_salida": 1424,
+      "tokens_razonamiento": 3476
+    }
+  },
+  {
+    "etapa": "plano_37",
+    "fecha": "2026-12-12T13:44:42",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 28.5,
+      "tokens_entrada": 5752,
+      "tokens_salida": 469,
+      "tokens_razonamiento": 2099
+    }
+  },
+  {
+    "etapa": "plano_39",
+    "fecha": "2026-12-12T13:44:49",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 17.8,
+      "tokens_entrada": 5739,
+      "tokens_salida": 409,
+      "tokens_razonamiento": 1277
+    }
+  },
+  {
+    "etapa": "plano_38",
+    "fecha": "2026-12-12T13:44:59",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 40.3,
+      "tokens_entrada": 6413,
+      "tokens_salida": 907,
+      "tokens_razonamiento": 2962
+    }
+  },
+  {
+    "etapa": "plano_40",
+    "fecha": "2026-12-12T13:45:16",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 37.1,
+      "tokens_entrada": 5816,
+      "tokens_salida": 643,
+      "tokens_razonamiento": 2802
+    }
+  },
+  {
+    "etapa": "plano_43",
+    "fecha": "2026-12-12T13:45:30",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 31.9,
+      "tokens_entrada": 5821,
+      "tokens_salida": 435,
+      "tokens_razonamiento": 1887
+    }
+  },
+  {
+    "etapa": "plano_42",
+    "fecha": "2026-12-12T13:45:31",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 41.4,
+      "tokens_entrada": 8157,
+      "tokens_salida": 1341,
+      "tokens_razonamiento": 3009
+    }
+  },
+  {
+    "etapa": "plano_41",
+    "fecha": "2026-12-12T13:45:45",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 62.8,
+      "tokens_entrada": 7838,
+      "tokens_salida": 1570,
+      "tokens_razonamiento": 5748
+    }
+  },
+  {
+    "etapa": "plano_44",
+    "fecha": "2026-12-12T13:46:10",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 53.8,
+      "tokens_entrada": 6331,
+      "tokens_salida": 1068,
+      "tokens_razonamiento": 4548
+    }
+  },
+  {
+    "etapa": "puesta",
+    "fecha": "2026-12-12T18:26:42",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 147.1,
+      "tokens_entrada": 17433,
+      "tokens_salida": 929,
+      "tokens_razonamiento": 13342
+    }
+  }
+]

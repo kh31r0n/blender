@@ -1,0 +1,268 @@
+{
+  "origen": "gemini",
+  "paneles": [
+    {
+      "escena": 1,
+      "pieza": "cerebro_llm",
+      "titular": {
+        "texto": "¿Su IA gasta sin control?",
+        "clave": [
+          "sin",
+          "control?"
+        ],
+        "color": "problema",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "riesgo.json",
+        "items": [
+          {
+            "etiqueta": "Riesgo",
+            "valor": "Alto",
+            "color": "problema",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 3,
+      "pieza": "panel_mision",
+      "titular": {
+        "texto": "MISIÓN ACOTADA",
+        "clave": [
+          "ACOTADA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 4,
+      "pieza": "cerebro_llm",
+      "titular": {
+        "texto": "EL CEREBRO",
+        "clave": [
+          "CEREBRO"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 5,
+      "pieza": "caja_reglas",
+      "titular": {
+        "texto": "REGLAS DE NEGOCIO",
+        "clave": [
+          "REGLAS"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "politica.json",
+        "items": [
+          {
+            "etiqueta": "Política",
+            "valor": "Estricta",
+            "color": "neutro",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 6,
+      "pieza": "api_lectura",
+      "titular": {
+        "texto": "PERMISOS MÍNIMOS",
+        "clave": [
+          "MÍNIMOS"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 7,
+      "pieza": "api_critica",
+      "titular": {
+        "texto": "BLOQUEAMOS POR COMPLETO",
+        "clave": [
+          "BLOQUEAMOS"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "acceso.log",
+        "items": [
+          {
+            "etiqueta": "Bloqueado",
+            "valor": "Crítico",
+            "color": "problema",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 8,
+      "pieza": "firewall",
+      "titular": {
+        "texto": "LÍMITE DE CINCO PASOS",
+        "clave": [
+          "LÍMITE"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 9,
+      "pieza": "supervisor",
+      "titular": {
+        "texto": "PANEL DE SUPERVISIÓN",
+        "clave": [
+          "SUPERVISIÓN"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 10,
+      "pieza": "cerebro_llm",
+      "titular": {
+        "texto": "APRUEBA AL INSTANTE",
+        "clave": [
+          "APRUEBA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "reembolso.json",
+        "items": [
+          {
+            "etiqueta": "Reembolso",
+            "valor": "$200",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 11,
+      "pieza": "cerebro_llm",
+      "titular": {
+        "texto": "DATOS EN BUCLE",
+        "clave": [
+          "BUCLE"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "pasos",
+        "etiqueta": "Pasos",
+        "valor": "1",
+        "hasta": "5",
+        "color": "problema"
+      }
+    },
+    {
+      "escena": 12,
+      "pieza": "firewall",
+      "titular": {
+        "texto": "EL FIREWALL LO CORTA",
+        "clave": [
+          "CORTA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Gasto",
+        "valor": "$0.05",
+        "hasta": "",
+        "color": "neutro"
+      }
+    },
+    {
+      "escena": 13,
+      "pieza": "supervisor",
+      "titular": {
+        "texto": "RIESGO FINANCIERO NEUTRALIZADO",
+        "clave": [
+          "NEUTRALIZADO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "estado.log",
+        "items": [
+          {
+            "etiqueta": "Revisión",
+            "valor": "Pendiente",
+            "color": "espera",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 14,
+      "pieza": "panel_mision",
+      "titular": {
+        "texto": "REDUCE EL RIESGO",
+        "clave": [
+          "REDUCE"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Riesgo Financiero",
+        "resultado": "-80 %",
+        "items": [
+          {
+            "etiqueta": "Sin Límites",
+            "valor": "100",
+            "color": "espera"
+          },
+          {
+            "etiqueta": "Agente Acotado",
+            "valor": "20",
+            "color": "bueno"
+          }
+        ]
+      }
+    }
+  ]
+}

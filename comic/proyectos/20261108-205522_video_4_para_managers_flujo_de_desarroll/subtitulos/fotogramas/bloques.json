@@ -1,0 +1,1081 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 9,
+      "fin": 41,
+      "palabras": [
+        {
+          "t": "¿Tus",
+          "f": 10
+        },
+        {
+          "t": "ingenieros",
+          "f": 13
+        },
+        {
+          "t": "senior",
+          "f": 28
+        },
+        {
+          "t": "pierden",
+          "f": 36
+        }
+      ],
+      "texto": "¿Tus ingenieros senior pierden"
+    },
+    {
+      "inicio": 42,
+      "fin": 93,
+      "palabras": [
+        {
+          "t": "semanas",
+          "f": 43
+        },
+        {
+          "t": "arreglando",
+          "f": 55
+        },
+        {
+          "t": "código",
+          "f": 70
+        },
+        {
+          "t": "en",
+          "f": 84
+        }
+      ],
+      "texto": "semanas arreglando código en"
+    },
+    {
+      "inicio": 94,
+      "fin": 147,
+      "palabras": [
+        {
+          "t": "lugar",
+          "f": 95
+        },
+        {
+          "t": "de",
+          "f": 102
+        },
+        {
+          "t": "lanzar",
+          "f": 106
+        },
+        {
+          "t": "nuevos",
+          "f": 114
+        },
+        {
+          "t": "productos?",
+          "f": 121
+        }
+      ],
+      "texto": "lugar de lanzar nuevos productos?"
+    },
+    {
+      "inicio": 168,
+      "fin": 220,
+      "palabras": [
+        {
+          "t": "Imagina",
+          "f": 169
+        },
+        {
+          "t": "una",
+          "f": 183
+        },
+        {
+          "t": "fintech",
+          "f": 190
+        },
+        {
+          "t": "que",
+          "f": 204
+        },
+        {
+          "t": "necesita",
+          "f": 207
+        }
+      ],
+      "texto": "Imagina una fintech que necesita"
+    },
+    {
+      "inicio": 221,
+      "fin": 251,
+      "palabras": [
+        {
+          "t": "lanzar",
+          "f": 222
+        },
+        {
+          "t": "pagos",
+          "f": 229
+        },
+        {
+          "t": "instantáneos.",
+          "f": 236
+        }
+      ],
+      "texto": "lanzar pagos instantáneos."
+    },
+    {
+      "inicio": 252,
+      "fin": 291,
+      "palabras": [
+        {
+          "t": "Aquí",
+          "f": 253
+        },
+        {
+          "t": "entran",
+          "f": 283
+        },
+        {
+          "t": "los",
+          "f": 290
+        }
+      ],
+      "texto": "Aquí entran los"
+    },
+    {
+      "inicio": 292,
+      "fin": 329,
+      "palabras": [
+        {
+          "t": "requisitos",
+          "f": 293
+        },
+        {
+          "t": "de",
+          "f": 308
+        },
+        {
+          "t": "negocio.",
+          "f": 311
+        }
+      ],
+      "texto": "requisitos de negocio."
+    },
+    {
+      "inicio": 350,
+      "fin": 401,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 351
+        },
+        {
+          "t": "Agente",
+          "f": 354
+        },
+        {
+          "t": "Codificador",
+          "f": 365
+        },
+        {
+          "t": "IA",
+          "f": 382
+        }
+      ],
+      "texto": "El Agente Codificador IA"
+    },
+    {
+      "inicio": 402,
+      "fin": 442,
+      "palabras": [
+        {
+          "t": "recibe",
+          "f": 403
+        },
+        {
+          "t": "las",
+          "f": 413
+        },
+        {
+          "t": "reglas",
+          "f": 417
+        },
+        {
+          "t": "y",
+          "f": 424
+        },
+        {
+          "t": "genera",
+          "f": 427
+        }
+      ],
+      "texto": "recibe las reglas y genera"
+    },
+    {
+      "inicio": 443,
+      "fin": 484,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 444
+        },
+        {
+          "t": "borrador",
+          "f": 447
+        },
+        {
+          "t": "del",
+          "f": 458
+        },
+        {
+          "t": "software.",
+          "f": 461
+        }
+      ],
+      "texto": "el borrador del software."
+    },
+    {
+      "inicio": 506,
+      "fin": 561,
+      "palabras": [
+        {
+          "t": "En",
+          "f": 507
+        },
+        {
+          "t": "segundos,",
+          "f": 511
+        },
+        {
+          "t": "escribe",
+          "f": 534
+        },
+        {
+          "t": "el",
+          "f": 546
+        },
+        {
+          "t": "código",
+          "f": 550
+        }
+      ],
+      "texto": "En segundos, escribe el código"
+    },
+    {
+      "inicio": 562,
+      "fin": 605,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 563
+        },
+        {
+          "t": "sus",
+          "f": 567
+        },
+        {
+          "t": "pruebas",
+          "f": 571
+        },
+        {
+          "t": "automáticas,",
+          "f": 580
+        }
+      ],
+      "texto": "y sus pruebas automáticas,"
+    },
+    {
+      "inicio": 606,
+      "fin": 663,
+      "palabras": [
+        {
+          "t": "ahorrando",
+          "f": 607
+        },
+        {
+          "t": "días",
+          "f": 624
+        },
+        {
+          "t": "de",
+          "f": 628
+        },
+        {
+          "t": "trabajo",
+          "f": 632
+        },
+        {
+          "t": "manual.",
+          "f": 645
+        }
+      ],
+      "texto": "ahorrando días de trabajo manual."
+    },
+    {
+      "inicio": 684,
+      "fin": 711,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 685
+        },
+        {
+          "t": "paquete",
+          "f": 688
+        },
+        {
+          "t": "viaja",
+          "f": 697
+        },
+        {
+          "t": "al",
+          "f": 703
+        },
+        {
+          "t": "Túnel",
+          "f": 707
+        }
+      ],
+      "texto": "El paquete viaja al Túnel"
+    },
+    {
+      "inicio": 712,
+      "fin": 765,
+      "palabras": [
+        {
+          "t": "Automático",
+          "f": 713
+        },
+        {
+          "t": "de",
+          "f": 729
+        },
+        {
+          "t": "Calidad",
+          "f": 732
+        },
+        {
+          "t": "y",
+          "f": 741
+        },
+        {
+          "t": "Seguridad.",
+          "f": 744
+        }
+      ],
+      "texto": "Automático de Calidad y Seguridad."
+    },
+    {
+      "inicio": 828,
+      "fin": 868,
+      "palabras": [
+        {
+          "t": "Primero,",
+          "f": 829
+        },
+        {
+          "t": "los",
+          "f": 850
+        },
+        {
+          "t": "escáneres",
+          "f": 854
+        }
+      ],
+      "texto": "Primero, los escáneres"
+    },
+    {
+      "inicio": 869,
+      "fin": 899,
+      "palabras": [
+        {
+          "t": "comprueban",
+          "f": 870
+        },
+        {
+          "t": "que",
+          "f": 882
+        },
+        {
+          "t": "la",
+          "f": 886
+        },
+        {
+          "t": "lógica",
+          "f": 889
+        }
+      ],
+      "texto": "comprueban que la lógica"
+    },
+    {
+      "inicio": 900,
+      "fin": 941,
+      "palabras": [
+        {
+          "t": "funcione",
+          "f": 901
+        },
+        {
+          "t": "sin",
+          "f": 913
+        },
+        {
+          "t": "romper",
+          "f": 917
+        },
+        {
+          "t": "nada.",
+          "f": 925
+        }
+      ],
+      "texto": "funcione sin romper nada."
+    },
+    {
+      "inicio": 972,
+      "fin": 993,
+      "palabras": [
+        {
+          "t": "Pero",
+          "f": 973
+        },
+        {
+          "t": "el",
+          "f": 979
+        },
+        {
+          "t": "escáner",
+          "f": 982
+        },
+        {
+          "t": "de",
+          "f": 992
+        }
+      ],
+      "texto": "Pero el escáner de"
+    },
+    {
+      "inicio": 994,
+      "fin": 1024,
+      "palabras": [
+        {
+          "t": "seguridad",
+          "f": 995
+        },
+        {
+          "t": "detecta",
+          "f": 1007
+        },
+        {
+          "t": "una",
+          "f": 1017
+        }
+      ],
+      "texto": "seguridad detecta una"
+    },
+    {
+      "inicio": 1025,
+      "fin": 1066,
+      "palabras": [
+        {
+          "t": "vulnerabilidad",
+          "f": 1026
+        },
+        {
+          "t": "crítica.",
+          "f": 1045
+        }
+      ],
+      "texto": "vulnerabilidad crítica."
+    },
+    {
+      "inicio": 1116,
+      "fin": 1141,
+      "palabras": [
+        {
+          "t": "En",
+          "f": 1117
+        },
+        {
+          "t": "un",
+          "f": 1119
+        },
+        {
+          "t": "flujo",
+          "f": 1122
+        },
+        {
+          "t": "tradicional,",
+          "f": 1128
+        }
+      ],
+      "texto": "En un flujo tradicional,"
+    },
+    {
+      "inicio": 1142,
+      "fin": 1180,
+      "palabras": [
+        {
+          "t": "esto",
+          "f": 1143
+        },
+        {
+          "t": "bloquearía",
+          "f": 1148
+        },
+        {
+          "t": "a",
+          "f": 1164
+        },
+        {
+          "t": "un",
+          "f": 1167
+        },
+        {
+          "t": "humano.",
+          "f": 1170
+        }
+      ],
+      "texto": "esto bloquearía a un humano."
+    },
+    {
+      "inicio": 1181,
+      "fin": 1220,
+      "palabras": [
+        {
+          "t": "Aquí,",
+          "f": 1182
+        },
+        {
+          "t": "se",
+          "f": 1203
+        },
+        {
+          "t": "devuelve",
+          "f": 1206
+        }
+      ],
+      "texto": "Aquí, se devuelve"
+    },
+    {
+      "inicio": 1221,
+      "fin": 1272,
+      "palabras": [
+        {
+          "t": "automáticamente",
+          "f": 1222
+        },
+        {
+          "t": "al",
+          "f": 1242
+        },
+        {
+          "t": "Agente",
+          "f": 1245
+        },
+        {
+          "t": "IA.",
+          "f": 1257
+        }
+      ],
+      "texto": "automáticamente al Agente IA."
+    },
+    {
+      "inicio": 1294,
+      "fin": 1345,
+      "palabras": [
+        {
+          "t": "La",
+          "f": 1295
+        },
+        {
+          "t": "IA",
+          "f": 1298
+        },
+        {
+          "t": "analiza",
+          "f": 1313
+        },
+        {
+          "t": "el",
+          "f": 1327
+        },
+        {
+          "t": "error,",
+          "f": 1330
+        }
+      ],
+      "texto": "La IA analiza el error,"
+    },
+    {
+      "inicio": 1346,
+      "fin": 1380,
+      "palabras": [
+        {
+          "t": "lo",
+          "f": 1347
+        },
+        {
+          "t": "corrige",
+          "f": 1351
+        },
+        {
+          "t": "al",
+          "f": 1364
+        },
+        {
+          "t": "instante",
+          "f": 1367
+        }
+      ],
+      "texto": "lo corrige al instante"
+    },
+    {
+      "inicio": 1381,
+      "fin": 1410,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 1382
+        },
+        {
+          "t": "lo",
+          "f": 1385
+        },
+        {
+          "t": "reenvía.",
+          "f": 1389
+        }
+      ],
+      "texto": "y lo reenvía."
+    },
+    {
+      "inicio": 1411,
+      "fin": 1438,
+      "palabras": [
+        {
+          "t": "Bucle",
+          "f": 1412
+        },
+        {
+          "t": "de",
+          "f": 1419
+        },
+        {
+          "t": "autocorrección",
+          "f": 1422
+        }
+      ],
+      "texto": "Bucle de autocorrección"
+    },
+    {
+      "inicio": 1439,
+      "fin": 1478,
+      "palabras": [
+        {
+          "t": "sin",
+          "f": 1440
+        },
+        {
+          "t": "gastar",
+          "f": 1447
+        },
+        {
+          "t": "tiempo",
+          "f": 1454
+        },
+        {
+          "t": "senior.",
+          "f": 1461
+        }
+      ],
+      "texto": "sin gastar tiempo senior."
+    },
+    {
+      "inicio": 1499,
+      "fin": 1543,
+      "palabras": [
+        {
+          "t": "Ahora",
+          "f": 1500
+        },
+        {
+          "t": "sí,",
+          "f": 1510
+        },
+        {
+          "t": "el",
+          "f": 1525
+        },
+        {
+          "t": "código",
+          "f": 1528
+        },
+        {
+          "t": "pasa",
+          "f": 1538
+        }
+      ],
+      "texto": "Ahora sí, el código pasa"
+    },
+    {
+      "inicio": 1544,
+      "fin": 1573,
+      "palabras": [
+        {
+          "t": "las",
+          "f": 1545
+        },
+        {
+          "t": "pruebas",
+          "f": 1549
+        },
+        {
+          "t": "en",
+          "f": 1555
+        },
+        {
+          "t": "verde,",
+          "f": 1559
+        }
+      ],
+      "texto": "las pruebas en verde,"
+    },
+    {
+      "inicio": 1574,
+      "fin": 1609,
+      "palabras": [
+        {
+          "t": "limpio",
+          "f": 1575
+        },
+        {
+          "t": "y",
+          "f": 1582
+        },
+        {
+          "t": "seguro.",
+          "f": 1591
+        }
+      ],
+      "texto": "limpio y seguro."
+    },
+    {
+      "inicio": 1643,
+      "fin": 1684,
+      "palabras": [
+        {
+          "t": "Llega",
+          "f": 1644
+        },
+        {
+          "t": "a",
+          "f": 1651
+        },
+        {
+          "t": "la",
+          "f": 1654
+        },
+        {
+          "t": "Compuerta",
+          "f": 1658
+        },
+        {
+          "t": "de",
+          "f": 1669
+        },
+        {
+          "t": "Revisión.",
+          "f": 1672
+        }
+      ],
+      "texto": "Llega a la Compuerta de Revisión."
+    },
+    {
+      "inicio": 1685,
+      "fin": 1717,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1686
+        },
+        {
+          "t": "Tech",
+          "f": 1704
+        },
+        {
+          "t": "Lead",
+          "f": 1708
+        },
+        {
+          "t": "solo",
+          "f": 1712
+        }
+      ],
+      "texto": "El Tech Lead solo"
+    },
+    {
+      "inicio": 1718,
+      "fin": 1771,
+      "palabras": [
+        {
+          "t": "recibe",
+          "f": 1719
+        },
+        {
+          "t": "código",
+          "f": 1738
+        },
+        {
+          "t": "validado.",
+          "f": 1748
+        }
+      ],
+      "texto": "recibe código validado."
+    },
+    {
+      "inicio": 1792,
+      "fin": 1822,
+      "palabras": [
+        {
+          "t": "Los",
+          "f": 1793
+        },
+        {
+          "t": "ingenieros",
+          "f": 1796
+        },
+        {
+          "t": "se",
+          "f": 1810
+        },
+        {
+          "t": "enfocan",
+          "f": 1814
+        }
+      ],
+      "texto": "Los ingenieros se enfocan"
+    },
+    {
+      "inicio": 1823,
+      "fin": 1851,
+      "palabras": [
+        {
+          "t": "en",
+          "f": 1824
+        },
+        {
+          "t": "la",
+          "f": 1828
+        },
+        {
+          "t": "arquitectura",
+          "f": 1832
+        },
+        {
+          "t": "y",
+          "f": 1849
+        }
+      ],
+      "texto": "en la arquitectura y"
+    },
+    {
+      "inicio": 1852,
+      "fin": 1898,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 1853
+        },
+        {
+          "t": "valor",
+          "f": 1865
+        },
+        {
+          "t": "del",
+          "f": 1873
+        },
+        {
+          "t": "negocio,",
+          "f": 1876
+        }
+      ],
+      "texto": "el valor del negocio,"
+    },
+    {
+      "inicio": 1899,
+      "fin": 1947,
+      "palabras": [
+        {
+          "t": "no",
+          "f": 1900
+        },
+        {
+          "t": "en",
+          "f": 1903
+        },
+        {
+          "t": "buscar",
+          "f": 1907
+        },
+        {
+          "t": "comas",
+          "f": 1914
+        },
+        {
+          "t": "perdidas.",
+          "f": 1924
+        }
+      ],
+      "texto": "no en buscar comas perdidas."
+    },
+    {
+      "inicio": 1968,
+      "fin": 1995,
+      "palabras": [
+        {
+          "t": "Aprobado.",
+          "f": 1969
+        }
+      ],
+      "texto": "Aprobado."
+    },
+    {
+      "inicio": 1996,
+      "fin": 2017,
+      "palabras": [
+        {
+          "t": "La",
+          "f": 1997
+        },
+        {
+          "t": "funcionalidad",
+          "f": 2000
+        },
+        {
+          "t": "se",
+          "f": 2016
+        }
+      ],
+      "texto": "La funcionalidad se"
+    },
+    {
+      "inicio": 2018,
+      "fin": 2042,
+      "palabras": [
+        {
+          "t": "despliega",
+          "f": 2019
+        },
+        {
+          "t": "en",
+          "f": 2029
+        },
+        {
+          "t": "el",
+          "f": 2032
+        },
+        {
+          "t": "Servidor",
+          "f": 2035
+        }
+      ],
+      "texto": "despliega en el Servidor"
+    },
+    {
+      "inicio": 2043,
+      "fin": 2080,
+      "palabras": [
+        {
+          "t": "de",
+          "f": 2044
+        },
+        {
+          "t": "Producción",
+          "f": 2048
+        },
+        {
+          "t": "Corporativo.",
+          "f": 2057
+        }
+      ],
+      "texto": "de Producción Corporativo."
+    },
+    {
+      "inicio": 2112,
+      "fin": 2130,
+      "palabras": [
+        {
+          "t": "Multiplicas",
+          "f": 2113
+        },
+        {
+          "t": "tu",
+          "f": 2128
+        }
+      ],
+      "texto": "Multiplicas tu"
+    },
+    {
+      "inicio": 2131,
+      "fin": 2173,
+      "palabras": [
+        {
+          "t": "velocidad",
+          "f": 2132
+        },
+        {
+          "t": "de",
+          "f": 2148
+        },
+        {
+          "t": "entrega,",
+          "f": 2152
+        }
+      ],
+      "texto": "velocidad de entrega,"
+    },
+    {
+      "inicio": 2174,
+      "fin": 2221,
+      "palabras": [
+        {
+          "t": "reduces",
+          "f": 2175
+        },
+        {
+          "t": "el",
+          "f": 2187
+        },
+        {
+          "t": "Time-to-Market",
+          "f": 2190
+        },
+        {
+          "t": "y",
+          "f": 2219
+        }
+      ],
+      "texto": "reduces el Time-to-Market y"
+    },
+    {
+      "inicio": 2222,
+      "fin": 2276,
+      "palabras": [
+        {
+          "t": "mantienes",
+          "f": 2223
+        },
+        {
+          "t": "cero",
+          "f": 2239
+        },
+        {
+          "t": "deuda",
+          "f": 2247
+        },
+        {
+          "t": "técnica.",
+          "f": 2255
+        }
+      ],
+      "texto": "mantienes cero deuda técnica."
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 2943,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 768
+  },
+  "paleta": {
+    "fondo": "#F3F6FB",
+    "texto": "#1B2232",
+    "bueno": "#1F4FD6",
+    "problema": "#E5484D",
+    "espera": "#FF8A3D",
+    "neutro": "#1B2232",
+    "tenue": "#C9D4E6",
+    "acento": "#2F6BEA"
+  },
+  "icono_flujo": "sobre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 184,
+      "entra": true,
+      "sale": true
+    },
+    {
+      "inicio": 390,
+      "fin": 1042,
+      "entra": true,
+      "sale": true
+    },
+    {
+      "inicio": 1259,
+      "fin": 1449,
+      "entra": true,
+      "sale": true
+    },
+    {
+      "inicio": 1620,
+      "fin": 2942,
+      "entra": true,
+      "sale": false
+    }
+  ],
+  "paneles": [
+    {
+      "escena": 1,
+      "inicio": 0,
+      "fin": 184,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿MCP",
+            "f": 33,
+            "clave": false
+          },
+          {
+            "t": "jubilará",
+            "f": 79,
+            "clave": false
+          },
+          {
+            "t": "a",
+            "f": 89,
+            "clave": false
+          },
+          {
+            "t": "las",
+            "f": 93,
+            "clave": false
+          },
+          {
+            "t": "APIs?",
+            "f": 96,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 39,
+        "f_accion": 47
+      },
+      "cinta": null,
+      "pieza": "puerto_siem"
+    },
+    {
+      "escena": 3,
+      "inicio": 390,
+      "fin": 685,
+      "titular": {
+        "palabras": [
+          {
+            "t": "NUEVE",
+            "f": 600,
+            "clave": true
+          },
+          {
+            "t": "CONECTORES",
+            "f": 606,
+            "clave": true
+          },
+          {
+            "t": "A",
+            "f": 622,
+            "clave": false
+          },
+          {
+            "t": "MEDIDA",
+            "f": 625,
+            "clave": false
+          }
+        ],
+        "color": "problema",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "",
+        "valor": "9",
+        "hasta": "",
+        "color": "problema",
+        "f": 463,
+        "f_accion": 471,
+        "valor_num": {
+          "pre": "",
+          "v": 9.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": null,
+      "pieza": "cerebro_agente"
+    },
+    {
+      "escena": 4,
+      "inicio": 686,
+      "fin": 846,
+      "titular": {
+        "palabras": [
+          {
+            "t": "TODO",
+            "f": 813,
+            "clave": false
+          },
+          {
+            "t": "SE",
+            "f": 819,
+            "clave": false
+          },
+          {
+            "t": "ROMPE",
+            "f": 822,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "estado.json",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Roto",
+            "color": "problema",
+            "puntos": []
+          }
+        ],
+        "f": 726,
+        "f_accion": 734
+      },
+      "cinta": null,
+      "pieza": "cerebro_agente"
+    },
+    {
+      "escena": 5,
+      "inicio": 847,
+      "fin": 1042,
+      "titular": {
+        "palabras": [
+          {
+            "t": "SIMPLEMENTE",
+            "f": 996,
+            "clave": false
+          },
+          {
+            "t": "LA",
+            "f": 1009,
+            "clave": false
+          },
+          {
+            "t": "ENVUELVE",
+            "f": 1013,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "mcp-status.json",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Activo",
+            "color": "bueno",
+            "puntos": []
+          }
+        ],
+        "f": 895,
+        "f_accion": 903
+      },
+      "cinta": null,
+      "pieza": "peana_mcp"
+    },
+    {
+      "escena": 7,
+      "inicio": 1259,
+      "fin": 1449,
+      "titular": {
+        "palabras": [
+          {
+            "t": "EL",
+            "f": 1268,
+            "clave": false
+          },
+          {
+            "t": "MODELO",
+            "f": 1327,
+            "clave": false
+          },
+          {
+            "t": "LAS",
+            "f": 1338,
+            "clave": false
+          },
+          {
+            "t": "DESCUBRE",
+            "f": 1342,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Servidores",
+        "valor": "3",
+        "hasta": "",
+        "color": "espera",
+        "f": 1274,
+        "f_accion": 1282,
+        "valor_num": {
+          "pre": "",
+          "v": 3.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 2,
+        "hechos": [],
+        "rapido": false
+      },
+      "pieza": "panel_tools"
+    },
+    {
+      "escena": 9,
+      "inicio": 1620,
+      "fin": 1823,
+      "titular": {
+        "palabras": [
+          {
+            "t": "ENTRA",
+            "f": 1641,
+            "clave": false
+          },
+          {
+            "t": "UNA",
+            "f": 1671,
+            "clave": false
+          },
+          {
+            "t": "ALERTA",
+            "f": 1677,
+            "clave": true
+          },
+          {
+            "t": "CRÍTICA",
+            "f": 1687,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1647,
+        "f_accion": 1655
+      },
+      "cinta": {
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 1,
+        "hechos": [
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "alerta_biohazard"
+    },
+    {
+      "escena": 10,
+      "inicio": 1824,
+      "fin": 1998,
+      "titular": {
+        "palabras": [
+          {
+            "t": "EXTRAE",
+            "f": 1943,
+            "clave": true
+          },
+          {
+            "t": "LOS",
+            "f": 1950,
+            "clave": false
+          },
+          {
+            "t": "EVENTOS",
+            "f": 1953,
+            "clave": false
+          },
+          {
+            "t": "SOSPECHOSOS",
+            "f": 1963,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1867,
+        "f_accion": 1875,
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 3,
+        "rapido": false,
+        "hechos": [
+          1,
+          2
+        ]
+      },
+      "cinta": null,
+      "pieza": "mcp_siem"
+    },
+    {
+      "escena": 11,
+      "inicio": 1999,
+      "fin": 2177,
+      "titular": {
+        "palabras": [
+          {
+            "t": "DECIDE",
+            "f": 2044,
+            "clave": false
+          },
+          {
+            "t": "AISLAR",
+            "f": 2055,
+            "clave": true
+          },
+          {
+            "t": "EL",
+            "f": 2062,
+            "clave": false
+          },
+          {
+            "t": "EQUIPO",
+            "f": 2066,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 2043,
+        "f_accion": 2051,
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 4,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "mcp_edr"
+    },
+    {
+      "escena": 12,
+      "inicio": 2178,
+      "fin": 2369,
+      "titular": {
+        "palabras": [
+          {
+            "t": "ABRIR",
+            "f": 2286,
+            "clave": false
+          },
+          {
+            "t": "UN",
+            "f": 2293,
+            "clave": false
+          },
+          {
+            "t": "TICKET",
+            "f": 2296,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 2225,
+        "f_accion": 2233,
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 5,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "cinta": null,
+      "pieza": "mcp_jira"
+    },
+    {
+      "escena": 13,
+      "inicio": 2370,
+      "fin": 2689,
+      "titular": {
+        "palabras": [
+          {
+            "t": "DA",
+            "f": 2426,
+            "clave": false
+          },
+          {
+            "t": "PERMISOS",
+            "f": 2439,
+            "clave": true
+          },
+          {
+            "t": "MÍNIMOS",
+            "f": 2450,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "auditoria.log",
+        "items": [
+          {
+            "etiqueta": "Permisos",
+            "valor": "Mínimos",
+            "color": "espera",
+            "puntos": []
+          }
+        ],
+        "f": 2432,
+        "f_accion": 2440
+      },
+      "cinta": {
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 0,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "peana_mcp"
+    },
+    {
+      "escena": 14,
+      "inicio": 2690,
+      "fin": 2942,
+      "titular": {
+        "palabras": [
+          {
+            "t": "TRES",
+            "f": 2748,
+            "clave": true
+          },
+          {
+            "t": "SERVIDORES",
+            "f": 2751,
+            "clave": true
+          },
+          {
+            "t": "REUTILIZABLES",
+            "f": 2765,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Conexiones necesarias",
+        "resultado": "3× menos",
+        "items": [
+          {
+            "etiqueta": "A medida",
+            "valor": "9",
+            "color": "problema",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 9.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Servidores MCP",
+            "valor": "3",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 3.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 2753,
+        "f_accion": 2761
+      },
+      "cinta": {
+        "pasos": [
+          "Alerta",
+          "Descubre",
+          "Consulta",
+          "Aísla",
+          "Ticket"
+        ],
+        "activo": 0,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "peana_mcp"
+    }
+  ]
+}

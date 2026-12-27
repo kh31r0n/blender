@@ -1,0 +1,45 @@
+{
+ "_que": "Anuncios con ubicacion (Bogota, Ciudad de Mexico): la primera tanda, sin ubicacion, no mostro ninguno.",
+ "consultas": [
+  {
+   "tipo": "anuncios",
+   "q": "video animado para empresas",
+   "pais": "co"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "video animado para empresas",
+   "pais": "mx"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "productora de videos animados",
+   "pais": "co"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "video explicativo animado",
+   "pais": "mx"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "videos de capacitación para empresas",
+   "pais": "co"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "videos de capacitación para empresas",
+   "pais": "mx"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "animación 3d para empresas",
+   "pais": "co"
+  },
+  {
+   "tipo": "anuncios",
+   "q": "curso de ciberseguridad para empleados",
+   "pais": "co"
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 {
-  "descripcion": "Vídeo 5 para Managers: Cómo Diseñar un Agente de IA (How to Design an AI Agent). Explica a un directivo las ventajas de negocio de diseñar un agente corporativo con los 4 pilares de seguridad y ROI (en lugar de darle acceso libre sin límites): 1) Misión y Alcance Acotado (panel 'lima' con icono 'documento' sobre peana en x=-0.55, y=-0.55: el agente tiene un único objetivo medible de negocio), 2) Cerebro LLM y Reglas de Negocio (esfera 'azul' y cubo 'amarillo' separados en X sobre peana en x=0.0, y=-0.15: sabe qué políticas debe cumplir siempre), 3) Caja de Herramientas con Permisos Mínimos (dos módulos sobre peana en x=-0.55, y=0.35 separados en X: herramienta de lectura 'verde' permitida con 'aprobado' y herramienta crítica de borrado/pagos 'rojo' bloqueada con 'cruz' e icono 'candado'), y 4) Cortafuegos de Presupuesto y Supervisión (garita 'rojo' a la derecha y portátil de supervisor 'metal'/'cielo' a la izquierda sobre peana en x=0.55, y=0.35: límite máximo de pasos e inversión por tarea con 'reloj' para evitar bucles infinitos en la factura). Muestra cómo una tarea intenta exceder su presupuesto o tocar datos prohibidos, el cortafuegos la detiene a tiempo ahorrando miles de dólares, y termina con gráfico de comparación de Gasto Mensual Descontrolado vs Presupuesto Acotado (-80% riesgo financiero). IMPORTANTE PARA FORMATO VERTICAL 9:16: Mantén toda la maqueta compacta dentro de x entre -0.85 y 0.85, y entre -0.85 y 0.85. Usa planos 'medio' y 'detalle' enfocando de 1 a 3 piezas en camara.objetivos. REGLA CRÍTICA DE GEOMETRÍA: NUNCA pongas bisagra ('bisagra': 'ninguna') ni movimiento 'abrir' o 'cerrar' en piezas de forma 'panel' (pantallas de portátiles o monitores), porque ya se construyen de pie en vertical. Si dos piezas comparten peana, sepáralas en el eje X para que no se tapen. No pongas datos sobre carcasas en rayos_x.",
+  "descripcion": "Vídeo 5 para Managers: Cómo Diseñar un Agente de IA (How to Design an AI Agent). Explica a un directivo las ventajas de negocio de diseñar un agente corporativo con los 4 pilares de seguridad y ROI (en lugar de darle acceso libre sin límites): 1) Misión y Alcance Acotado (panel 'lima' con icono 'documento' sobre peana en x=-0.55, y=-0.55: el agente tiene un único objetivo medible de negocio), 2) Cerebro LLM y Reglas de Negocio (esfera 'azul' y cubo 'amarillo' separados en X sobre peana en x=0.0, y=-0.15: sabe qué políticas debe cumplir siempre), 3) Caja de Herramientas con Permisos Mínimos (dos módulos sobre peana en x=-0.55, y=0.35 separados en X: herramienta de lectura 'verde' permitida con 'aprobado' y herramienta crítica de borrado/pagos 'rojo' bloqueada con 'cruz' e icono 'candado'), y 4) Firewall de Presupuesto y Supervisión (garita 'rojo' a la derecha y portátil de supervisor 'metal'/'cielo' a la izquierda sobre peana en x=0.55, y=0.35: límite máximo de pasos e inversión por tarea con 'reloj' para evitar bucles infinitos en la factura). Muestra cómo una tarea intenta exceder su presupuesto o tocar datos prohibidos, el Firewall la detiene a tiempo ahorrando miles de dólares, y termina con gráfico de comparación de Gasto Mensual Descontrolado vs Presupuesto Acotado (-80% riesgo financiero). IMPORTANTE PARA FORMATO VERTICAL 9:16: Mantén toda la maqueta compacta dentro de x entre -0.85 y 0.85, y entre -0.85 y 0.85. Usa planos 'medio' y 'detalle' enfocando de 1 a 3 piezas en camara.objetivos. REGLA CRÍTICA DE GEOMETRÍA: NUNCA pongas bisagra ('bisagra': 'ninguna') ni movimiento 'abrir' o 'cerrar' en piezas de forma 'panel' (pantallas de portátiles o monitores), porque ya se construyen de pie en vertical. Si dos piezas comparten peana, sepáralas en el eje X para que no se tapen. No pongas datos sobre carcasas en rayos_x.",
   "creado": "20261108-214214",
   "parametros": {
     "estilo": "tecnico",
-    "tema": "cyberpunk",
+    "tema": "cobalto",
     "formato": "3d",
     "orientacion": "vertical",
     "fps": 24,
@@ -17,11 +17,19 @@
     "ritmo_voz": 2.6,
     "icono_flujo": "sobre",
     "gancho": "dolor",
+    "caso": "tienda online de comercio electrónico",
     "datos_vivos": true,
     "pasos_ciclo": true,
     "comparativa": true,
     "paneles_mc": true,
     "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
     "grosor_tinta": 1.0,
     "temblor_linea": 0.4,
     "semitono": true,
@@ -29,8 +37,420 @@
     "bocadillos": false,
     "cartelas": false,
     "saturacion": 1.1,
-    "brillo_fx": true
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea"
   },
-  "archivos": {},
-  "historial": []
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "objetos": "01_objetos.v3.blend",
+    "rig": "02_rig.v3.blend",
+    "audio": "tiempos.json",
+    "paneles": "paneles/fotogramas.v3",
+    "subtitulos": "subtitulos/fotogramas.v3",
+    "animacion": "04_animacion.v4.blend",
+    "efectos": "04b_efectos.v4.blend",
+    "previa": "previa/iter_2",
+    "render": "render/animacion.v5.mp4",
+    "montaje": "final/final.v5.mp4",
+    "miniatura": "miniaturas/miniaturas.v2",
+    "publicacion": "publicacion/publicacion/publicacion.md"
+  },
+  "historial": [
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-12T17:22:17",
+      "archivo": "guion.json",
+      "escenas": 14,
+      "avisos": [
+        "separo las peanas 0.50 m en Y (pasillo y=-0.30) para que mang_mision_cerebro mida 1 m: mang_cerebro_herramientas 0.50, mang_mision_cerebro 1.00",
+        "separo las peanas 0.50 m en Y (pasillo y=0.40) para que mang_cerebro_herramientas mida 1 m: mang_cerebro_herramientas 1.00, mang_mision_cerebro 1.00",
+        "cintas a z=0.052: mang_mision_cerebro, mang_cerebro_herramientas, mang_cerebro_control"
+      ]
+    },
+    {
+      "etapa": "detalles",
+      "fecha": "2026-11-12T17:34:55",
+      "archivo": "adornos.json",
+      "adornos": 23,
+      "por_tipo": {
+        "cartel": 7,
+        "pantalla": 2,
+        "barras": 2,
+        "icono": 3,
+        "rejilla": 2,
+        "ranuras": 3,
+        "leds": 2,
+        "franja": 2
+      },
+      "carpeta": "detalles"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-12T17:35:17",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 14,
+        "rayos_x": 8,
+        "adornos": 23,
+        "avisos_adornos": [],
+        "_segundos": 18.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-12T21:27:24",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 15,
+        "piezas": 14,
+        "desvio_max": 0.0,
+        "_segundos": 1.3
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-12T21:30:50",
+      "archivo": "tiempos.json",
+      "duracion": 101.324,
+      "fotogramas": 2432,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-13T07:51:22",
+      "archivo": "paneles/fotogramas",
+      "paneles": 13,
+      "origen": "gemini",
+      "fotogramas": 2432,
+      "segundos": 37.4
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-13T07:53:39",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 55,
+      "fotogramas": 2432,
+      "segundos": 36.9
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-13T07:53:53",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 2576,
+        "fotogramas": 2432,
+        "cambios_de_sombra": 21,
+        "piezas": 14,
+        "_segundos": 1.6
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-13T07:55:30",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 19,
+        "avisos": [],
+        "_segundos": 1.3
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-13T07:57:13",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-13T08:01:48",
+      "archivo": "previa/iter_1.v2",
+      "imagenes": 14
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-13T08:03:36",
+      "archivo": "guion.json",
+      "origen": "revision 1",
+      "avisos": [
+        "separo las peanas 0.80 m en Y (pasillo y=-0.35) para que mang_mision_cerebro mida 1 m: mang_cerebro_herramientas 0.40, mang_mision_cerebro 1.00",
+        "separo las peanas 0.60 m en Y (pasillo y=0.53) para que mang_cerebro_herramientas mida 1 m: mang_cerebro_herramientas 1.00, mang_mision_cerebro 1.00"
+      ]
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-13T08:03:40",
+      "archivo": "01_objetos.v2.blend",
+      "informe": {
+        "piezas": 14,
+        "rayos_x": 8,
+        "adornos": 23,
+        "avisos_adornos": [],
+        "_segundos": 1.4
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-13T08:03:41",
+      "archivo": "02_rig.v2.blend",
+      "informe": {
+        "huesos": 15,
+        "piezas": 14,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-13T08:03:41",
+      "archivo": "tiempos.json",
+      "duracion": 101.324,
+      "fotogramas": 2432,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-13T08:05:09",
+      "archivo": "paneles/fotogramas.v2",
+      "paneles": 13,
+      "origen": "gemini",
+      "fotogramas": 2432,
+      "segundos": 36.9
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-13T08:05:46",
+      "archivo": "subtitulos/fotogramas.v2",
+      "bloques": 55,
+      "fotogramas": 2432,
+      "segundos": 37.3
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-13T08:05:47",
+      "archivo": "04_animacion.v2.blend",
+      "informe": {
+        "claves": 2576,
+        "fotogramas": 2432,
+        "cambios_de_sombra": 21,
+        "piezas": 14,
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-13T08:05:48",
+      "archivo": "04b_efectos.v2.blend",
+      "informe": {
+        "efectos": 19,
+        "avisos": [],
+        "_segundos": 1.3
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-13T08:07:09",
+      "archivo": "previa/iter_2",
+      "imagenes": 14
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-13T21:09:28",
+      "archivo": "render/animacion.mp4",
+      "vinetas": "render/vinetas",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/vinetas/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/render/animacion.mp4",
+        "fotogramas": 2432,
+        "segundos": 43477.0,
+        "_segundos": 43477.8
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-13T21:11:17",
+      "archivo": "final/final.mp4",
+      "pagina": "final/pagina_comic.png",
+      "gif": "final/animacion.gif",
+      "srt": "final/final.srt"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-14T06:42:50",
+      "archivo": "04_animacion.v3.blend",
+      "informe": {
+        "claves": 3500,
+        "fotogramas": 2432,
+        "cambios_de_sombra": 21,
+        "piezas": 14,
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-14T06:42:51",
+      "archivo": "04b_efectos.v3.blend",
+      "informe": {
+        "efectos": 19,
+        "avisos": [],
+        "_segundos": 1.3
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-14T06:49:53",
+      "archivo": "final/final.v2.mp4",
+      "pagina": "final/pagina_comic.v2.png",
+      "gif": "final/animacion.v2.gif",
+      "srt": "final/final.v2.srt"
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-14T19:01:04",
+      "archivo": "tiempos.json",
+      "duracion": 102.864,
+      "fotogramas": 2469,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-14T19:07:22",
+      "archivo": "tiempos.json",
+      "duracion": 101.324,
+      "fotogramas": 2432,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-14T19:09:04",
+      "archivo": "01_objetos.v3.blend",
+      "informe": {
+        "piezas": 14,
+        "rayos_x": 8,
+        "adornos": 23,
+        "avisos_adornos": [],
+        "_segundos": 1.4
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-14T19:09:05",
+      "archivo": "02_rig.v3.blend",
+      "informe": {
+        "huesos": 15,
+        "piezas": 14,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-14T19:10:04",
+      "archivo": "paneles/fotogramas.v3",
+      "paneles": 13,
+      "origen": "gemini",
+      "fotogramas": 2432,
+      "segundos": 38.7
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-14T19:10:42",
+      "archivo": "subtitulos/fotogramas.v3",
+      "bloques": 55,
+      "fotogramas": 2432,
+      "segundos": 38.3
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-14T19:10:43",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 3524,
+        "fotogramas": 2432,
+        "cambios_de_sombra": 21,
+        "piezas": 14,
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-14T19:10:45",
+      "archivo": "04b_efectos.v4.blend",
+      "informe": {
+        "efectos": 19,
+        "avisos": [],
+        "_segundos": 1.4
+      }
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-14T19:11:11",
+      "archivo": "render/animacion.v3.mp4",
+      "vinetas": "render/vinetas"
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-14T19:12:48",
+      "archivo": "final/final.v3.mp4",
+      "pagina": "final/pagina_comic.v3.png",
+      "gif": "final/animacion.v3.gif",
+      "srt": "final/final.v3.srt"
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-15T05:52:10",
+      "archivo": "final/final.v4.mp4",
+      "pagina": "final/pagina_comic.v4.png",
+      "gif": "final/animacion.v4.gif",
+      "srt": "final/final.v4.srt"
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-15T06:24:23",
+      "archivo": "final/final.v5.mp4",
+      "pagina": "final/pagina_comic.v5.png",
+      "gif": "final/animacion.v5.gif",
+      "srt": "final/final.v5.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-24T09:09:05",
+      "archivo": "miniaturas/miniaturas.v2",
+      "origen": "gemini",
+      "orden": [
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-24T09:30:24",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": [
+        "cifra '4' que no esta en el guion, en: Evite que su agente de IA consuma su presupuesto. Descubra los 4 pilares de segu"
+      ]
+    }
+  ],
+  "vinetas": "render/vinetas"
 }

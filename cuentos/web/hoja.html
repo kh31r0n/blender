@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="personajes.css">
+<style>body{margin:0;background:#FBE6C4;font:14px sans-serif}div.f{display:flex;flex-wrap:wrap;gap:0 4px;padding:6px}</style>
+<div id="r"></div>
+<script type="module">
+import {personaje} from "./personajes.js";
+const S = new URLSearchParams(location.search), D = await (await fetch(`../${S.get("libro") || "cuentos"}.json`)).json(); // ?libro=cuentos|gigantes|mayores&v=todos|poses
+const q = S.get("v") || "todos"; let h = "";
+if (q === "todos") {
+  for (const g of ["nino","nina"]) { h += '<div class="f">'; const P = D.protagonista[g]; let i = 0;
+    for (const pe in P.peinados) for (const r in P.ropas) h += personaje(D, {genero:g, piel:Object.keys(D.pieles)[i++ % 4], peinado:pe, ropa:r}); h += "</div>"; }
+} else {
+  const yo = {genero:"nina", piel:"trigueña", peinado:"coletas", ropa:"vestido"};
+  for (const quien of [yo, ...Object.keys(D.secundarios)]) { h += '<div class="f">'; for (const p in D.poses) h += personaje(D, quien, p); h += "</div>"; }
+}
+r.innerHTML = h; document.title = "listo";
+</script>

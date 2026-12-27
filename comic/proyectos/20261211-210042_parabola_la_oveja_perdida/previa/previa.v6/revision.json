@@ -1,0 +1,54 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 5,
+      "problema": "El pastor está cortado por el borde izquierdo del encuadre y no realiza la acción de buscar con la mano en la frente, lo que resta fuerza a la acción.",
+      "cambio": "Centrar al pastor en el encuadre vertical y articular su brazo libre para que ponga la mano sobre los ojos a modo de visera."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "No se percibe como un plano subjetivo (POV). Además, el pelo blanco del personaje de la derecha parece un peinado moderno, anacrónico para un fariseo del siglo I.",
+      "cambio": "Colocar la cámara en un ángulo alto por encima del hombro (simulando la vista de Jesús) y cambiar el pelo blanco por un turbante o manto de la época."
+    },
+    {
+      "id": 3,
+      "nota": 6,
+      "problema": "El pastor está demasiado lejos en el fondo y tapado por las ovejas. No hay ningún 'redil' visible, solo campo abierto, por lo que no se entiende que las está guardando.",
+      "cambio": "Acercar al pastor al primer plano o plano medio, añadir un muro de piedra que simule la entrada al redil, y posarlo señalando a las ovejas para indicar que las cuenta."
+    },
+    {
+      "id": 4,
+      "nota": 7,
+      "problema": "El bastón que lleva el pastor es desproporcionadamente gigante. La iluminación es oscura pero le falta un punto de interés dramático.",
+      "cambio": "Sustituir el bastón gigante por una pieza de barra LEGO estándar. Añadir un farol o antorcha en su otra mano para crear una luz direccional nocturna más realista."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La expresión y la oveja están bien, pero el fondo está tan desenfocado que no se aprecia la 'grieta' o el peligro del que la acaba de rescatar.",
+      "cambio": "Abrir ligeramente el encuadre o reducir el desenfoque del fondo para que se vea claramente el borde de un precipicio o rocas peligrosas detrás de él."
+    },
+    {
+      "id": 6,
+      "nota": 3,
+      "problema": "El texto del versículo bíblico es completamente ilegible por la falta de contraste. Además, no hay ningún banquete visible, solo personajes de pie.",
+      "cambio": "Cambiar el color del texto a blanco con contorno negro o añadir una caja oscura de fondo. Incluir una mesa con comida y copas en el centro del grupo."
+    },
+    {
+      "id": 7,
+      "nota": 5,
+      "problema": "Al repetir el plano 1, arrastra el mismo problema del personaje cortado. El botón 'Sigue la serie' está muy alto y puede ser tapado por la interfaz de TikTok/Reels.",
+      "cambio": "Usar el encuadre corregido y centrado de la escena 1. Bajar el botón 'Sigue la serie' al tercio inferior, justo por encima de los subtítulos."
+    }
+  ],
+  "gancho": 6,
+  "global": "La estética LEGO y la iluminación general son muy atractivas, pero el cortometraje sufre de problemas de composición para formato vertical (personajes cortados en los bordes). Faltan elementos de atrezo cruciales descritos en el guion (redil, banquete) y hay un problema crítico de legibilidad en los textos de la escena 6 que arruina la enseñanza final.",
+  "cambios": [
+    "Ajustar todos los encuadres para asegurar que el sujeto principal esté centrado y no se corte en los márgenes del formato 9:16.",
+    "Revisar el contraste de todos los textos secundarios; usar sombras o trazos oscuros para garantizar la lectura en pantallas pequeñas.",
+    "Mejorar el 'acting' de las minifiguras usando los brazos y accesorios para que las acciones (buscar, contar) se entiendan sin necesidad de leer el texto.",
+    "Asegurar que los peinados y accesorios sean históricamente precisos para la Palestina del siglo I (evitar peinados modernos)."
+  ]
+}

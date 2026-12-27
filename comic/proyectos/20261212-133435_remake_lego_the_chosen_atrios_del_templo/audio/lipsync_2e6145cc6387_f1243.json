@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_2e6145cc6387.wav",
+  "huella": "b1c5c0980ed33586401030e69920449b72783a9d",
+  "duracion": 1.07
+ },
+ "texto": "Escuchen.",
+ "transcripcion": "escuchen",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "escuchen",
+   "t0": 0.042,
+   "t1": 0.58,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.042,
+   "t1": 0.1408,
+   "palabra": 0
+  },
+  {
+   "f": "s",
+   "v": "C",
+   "t0": 0.1408,
+   "t1": 0.2053,
+   "palabra": 0
+  },
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.2053,
+   "t1": 0.2508,
+   "palabra": 0
+  },
+  {
+   "f": "u",
+   "v": "U",
+   "t0": 0.2508,
+   "t1": 0.3398,
+   "palabra": 0
+  },
+  {
+   "f": "ch",
+   "v": "C",
+   "t0": 0.3398,
+   "t1": 0.4219,
+   "palabra": 0
+  },
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.4219,
+   "t1": 0.5207,
+   "palabra": 0
+  },
+  {
+   "f": "n",
+   "v": "L",
+   "t0": 0.5207,
+   "t1": 0.58,
+   "palabra": 0
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.042,
+   "reposo"
+  ],
+  [
+   0.042,
+   0.1408,
+   "E"
+  ],
+  [
+   0.1408,
+   0.2508,
+   "C"
+  ],
+  [
+   0.2508,
+   0.3398,
+   "U"
+  ],
+  [
+   0.3398,
+   0.4219,
+   "C"
+  ],
+  [
+   0.4219,
+   0.5207,
+   "E"
+  ],
+  [
+   0.5207,
+   0.58,
+   "L"
+  ],
+  [
+   0.58,
+   1.07,
+   "reposo"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   1243,
+   "E"
+  ],
+  [
+   1245,
+   "C"
+  ],
+  [
+   1247,
+   "U"
+  ],
+  [
+   1249,
+   "U"
+  ],
+  [
+   1251,
+   "E"
+  ],
+  [
+   1253,
+   "E"
+  ],
+  [
+   1255,
+   "reposo"
+  ],
+  [
+   1257,
+   "reposo"
+  ],
+  [
+   1259,
+   "reposo"
+  ],
+  [
+   1261,
+   "reposo"
+  ],
+  [
+   1263,
+   "reposo"
+  ],
+  [
+   1265,
+   "reposo"
+  ],
+  [
+   1267,
+   "reposo"
+  ],
+  [
+   1269,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 1243,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

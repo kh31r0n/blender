@@ -1,0 +1,529 @@
+{
+  "tipo": "subtitulos",
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 1352,
+  "orientacion": "vertical",
+  "paleta": {
+    "fondo": "#1E1408",
+    "texto": "#FFFFFF",
+    "bueno": "#F6C445",
+    "problema": "#E5484D",
+    "espera": "#F07F2E",
+    "neutro": "#FFFFFF",
+    "tenue": "#5A4A35",
+    "acento": "#F6C445"
+  },
+  "icono_flujo": "sobre",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+  },
+  "tramos": [],
+  "paneles": [],
+  "subtitulos": {
+    "fs": 60,
+    "ancho": 842,
+    "x": 502,
+    "y": 1343,
+    "bloques": [
+      {
+        "inicio": 7,
+        "fin": 35,
+        "palabras": [
+          {
+            "t": "Noventa",
+            "f": 8
+          },
+          {
+            "t": "y",
+            "f": 22
+          },
+          {
+            "t": "siete…",
+            "f": 27
+          }
+        ]
+      },
+      {
+        "inicio": 36,
+        "fin": 64,
+        "palabras": [
+          {
+            "t": "noventa",
+            "f": 37
+          },
+          {
+            "t": "y",
+            "f": 51
+          },
+          {
+            "t": "ocho…",
+            "f": 56
+          }
+        ]
+      },
+      {
+        "inicio": 65,
+        "fin": 103,
+        "palabras": [
+          {
+            "t": "noventa",
+            "f": 66
+          },
+          {
+            "t": "y",
+            "f": 80
+          },
+          {
+            "t": "nueve.",
+            "f": 85
+          }
+        ]
+      },
+      {
+        "inicio": 123,
+        "fin": 147,
+        "palabras": [
+          {
+            "t": "Jesús",
+            "f": 124
+          },
+          {
+            "t": "comía",
+            "f": 134
+          },
+          {
+            "t": "con",
+            "f": 144
+          }
+        ]
+      },
+      {
+        "inicio": 148,
+        "fin": 186,
+        "palabras": [
+          {
+            "t": "gente",
+            "f": 149
+          },
+          {
+            "t": "de",
+            "f": 159
+          },
+          {
+            "t": "mala",
+            "f": 164
+          },
+          {
+            "t": "fama,",
+            "f": 174
+          }
+        ]
+      },
+      {
+        "inicio": 187,
+        "fin": 247,
+        "palabras": [
+          {
+            "t": "y",
+            "f": 188
+          },
+          {
+            "t": "algunos",
+            "f": 193
+          },
+          {
+            "t": "no",
+            "f": 208
+          },
+          {
+            "t": "lo",
+            "f": 213
+          },
+          {
+            "t": "soportaban.",
+            "f": 218
+          }
+        ]
+      },
+      {
+        "inicio": 250,
+        "fin": 305,
+        "palabras": [
+          {
+            "t": "Este",
+            "f": 251
+          },
+          {
+            "t": "recibe",
+            "f": 261
+          },
+          {
+            "t": "a",
+            "f": 276
+          },
+          {
+            "t": "los",
+            "f": 281
+          },
+          {
+            "t": "pecadores…",
+            "f": 286
+          }
+        ]
+      },
+      {
+        "inicio": 306,
+        "fin": 345,
+        "palabras": [
+          {
+            "t": "¡y",
+            "f": 307
+          },
+          {
+            "t": "come",
+            "f": 312
+          },
+          {
+            "t": "con",
+            "f": 322
+          },
+          {
+            "t": "ellos!",
+            "f": 327
+          }
+        ]
+      },
+      {
+        "inicio": 348,
+        "fin": 374,
+        "palabras": [
+          {
+            "t": "Entonces",
+            "f": 349
+          },
+          {
+            "t": "les",
+            "f": 362
+          },
+          {
+            "t": "contó",
+            "f": 367
+          }
+        ]
+      },
+      {
+        "inicio": 375,
+        "fin": 407,
+        "palabras": [
+          {
+            "t": "esta",
+            "f": 376
+          },
+          {
+            "t": "historia.",
+            "f": 386
+          }
+        ]
+      },
+      {
+        "inicio": 427,
+        "fin": 477,
+        "palabras": [
+          {
+            "t": "Un",
+            "f": 428
+          },
+          {
+            "t": "pastor",
+            "f": 433
+          },
+          {
+            "t": "tenía",
+            "f": 443
+          },
+          {
+            "t": "cien",
+            "f": 454
+          },
+          {
+            "t": "ovejas.",
+            "f": 459
+          }
+        ]
+      },
+      {
+        "inicio": 478,
+        "fin": 504,
+        "palabras": [
+          {
+            "t": "Al",
+            "f": 479
+          },
+          {
+            "t": "contarlas…",
+            "f": 485
+          }
+        ]
+      },
+      {
+        "inicio": 508,
+        "fin": 538,
+        "palabras": [
+          {
+            "t": "¡Falta",
+            "f": 509
+          },
+          {
+            "t": "una!",
+            "f": 520
+          }
+        ]
+      },
+      {
+        "inicio": 557,
+        "fin": 602,
+        "palabras": [
+          {
+            "t": "Dejó",
+            "f": 558
+          },
+          {
+            "t": "a",
+            "f": 569
+          },
+          {
+            "t": "las",
+            "f": 575
+          },
+          {
+            "t": "noventa",
+            "f": 581
+          },
+          {
+            "t": "y",
+            "f": 599
+          }
+        ]
+      },
+      {
+        "inicio": 603,
+        "fin": 644,
+        "palabras": [
+          {
+            "t": "nueve",
+            "f": 604
+          },
+          {
+            "t": "en",
+            "f": 616
+          },
+          {
+            "t": "el",
+            "f": 622
+          },
+          {
+            "t": "campo",
+            "f": 628
+          },
+          {
+            "t": "y",
+            "f": 640
+          }
+        ]
+      },
+      {
+        "inicio": 645,
+        "fin": 690,
+        "palabras": [
+          {
+            "t": "salió",
+            "f": 646
+          },
+          {
+            "t": "a",
+            "f": 657
+          },
+          {
+            "t": "buscarla.",
+            "f": 663
+          }
+        ]
+      },
+      {
+        "inicio": 693,
+        "fin": 733,
+        "palabras": [
+          {
+            "t": "¿Dónde",
+            "f": 694
+          },
+          {
+            "t": "estás,",
+            "f": 702
+          },
+          {
+            "t": "pequeña?",
+            "f": 714
+          }
+        ]
+      },
+      {
+        "inicio": 753,
+        "fin": 786,
+        "palabras": [
+          {
+            "t": "Cuando",
+            "f": 754
+          },
+          {
+            "t": "la",
+            "f": 764
+          },
+          {
+            "t": "encontró,",
+            "f": 769
+          }
+        ]
+      },
+      {
+        "inicio": 787,
+        "fin": 816,
+        "palabras": [
+          {
+            "t": "no",
+            "f": 788
+          },
+          {
+            "t": "la",
+            "f": 793
+          },
+          {
+            "t": "regañó:",
+            "f": 798
+          }
+        ]
+      },
+      {
+        "inicio": 817,
+        "fin": 841,
+        "palabras": [
+          {
+            "t": "la",
+            "f": 818
+          },
+          {
+            "t": "cargó",
+            "f": 823
+          },
+          {
+            "t": "en",
+            "f": 833
+          },
+          {
+            "t": "los",
+            "f": 838
+          }
+        ]
+      },
+      {
+        "inicio": 842,
+        "fin": 877,
+        "palabras": [
+          {
+            "t": "hombros,",
+            "f": 843
+          },
+          {
+            "t": "feliz.",
+            "f": 857
+          }
+        ]
+      },
+      {
+        "inicio": 895,
+        "fin": 923,
+        "palabras": [
+          {
+            "t": "¡Alégrense",
+            "f": 896
+          },
+          {
+            "t": "conmigo!",
+            "f": 910
+          }
+        ]
+      },
+      {
+        "inicio": 924,
+        "fin": 972,
+        "palabras": [
+          {
+            "t": "¡Encontré",
+            "f": 925
+          },
+          {
+            "t": "a",
+            "f": 936
+          },
+          {
+            "t": "mi",
+            "f": 939
+          },
+          {
+            "t": "oveja",
+            "f": 943
+          },
+          {
+            "t": "perdida!",
+            "f": 954
+          }
+        ]
+      },
+      {
+        "inicio": 1263,
+        "fin": 1293,
+        "palabras": [
+          {
+            "t": "Para",
+            "f": 1264
+          },
+          {
+            "t": "Dios,",
+            "f": 1274
+          },
+          {
+            "t": "nadie",
+            "f": 1284
+          }
+        ]
+      },
+      {
+        "inicio": 1294,
+        "fin": 1340,
+        "palabras": [
+          {
+            "t": "es",
+            "f": 1295
+          },
+          {
+            "t": "solo",
+            "f": 1300
+          },
+          {
+            "t": "un",
+            "f": 1311
+          },
+          {
+            "t": "número.",
+            "f": 1316
+          }
+        ]
+      }
+    ]
+  }
+}

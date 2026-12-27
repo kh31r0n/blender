@@ -1,0 +1,60 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 6,
+      "problema": "Las ovejas parecen una masa de piezas blancas irreconocibles y el pastor no parece estar contando.",
+      "cambio": "Usar piezas de ovejas LEGO reales y posar al pastor senalando con el dedo hacia abajo para simular que cuenta."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "La figura blanca de espaldas bloquea la vista y no se distingue la accion de murmurar o comer.",
+      "cambio": "Cambiar el angulo para ver las caras de los fariseos murmurando y a los recaudadores sentados comiendo."
+    },
+    {
+      "id": 3,
+      "nota": 2,
+      "problema": "El plano esta completamente desenfocado, arruinando el momento de darse cuenta de la perdida.",
+      "cambio": "Enfocar el rostro del pastor y cambiar su expresion a una de sorpresa o preocupacion."
+    },
+    {
+      "id": 4,
+      "nota": 7,
+      "problema": "El pastor es demasiado pequeno y se pierde en la oscuridad; no se ve a la oveja perdida.",
+      "cambio": "Cerrar el plano un poco mas e incluir una oveja blanca que destaque entre las rocas oscuras."
+    },
+    {
+      "id": 5,
+      "nota": 3,
+      "problema": "El texto esta incompleto y, lo mas grave, no hay ninguna oveja en los hombros del pastor.",
+      "cambio": "Anadir la oveja sobre los hombros del pastor y completar el subtitulo con la palabra 'hombros'."
+    },
+    {
+      "id": 6,
+      "nota": 6,
+      "problema": "El pastor y la oveja estan muy lejos en el fondo, perdiendo el protagonismo de la celebracion.",
+      "cambio": "Colocar al pastor y la oveja en primer plano sonriendo, con los vecinos celebrando detras."
+    },
+    {
+      "id": 7,
+      "nota": 4,
+      "problema": "El cuadro de texto es enorme, oscuro y tapa casi por completo al personaje, dificultando la lectura.",
+      "cambio": "Reducir el tamano del cuadro de texto, usar letras claras y mover al pastor a un lado para que se vea."
+    },
+    {
+      "id": 8,
+      "nota": 5,
+      "problema": "La oveja parece estar flotando magicamente al lado de la cabeza del pastor en lugar de apoyarse en el.",
+      "cambio": "Ajustar la posicion de la oveja para que descanse fisicamente sobre los hombros del personaje."
+    }
+  ],
+  "gancho": 7,
+  "global": "La iluminacion y los escenarios estan bien construidos, pero hay fallos graves de direccion: desenfoques severos, elementos faltantes clave como la oveja en el giro, y mala composicion con los textos tapando la accion.",
+  "cambios": [
+    "Corregir los problemas de enfoque en los primeros planos.",
+    "Asegurar que la oveja este fisicamente presente y bien posicionada cuando el guion lo exige.",
+    "Redisenar los cuadros de texto largos para que no bloqueen a los personajes.",
+    "Mejorar la claridad de las acciones mediante poses mas expresivas de las minifiguras."
+  ]
+}

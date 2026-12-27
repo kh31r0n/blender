@@ -1,0 +1,59 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 6,
+      "problema": "El rebaño apenas se ve en la parte inferior, por lo que la acción de contar ovejas no se entiende visualmente.",
+      "cambio": "Bajar el ángulo de la cámara o alejarla un poco para que se vea a las ovejas desfilando, y animar al pastor señalándolas con el dedo o el bastón."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "No se percibe como un plano subjetivo (POV) y las acciones de murmurar y comer no están claras; los personajes parecen estáticos.",
+      "cambio": "Añadir un elemento en primer plano desenfocado (como el hombro o la mano de Jesús) para marcar el POV. Darle un accesorio al recaudador (comida o moneda) y hacer que el fariseo se tape la boca al hablar."
+    },
+    {
+      "id": 3,
+      "nota": 0,
+      "problema": "El objetivo (el pastor) está completamente tapado por un objeto desenfocado en primerísimo plano. No se ve ninguna expresión ni acción.",
+      "cambio": "Eliminar el objeto que bloquea el objetivo. Hacer un primer plano claro del rostro del pastor mostrando una expresión de sorpresa o preocupación."
+    },
+    {
+      "id": 4,
+      "nota": 4,
+      "problema": "El pastor se ve demasiado pequeño en el plano general para leer su acción de llamar, y la oveja perdida no aparece por ningún lado.",
+      "cambio": "Cerrar el plano a un plano entero o conjunto. Mostrar al pastor en una pose activa de búsqueda (mano en la boca gritando) y colocar a la oveja temblando visible entre unas rocas."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La acción es clara y la emoción es correcta, pero el texto de los subtítulos parece estar cortado ('LA CARGÓ EN LOS...').",
+      "cambio": "Completar la frase en los subtítulos. Abrir ligeramente el encuadre horizontal para que el hocico de la oveja no quede tan pegado al borde."
+    },
+    {
+      "id": 6,
+      "nota": 4,
+      "problema": "El pastor no es el centro de atención y los vecinos están de espaldas o tapados, por lo que no se lee la acción de celebrar.",
+      "cambio": "Colocar al pastor en el centro del encuadre mirando hacia la cámara o en tres cuartos. Girar a los vecinos para que se les vea la cara y animarlos con los brazos en alto celebrando."
+    },
+    {
+      "id": 7,
+      "nota": 2,
+      "problema": "El texto de la cita bíblica es demasiado pequeño, usa una tipografía difícil de leer y no tiene contraste con el fondo, haciéndolo ilegible.",
+      "cambio": "Cambiar la fuente a una sans-serif gruesa y legible. Aumentar el tamaño del texto y añadir un fondo oscuro semitransparente detrás de las letras para que destaquen."
+    },
+    {
+      "id": 8,
+      "nota": 6,
+      "problema": "El rebaño pastando, que debería cerrar la historia conectando con el principio, no se ve en el encuadre.",
+      "cambio": "Alejar la cámara a un plano conjunto más amplio para mostrar al rebaño pastando alrededor o detrás del pastor mientras este sostiene a la oveja rescatada."
+    }
+  ],
+  "gancho": 7,
+  "global": "La animación tiene un buen diseño de personajes y una iluminación atractiva, pero falla gravemente en la composición de varios planos. Hay un error crítico de cámara en la escena 3 que arruina el ritmo, y en varias escenas (1, 4, 8) se omiten elementos clave descritos en el guion (las ovejas). Además, la legibilidad del texto en la escena 7 debe solucionarse para que el mensaje llegue al espectador.",
+  "cambios": [
+    "Despejar el primer plano en la escena 3 para mostrar claramente la reacción del pastor.",
+    "Rediseñar los textos de la escena 7 para garantizar su legibilidad en pantallas móviles (fuente más grande, sin serifas y con fondo contrastante).",
+    "Ajustar los encuadres en las escenas 1, 4 y 8 para incluir visualmente a las ovejas, ya que son fundamentales para entender la acción que se está narrando."
+  ]
+}

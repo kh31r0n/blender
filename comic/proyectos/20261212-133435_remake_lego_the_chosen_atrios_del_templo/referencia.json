@@ -1,0 +1,3963 @@
+{
+  "fuente": "https://www.youtube.com/watch?v=6bhz6dKZ710",
+  "tramo": [
+    746.0,
+    1030.0
+  ],
+  "video": "/home/kheiron/blender/comic/referencias/yt_6bhz6dKZ710/6bhz6dKZ710_1226-1710.mp4",
+  "vtt": "/home/kheiron/blender/comic/referencias/yt_6bhz6dKZ710/6bhz6dKZ710_1226-1710.es.vtt",
+  "youtube": "6bhz6dKZ710",
+  "medidas": {
+    "ancho": 1920,
+    "alto": 864,
+    "fps": 30.0,
+    "duracion": 284.0
+  },
+  "fps": 24,
+  "umbral_cortes": 0.3,
+  "duracion": 284.0,
+  "frame_fin": 6817,
+  "planos": [
+    {
+      "n": 1,
+      "t0": 0.0,
+      "t1": 0.3,
+      "f0": 1,
+      "f1": 8,
+      "duracion": 0.3,
+      "t_a": 0.075,
+      "t_b": 0.15,
+      "t_c": 0.225,
+      "clip": "referencia/planos/clip_01.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p01_a.png",
+        "b": "referencia/planos/p01_b.png",
+        "c": "referencia/planos/p01_c.png"
+      },
+      "frases": []
+    },
+    {
+      "n": 2,
+      "t0": 0.3,
+      "t1": 1.9,
+      "f0": 9,
+      "f1": 46,
+      "duracion": 1.6,
+      "t_a": 0.12,
+      "t_b": 0.8,
+      "t_c": 1.48,
+      "clip": "referencia/planos/clip_02.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p02_a.png",
+        "b": "referencia/planos/p02_b.png",
+        "c": "referencia/planos/p02_c.png"
+      },
+      "frases": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "t0": 1.9,
+      "t1": 3.533,
+      "f0": 47,
+      "f1": 84,
+      "duracion": 1.633,
+      "t_a": 0.12,
+      "t_b": 0.817,
+      "t_c": 1.513,
+      "clip": "referencia/planos/clip_03.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p03_a.png",
+        "b": "referencia/planos/p03_b.png",
+        "c": "referencia/planos/p03_c.png"
+      },
+      "frases": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "t0": 3.533,
+      "t1": 14.967,
+      "f0": 85,
+      "f1": 360,
+      "duracion": 11.434,
+      "t_a": 0.12,
+      "t_b": 5.717,
+      "t_c": 11.314,
+      "clip": "referencia/planos/clip_04.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p04_a.png",
+        "b": "referencia/planos/p04_b.png",
+        "c": "referencia/planos/p04_c.png"
+      },
+      "frases": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "n": 5,
+      "t0": 14.967,
+      "t1": 20.867,
+      "f0": 361,
+      "f1": 500,
+      "duracion": 5.9,
+      "t_a": 0.12,
+      "t_b": 2.95,
+      "t_c": 5.78,
+      "clip": "referencia/planos/clip_05.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p05_a.png",
+        "b": "referencia/planos/p05_b.png",
+        "c": "referencia/planos/p05_c.png"
+      },
+      "frases": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "n": 6,
+      "t0": 20.867,
+      "t1": 33.133,
+      "f0": 501,
+      "f1": 796,
+      "duracion": 12.266,
+      "t_a": 0.12,
+      "t_b": 6.133,
+      "t_c": 12.146,
+      "clip": "referencia/planos/clip_06.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p06_a.png",
+        "b": "referencia/planos/p06_b.png",
+        "c": "referencia/planos/p06_c.png"
+      },
+      "frases": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "n": 7,
+      "t0": 33.133,
+      "t1": 43.5,
+      "f0": 797,
+      "f1": 1044,
+      "duracion": 10.367,
+      "t_a": 0.12,
+      "t_b": 5.184,
+      "t_c": 10.247,
+      "clip": "referencia/planos/clip_07.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p07_a.png",
+        "b": "referencia/planos/p07_b.png",
+        "c": "referencia/planos/p07_c.png"
+      },
+      "frases": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "n": 8,
+      "t0": 43.5,
+      "t1": 45.9,
+      "f0": 1045,
+      "f1": 1102,
+      "duracion": 2.4,
+      "t_a": 0.12,
+      "t_b": 1.2,
+      "t_c": 2.28,
+      "clip": "referencia/planos/clip_08.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p08_a.png",
+        "b": "referencia/planos/p08_b.png",
+        "c": "referencia/planos/p08_c.png"
+      },
+      "frases": [
+        22,
+        23
+      ]
+    },
+    {
+      "n": 9,
+      "t0": 45.9,
+      "t1": 48.133,
+      "f0": 1103,
+      "f1": 1156,
+      "duracion": 2.233,
+      "t_a": 0.12,
+      "t_b": 1.117,
+      "t_c": 2.113,
+      "clip": "referencia/planos/clip_09.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p09_a.png",
+        "b": "referencia/planos/p09_b.png",
+        "c": "referencia/planos/p09_c.png"
+      },
+      "frases": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "n": 10,
+      "t0": 48.133,
+      "t1": 51.1,
+      "f0": 1157,
+      "f1": 1226,
+      "duracion": 2.967,
+      "t_a": 0.12,
+      "t_b": 1.483,
+      "t_c": 2.847,
+      "clip": "referencia/planos/clip_10.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p10_a.png",
+        "b": "referencia/planos/p10_b.png",
+        "c": "referencia/planos/p10_c.png"
+      },
+      "frases": [
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "n": 11,
+      "t0": 51.1,
+      "t1": 59.7,
+      "f0": 1227,
+      "f1": 1432,
+      "duracion": 8.6,
+      "t_a": 0.12,
+      "t_b": 4.3,
+      "t_c": 8.48,
+      "clip": "referencia/planos/clip_11.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p11_a.png",
+        "b": "referencia/planos/p11_b.png",
+        "c": "referencia/planos/p11_c.png"
+      },
+      "frases": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "n": 12,
+      "t0": 59.7,
+      "t1": 62.2,
+      "f0": 1433,
+      "f1": 1492,
+      "duracion": 2.5,
+      "t_a": 0.12,
+      "t_b": 1.25,
+      "t_c": 2.38,
+      "clip": "referencia/planos/clip_12.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p12_a.png",
+        "b": "referencia/planos/p12_b.png",
+        "c": "referencia/planos/p12_c.png"
+      },
+      "frases": [
+        35
+      ]
+    },
+    {
+      "n": 13,
+      "t0": 62.2,
+      "t1": 70.1,
+      "f0": 1493,
+      "f1": 1682,
+      "duracion": 7.9,
+      "t_a": 0.12,
+      "t_b": 3.95,
+      "t_c": 7.78,
+      "clip": "referencia/planos/clip_13.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p13_a.png",
+        "b": "referencia/planos/p13_b.png",
+        "c": "referencia/planos/p13_c.png"
+      },
+      "frases": [
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "n": 14,
+      "t0": 70.1,
+      "t1": 82.4,
+      "f0": 1683,
+      "f1": 1978,
+      "duracion": 12.3,
+      "t_a": 0.12,
+      "t_b": 6.15,
+      "t_c": 12.18,
+      "clip": "referencia/planos/clip_14.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p14_a.png",
+        "b": "referencia/planos/p14_b.png",
+        "c": "referencia/planos/p14_c.png"
+      },
+      "frases": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "n": 15,
+      "t0": 82.4,
+      "t1": 86.167,
+      "f0": 1979,
+      "f1": 2068,
+      "duracion": 3.767,
+      "t_a": 0.12,
+      "t_b": 1.883,
+      "t_c": 3.647,
+      "clip": "referencia/planos/clip_15.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p15_a.png",
+        "b": "referencia/planos/p15_b.png",
+        "c": "referencia/planos/p15_c.png"
+      },
+      "frases": [
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "n": 16,
+      "t0": 86.167,
+      "t1": 87.667,
+      "f0": 2069,
+      "f1": 2104,
+      "duracion": 1.5,
+      "t_a": 0.12,
+      "t_b": 0.75,
+      "t_c": 1.38,
+      "clip": "referencia/planos/clip_16.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p16_a.png",
+        "b": "referencia/planos/p16_b.png",
+        "c": "referencia/planos/p16_c.png"
+      },
+      "frases": [
+        50,
+        51
+      ]
+    },
+    {
+      "n": 17,
+      "t0": 87.667,
+      "t1": 91.333,
+      "f0": 2105,
+      "f1": 2192,
+      "duracion": 3.666,
+      "t_a": 0.12,
+      "t_b": 1.833,
+      "t_c": 3.546,
+      "clip": "referencia/planos/clip_17.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p17_a.png",
+        "b": "referencia/planos/p17_b.png",
+        "c": "referencia/planos/p17_c.png"
+      },
+      "frases": [
+        51,
+        52
+      ]
+    },
+    {
+      "n": 18,
+      "t0": 91.333,
+      "t1": 94.167,
+      "f0": 2193,
+      "f1": 2260,
+      "duracion": 2.834,
+      "t_a": 0.12,
+      "t_b": 1.417,
+      "t_c": 2.714,
+      "clip": "referencia/planos/clip_18.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p18_a.png",
+        "b": "referencia/planos/p18_b.png",
+        "c": "referencia/planos/p18_c.png"
+      },
+      "frases": [
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "n": 19,
+      "t0": 94.167,
+      "t1": 96.9,
+      "f0": 2261,
+      "f1": 2326,
+      "duracion": 2.733,
+      "t_a": 0.12,
+      "t_b": 1.367,
+      "t_c": 2.613,
+      "clip": "referencia/planos/clip_19.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p19_a.png",
+        "b": "referencia/planos/p19_b.png",
+        "c": "referencia/planos/p19_c.png"
+      },
+      "frases": [
+        56,
+        57
+      ]
+    },
+    {
+      "n": 20,
+      "t0": 96.9,
+      "t1": 108.433,
+      "f0": 2327,
+      "f1": 2602,
+      "duracion": 11.533,
+      "t_a": 0.12,
+      "t_b": 5.767,
+      "t_c": 11.413,
+      "clip": "referencia/planos/clip_20.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p20_a.png",
+        "b": "referencia/planos/p20_b.png",
+        "c": "referencia/planos/p20_c.png"
+      },
+      "frases": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "n": 21,
+      "t0": 108.433,
+      "t1": 110.1,
+      "f0": 2603,
+      "f1": 2642,
+      "duracion": 1.667,
+      "t_a": 0.12,
+      "t_b": 0.834,
+      "t_c": 1.547,
+      "clip": "referencia/planos/clip_21.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p21_a.png",
+        "b": "referencia/planos/p21_b.png",
+        "c": "referencia/planos/p21_c.png"
+      },
+      "frases": [
+        62,
+        63
+      ]
+    },
+    {
+      "n": 22,
+      "t0": 110.1,
+      "t1": 116.167,
+      "f0": 2643,
+      "f1": 2788,
+      "duracion": 6.067,
+      "t_a": 0.12,
+      "t_b": 3.034,
+      "t_c": 5.947,
+      "clip": "referencia/planos/clip_22.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p22_a.png",
+        "b": "referencia/planos/p22_b.png",
+        "c": "referencia/planos/p22_c.png"
+      },
+      "frases": [
+        63,
+        64
+      ]
+    },
+    {
+      "n": 23,
+      "t0": 116.167,
+      "t1": 118.033,
+      "f0": 2789,
+      "f1": 2832,
+      "duracion": 1.866,
+      "t_a": 0.12,
+      "t_b": 0.933,
+      "t_c": 1.746,
+      "clip": "referencia/planos/clip_23.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p23_a.png",
+        "b": "referencia/planos/p23_b.png",
+        "c": "referencia/planos/p23_c.png"
+      },
+      "frases": [
+        64
+      ]
+    },
+    {
+      "n": 24,
+      "t0": 118.033,
+      "t1": 133.333,
+      "f0": 2833,
+      "f1": 3200,
+      "duracion": 15.3,
+      "t_a": 0.12,
+      "t_b": 7.65,
+      "t_c": 15.18,
+      "clip": "referencia/planos/clip_24.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p24_a.png",
+        "b": "referencia/planos/p24_b.png",
+        "c": "referencia/planos/p24_c.png"
+      },
+      "frases": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "n": 25,
+      "t0": 133.333,
+      "t1": 138.967,
+      "f0": 3201,
+      "f1": 3336,
+      "duracion": 5.634,
+      "t_a": 0.12,
+      "t_b": 2.817,
+      "t_c": 5.514,
+      "clip": "referencia/planos/clip_25.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p25_a.png",
+        "b": "referencia/planos/p25_b.png",
+        "c": "referencia/planos/p25_c.png"
+      },
+      "frases": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    {
+      "n": 26,
+      "t0": 138.967,
+      "t1": 144.5,
+      "f0": 3337,
+      "f1": 3468,
+      "duracion": 5.533,
+      "t_a": 0.12,
+      "t_b": 2.766,
+      "t_c": 5.413,
+      "clip": "referencia/planos/clip_26.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p26_a.png",
+        "b": "referencia/planos/p26_b.png",
+        "c": "referencia/planos/p26_c.png"
+      },
+      "frases": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "n": 27,
+      "t0": 144.5,
+      "t1": 146.833,
+      "f0": 3469,
+      "f1": 3524,
+      "duracion": 2.333,
+      "t_a": 0.12,
+      "t_b": 1.166,
+      "t_c": 2.213,
+      "clip": "referencia/planos/clip_27.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p27_a.png",
+        "b": "referencia/planos/p27_b.png",
+        "c": "referencia/planos/p27_c.png"
+      },
+      "frases": [
+        83,
+        84
+      ]
+    },
+    {
+      "n": 28,
+      "t0": 146.833,
+      "t1": 154.333,
+      "f0": 3525,
+      "f1": 3704,
+      "duracion": 7.5,
+      "t_a": 0.12,
+      "t_b": 3.75,
+      "t_c": 7.38,
+      "clip": "referencia/planos/clip_28.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p28_a.png",
+        "b": "referencia/planos/p28_b.png",
+        "c": "referencia/planos/p28_c.png"
+      },
+      "frases": [
+        84,
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "n": 29,
+      "t0": 154.333,
+      "t1": 156.067,
+      "f0": 3705,
+      "f1": 3746,
+      "duracion": 1.734,
+      "t_a": 0.12,
+      "t_b": 0.867,
+      "t_c": 1.614,
+      "clip": "referencia/planos/clip_29.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p29_a.png",
+        "b": "referencia/planos/p29_b.png",
+        "c": "referencia/planos/p29_c.png"
+      },
+      "frases": [
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "n": 30,
+      "t0": 156.067,
+      "t1": 175.533,
+      "f0": 3747,
+      "f1": 4212,
+      "duracion": 19.466,
+      "t_a": 0.12,
+      "t_b": 9.733,
+      "t_c": 19.346,
+      "clip": "referencia/planos/clip_30.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p30_a.png",
+        "b": "referencia/planos/p30_b.png",
+        "c": "referencia/planos/p30_c.png"
+      },
+      "frases": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ]
+    },
+    {
+      "n": 31,
+      "t0": 175.533,
+      "t1": 176.733,
+      "f0": 4213,
+      "f1": 4242,
+      "duracion": 1.2,
+      "t_a": 0.12,
+      "t_b": 0.6,
+      "t_c": 1.08,
+      "clip": "referencia/planos/clip_31.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p31_a.png",
+        "b": "referencia/planos/p31_b.png",
+        "c": "referencia/planos/p31_c.png"
+      },
+      "frases": [
+        98
+      ]
+    },
+    {
+      "n": 32,
+      "t0": 176.733,
+      "t1": 183.1,
+      "f0": 4243,
+      "f1": 4394,
+      "duracion": 6.367,
+      "t_a": 0.12,
+      "t_b": 3.183,
+      "t_c": 6.247,
+      "clip": "referencia/planos/clip_32.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p32_a.png",
+        "b": "referencia/planos/p32_b.png",
+        "c": "referencia/planos/p32_c.png"
+      },
+      "frases": [
+        99,
+        100,
+        101,
+        102
+      ]
+    },
+    {
+      "n": 33,
+      "t0": 183.1,
+      "t1": 187.2,
+      "f0": 4395,
+      "f1": 4492,
+      "duracion": 4.1,
+      "t_a": 0.12,
+      "t_b": 2.05,
+      "t_c": 3.98,
+      "clip": "referencia/planos/clip_33.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p33_a.png",
+        "b": "referencia/planos/p33_b.png",
+        "c": "referencia/planos/p33_c.png"
+      },
+      "frases": [
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "n": 34,
+      "t0": 187.2,
+      "t1": 189.367,
+      "f0": 4493,
+      "f1": 4544,
+      "duracion": 2.167,
+      "t_a": 0.12,
+      "t_b": 1.084,
+      "t_c": 2.047,
+      "clip": "referencia/planos/clip_34.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p34_a.png",
+        "b": "referencia/planos/p34_b.png",
+        "c": "referencia/planos/p34_c.png"
+      },
+      "frases": [
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "n": 35,
+      "t0": 189.367,
+      "t1": 195.8,
+      "f0": 4545,
+      "f1": 4700,
+      "duracion": 6.433,
+      "t_a": 0.12,
+      "t_b": 3.217,
+      "t_c": 6.313,
+      "clip": "referencia/planos/clip_35.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p35_a.png",
+        "b": "referencia/planos/p35_b.png",
+        "c": "referencia/planos/p35_c.png"
+      },
+      "frases": [
+        106,
+        107
+      ]
+    },
+    {
+      "n": 36,
+      "t0": 195.8,
+      "t1": 199.133,
+      "f0": 4701,
+      "f1": 4780,
+      "duracion": 3.333,
+      "t_a": 0.12,
+      "t_b": 1.666,
+      "t_c": 3.213,
+      "clip": "referencia/planos/clip_36.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p36_a.png",
+        "b": "referencia/planos/p36_b.png",
+        "c": "referencia/planos/p36_c.png"
+      },
+      "frases": [
+        108
+      ]
+    },
+    {
+      "n": 37,
+      "t0": 199.133,
+      "t1": 201.667,
+      "f0": 4781,
+      "f1": 4840,
+      "duracion": 2.534,
+      "t_a": 0.12,
+      "t_b": 1.267,
+      "t_c": 2.414,
+      "clip": "referencia/planos/clip_37.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p37_a.png",
+        "b": "referencia/planos/p37_b.png",
+        "c": "referencia/planos/p37_c.png"
+      },
+      "frases": [
+        108
+      ]
+    },
+    {
+      "n": 38,
+      "t0": 201.667,
+      "t1": 212.2,
+      "f0": 4841,
+      "f1": 5092,
+      "duracion": 10.533,
+      "t_a": 0.12,
+      "t_b": 5.266,
+      "t_c": 10.413,
+      "clip": "referencia/planos/clip_38.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p38_a.png",
+        "b": "referencia/planos/p38_b.png",
+        "c": "referencia/planos/p38_c.png"
+      },
+      "frases": []
+    },
+    {
+      "n": 39,
+      "t0": 212.2,
+      "t1": 215.0,
+      "f0": 5093,
+      "f1": 5160,
+      "duracion": 2.8,
+      "t_a": 0.12,
+      "t_b": 1.4,
+      "t_c": 2.68,
+      "clip": "referencia/planos/clip_39.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p39_a.png",
+        "b": "referencia/planos/p39_b.png",
+        "c": "referencia/planos/p39_c.png"
+      },
+      "frases": []
+    },
+    {
+      "n": 40,
+      "t0": 215.0,
+      "t1": 218.467,
+      "f0": 5161,
+      "f1": 5244,
+      "duracion": 3.467,
+      "t_a": 0.12,
+      "t_b": 1.733,
+      "t_c": 3.347,
+      "clip": "referencia/planos/clip_40.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p40_a.png",
+        "b": "referencia/planos/p40_b.png",
+        "c": "referencia/planos/p40_c.png"
+      },
+      "frases": []
+    },
+    {
+      "n": 41,
+      "t0": 218.467,
+      "t1": 242.067,
+      "f0": 5245,
+      "f1": 5810,
+      "duracion": 23.6,
+      "t_a": 0.12,
+      "t_b": 11.8,
+      "t_c": 23.48,
+      "clip": "referencia/planos/clip_41.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p41_a.png",
+        "b": "referencia/planos/p41_b.png",
+        "c": "referencia/planos/p41_c.png"
+      },
+      "frases": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "n": 42,
+      "t0": 242.067,
+      "t1": 271.433,
+      "f0": 5811,
+      "f1": 6514,
+      "duracion": 29.366,
+      "t_a": 0.12,
+      "t_b": 14.683,
+      "t_c": 29.246,
+      "clip": "referencia/planos/clip_42.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p42_a.png",
+        "b": "referencia/planos/p42_b.png",
+        "c": "referencia/planos/p42_c.png"
+      },
+      "frases": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ]
+    },
+    {
+      "n": 43,
+      "t0": 271.433,
+      "t1": 275.133,
+      "f0": 6515,
+      "f1": 6604,
+      "duracion": 3.7,
+      "t_a": 0.12,
+      "t_b": 1.85,
+      "t_c": 3.58,
+      "clip": "referencia/planos/clip_43.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p43_a.png",
+        "b": "referencia/planos/p43_b.png",
+        "c": "referencia/planos/p43_c.png"
+      },
+      "frases": []
+    },
+    {
+      "n": 44,
+      "t0": 275.133,
+      "t1": 284.0,
+      "f0": 6605,
+      "f1": 6817,
+      "duracion": 8.867,
+      "t_a": 0.12,
+      "t_b": 4.434,
+      "t_c": 8.747,
+      "clip": "referencia/planos/clip_44.mp4",
+      "cuadros": {
+        "a": "referencia/planos/p44_a.png",
+        "b": "referencia/planos/p44_b.png",
+        "c": "referencia/planos/p44_c.png"
+      },
+      "frases": [
+        128,
+        129,
+        130,
+        131
+      ]
+    }
+  ],
+  "audio": {
+    "original": "referencia/audio/original.wav",
+    "voz16k": "referencia/audio/voz16k.wav"
+  },
+  "palabras": [
+    {
+      "t": 1.079,
+      "w": "Disculpe,"
+    },
+    {
+      "t": 1.639,
+      "w": "Rabí,"
+    },
+    {
+      "t": 3.328,
+      "w": "[risas]"
+    },
+    {
+      "t": 4.519,
+      "w": "¿qué"
+    },
+    {
+      "t": 4.68,
+      "w": "no"
+    },
+    {
+      "t": 4.8,
+      "w": "te"
+    },
+    {
+      "t": 4.959,
+      "w": "cansas?"
+    },
+    {
+      "t": 6.399,
+      "w": "Tenemos"
+    },
+    {
+      "t": 6.839,
+      "w": "una"
+    },
+    {
+      "t": 7.079,
+      "w": "última"
+    },
+    {
+      "t": 7.44,
+      "w": "pregunta."
+    },
+    {
+      "t": 8.0,
+      "w": "¿Qué?"
+    },
+    {
+      "t": 8.16,
+      "w": "Nunca"
+    },
+    {
+      "t": 8.44,
+      "w": "sabremos"
+    },
+    {
+      "t": 8.88,
+      "w": "lo"
+    },
+    {
+      "t": 9.04,
+      "w": "que"
+    },
+    {
+      "t": 9.16,
+      "w": "pasó"
+    },
+    {
+      "t": 9.399,
+      "w": "con"
+    },
+    {
+      "t": 9.56,
+      "w": "el"
+    },
+    {
+      "t": 9.68,
+      "w": "hombre"
+    },
+    {
+      "t": 9.88,
+      "w": "que"
+    },
+    {
+      "t": 10.0,
+      "w": "enterró"
+    },
+    {
+      "t": 10.32,
+      "w": "su"
+    },
+    {
+      "t": 10.48,
+      "w": "talento."
+    },
+    {
+      "t": 11.188,
+      "w": "[risas]"
+    },
+    {
+      "t": 13.16,
+      "w": "No,"
+    },
+    {
+      "t": 13.32,
+      "w": "yo"
+    },
+    {
+      "t": 13.519,
+      "w": "creo"
+    },
+    {
+      "t": 13.76,
+      "w": "que"
+    },
+    {
+      "t": 13.88,
+      "w": "no."
+    },
+    {
+      "t": 17.48,
+      "w": "¿Cuál?"
+    },
+    {
+      "t": 18.72,
+      "w": "Es"
+    },
+    {
+      "t": 18.839,
+      "w": "el"
+    },
+    {
+      "t": 18.959,
+      "w": "mandamiento"
+    },
+    {
+      "t": 19.72,
+      "w": "más"
+    },
+    {
+      "t": 20.079,
+      "w": "grande"
+    },
+    {
+      "t": 20.399,
+      "w": "de"
+    },
+    {
+      "t": 20.6,
+      "w": "la"
+    },
+    {
+      "t": 20.72,
+      "w": "ley."
+    },
+    {
+      "t": 21.839,
+      "w": "Qué"
+    },
+    {
+      "t": 22.04,
+      "w": "sencillo."
+    },
+    {
+      "t": 23.279,
+      "w": "Amarás"
+    },
+    {
+      "t": 23.6,
+      "w": "al"
+    },
+    {
+      "t": 23.8,
+      "w": "Señor"
+    },
+    {
+      "t": 24.04,
+      "w": "tu"
+    },
+    {
+      "t": 24.199,
+      "w": "Dios"
+    },
+    {
+      "t": 24.48,
+      "w": "con"
+    },
+    {
+      "t": 24.72,
+      "w": "todo"
+    },
+    {
+      "t": 24.959,
+      "w": "tu"
+    },
+    {
+      "t": 25.199,
+      "w": "corazón,"
+    },
+    {
+      "t": 26.24,
+      "w": "con"
+    },
+    {
+      "t": 26.44,
+      "w": "toda"
+    },
+    {
+      "t": 26.72,
+      "w": "tu"
+    },
+    {
+      "t": 26.959,
+      "w": "alma"
+    },
+    {
+      "t": 27.68,
+      "w": "y"
+    },
+    {
+      "t": 27.88,
+      "w": "con"
+    },
+    {
+      "t": 28.04,
+      "w": "toda"
+    },
+    {
+      "t": 28.279,
+      "w": "tu"
+    },
+    {
+      "t": 28.48,
+      "w": "mente."
+    },
+    {
+      "t": 29.519,
+      "w": "Ese"
+    },
+    {
+      "t": 29.72,
+      "w": "es"
+    },
+    {
+      "t": 29.88,
+      "w": "el"
+    },
+    {
+      "t": 30.04,
+      "w": "más"
+    },
+    {
+      "t": 30.32,
+      "w": "grande,"
+    },
+    {
+      "t": 30.76,
+      "w": "el"
+    },
+    {
+      "t": 30.959,
+      "w": "primer"
+    },
+    {
+      "t": 31.24,
+      "w": "mandamiento."
+    },
+    {
+      "t": 33.079,
+      "w": "Y"
+    },
+    {
+      "t": 33.279,
+      "w": "el"
+    },
+    {
+      "t": 33.48,
+      "w": "segundo"
+    },
+    {
+      "t": 34.199,
+      "w": "es"
+    },
+    {
+      "t": 34.44,
+      "w": "similar."
+    },
+    {
+      "t": 36.24,
+      "w": "Amarás"
+    },
+    {
+      "t": 36.639,
+      "w": "a"
+    },
+    {
+      "t": 36.76,
+      "w": "tu"
+    },
+    {
+      "t": 36.92,
+      "w": "prójimo"
+    },
+    {
+      "t": 37.36,
+      "w": "como"
+    },
+    {
+      "t": 37.56,
+      "w": "a"
+    },
+    {
+      "t": 37.68,
+      "w": "ti"
+    },
+    {
+      "t": 37.839,
+      "w": "mismo."
+    },
+    {
+      "t": 39.04,
+      "w": "De"
+    },
+    {
+      "t": 39.199,
+      "w": "estos"
+    },
+    {
+      "t": 39.44,
+      "w": "dos"
+    },
+    {
+      "t": 39.68,
+      "w": "mandamientos"
+    },
+    {
+      "t": 40.36,
+      "w": "dependen"
+    },
+    {
+      "t": 40.839,
+      "w": "toda"
+    },
+    {
+      "t": 41.12,
+      "w": "la"
+    },
+    {
+      "t": 41.279,
+      "w": "ley"
+    },
+    {
+      "t": 41.519,
+      "w": "y"
+    },
+    {
+      "t": 41.72,
+      "w": "los"
+    },
+    {
+      "t": 41.959,
+      "w": "profetas."
+    },
+    {
+      "t": 43.04,
+      "w": "Nadie"
+    },
+    {
+      "t": 43.32,
+      "w": "lo"
+    },
+    {
+      "t": 43.48,
+      "w": "diría"
+    },
+    {
+      "t": 44.399,
+      "w": "por"
+    },
+    {
+      "t": 44.6,
+      "w": "todo"
+    },
+    {
+      "t": 44.8,
+      "w": "lo"
+    },
+    {
+      "t": 44.92,
+      "w": "que"
+    },
+    {
+      "t": 45.04,
+      "w": "parecen"
+    },
+    {
+      "t": 45.48,
+      "w": "exigirnos."
+    },
+    {
+      "t": 46.8,
+      "w": "¿Quiénes?"
+    },
+    {
+      "t": 47.72,
+      "w": "Sí,"
+    },
+    {
+      "t": 48.16,
+      "w": "ellos"
+    },
+    {
+      "t": 49.04,
+      "w": "es"
+    },
+    {
+      "t": 49.24,
+      "w": "verdad."
+    },
+    {
+      "t": 49.72,
+      "w": "Está"
+    },
+    {
+      "t": 49.959,
+      "w": "bien,"
+    },
+    {
+      "t": 50.519,
+      "w": "está"
+    },
+    {
+      "t": 50.8,
+      "w": "bien."
+    },
+    {
+      "t": 51.88,
+      "w": "Escuchen."
+    },
+    {
+      "t": 53.04,
+      "w": "Los"
+    },
+    {
+      "t": 53.199,
+      "w": "fariseos"
+    },
+    {
+      "t": 54.04,
+      "w": "tienen"
+    },
+    {
+      "t": 54.279,
+      "w": "la"
+    },
+    {
+      "t": 54.48,
+      "w": "responsabilidad"
+    },
+    {
+      "t": 55.04,
+      "w": "de"
+    },
+    {
+      "t": 55.199,
+      "w": "interpretar"
+    },
+    {
+      "t": 55.639,
+      "w": "a"
+    },
+    {
+      "t": 55.76,
+      "w": "Moisés,"
+    },
+    {
+      "t": 56.76,
+      "w": "así"
+    },
+    {
+      "t": 56.959,
+      "w": "que"
+    },
+    {
+      "t": 57.12,
+      "w": "deben"
+    },
+    {
+      "t": 57.72,
+      "w": "obedecerlos"
+    },
+    {
+      "t": 58.92,
+      "w": "y"
+    },
+    {
+      "t": 59.16,
+      "w": "hacer"
+    },
+    {
+      "t": 59.44,
+      "w": "todo"
+    },
+    {
+      "t": 59.639,
+      "w": "lo"
+    },
+    {
+      "t": 59.76,
+      "w": "que"
+    },
+    {
+      "t": 59.88,
+      "w": "les"
+    },
+    {
+      "t": 60.04,
+      "w": "digan."
+    },
+    {
+      "t": 64.44,
+      "w": "Pero"
+    },
+    {
+      "t": 64.639,
+      "w": "no"
+    },
+    {
+      "t": 64.959,
+      "w": "hagan"
+    },
+    {
+      "t": 65.279,
+      "w": "lo"
+    },
+    {
+      "t": 65.48,
+      "w": "que"
+    },
+    {
+      "t": 65.639,
+      "w": "hacen"
+    },
+    {
+      "t": 67.44,
+      "w": "porque"
+    },
+    {
+      "t": 67.8,
+      "w": "predican,"
+    },
+    {
+      "t": 68.92,
+      "w": "pero"
+    },
+    {
+      "t": 69.16,
+      "w": "no"
+    },
+    {
+      "t": 69.399,
+      "w": "con"
+    },
+    {
+      "t": 69.6,
+      "w": "el"
+    },
+    {
+      "t": 69.72,
+      "w": "ejemplo."
+    },
+    {
+      "t": 70.36,
+      "w": "¿Qué?"
+    },
+    {
+      "t": 70.56,
+      "w": "¿Qué?"
+    },
+    {
+      "t": 71.12,
+      "w": "Nos"
+    },
+    {
+      "t": 71.32,
+      "w": "atan"
+    },
+    {
+      "t": 71.56,
+      "w": "cargas"
+    },
+    {
+      "t": 72.0,
+      "w": "pesadas"
+    },
+    {
+      "t": 72.839,
+      "w": "difíciles"
+    },
+    {
+      "t": 73.399,
+      "w": "de"
+    },
+    {
+      "t": 73.56,
+      "w": "soportar."
+    },
+    {
+      "t": 74.199,
+      "w": "Las"
+    },
+    {
+      "t": 74.399,
+      "w": "ponen"
+    },
+    {
+      "t": 74.72,
+      "w": "sobre"
+    },
+    {
+      "t": 74.959,
+      "w": "los"
+    },
+    {
+      "t": 75.12,
+      "w": "hombros"
+    },
+    {
+      "t": 75.44,
+      "w": "del"
+    },
+    {
+      "t": 75.639,
+      "w": "pueblo,"
+    },
+    {
+      "t": 76.199,
+      "w": "pero"
+    },
+    {
+      "t": 76.44,
+      "w": "ellos"
+    },
+    {
+      "t": 76.8,
+      "w": "mismos"
+    },
+    {
+      "t": 77.399,
+      "w": "no"
+    },
+    {
+      "t": 77.6,
+      "w": "están"
+    },
+    {
+      "t": 77.839,
+      "w": "dispuestos"
+    },
+    {
+      "t": 78.32,
+      "w": "a"
+    },
+    {
+      "t": 78.44,
+      "w": "mover"
+    },
+    {
+      "t": 78.839,
+      "w": "ni"
+    },
+    {
+      "t": 79.079,
+      "w": "un"
+    },
+    {
+      "t": 79.32,
+      "w": "dedo."
+    },
+    {
+      "t": 80.36,
+      "w": "Hacen"
+    },
+    {
+      "t": 80.68,
+      "w": "todas"
+    },
+    {
+      "t": 80.88,
+      "w": "sus"
+    },
+    {
+      "t": 81.079,
+      "w": "acciones"
+    },
+    {
+      "t": 81.48,
+      "w": "para"
+    },
+    {
+      "t": 81.639,
+      "w": "que"
+    },
+    {
+      "t": 81.8,
+      "w": "los"
+    },
+    {
+      "t": 81.959,
+      "w": "otros"
+    },
+    {
+      "t": 82.199,
+      "w": "las"
+    },
+    {
+      "t": 82.36,
+      "w": "vean."
+    },
+    {
+      "t": 82.68,
+      "w": "Esto"
+    },
+    {
+      "t": 82.8,
+      "w": "es"
+    },
+    {
+      "t": 82.959,
+      "w": "indignante"
+    },
+    {
+      "t": 83.56,
+      "w": "porque"
+    },
+    {
+      "t": 83.76,
+      "w": "agrandan"
+    },
+    {
+      "t": 84.24,
+      "w": "sus"
+    },
+    {
+      "t": 84.44,
+      "w": "filacterias"
+    },
+    {
+      "t": 85.24,
+      "w": "y"
+    },
+    {
+      "t": 85.519,
+      "w": "alargan"
+    },
+    {
+      "t": 86.0,
+      "w": "los"
+    },
+    {
+      "t": 86.199,
+      "w": "adornos"
+    },
+    {
+      "t": 86.639,
+      "w": "de"
+    },
+    {
+      "t": 86.8,
+      "w": "sus"
+    },
+    {
+      "t": 86.959,
+      "w": "mantos."
+    },
+    {
+      "t": 87.399,
+      "w": "Y"
+    },
+    {
+      "t": 87.519,
+      "w": "adoran"
+    },
+    {
+      "t": 87.88,
+      "w": "el"
+    },
+    {
+      "t": 88.04,
+      "w": "asiento"
+    },
+    {
+      "t": 88.36,
+      "w": "de"
+    },
+    {
+      "t": 88.519,
+      "w": "honor"
+    },
+    {
+      "t": 88.839,
+      "w": "en"
+    },
+    {
+      "t": 88.959,
+      "w": "las"
+    },
+    {
+      "t": 89.12,
+      "w": "fiestas"
+    },
+    {
+      "t": 89.68,
+      "w": "y"
+    },
+    {
+      "t": 89.92,
+      "w": "adoran"
+    },
+    {
+      "t": 90.32,
+      "w": "que"
+    },
+    {
+      "t": 90.48,
+      "w": "los"
+    },
+    {
+      "t": 90.68,
+      "w": "llamen"
+    },
+    {
+      "t": 91.16,
+      "w": "rabíes."
+    },
+    {
+      "t": 91.92,
+      "w": "Sí,"
+    },
+    {
+      "t": 92.759,
+      "w": "somos"
+    },
+    {
+      "t": 93.519,
+      "w": "rabíes."
+    },
+    {
+      "t": 94.199,
+      "w": "Dej"
+    },
+    {
+      "t": 94.44,
+      "w": "de"
+    },
+    {
+      "t": 94.639,
+      "w": "interrumpirlo."
+    },
+    {
+      "t": 96.04,
+      "w": "Ya"
+    },
+    {
+      "t": 96.16,
+      "w": "lo"
+    },
+    {
+      "t": 96.32,
+      "w": "había"
+    },
+    {
+      "t": 96.6,
+      "w": "dicho"
+    },
+    {
+      "t": 96.92,
+      "w": "en"
+    },
+    {
+      "t": 97.12,
+      "w": "Capernaum,"
+    },
+    {
+      "t": 99.8,
+      "w": "pero"
+    },
+    {
+      "t": 100.079,
+      "w": "ahora"
+    },
+    {
+      "t": 100.44,
+      "w": "se"
+    },
+    {
+      "t": 100.6,
+      "w": "los"
+    },
+    {
+      "t": 100.759,
+      "w": "digo"
+    },
+    {
+      "t": 101.0,
+      "w": "aquí"
+    },
+    {
+      "t": 101.199,
+      "w": "en"
+    },
+    {
+      "t": 101.36,
+      "w": "Jerusalén,"
+    },
+    {
+      "t": 102.16,
+      "w": "en"
+    },
+    {
+      "t": 102.32,
+      "w": "los"
+    },
+    {
+      "t": 102.48,
+      "w": "atrios"
+    },
+    {
+      "t": 102.839,
+      "w": "del"
+    },
+    {
+      "t": 103.0,
+      "w": "templo"
+    },
+    {
+      "t": 103.399,
+      "w": "mismo."
+    },
+    {
+      "t": 104.92,
+      "w": "Hay"
+    },
+    {
+      "t": 105.079,
+      "w": "de"
+    },
+    {
+      "t": 105.279,
+      "w": "ustedes,"
+    },
+    {
+      "t": 105.72,
+      "w": "escribas"
+    },
+    {
+      "t": 106.279,
+      "w": "y"
+    },
+    {
+      "t": 106.48,
+      "w": "fariseos,"
+    },
+    {
+      "t": 107.92,
+      "w": "hipócritas,"
+    },
+    {
+      "t": 109.519,
+      "w": "porque"
+    },
+    {
+      "t": 109.759,
+      "w": "cierran"
+    },
+    {
+      "t": 110.16,
+      "w": "el"
+    },
+    {
+      "t": 110.36,
+      "w": "reino"
+    },
+    {
+      "t": 110.6,
+      "w": "de"
+    },
+    {
+      "t": 110.759,
+      "w": "los"
+    },
+    {
+      "t": 110.88,
+      "w": "cielos"
+    },
+    {
+      "t": 111.24,
+      "w": "en"
+    },
+    {
+      "t": 111.44,
+      "w": "la"
+    },
+    {
+      "t": 111.6,
+      "w": "cara"
+    },
+    {
+      "t": 111.8,
+      "w": "de"
+    },
+    {
+      "t": 111.959,
+      "w": "la"
+    },
+    {
+      "t": 112.199,
+      "w": "gente,"
+    },
+    {
+      "t": 112.6,
+      "w": "aunque"
+    },
+    {
+      "t": 112.959,
+      "w": "ustedes"
+    },
+    {
+      "t": 113.36,
+      "w": "mismos"
+    },
+    {
+      "t": 113.759,
+      "w": "no"
+    },
+    {
+      "t": 114.04,
+      "w": "entren."
+    },
+    {
+      "t": 114.68,
+      "w": "Tampoco"
+    },
+    {
+      "t": 115.079,
+      "w": "quieren"
+    },
+    {
+      "t": 115.399,
+      "w": "dejar"
+    },
+    {
+      "t": 115.72,
+      "w": "que"
+    },
+    {
+      "t": 115.959,
+      "w": "otros"
+    },
+    {
+      "t": 116.32,
+      "w": "lo"
+    },
+    {
+      "t": 116.56,
+      "w": "hagan."
+    },
+    {
+      "t": 118.0,
+      "w": "Hay"
+    },
+    {
+      "t": 118.199,
+      "w": "de"
+    },
+    {
+      "t": 118.48,
+      "w": "ustedes,"
+    },
+    {
+      "t": 119.079,
+      "w": "escribas"
+    },
+    {
+      "t": 119.519,
+      "w": "y"
+    },
+    {
+      "t": 119.639,
+      "w": "fariseos,"
+    },
+    {
+      "t": 120.399,
+      "w": "hipócritas,"
+    },
+    {
+      "t": 121.6,
+      "w": "porque"
+    },
+    {
+      "t": 121.92,
+      "w": "viajan"
+    },
+    {
+      "t": 122.32,
+      "w": "por"
+    },
+    {
+      "t": 122.56,
+      "w": "mar"
+    },
+    {
+      "t": 122.72,
+      "w": "y"
+    },
+    {
+      "t": 122.959,
+      "w": "tierra"
+    },
+    {
+      "t": 123.56,
+      "w": "para"
+    },
+    {
+      "t": 123.839,
+      "w": "hacer"
+    },
+    {
+      "t": 124.04,
+      "w": "un"
+    },
+    {
+      "t": 124.24,
+      "w": "solo"
+    },
+    {
+      "t": 124.6,
+      "w": "prosélito"
+    },
+    {
+      "t": 125.32,
+      "w": "y"
+    },
+    {
+      "t": 125.48,
+      "w": "cuando"
+    },
+    {
+      "t": 125.72,
+      "w": "se"
+    },
+    {
+      "t": 125.92,
+      "w": "convierte"
+    },
+    {
+      "t": 126.36,
+      "w": "en"
+    },
+    {
+      "t": 126.56,
+      "w": "prosélito,"
+    },
+    {
+      "t": 127.44,
+      "w": "lo"
+    },
+    {
+      "t": 127.639,
+      "w": "transforman"
+    },
+    {
+      "t": 128.24,
+      "w": "en"
+    },
+    {
+      "t": 128.44,
+      "w": "hijo"
+    },
+    {
+      "t": 128.68,
+      "w": "del"
+    },
+    {
+      "t": 128.88,
+      "w": "infierno"
+    },
+    {
+      "t": 129.36,
+      "w": "dos"
+    },
+    {
+      "t": 129.6,
+      "w": "veces"
+    },
+    {
+      "t": 130.079,
+      "w": "peor"
+    },
+    {
+      "t": 130.44,
+      "w": "que"
+    },
+    {
+      "t": 130.68,
+      "w": "ustedes."
+    },
+    {
+      "t": 132.519,
+      "w": "Detende"
+    },
+    {
+      "t": 132.88,
+      "w": "de"
+    },
+    {
+      "t": 133.04,
+      "w": "inmediato."
+    },
+    {
+      "t": 133.56,
+      "w": "Hay"
+    },
+    {
+      "t": 133.759,
+      "w": "de"
+    },
+    {
+      "t": 134.0,
+      "w": "ustedes,"
+    },
+    {
+      "t": 134.6,
+      "w": "escribas"
+    },
+    {
+      "t": 135.16,
+      "w": "y"
+    },
+    {
+      "t": 135.36,
+      "w": "fariseos,"
+    },
+    {
+      "t": 136.24,
+      "w": "hipócritas,"
+    },
+    {
+      "t": 137.279,
+      "w": "porque"
+    },
+    {
+      "t": 137.56,
+      "w": "son"
+    },
+    {
+      "t": 137.8,
+      "w": "como"
+    },
+    {
+      "t": 138.079,
+      "w": "sepulcros"
+    },
+    {
+      "t": 138.759,
+      "w": "blanqueados"
+    },
+    {
+      "t": 139.56,
+      "w": "que"
+    },
+    {
+      "t": 139.8,
+      "w": "por"
+    },
+    {
+      "t": 140.04,
+      "w": "fuera"
+    },
+    {
+      "t": 140.519,
+      "w": "parecen"
+    },
+    {
+      "t": 141.519,
+      "w": "hermosos,"
+    },
+    {
+      "t": 142.44,
+      "w": "pero"
+    },
+    {
+      "t": 142.72,
+      "w": "por"
+    },
+    {
+      "t": 143.0,
+      "w": "dentro"
+    },
+    {
+      "t": 143.68,
+      "w": "están"
+    },
+    {
+      "t": 143.92,
+      "w": "llenos"
+    },
+    {
+      "t": 144.24,
+      "w": "de"
+    },
+    {
+      "t": 144.44,
+      "w": "huesos,"
+    },
+    {
+      "t": 144.839,
+      "w": "de"
+    },
+    {
+      "t": 145.04,
+      "w": "muertos"
+    },
+    {
+      "t": 145.759,
+      "w": "y"
+    },
+    {
+      "t": 145.959,
+      "w": "de"
+    },
+    {
+      "t": 146.24,
+      "w": "impurezas,"
+    },
+    {
+      "t": 147.44,
+      "w": "porque"
+    },
+    {
+      "t": 147.759,
+      "w": "también"
+    },
+    {
+      "t": 148.12,
+      "w": "por"
+    },
+    {
+      "t": 148.32,
+      "w": "fuera"
+    },
+    {
+      "t": 148.68,
+      "w": "parecen"
+    },
+    {
+      "t": 149.199,
+      "w": "justos"
+    },
+    {
+      "t": 149.6,
+      "w": "hacia"
+    },
+    {
+      "t": 149.959,
+      "w": "los"
+    },
+    {
+      "t": 150.12,
+      "w": "demás,"
+    },
+    {
+      "t": 151.04,
+      "w": "pero"
+    },
+    {
+      "t": 151.32,
+      "w": "por"
+    },
+    {
+      "t": 151.56,
+      "w": "dentro"
+    },
+    {
+      "t": 151.88,
+      "w": "están"
+    },
+    {
+      "t": 152.12,
+      "w": "llenos"
+    },
+    {
+      "t": 152.519,
+      "w": "de"
+    },
+    {
+      "t": 152.72,
+      "w": "hipocresía"
+    },
+    {
+      "t": 153.92,
+      "w": "y"
+    },
+    {
+      "t": 154.36,
+      "w": "maldad."
+    },
+    {
+      "t": 155.279,
+      "w": "construyen"
+    },
+    {
+      "t": 155.959,
+      "w": "las"
+    },
+    {
+      "t": 156.16,
+      "w": "tumbas"
+    },
+    {
+      "t": 156.519,
+      "w": "de"
+    },
+    {
+      "t": 156.68,
+      "w": "los"
+    },
+    {
+      "t": 156.88,
+      "w": "profetas"
+    },
+    {
+      "t": 157.88,
+      "w": "y"
+    },
+    {
+      "t": 158.079,
+      "w": "decoran"
+    },
+    {
+      "t": 158.56,
+      "w": "los"
+    },
+    {
+      "t": 158.759,
+      "w": "monumentos"
+    },
+    {
+      "t": 159.24,
+      "w": "de"
+    },
+    {
+      "t": 159.399,
+      "w": "los"
+    },
+    {
+      "t": 159.56,
+      "w": "justos,"
+    },
+    {
+      "t": 159.88,
+      "w": "diciendo,"
+    },
+    {
+      "t": 160.639,
+      "w": "\"Si"
+    },
+    {
+      "t": 160.839,
+      "w": "hubiéramos"
+    },
+    {
+      "t": 161.32,
+      "w": "vivido"
+    },
+    {
+      "t": 161.68,
+      "w": "en"
+    },
+    {
+      "t": 161.839,
+      "w": "los"
+    },
+    {
+      "t": 162.0,
+      "w": "días"
+    },
+    {
+      "t": 162.24,
+      "w": "de"
+    },
+    {
+      "t": 162.399,
+      "w": "nuestros"
+    },
+    {
+      "t": 162.839,
+      "w": "padres,"
+    },
+    {
+      "t": 163.44,
+      "w": "no"
+    },
+    {
+      "t": 163.6,
+      "w": "habríamos"
+    },
+    {
+      "t": 164.16,
+      "w": "participado"
+    },
+    {
+      "t": 164.839,
+      "w": "con"
+    },
+    {
+      "t": 165.04,
+      "w": "ellos"
+    },
+    {
+      "t": 165.48,
+      "w": "en"
+    },
+    {
+      "t": 165.759,
+      "w": "masacrar"
+    },
+    {
+      "t": 166.279,
+      "w": "a"
+    },
+    {
+      "t": 166.48,
+      "w": "los"
+    },
+    {
+      "t": 166.759,
+      "w": "profetas."
+    },
+    {
+      "t": 168.199,
+      "w": "Pero"
+    },
+    {
+      "t": 168.399,
+      "w": "con"
+    },
+    {
+      "t": 168.639,
+      "w": "sus"
+    },
+    {
+      "t": 168.88,
+      "w": "acciones,"
+    },
+    {
+      "t": 170.12,
+      "w": "ahora"
+    },
+    {
+      "t": 170.56,
+      "w": "mismo"
+    },
+    {
+      "t": 170.92,
+      "w": "nos"
+    },
+    {
+      "t": 171.199,
+      "w": "han"
+    },
+    {
+      "t": 171.44,
+      "w": "revelado"
+    },
+    {
+      "t": 172.36,
+      "w": "que"
+    },
+    {
+      "t": 172.68,
+      "w": "sí"
+    },
+    {
+      "t": 173.04,
+      "w": "son"
+    },
+    {
+      "t": 173.399,
+      "w": "hijos"
+    },
+    {
+      "t": 173.68,
+      "w": "de"
+    },
+    {
+      "t": 173.839,
+      "w": "quienes"
+    },
+    {
+      "t": 174.199,
+      "w": "masacraron"
+    },
+    {
+      "t": 174.839,
+      "w": "a"
+    },
+    {
+      "t": 174.959,
+      "w": "los"
+    },
+    {
+      "t": 175.16,
+      "w": "profetas."
+    },
+    {
+      "t": 176.839,
+      "w": "Serpientes,"
+    },
+    {
+      "t": 178.519,
+      "w": "broles"
+    },
+    {
+      "t": 179.0,
+      "w": "de"
+    },
+    {
+      "t": 179.279,
+      "w": "víboras."
+    },
+    {
+      "t": 180.72,
+      "w": "¿Cómo"
+    },
+    {
+      "t": 181.0,
+      "w": "es"
+    },
+    {
+      "t": 181.12,
+      "w": "capazán"
+    },
+    {
+      "t": 181.56,
+      "w": "de"
+    },
+    {
+      "t": 181.68,
+      "w": "ser"
+    },
+    {
+      "t": 181.92,
+      "w": "condenados"
+    },
+    {
+      "t": 182.6,
+      "w": "al"
+    },
+    {
+      "t": 182.839,
+      "w": "infierno?"
+    },
+    {
+      "t": 183.36,
+      "w": "Cada"
+    },
+    {
+      "t": 183.759,
+      "w": "una"
+    },
+    {
+      "t": 183.959,
+      "w": "de"
+    },
+    {
+      "t": 184.16,
+      "w": "tus"
+    },
+    {
+      "t": 184.399,
+      "w": "palabras"
+    },
+    {
+      "t": 185.16,
+      "w": "será"
+    },
+    {
+      "t": 185.6,
+      "w": "comunicada"
+    },
+    {
+      "t": 186.12,
+      "w": "al"
+    },
+    {
+      "t": 186.36,
+      "w": "sumo"
+    },
+    {
+      "t": 186.759,
+      "w": "sacerdote."
+    },
+    {
+      "t": 187.519,
+      "w": "Desde"
+    },
+    {
+      "t": 187.839,
+      "w": "luego,"
+    },
+    {
+      "t": 188.759,
+      "w": "vayan"
+    },
+    {
+      "t": 189.079,
+      "w": "y"
+    },
+    {
+      "t": 189.24,
+      "w": "sigan"
+    },
+    {
+      "t": 189.519,
+      "w": "los"
+    },
+    {
+      "t": 189.68,
+      "w": "pasos"
+    },
+    {
+      "t": 190.04,
+      "w": "de"
+    },
+    {
+      "t": 190.16,
+      "w": "sus"
+    },
+    {
+      "t": 190.399,
+      "w": "antepasados."
+    },
+    {
+      "t": 193.28,
+      "w": "[música]"
+    },
+    {
+      "t": 197.399,
+      "w": "los"
+    },
+    {
+      "t": 197.72,
+      "w": "está"
+    },
+    {
+      "t": 198.04,
+      "w": "invitando"
+    },
+    {
+      "t": 198.56,
+      "w": "a"
+    },
+    {
+      "t": 198.759,
+      "w": "matarlo."
+    },
+    {
+      "t": 218.826,
+      "w": "[música]"
+    },
+    {
+      "t": 220.759,
+      "w": "Oh,"
+    },
+    {
+      "t": 221.079,
+      "w": "Jerusalén."
+    },
+    {
+      "t": 221.88,
+      "w": "Jerusalén."
+    },
+    {
+      "t": 223.959,
+      "w": "Ciudad"
+    },
+    {
+      "t": 224.279,
+      "w": "que"
+    },
+    {
+      "t": 224.44,
+      "w": "mata"
+    },
+    {
+      "t": 224.68,
+      "w": "a"
+    },
+    {
+      "t": 224.8,
+      "w": "los"
+    },
+    {
+      "t": 224.959,
+      "w": "profetas"
+    },
+    {
+      "t": 225.36,
+      "w": "y"
+    },
+    {
+      "t": 225.519,
+      "w": "apedrea"
+    },
+    {
+      "t": 225.92,
+      "w": "a"
+    },
+    {
+      "t": 226.0,
+      "w": "quien"
+    },
+    {
+      "t": 226.24,
+      "w": "Dios"
+    },
+    {
+      "t": 226.44,
+      "w": "le"
+    },
+    {
+      "t": 226.6,
+      "w": "envía."
+    },
+    {
+      "t": 227.0,
+      "w": "No"
+    },
+    {
+      "t": 227.16,
+      "w": "podemos"
+    },
+    {
+      "t": 227.6,
+      "w": "oírte."
+    },
+    {
+      "t": 229.6,
+      "w": "Cuántas"
+    },
+    {
+      "t": 230.04,
+      "w": "veces"
+    },
+    {
+      "t": 230.279,
+      "w": "quise"
+    },
+    {
+      "t": 230.56,
+      "w": "juntar"
+    },
+    {
+      "t": 230.88,
+      "w": "a"
+    },
+    {
+      "t": 230.959,
+      "w": "tus"
+    },
+    {
+      "t": 231.16,
+      "w": "hijos"
+    },
+    {
+      "t": 231.48,
+      "w": "como"
+    },
+    {
+      "t": 231.68,
+      "w": "la"
+    },
+    {
+      "t": 231.8,
+      "w": "gallina"
+    },
+    {
+      "t": 232.199,
+      "w": "que"
+    },
+    {
+      "t": 232.36,
+      "w": "junta"
+    },
+    {
+      "t": 233.0,
+      "w": "a"
+    },
+    {
+      "t": 233.199,
+      "w": "sus"
+    },
+    {
+      "t": 233.36,
+      "w": "polluelos"
+    },
+    {
+      "t": 233.839,
+      "w": "bajo"
+    },
+    {
+      "t": 234.199,
+      "w": "sus"
+    },
+    {
+      "t": 234.44,
+      "w": "alas"
+    },
+    {
+      "t": 235.24,
+      "w": "y"
+    },
+    {
+      "t": 235.44,
+      "w": "nunca"
+    },
+    {
+      "t": 235.92,
+      "w": "quisiste."
+    },
+    {
+      "t": 236.759,
+      "w": "Tenemos"
+    },
+    {
+      "t": 237.0,
+      "w": "que"
+    },
+    {
+      "t": 237.16,
+      "w": "sacarlo"
+    },
+    {
+      "t": 237.519,
+      "w": "de"
+    },
+    {
+      "t": 237.639,
+      "w": "aquí."
+    },
+    {
+      "t": 238.48,
+      "w": "Algo"
+    },
+    {
+      "t": 238.68,
+      "w": "no"
+    },
+    {
+      "t": 238.88,
+      "w": "está"
+    },
+    {
+      "t": 239.079,
+      "w": "bien."
+    },
+    {
+      "t": 239.88,
+      "w": "Vámonos."
+    },
+    {
+      "t": 241.279,
+      "w": "Por"
+    },
+    {
+      "t": 241.44,
+      "w": "tanto,"
+    },
+    {
+      "t": 241.8,
+      "w": "tu"
+    },
+    {
+      "t": 242.0,
+      "w": "casa"
+    },
+    {
+      "t": 242.24,
+      "w": "queda"
+    },
+    {
+      "t": 242.56,
+      "w": "desierta."
+    },
+    {
+      "t": 244.279,
+      "w": "Porque"
+    },
+    {
+      "t": 244.519,
+      "w": "les"
+    },
+    {
+      "t": 244.8,
+      "w": "digo,"
+    },
+    {
+      "t": 245.56,
+      "w": "no"
+    },
+    {
+      "t": 245.8,
+      "w": "volverán"
+    },
+    {
+      "t": 246.279,
+      "w": "a"
+    },
+    {
+      "t": 246.44,
+      "w": "verme"
+    },
+    {
+      "t": 247.079,
+      "w": "hasta"
+    },
+    {
+      "t": 247.319,
+      "w": "que"
+    },
+    {
+      "t": 247.519,
+      "w": "digan,"
+    },
+    {
+      "t": 247.92,
+      "w": "\"Bendito"
+    },
+    {
+      "t": 248.44,
+      "w": "el"
+    },
+    {
+      "t": 248.6,
+      "w": "que"
+    },
+    {
+      "t": 248.839,
+      "w": "viene"
+    },
+    {
+      "t": 249.079,
+      "w": "en"
+    },
+    {
+      "t": 249.279,
+      "w": "el"
+    },
+    {
+      "t": 249.48,
+      "w": "nombre"
+    },
+    {
+      "t": 249.759,
+      "w": "del"
+    },
+    {
+      "t": 250.04,
+      "w": "Señor."
+    },
+    {
+      "t": 251.12,
+      "w": "¡Hosanna!"
+    },
+    {
+      "t": 253.72,
+      "w": "al"
+    },
+    {
+      "t": 253.92,
+      "w": "hijo"
+    },
+    {
+      "t": 254.16,
+      "w": "de"
+    },
+    {
+      "t": 254.319,
+      "w": "David."
+    },
+    {
+      "t": 264.72,
+      "w": "No"
+    },
+    {
+      "t": 264.88,
+      "w": "es"
+    },
+    {
+      "t": 265.079,
+      "w": "el"
+    },
+    {
+      "t": 265.24,
+      "w": "Mesías."
+    },
+    {
+      "t": 266.12,
+      "w": "No"
+    },
+    {
+      "t": 266.24,
+      "w": "es"
+    },
+    {
+      "t": 266.36,
+      "w": "el"
+    },
+    {
+      "t": 266.519,
+      "w": "Mesías."
+    },
+    {
+      "t": 276.6,
+      "w": "Permiso,"
+    },
+    {
+      "t": 277.6,
+      "w": "no"
+    },
+    {
+      "t": 277.759,
+      "w": "habrán"
+    },
+    {
+      "t": 278.039,
+      "w": "paso."
+    },
+    {
+      "t": 279.319,
+      "w": "Permiso."
+    },
+    {
+      "t": 280.039,
+      "w": "Disculpen,"
+    }
+  ],
+  "frases": [
+    {
+      "i": 0,
+      "t0": 1.079,
+      "t1": 1.639,
+      "texto": "Disculpe,"
+    },
+    {
+      "i": 1,
+      "t0": 1.639,
+      "t1": 2.339,
+      "texto": "Rabí,"
+    },
+    {
+      "i": 2,
+      "t0": 3.328,
+      "t1": 4.028,
+      "texto": "[risas]"
+    },
+    {
+      "i": 3,
+      "t0": 4.519,
+      "t1": 5.659,
+      "texto": "¿qué no te cansas?"
+    },
+    {
+      "i": 4,
+      "t0": 6.399,
+      "t1": 8.0,
+      "texto": "Tenemos una última pregunta."
+    },
+    {
+      "i": 5,
+      "t0": 8.0,
+      "t1": 8.16,
+      "texto": "¿Qué?"
+    },
+    {
+      "i": 6,
+      "t0": 8.16,
+      "t1": 11.18,
+      "texto": "Nunca sabremos lo que pasó con el hombre que enterró su talento."
+    },
+    {
+      "i": 7,
+      "t0": 11.188,
+      "t1": 11.888,
+      "texto": "[risas]"
+    },
+    {
+      "i": 8,
+      "t0": 13.16,
+      "t1": 14.58,
+      "texto": "No, yo creo que no."
+    },
+    {
+      "i": 9,
+      "t0": 17.48,
+      "t1": 18.18,
+      "texto": "¿Cuál?"
+    },
+    {
+      "i": 10,
+      "t0": 18.72,
+      "t1": 19.659,
+      "texto": "Es el mandamiento"
+    },
+    {
+      "i": 11,
+      "t0": 19.72,
+      "t1": 21.42,
+      "texto": "más grande de la ley."
+    },
+    {
+      "i": 12,
+      "t0": 21.839,
+      "t1": 22.74,
+      "texto": "Qué sencillo."
+    },
+    {
+      "i": 13,
+      "t0": 23.279,
+      "t1": 25.899,
+      "texto": "Amarás al Señor tu Dios con todo tu corazón,"
+    },
+    {
+      "i": 14,
+      "t0": 26.24,
+      "t1": 27.659,
+      "texto": "con toda tu alma"
+    },
+    {
+      "i": 15,
+      "t0": 27.68,
+      "t1": 29.18,
+      "texto": "y con toda tu mente."
+    },
+    {
+      "i": 16,
+      "t0": 29.519,
+      "t1": 31.94,
+      "texto": "Ese es el más grande, el primer mandamiento."
+    },
+    {
+      "i": 17,
+      "t0": 33.079,
+      "t1": 34.18,
+      "texto": "Y el segundo"
+    },
+    {
+      "i": 18,
+      "t0": 34.199,
+      "t1": 35.14,
+      "texto": "es similar."
+    },
+    {
+      "i": 19,
+      "t0": 36.24,
+      "t1": 38.539,
+      "texto": "Amarás a tu prójimo como a ti mismo."
+    },
+    {
+      "i": 20,
+      "t0": 39.04,
+      "t1": 40.36,
+      "texto": "De estos dos mandamientos"
+    },
+    {
+      "i": 21,
+      "t0": 40.36,
+      "t1": 42.659,
+      "texto": "dependen toda la ley y los profetas."
+    },
+    {
+      "i": 22,
+      "t0": 43.04,
+      "t1": 44.18,
+      "texto": "Nadie lo diría"
+    },
+    {
+      "i": 23,
+      "t0": 44.399,
+      "t1": 46.18,
+      "texto": "por todo lo que parecen exigirnos."
+    },
+    {
+      "i": 24,
+      "t0": 46.8,
+      "t1": 47.5,
+      "texto": "¿Quiénes?"
+    },
+    {
+      "i": 25,
+      "t0": 47.72,
+      "t1": 48.86,
+      "texto": "Sí, ellos"
+    },
+    {
+      "i": 26,
+      "t0": 49.04,
+      "t1": 49.72,
+      "texto": "es verdad."
+    },
+    {
+      "i": 27,
+      "t0": 49.72,
+      "t1": 50.519,
+      "texto": "Está bien,"
+    },
+    {
+      "i": 28,
+      "t0": 50.519,
+      "t1": 51.5,
+      "texto": "está bien."
+    },
+    {
+      "i": 29,
+      "t0": 51.88,
+      "t1": 52.58,
+      "texto": "Escuchen."
+    },
+    {
+      "i": 30,
+      "t0": 53.04,
+      "t1": 53.899,
+      "texto": "Los fariseos"
+    },
+    {
+      "i": 31,
+      "t0": 54.04,
+      "t1": 55.04,
+      "texto": "tienen la responsabilidad"
+    },
+    {
+      "i": 32,
+      "t0": 55.04,
+      "t1": 56.46,
+      "texto": "de interpretar a Moisés,"
+    },
+    {
+      "i": 33,
+      "t0": 56.76,
+      "t1": 57.72,
+      "texto": "así que deben"
+    },
+    {
+      "i": 34,
+      "t0": 57.72,
+      "t1": 58.42,
+      "texto": "obedecerlos"
+    },
+    {
+      "i": 35,
+      "t0": 58.92,
+      "t1": 60.74,
+      "texto": "y hacer todo lo que les digan."
+    },
+    {
+      "i": 36,
+      "t0": 64.44,
+      "t1": 66.339,
+      "texto": "Pero no hagan lo que hacen"
+    },
+    {
+      "i": 37,
+      "t0": 67.44,
+      "t1": 68.5,
+      "texto": "porque predican,"
+    },
+    {
+      "i": 38,
+      "t0": 68.92,
+      "t1": 70.36,
+      "texto": "pero no con el ejemplo."
+    },
+    {
+      "i": 39,
+      "t0": 70.36,
+      "t1": 70.56,
+      "texto": "¿Qué?"
+    },
+    {
+      "i": 40,
+      "t0": 70.56,
+      "t1": 71.12,
+      "texto": "¿Qué?"
+    },
+    {
+      "i": 41,
+      "t0": 71.12,
+      "t1": 72.7,
+      "texto": "Nos atan cargas pesadas"
+    },
+    {
+      "i": 42,
+      "t0": 72.839,
+      "t1": 73.399,
+      "texto": "difíciles"
+    },
+    {
+      "i": 43,
+      "t0": 73.399,
+      "t1": 74.199,
+      "texto": "de soportar."
+    },
+    {
+      "i": 44,
+      "t0": 74.199,
+      "t1": 76.199,
+      "texto": "Las ponen sobre los hombros del pueblo,"
+    },
+    {
+      "i": 45,
+      "t0": 76.199,
+      "t1": 77.399,
+      "texto": "pero ellos mismos"
+    },
+    {
+      "i": 46,
+      "t0": 77.399,
+      "t1": 80.02,
+      "texto": "no están dispuestos a mover ni un dedo."
+    },
+    {
+      "i": 47,
+      "t0": 80.36,
+      "t1": 82.68,
+      "texto": "Hacen todas sus acciones para que los otros las vean."
+    },
+    {
+      "i": 48,
+      "t0": 82.68,
+      "t1": 83.56,
+      "texto": "Esto es indignante"
+    },
+    {
+      "i": 49,
+      "t0": 83.56,
+      "t1": 85.14,
+      "texto": "porque agrandan sus filacterias"
+    },
+    {
+      "i": 50,
+      "t0": 85.24,
+      "t1": 87.399,
+      "texto": "y alargan los adornos de sus mantos."
+    },
+    {
+      "i": 51,
+      "t0": 87.399,
+      "t1": 89.68,
+      "texto": "Y adoran el asiento de honor en las fiestas"
+    },
+    {
+      "i": 52,
+      "t0": 89.68,
+      "t1": 91.86,
+      "texto": "y adoran que los llamen rabíes."
+    },
+    {
+      "i": 53,
+      "t0": 91.92,
+      "t1": 92.62,
+      "texto": "Sí,"
+    },
+    {
+      "i": 54,
+      "t0": 92.759,
+      "t1": 93.459,
+      "texto": "somos"
+    },
+    {
+      "i": 55,
+      "t0": 93.519,
+      "t1": 94.199,
+      "texto": "rabíes."
+    },
+    {
+      "i": 56,
+      "t0": 94.199,
+      "t1": 95.339,
+      "texto": "Dej de interrumpirlo."
+    },
+    {
+      "i": 57,
+      "t0": 96.04,
+      "t1": 97.82,
+      "texto": "Ya lo había dicho en Capernaum,"
+    },
+    {
+      "i": 58,
+      "t0": 99.8,
+      "t1": 102.06,
+      "texto": "pero ahora se los digo aquí en Jerusalén,"
+    },
+    {
+      "i": 59,
+      "t0": 102.16,
+      "t1": 104.099,
+      "texto": "en los atrios del templo mismo."
+    },
+    {
+      "i": 60,
+      "t0": 104.92,
+      "t1": 106.279,
+      "texto": "Hay de ustedes, escribas"
+    },
+    {
+      "i": 61,
+      "t0": 106.279,
+      "t1": 107.18,
+      "texto": "y fariseos,"
+    },
+    {
+      "i": 62,
+      "t0": 107.92,
+      "t1": 108.62,
+      "texto": "hipócritas,"
+    },
+    {
+      "i": 63,
+      "t0": 109.519,
+      "t1": 114.68,
+      "texto": "porque cierran el reino de los cielos en la cara de la gente, aunque ustedes mismos no entren."
+    },
+    {
+      "i": 64,
+      "t0": 114.68,
+      "t1": 117.26,
+      "texto": "Tampoco quieren dejar que otros lo hagan."
+    },
+    {
+      "i": 65,
+      "t0": 118.0,
+      "t1": 119.079,
+      "texto": "Hay de ustedes,"
+    },
+    {
+      "i": 66,
+      "t0": 119.079,
+      "t1": 120.339,
+      "texto": "escribas y fariseos,"
+    },
+    {
+      "i": 67,
+      "t0": 120.399,
+      "t1": 121.099,
+      "texto": "hipócritas,"
+    },
+    {
+      "i": 68,
+      "t0": 121.6,
+      "t1": 123.56,
+      "texto": "porque viajan por mar y tierra"
+    },
+    {
+      "i": 69,
+      "t0": 123.56,
+      "t1": 125.3,
+      "texto": "para hacer un solo prosélito"
+    },
+    {
+      "i": 70,
+      "t0": 125.32,
+      "t1": 127.26,
+      "texto": "y cuando se convierte en prosélito,"
+    },
+    {
+      "i": 71,
+      "t0": 127.44,
+      "t1": 128.24,
+      "texto": "lo transforman"
+    },
+    {
+      "i": 72,
+      "t0": 128.24,
+      "t1": 131.38,
+      "texto": "en hijo del infierno dos veces peor que ustedes."
+    },
+    {
+      "i": 73,
+      "t0": 132.519,
+      "t1": 133.56,
+      "texto": "Detende de inmediato."
+    },
+    {
+      "i": 74,
+      "t0": 133.56,
+      "t1": 134.6,
+      "texto": "Hay de ustedes,"
+    },
+    {
+      "i": 75,
+      "t0": 134.6,
+      "t1": 135.16,
+      "texto": "escribas"
+    },
+    {
+      "i": 76,
+      "t0": 135.16,
+      "t1": 136.06,
+      "texto": "y fariseos,"
+    },
+    {
+      "i": 77,
+      "t0": 136.24,
+      "t1": 136.94,
+      "texto": "hipócritas,"
+    },
+    {
+      "i": 78,
+      "t0": 137.279,
+      "t1": 138.759,
+      "texto": "porque son como sepulcros"
+    },
+    {
+      "i": 79,
+      "t0": 138.759,
+      "t1": 139.459,
+      "texto": "blanqueados"
+    },
+    {
+      "i": 80,
+      "t0": 139.56,
+      "t1": 141.219,
+      "texto": "que por fuera parecen"
+    },
+    {
+      "i": 81,
+      "t0": 141.519,
+      "t1": 142.219,
+      "texto": "hermosos,"
+    },
+    {
+      "i": 82,
+      "t0": 142.44,
+      "t1": 143.68,
+      "texto": "pero por dentro"
+    },
+    {
+      "i": 83,
+      "t0": 143.68,
+      "t1": 145.74,
+      "texto": "están llenos de huesos, de muertos"
+    },
+    {
+      "i": 84,
+      "t0": 145.759,
+      "t1": 146.94,
+      "texto": "y de impurezas,"
+    },
+    {
+      "i": 85,
+      "t0": 147.44,
+      "t1": 150.82,
+      "texto": "porque también por fuera parecen justos hacia los demás,"
+    },
+    {
+      "i": 86,
+      "t0": 151.04,
+      "t1": 153.42,
+      "texto": "pero por dentro están llenos de hipocresía"
+    },
+    {
+      "i": 87,
+      "t0": 153.92,
+      "t1": 155.06,
+      "texto": "y maldad."
+    },
+    {
+      "i": 88,
+      "t0": 155.279,
+      "t1": 155.959,
+      "texto": "construyen"
+    },
+    {
+      "i": 89,
+      "t0": 155.959,
+      "t1": 157.58,
+      "texto": "las tumbas de los profetas"
+    },
+    {
+      "i": 90,
+      "t0": 157.88,
+      "t1": 160.58,
+      "texto": "y decoran los monumentos de los justos, diciendo,"
+    },
+    {
+      "i": 91,
+      "t0": 160.639,
+      "t1": 163.44,
+      "texto": "\"Si hubiéramos vivido en los días de nuestros padres,"
+    },
+    {
+      "i": 92,
+      "t0": 163.44,
+      "t1": 164.16,
+      "texto": "no habríamos"
+    },
+    {
+      "i": 93,
+      "t0": 164.16,
+      "t1": 164.839,
+      "texto": "participado"
+    },
+    {
+      "i": 94,
+      "t0": 164.839,
+      "t1": 167.459,
+      "texto": "con ellos en masacrar a los profetas."
+    },
+    {
+      "i": 95,
+      "t0": 168.199,
+      "t1": 169.58,
+      "texto": "Pero con sus acciones,"
+    },
+    {
+      "i": 96,
+      "t0": 170.12,
+      "t1": 172.14,
+      "texto": "ahora mismo nos han revelado"
+    },
+    {
+      "i": 97,
+      "t0": 172.36,
+      "t1": 174.839,
+      "texto": "que sí son hijos de quienes masacraron"
+    },
+    {
+      "i": 98,
+      "t0": 174.839,
+      "t1": 175.86,
+      "texto": "a los profetas."
+    },
+    {
+      "i": 99,
+      "t0": 176.839,
+      "t1": 177.539,
+      "texto": "Serpientes,"
+    },
+    {
+      "i": 100,
+      "t0": 178.519,
+      "t1": 179.979,
+      "texto": "broles de víboras."
+    },
+    {
+      "i": 101,
+      "t0": 180.72,
+      "t1": 182.6,
+      "texto": "¿Cómo es capazán de ser condenados"
+    },
+    {
+      "i": 102,
+      "t0": 182.6,
+      "t1": 183.36,
+      "texto": "al infierno?"
+    },
+    {
+      "i": 103,
+      "t0": 183.36,
+      "t1": 185.099,
+      "texto": "Cada una de tus palabras"
+    },
+    {
+      "i": 104,
+      "t0": 185.16,
+      "t1": 187.459,
+      "texto": "será comunicada al sumo sacerdote."
+    },
+    {
+      "i": 105,
+      "t0": 187.519,
+      "t1": 188.539,
+      "texto": "Desde luego,"
+    },
+    {
+      "i": 106,
+      "t0": 188.759,
+      "t1": 191.099,
+      "texto": "vayan y sigan los pasos de sus antepasados."
+    },
+    {
+      "i": 107,
+      "t0": 193.28,
+      "t1": 193.98,
+      "texto": "[música]"
+    },
+    {
+      "i": 108,
+      "t0": 197.399,
+      "t1": 199.459,
+      "texto": "los está invitando a matarlo."
+    },
+    {
+      "i": 109,
+      "t0": 218.826,
+      "t1": 219.526,
+      "texto": "[música]"
+    },
+    {
+      "i": 110,
+      "t0": 220.759,
+      "t1": 221.779,
+      "texto": "Oh, Jerusalén."
+    },
+    {
+      "i": 111,
+      "t0": 221.88,
+      "t1": 222.58,
+      "texto": "Jerusalén."
+    },
+    {
+      "i": 112,
+      "t0": 223.959,
+      "t1": 227.0,
+      "texto": "Ciudad que mata a los profetas y apedrea a quien Dios le envía."
+    },
+    {
+      "i": 113,
+      "t0": 227.0,
+      "t1": 228.3,
+      "texto": "No podemos oírte."
+    },
+    {
+      "i": 114,
+      "t0": 229.6,
+      "t1": 233.0,
+      "texto": "Cuántas veces quise juntar a tus hijos como la gallina que junta"
+    },
+    {
+      "i": 115,
+      "t0": 233.0,
+      "t1": 235.14,
+      "texto": "a sus polluelos bajo sus alas"
+    },
+    {
+      "i": 116,
+      "t0": 235.24,
+      "t1": 236.62,
+      "texto": "y nunca quisiste."
+    },
+    {
+      "i": 117,
+      "t0": 236.759,
+      "t1": 238.339,
+      "texto": "Tenemos que sacarlo de aquí."
+    },
+    {
+      "i": 118,
+      "t0": 238.48,
+      "t1": 239.779,
+      "texto": "Algo no está bien."
+    },
+    {
+      "i": 119,
+      "t0": 239.88,
+      "t1": 240.58,
+      "texto": "Vámonos."
+    },
+    {
+      "i": 120,
+      "t0": 241.279,
+      "t1": 243.26,
+      "texto": "Por tanto, tu casa queda desierta."
+    },
+    {
+      "i": 121,
+      "t0": 244.279,
+      "t1": 245.5,
+      "texto": "Porque les digo,"
+    },
+    {
+      "i": 122,
+      "t0": 245.56,
+      "t1": 247.079,
+      "texto": "no volverán a verme"
+    },
+    {
+      "i": 123,
+      "t0": 247.079,
+      "t1": 250.74,
+      "texto": "hasta que digan, \"Bendito el que viene en el nombre del Señor."
+    },
+    {
+      "i": 124,
+      "t0": 251.12,
+      "t1": 251.82,
+      "texto": "¡Hosanna!"
+    },
+    {
+      "i": 125,
+      "t0": 253.72,
+      "t1": 255.019,
+      "texto": "al hijo de David."
+    },
+    {
+      "i": 126,
+      "t0": 264.72,
+      "t1": 265.94,
+      "texto": "No es el Mesías."
+    },
+    {
+      "i": 127,
+      "t0": 266.12,
+      "t1": 267.219,
+      "texto": "No es el Mesías."
+    },
+    {
+      "i": 128,
+      "t0": 276.6,
+      "t1": 277.3,
+      "texto": "Permiso,"
+    },
+    {
+      "i": 129,
+      "t0": 277.6,
+      "t1": 278.739,
+      "texto": "no habrán paso."
+    },
+    {
+      "i": 130,
+      "t0": 279.319,
+      "t1": 280.019,
+      "texto": "Permiso."
+    },
+    {
+      "i": 131,
+      "t0": 280.039,
+      "t1": 280.639,
+      "texto": "Disculpen,"
+    }
+  ]
+}

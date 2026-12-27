@@ -1,0 +1,293 @@
+{
+  "origen": "gemini",
+  "paneles": [
+    {
+      "escena": 1,
+      "pieza": "docs_in",
+      "titular": {
+        "texto": "¿IA con facturas sorpresa?",
+        "clave": [
+          "facturas",
+          "sorpresa?"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "",
+        "valor": "0",
+        "hasta": "37",
+        "color": "neutro"
+      }
+    },
+    {
+      "escena": 2,
+      "pieza": "extractor",
+      "titular": {
+        "texto": "EN TU MÁQUINA LOCAL",
+        "clave": [
+          "MÁQUINA",
+          "LOCAL"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 3,
+      "pieza": "hash_chip",
+      "titular": {
+        "texto": "CUESTA CERO EUROS",
+        "clave": [
+          "CERO",
+          "EUROS"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "huella-doc.sha256",
+        "items": [
+          {
+            "etiqueta": "Estado",
+            "valor": "Existente",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Coste",
+            "valor": "0.00 €",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 4,
+      "pieza": "gate_console",
+      "titular": {
+        "texto": "PROCESA TODO A CIEGAS",
+        "clave": [
+          "A",
+          "CIEGAS"
+        ],
+        "color": "problema",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 5,
+      "pieza": "gate_screen",
+      "titular": {
+        "texto": "VE EL PRESUPUESTO ANTES",
+        "clave": [
+          "PRESUPUESTO"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "",
+        "valor": "$0.00",
+        "hasta": "$19.75",
+        "color": "neutro"
+      }
+    },
+    {
+      "escena": 6,
+      "pieza": "gate_console",
+      "titular": {
+        "texto": "PUEDES APAGAR ETAPAS CARAS",
+        "clave": [
+          "APAGAR",
+          "CARAS"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "cifras",
+        "items": [
+          {
+            "etiqueta": "Corrección LLM",
+            "valor": "65%",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Apagado",
+            "valor": "0%",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 7,
+      "pieza": "gate_console",
+      "titular": {
+        "texto": "APRUEBAS Y SIGUE SEGURO",
+        "clave": [
+          "APRUEBAS",
+          "SEGURO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 8,
+      "pieza": "db_qdrant",
+      "titular": {
+        "texto": "BUSCA POR SIGNIFICADO PURO",
+        "clave": [
+          "SIGNIFICADO",
+          "PURO"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 9,
+      "pieza": "db_qdrant",
+      "titular": {
+        "texto": "FRENA LAS ALUCINACIONES",
+        "clave": [
+          "FRENA",
+          "ALUCINACIONES"
+        ],
+        "color": "bueno",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "verificacion.log",
+        "items": [
+          {
+            "etiqueta": "Match",
+            "valor": "Fuera de corpus",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Acción",
+            "valor": "Frenar",
+            "color": "bueno",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 10,
+      "pieza": "db_memgraph",
+      "titular": {
+        "texto": "GRAFO DE CONCEPTOS",
+        "clave": [
+          "GRAFO"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 11,
+      "pieza": "db_postgres",
+      "titular": {
+        "texto": "NO TE COBRA DOS VECES",
+        "clave": [
+          "COBRA",
+          "DOS"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 12,
+      "pieza": "llm_core",
+      "titular": {
+        "texto": "ADUANA DE CÓDIGO",
+        "clave": [
+          "ADUANA"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 13,
+      "pieza": "verifier",
+      "titular": {
+        "texto": "VERIFICA CADA CITA",
+        "clave": [
+          "VERIFICA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "65",
+        "etiqueta": "",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 14,
+      "pieza": "out_screen",
+      "titular": {
+        "texto": "PRESUPUESTO CONTROLADO",
+        "clave": [
+          "CONTROLADO"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Dónde se va el coste",
+        "resultado": "65 % vs 6 %",
+        "items": [
+          {
+            "etiqueta": "Corrección",
+            "valor": "65",
+            "color": "espera"
+          },
+          {
+            "etiqueta": "Embeddings",
+            "valor": "6",
+            "color": "bueno"
+          }
+        ]
+      }
+    }
+  ]
+}

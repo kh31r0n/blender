@@ -1,0 +1,71 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "¿Tus empleados pierden horas respondiendo las mismas 120 dudas internas al día?",
+    "texto": "En Vervux sabemos que el soporte interno consume recursos valiosos. Por ejemplo, implementar un asistente de IA para recursos humanos transforma este escenario. El sistema automatiza el 80% de las consultas repetitivas. Todo ello filtrando datos confidenciales para garantizar la máxima seguridad. El resultado es una reducción del 90% en el coste operativo por ticket.",
+    "cta": "¿Qué proceso interno de tu empresa consume más horas en tareas repetitivas?",
+    "hashtags": [
+      "#InteligenciaArtificial",
+      "#EficienciaOperativa",
+      "#RecursosHumanos",
+      "#Innovacion"
+    ]
+  },
+  "linkedin_perfil": {
+    "primera_linea": "Reducir el coste por ticket un 90% automatizando dudas internas es posible.",
+    "texto": "Lo veo constantemente en directivos que buscan optimizar sus departamentos. Gastan horas en responder preguntas repetitivas sobre políticas de empresa. La clave no es solo implementar IA, sino hacerlo con una arquitectura segura. En @Vervux diseñamos asistentes que bloquean datos sensibles antes de procesar la consulta. Así logramos automatizar el 80% de los casos sin riesgos de privacidad.",
+    "cta": "¿Confías en la seguridad de las herramientas de IA que usan tus equipos hoy?",
+    "hashtags": [
+      "#Productividad",
+      "#Management",
+      "#TransformacionDigital",
+      "#IA"
+    ]
+  },
+  "shorts": {
+    "titulo": "Cómo funciona un Asistente IA interno",
+    "descripcion": "Descubre cómo automatizar el 80% de dudas internas de forma segura. 🚀 Reduce tu coste operativo un 90%. 📉",
+    "hashtags": [
+      "#IA",
+      "#Management",
+      "#RecursosHumanos",
+      "#Productividad",
+      "#Eficiencia"
+    ]
+  },
+  "youtube": {
+    "titulo": "Asistentes de Chat con IA: Cómo funcionan y reducen costes",
+    "descripcion": "Explicación ejecutiva sobre cómo la Inteligencia Artificial automatiza consultas internas. Descubre la arquitectura técnica que protege los datos confidenciales y reduce el coste operativo por ticket un 90%.",
+    "hashtags": [
+      "#InteligenciaArtificial",
+      "#EficienciaOperativa",
+      "#AsistentesVirtuales"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Pierdes horas respondiendo siempre las mismas dudas internas?",
+    "Cómo reducir el coste operativo por ticket un 90%.",
+    "Soporte manual vs. Asistente IA: la clave de la rentabilidad.",
+    "El error de usar IA pública para datos internos de tu empresa.",
+    "Automatiza el 80% de consultas internas con total seguridad."
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 8,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 9
+    },
+    "fortalezas": [
+      "Explicación sin tecnicismos ideal para perfiles directivos.",
+      "La miniatura comunica el beneficio principal de forma muy visual y directa.",
+      "El uso de la maqueta isométrica ayuda a tangibilizar un concepto abstracto como el flujo de datos."
+    ],
+    "cambios": [
+      "En el segundo 0.0 al 1.0, acelerar la aparición del portátil; la pantalla en blanco inicial puede perder retención.",
+      "En el segundo 1.5, la frase en pantalla resulta forzada; cambiar a '120 DUDAS/día DE NÓMINAS' para mayor impacto visual.",
+      "Asegurar que los subtítulos no tapen los componentes inferiores de la maqueta durante la explicación del Escudo de Privacidad."
+    ]
+  },
+  "avisos": [],
+  "miniatura": "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/miniaturas/miniaturas.v2/mejor_vertical.png"
+}

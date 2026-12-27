@@ -1,0 +1,857 @@
+{
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 2547,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 768
+  },
+  "paleta": {
+    "fondo": "#F3F6FB",
+    "texto": "#1B2232",
+    "bueno": "#1F4FD6",
+    "problema": "#E5484D",
+    "espera": "#FF8A3D",
+    "neutro": "#1B2232",
+    "tenue": "#C9D4E6",
+    "acento": "#2F6BEA"
+  },
+  "icono_flujo": "sobre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 2546,
+      "entra": true,
+      "sale": false
+    }
+  ],
+  "paneles": [
+    {
+      "escena": 1,
+      "inicio": 0,
+      "fin": 183,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿Pierdes",
+            "f": 25,
+            "clave": true
+          },
+          {
+            "t": "horas",
+            "f": 33,
+            "clave": true
+          },
+          {
+            "t": "buscando",
+            "f": 42,
+            "clave": false
+          },
+          {
+            "t": "soluciones?",
+            "f": 54,
+            "clave": false
+          }
+        ],
+        "color": "problema",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 31,
+        "f_accion": 39,
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 1,
+        "rapido": false,
+        "hechos": []
+      },
+      "cinta": null,
+      "pieza": "bandeja"
+    },
+    {
+      "escena": 2,
+      "inicio": 184,
+      "fin": 376,
+      "titular": {
+        "palabras": [
+          {
+            "t": "NO",
+            "f": 337,
+            "clave": false
+          },
+          {
+            "t": "ENCUENTRA",
+            "f": 340,
+            "clave": false
+          },
+          {
+            "t": "NADA",
+            "f": 351,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Resultados",
+        "valor": "0",
+        "hasta": "",
+        "color": "problema",
+        "f": 232,
+        "f_accion": 240,
+        "valor_num": {
+          "pre": "",
+          "v": 0.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 1,
+        "hechos": [
+          1
+        ],
+        "rapido": false
+      },
+      "pieza": "ticket_1"
+    },
+    {
+      "escena": 3,
+      "inicio": 377,
+      "fin": 533,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BASE",
+            "f": 402,
+            "clave": false
+          },
+          {
+            "t": "DE",
+            "f": 409,
+            "clave": false
+          },
+          {
+            "t": "DATOS",
+            "f": 413,
+            "clave": false
+          },
+          {
+            "t": "VECTORIAL",
+            "f": 419,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 408,
+        "f_accion": 416,
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 2,
+        "rapido": false,
+        "hechos": [
+          1
+        ]
+      },
+      "cinta": null,
+      "pieza": "motor"
+    },
+    {
+      "escena": 4,
+      "inicio": 534,
+      "fin": 716,
+      "titular": {
+        "palabras": [
+          {
+            "t": "TRADUCE",
+            "f": 598,
+            "clave": false
+          },
+          {
+            "t": "EL",
+            "f": 621,
+            "clave": false
+          },
+          {
+            "t": "SIGNIFICADO",
+            "f": 625,
+            "clave": true
+          },
+          {
+            "t": "REAL",
+            "f": 642,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Coordenadas",
+        "valor": "Calculando",
+        "hasta": "1536",
+        "color": "bueno",
+        "f": 579,
+        "f_accion": 649,
+        "hasta_num": {
+          "pre": "",
+          "v": 1536.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 2,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "procesador"
+    },
+    {
+      "escena": 5,
+      "inicio": 717,
+      "fin": 898,
+      "titular": {
+        "palabras": [
+          {
+            "t": "MAPA",
+            "f": 821,
+            "clave": true
+          },
+          {
+            "t": "ESPACIAL",
+            "f": 829,
+            "clave": false
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 762,
+        "f_accion": 770,
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 3,
+        "rapido": false,
+        "hechos": [
+          1,
+          2
+        ]
+      },
+      "cinta": null,
+      "pieza": "camara_vec"
+    },
+    {
+      "escena": 6,
+      "inicio": 899,
+      "fin": 1104,
+      "titular": {
+        "palabras": [
+          {
+            "t": "SE",
+            "f": 951,
+            "clave": false
+          },
+          {
+            "t": "AGRUPAN",
+            "f": 955,
+            "clave": true
+          },
+          {
+            "t": "EN",
+            "f": 966,
+            "clave": false
+          },
+          {
+            "t": "CLÚSTERES",
+            "f": 970,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "agrupacion.json",
+        "items": [
+          {
+            "etiqueta": "Agrupación",
+            "valor": "Hardware",
+            "color": "espera",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Usuario",
+            "valor": "Pantalla rota",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Manual",
+            "valor": "Display dañado",
+            "color": "neutro",
+            "puntos": []
+          }
+        ],
+        "f": 950,
+        "f_accion": 958
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "cluster_2"
+    },
+    {
+      "escena": 7,
+      "inicio": 1105,
+      "fin": 1307,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BUSCA",
+            "f": 1211,
+            "clave": false
+          },
+          {
+            "t": "POR",
+            "f": 1219,
+            "clave": false
+          },
+          {
+            "t": "CONTEXTO",
+            "f": 1223,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "98",
+        "etiqueta": "Precisión",
+        "color": "bueno",
+        "f": 1155,
+        "f_accion": 1163,
+        "valor_num": {
+          "pre": "",
+          "v": 98.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "cluster_2"
+    },
+    {
+      "escena": 8,
+      "inicio": 1308,
+      "fin": 1507,
+      "titular": {
+        "palabras": [
+          {
+            "t": "DETECTA",
+            "f": 1332,
+            "clave": false
+          },
+          {
+            "t": "DUPLICADOS",
+            "f": 1344,
+            "clave": true
+          },
+          {
+            "t": "OCULTOS",
+            "f": 1359,
+            "clave": false
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "etiqueta": "Duplicados",
+        "valor": "1",
+        "hasta": "10",
+        "color": "neutro",
+        "f": 1338,
+        "f_accion": 1344,
+        "valor_num": {
+          "pre": "",
+          "v": 1.0,
+          "suf": "",
+          "dec": 0
+        },
+        "hasta_num": {
+          "pre": "",
+          "v": 10.0,
+          "suf": "",
+          "dec": 0
+        },
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 3,
+        "rapido": true,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "cluster_2"
+    },
+    {
+      "escena": 9,
+      "inicio": 1508,
+      "fin": 1664,
+      "titular": {
+        "palabras": [
+          {
+            "t": "NO",
+            "f": 1566,
+            "clave": false
+          },
+          {
+            "t": "TIENE",
+            "f": 1569,
+            "clave": false
+          },
+          {
+            "t": "SENTIDO",
+            "f": 1577,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1547,
+        "f_accion": 1555
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "filtro_base"
+    },
+    {
+      "escena": 10,
+      "inicio": 1665,
+      "fin": 1832,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BLOQUEA",
+            "f": 1766,
+            "clave": true
+          },
+          {
+            "t": "LA",
+            "f": 1779,
+            "clave": false
+          },
+          {
+            "t": "PETICIÓN",
+            "f": 1783,
+            "clave": false
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "filtro-umbral.log",
+        "items": [
+          {
+            "etiqueta": "Relevancia",
+            "valor": "Baja",
+            "color": "problema",
+            "puntos": []
+          },
+          {
+            "etiqueta": "Acción",
+            "valor": "Bloqueo",
+            "color": "problema",
+            "puntos": []
+          }
+        ],
+        "f": 1706,
+        "f_accion": 1714
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "filtro_anillo"
+    },
+    {
+      "escena": 11,
+      "inicio": 1833,
+      "fin": 2024,
+      "titular": {
+        "palabras": [
+          {
+            "t": "AHORRA",
+            "f": 1888,
+            "clave": true
+          },
+          {
+            "t": "DINERO",
+            "f": 1903,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tokens Ahorrados",
+        "valor": "0",
+        "hasta": "450",
+        "color": "bueno",
+        "f": 1880,
+        "f_accion": 1888,
+        "valor_num": {
+          "pre": "",
+          "v": 0.0,
+          "suf": "",
+          "dec": 0
+        },
+        "hasta_num": {
+          "pre": "",
+          "v": 450.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "filtro_base"
+    },
+    {
+      "escena": 12,
+      "inicio": 2025,
+      "fin": 2185,
+      "titular": {
+        "palabras": [
+          {
+            "t": "SOLUCIÓN",
+            "f": 2067,
+            "clave": false
+          },
+          {
+            "t": "CORRECTA",
+            "f": 2078,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 2065,
+        "f_accion": 2073,
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 5,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "cinta": null,
+      "pieza": "pantalla"
+    },
+    {
+      "escena": 13,
+      "inicio": 2186,
+      "fin": 2353,
+      "titular": {
+        "palabras": [
+          {
+            "t": "RESPUESTA",
+            "f": 2210,
+            "clave": false
+          },
+          {
+            "t": "EN",
+            "f": 2233,
+            "clave": false
+          },
+          {
+            "t": "MILISEGUNDOS",
+            "f": 2236,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tiempo",
+        "valor": "12 ms",
+        "hasta": "",
+        "color": "bueno",
+        "f": 2216,
+        "f_accion": 2224,
+        "valor_num": {
+          "pre": "",
+          "v": 12.0,
+          "suf": " ms",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 5,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "pantalla"
+    },
+    {
+      "escena": 14,
+      "inicio": 2354,
+      "fin": 2546,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BUSCA",
+            "f": 2404,
+            "clave": false
+          },
+          {
+            "t": "POR",
+            "f": 2426,
+            "clave": false
+          },
+          {
+            "t": "SIGNIFICADO",
+            "f": 2430,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Tiempo medio de búsqueda (segundos",
+        "resultado": "-93 %",
+        "items": [
+          {
+            "etiqueta": "Ctrl+F",
+            "valor": "45",
+            "color": "espera",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 45.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Vectorial",
+            "valor": "3",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 3.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 2402,
+        "f_accion": 2410
+      },
+      "cinta": {
+        "pasos": [
+          "Recibe",
+          "Traduce",
+          "Agrupa",
+          "Filtra",
+          "Entrega"
+        ],
+        "activo": 5,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "motor"
+    }
+  ]
+}

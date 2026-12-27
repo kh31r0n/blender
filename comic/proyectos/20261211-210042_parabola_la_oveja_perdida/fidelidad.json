@@ -1,0 +1,120 @@
+{
+  "afirmaciones": [
+    {
+      "escena": 1,
+      "afirmacion": "El pastor mira preocupado hacia el horizonte",
+      "tipo": "adorno_visual",
+      "ref": "",
+      "nota": "Establece el tono de la busqueda."
+    },
+    {
+      "escena": 1,
+      "afirmacion": "Narrador: Noventa y nueve a salvo... ¿y una sola perdida?",
+      "tipo": "del_texto",
+      "ref": "Lucas 15:4",
+      "nota": "Introduce la premisa de la parabola."
+    },
+    {
+      "escena": 2,
+      "afirmacion": "Vemos al fariseo quejandose y al recaudador escuchando",
+      "tipo": "contexto_correcto",
+      "ref": "Lucas 15:1-2",
+      "nota": "Representa a los publicanos y fariseos del contexto."
+    },
+    {
+      "escena": 2,
+      "afirmacion": "Narrador: Los religiosos criticaban a Jesus porque comia con gente de mala fama.",
+      "tipo": "contexto_correcto",
+      "ref": "Lucas 15:2",
+      "nota": "Parafrasea la murmuracion de los fariseos."
+    },
+    {
+      "escena": 2,
+      "afirmacion": "Fariseo: Mira con quienes se junta...",
+      "tipo": "contexto_correcto",
+      "ref": "Lucas 15:2",
+      "nota": "Expresa la queja del versiculo 2 en forma de dialogo."
+    },
+    {
+      "escena": 3,
+      "afirmacion": "El pastor cuenta las ovejas que entran al redil",
+      "tipo": "adorno_visual",
+      "ref": "",
+      "nota": "Ilustra el momento en que nota la falta de una oveja."
+    },
+    {
+      "escena": 3,
+      "afirmacion": "Narrador: El les respondio: Si un pastor tiene cien ovejas y pierde una...",
+      "tipo": "del_texto",
+      "ref": "Lucas 15:3-4",
+      "nota": "Inicio literal de la parabola."
+    },
+    {
+      "escena": 4,
+      "afirmacion": "El pastor camina por el sendero rocoso, preocupado y buscando",
+      "tipo": "adorno_visual",
+      "ref": "",
+      "nota": "Dramatizacion visual de la busqueda."
+    },
+    {
+      "escena": 4,
+      "afirmacion": "Narrador: ...deja a las noventa y nueve en el campo, y va a buscar a la perdida hasta encontrarla.",
+      "tipo": "del_texto",
+      "ref": "Lucas 15:4",
+      "nota": "Usa 'campo' por 'desierto', lo cual es un sinonimo aceptable en este contexto."
+    },
+    {
+      "escena": 5,
+      "afirmacion": "El pastor rescata a la oveja y se la echa a los hombros sonriendo",
+      "tipo": "del_texto",
+      "ref": "Lucas 15:5",
+      "nota": "Accion descrita exactamente en el texto."
+    },
+    {
+      "escena": 5,
+      "afirmacion": "Narrador: Y al encontrarla, la pone sobre sus hombros con gran alegria.",
+      "tipo": "del_texto",
+      "ref": "Lucas 15:5",
+      "nota": "Cita directa del pasaje."
+    },
+    {
+      "escena": 5,
+      "afirmacion": "Pastor: ¡Ya estas a salvo, pequena!",
+      "tipo": "invencion_narrativa",
+      "ref": "",
+      "nota": "Dialogo anadido que encaja bien con la alegria del momento."
+    },
+    {
+      "escena": 6,
+      "afirmacion": "El pastor celebra un gran banquete en la plaza con sus amigos",
+      "tipo": "del_texto",
+      "ref": "Lucas 15:6",
+      "nota": "El texto menciona juntar a amigos y vecinos para alegrarse; el banquete es una representacion visual valida de esta celebracion."
+    },
+    {
+      "escena": 7,
+      "afirmacion": "El pastor buscando en la distancia",
+      "tipo": "adorno_visual",
+      "ref": "",
+      "nota": "Cierre visual ciclico."
+    },
+    {
+      "escena": 7,
+      "afirmacion": "Narrador: Asi de valioso eres tu.",
+      "tipo": "interpretacion",
+      "ref": "Lucas 15:7",
+      "nota": "Omite la ensenanza central de Jesus sobre el arrepentimiento y el gozo en el cielo, cambiandola por un mensaje de valor personal."
+    }
+  ],
+  "veredicto": "aceptable",
+  "cambios": [
+    "Modificar la linea final del narrador en la escena 7 para incluir la ensenanza explicita de Lucas 15:7: el gozo en el cielo por un pecador que se arrepiente, ya que la frase actual omite el llamado al arrepentimiento que es central en la parabola."
+  ],
+  "cuenta": {
+    "adorno_visual": 4,
+    "del_texto": 6,
+    "contexto_correcto": 3,
+    "invencion_narrativa": 1,
+    "interpretacion": 1
+  }
+}

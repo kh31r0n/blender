@@ -1,0 +1,110 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "Auditar las citas y controlar el gasto antes de procesar son los pilares de una IA segura.",
+    "texto": "En Vervux sabemos que el control de costes y la veracidad de los datos no son opcionales en entornos corporativos. Compartimos este análisis sobre cómo estructurar arquitecturas que no comprometen el presupuesto ni la seguridad.",
+    "cta": "¿Cómo gestiona vuestra empresa la validación de respuestas generadas por IA?",
+    "hashtags": [
+      "#IAEmpresarial",
+      "#Gobernanza",
+      "#Vervux"
+    ],
+    "primer_comentario": "Conoce nuestra metodología completa en vervux.com"
+  },
+  "linkedin_perfil": {
+    "primera_linea": "Implementar IA corporativa sin auditar las citas ni limitar el gasto antes de procesar es un desastre financiero garantizado.",
+    "texto": "La mayoría de los sistemas procesan documentos a ciegas y facturan sin control. En @Vervux defiendo arquitecturas donde el código verifica cada afirmación antes de mostrarla. Si el modelo inventa un dato, la respuesta se bloquea en el acto. Un directivo debe aprobar el presupuesto exacto antes de comprometer los recursos.",
+    "cta": "¿Qué controles técnicos exiges a tu equipo antes de desplegar un modelo en producción?",
+    "hashtags": [
+      "#InteligenciaArtificial",
+      "#Ciberseguridad",
+      "#GobernanzaDeDatos"
+    ],
+    "primer_comentario": "Descubre cómo auditar tu IA paso a paso en vervux.com"
+  },
+  "shorts": {
+    "titulo": "Control de costes y citas en tu IA corporativa",
+    "descripcion": "Evita facturas sorpresa y datos inventados en tu arquitectura RAG 🛡️. Descubre cómo auditar cada paso.",
+    "hashtags": [
+      "#IA",
+      "#RAG",
+      "#Ciberseguridad",
+      "#TechLatam"
+    ]
+  },
+  "youtube": {
+    "titulo": "RAG Corporativo: Control de Presupuesto y Auditoría de Citas",
+    "descripcion": "Descubre por qué tu IA corporativa genera facturas sorpresa y cómo evitarlo con una arquitectura RAG auditable. Aprende a controlar el presupuesto antes de gastar y a verificar cada cita. Visita vervux.com para más detalles.",
+    "hashtags": [
+      "#RAG",
+      "#Ciberseguridad",
+      "#GobernanzaIA",
+      "#Vervux"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Quién aprueba realmente el gasto de tu IA corporativa?",
+    "El 65 % del coste de tu IA se va en corregir al modelo.",
+    "RAG de juguete frente a arquitecturas corporativas auditables.",
+    "El error de procesar documentos a ciegas sin verificar citas.",
+    "El riesgo de cumplimiento al no filtrar alucinaciones por código."
+  ],
+  "corte": [
+    1,
+    5,
+    6,
+    13,
+    14
+  ],
+  "carrusel": [
+    1,
+    2,
+    6,
+    7,
+    10,
+    13,
+    14
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 6,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 9
+    },
+    "fortalezas": [
+      "Uso de metáforas de negocio muy claras para ejecutivos, como la aduana de código.",
+      "La miniatura tiene un contraste visual fuerte y ataca un dolor directo con la promesa de facturas sorpresa.",
+      "El guion aborda problemas reales de los directivos TI, combinando control de costes y mitigación de riesgos."
+    ],
+    "cambios": [
+      "Acelerar la animación visual en la escena 1; el texto tarda demasiado en aparecer y el fondo blanco inicial puede perder retención en los primeros 3 segundos.",
+      "En la escena 14, destacar visualmente el 6 % de los embeddings para que el contraste contra el 65 % sea inmediato de un solo vistazo."
+    ]
+  },
+  "avisos": [],
+  "miniatura": "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/miniaturas/miniaturas/mejor_vertical.png",
+  "corte_linkedin": {
+    "archivo": "publicacion/publicacion/corte_linkedin.mp4",
+    "escenas": [
+      1,
+      5,
+      6,
+      13,
+      14
+    ],
+    "duracion": 45.07599999999999
+  },
+  "carrusel_linkedin": {
+    "archivo": "publicacion/publicacion/carrusel_linkedin.pdf",
+    "escenas": [
+      1,
+      2,
+      6,
+      7,
+      10,
+      13,
+      14
+    ],
+    "laminas": 9
+  }
+}

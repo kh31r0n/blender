@@ -1,0 +1,1455 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 10,
+      "fin": 32,
+      "palabras": [
+        {
+          "t": "¿Crees",
+          "f": 11
+        },
+        {
+          "t": "que",
+          "f": 14
+        },
+        {
+          "t": "el",
+          "f": 17
+        },
+        {
+          "t": "protocolo",
+          "f": 21
+        }
+      ],
+      "texto": "¿Crees que el protocolo"
+    },
+    {
+      "inicio": 33,
+      "fin": 78,
+      "palabras": [
+        {
+          "t": "MCP",
+          "f": 34
+        },
+        {
+          "t": "de",
+          "f": 50
+        },
+        {
+          "t": "la",
+          "f": 53
+        },
+        {
+          "t": "IA",
+          "f": 56
+        },
+        {
+          "t": "va",
+          "f": 66
+        },
+        {
+          "t": "a",
+          "f": 70
+        }
+      ],
+      "texto": "MCP de la IA va a"
+    },
+    {
+      "inicio": 79,
+      "fin": 109,
+      "palabras": [
+        {
+          "t": "jubilar",
+          "f": 80
+        },
+        {
+          "t": "a",
+          "f": 90
+        },
+        {
+          "t": "las",
+          "f": 94
+        },
+        {
+          "t": "APIs",
+          "f": 97
+        }
+      ],
+      "texto": "jubilar a las APIs"
+    },
+    {
+      "inicio": 110,
+      "fin": 140,
+      "palabras": [
+        {
+          "t": "tradicionales?",
+          "f": 111
+        }
+      ],
+      "texto": "tradicionales?"
+    },
+    {
+      "inicio": 144,
+      "fin": 174,
+      "palabras": [
+        {
+          "t": "Piénsalo",
+          "f": 145
+        },
+        {
+          "t": "otra",
+          "f": 155
+        },
+        {
+          "t": "vez.",
+          "f": 162
+        }
+      ],
+      "texto": "Piénsalo otra vez."
+    },
+    {
+      "inicio": 195,
+      "fin": 239,
+      "palabras": [
+        {
+          "t": "Una",
+          "f": 196
+        },
+        {
+          "t": "API",
+          "f": 202
+        },
+        {
+          "t": "es",
+          "f": 225
+        },
+        {
+          "t": "un",
+          "f": 228
+        },
+        {
+          "t": "contrato",
+          "f": 232
+        }
+      ],
+      "texto": "Una API es un contrato"
+    },
+    {
+      "inicio": 240,
+      "fin": 267,
+      "palabras": [
+        {
+          "t": "estricto",
+          "f": 241
+        },
+        {
+          "t": "entre",
+          "f": 251
+        },
+        {
+          "t": "programas.",
+          "f": 257
+        }
+      ],
+      "texto": "estricto entre programas."
+    },
+    {
+      "inicio": 268,
+      "fin": 330,
+      "palabras": [
+        {
+          "t": "Cada",
+          "f": 269
+        },
+        {
+          "t": "sistema",
+          "f": 295
+        },
+        {
+          "t": "tiene",
+          "f": 304
+        },
+        {
+          "t": "el",
+          "f": 311
+        },
+        {
+          "t": "suyo,",
+          "f": 314
+        }
+      ],
+      "texto": "Cada sistema tiene el suyo,"
+    },
+    {
+      "inicio": 331,
+      "fin": 378,
+      "palabras": [
+        {
+          "t": "con",
+          "f": 332
+        },
+        {
+          "t": "rutas",
+          "f": 335
+        },
+        {
+          "t": "y",
+          "f": 342
+        },
+        {
+          "t": "formatos",
+          "f": 348
+        },
+        {
+          "t": "únicos.",
+          "f": 357
+        }
+      ],
+      "texto": "con rutas y formatos únicos."
+    },
+    {
+      "inicio": 400,
+      "fin": 431,
+      "palabras": [
+        {
+          "t": "Si",
+          "f": 401
+        },
+        {
+          "t": "el",
+          "f": 404
+        },
+        {
+          "t": "agente",
+          "f": 407
+        },
+        {
+          "t": "SOC,",
+          "f": 416
+        }
+      ],
+      "texto": "Si el agente SOC,"
+    },
+    {
+      "inicio": 432,
+      "fin": 475,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 433
+        },
+        {
+          "t": "copiloto",
+          "f": 442
+        },
+        {
+          "t": "del",
+          "f": 455
+        },
+        {
+          "t": "analista",
+          "f": 458
+        },
+        {
+          "t": "y",
+          "f": 471
+        },
+        {
+          "t": "el",
+          "f": 474
+        }
+      ],
+      "texto": "el copiloto del analista y el"
+    },
+    {
+      "inicio": 476,
+      "fin": 554,
+      "palabras": [
+        {
+          "t": "chat",
+          "f": 477
+        },
+        {
+          "t": "del",
+          "f": 488
+        },
+        {
+          "t": "CISO",
+          "f": 491
+        },
+        {
+          "t": "consultan",
+          "f": 510
+        },
+        {
+          "t": "SIEM,",
+          "f": 526
+        }
+      ],
+      "texto": "chat del CISO consultan SIEM,"
+    },
+    {
+      "inicio": 555,
+      "fin": 596,
+      "palabras": [
+        {
+          "t": "EDR",
+          "f": 556
+        },
+        {
+          "t": "y",
+          "f": 577
+        },
+        {
+          "t": "Jira,",
+          "f": 580
+        }
+      ],
+      "texto": "EDR y Jira,"
+    },
+    {
+      "inicio": 597,
+      "fin": 641,
+      "palabras": [
+        {
+          "t": "son",
+          "f": 598
+        },
+        {
+          "t": "nueve",
+          "f": 601
+        },
+        {
+          "t": "conectores",
+          "f": 607
+        },
+        {
+          "t": "a",
+          "f": 623
+        },
+        {
+          "t": "medida,",
+          "f": 626
+        }
+      ],
+      "texto": "son nueve conectores a medida,"
+    },
+    {
+      "inicio": 642,
+      "fin": 674,
+      "palabras": [
+        {
+          "t": "programados",
+          "f": 643
+        },
+        {
+          "t": "a",
+          "f": 655
+        },
+        {
+          "t": "mano.",
+          "f": 659
+        }
+      ],
+      "texto": "programados a mano."
+    },
+    {
+      "inicio": 695,
+      "fin": 726,
+      "palabras": [
+        {
+          "t": "Cada",
+          "f": 696
+        },
+        {
+          "t": "conector",
+          "f": 701
+        },
+        {
+          "t": "lleva",
+          "f": 709
+        },
+        {
+          "t": "su",
+          "f": 715
+        },
+        {
+          "t": "credencial.",
+          "f": 718
+        }
+      ],
+      "texto": "Cada conector lleva su credencial."
+    },
+    {
+      "inicio": 727,
+      "fin": 758,
+      "palabras": [
+        {
+          "t": "Si",
+          "f": 728
+        },
+        {
+          "t": "cambias",
+          "f": 731
+        },
+        {
+          "t": "de",
+          "f": 746
+        },
+        {
+          "t": "modelo",
+          "f": 749
+        },
+        {
+          "t": "de",
+          "f": 757
+        }
+      ],
+      "texto": "Si cambias de modelo de"
+    },
+    {
+      "inicio": 759,
+      "fin": 812,
+      "palabras": [
+        {
+          "t": "IA",
+          "f": 760
+        },
+        {
+          "t": "o",
+          "f": 768
+        },
+        {
+          "t": "la",
+          "f": 771
+        },
+        {
+          "t": "API",
+          "f": 774
+        },
+        {
+          "t": "se",
+          "f": 792
+        },
+        {
+          "t": "actualiza,",
+          "f": 795
+        }
+      ],
+      "texto": "IA o la API se actualiza,"
+    },
+    {
+      "inicio": 813,
+      "fin": 836,
+      "palabras": [
+        {
+          "t": "todo",
+          "f": 814
+        },
+        {
+          "t": "se",
+          "f": 820
+        },
+        {
+          "t": "rompe.",
+          "f": 823
+        }
+      ],
+      "texto": "todo se rompe."
+    },
+    {
+      "inicio": 857,
+      "fin": 879,
+      "palabras": [
+        {
+          "t": "Aquí",
+          "f": 858
+        },
+        {
+          "t": "entra",
+          "f": 864
+        },
+        {
+          "t": "el",
+          "f": 871
+        },
+        {
+          "t": "Model",
+          "f": 874
+        }
+      ],
+      "texto": "Aquí entra el Model"
+    },
+    {
+      "inicio": 880,
+      "fin": 902,
+      "palabras": [
+        {
+          "t": "Context",
+          "f": 881
+        },
+        {
+          "t": "Protocol.",
+          "f": 888
+        }
+      ],
+      "texto": "Context Protocol."
+    },
+    {
+      "inicio": 903,
+      "fin": 995,
+      "palabras": [
+        {
+          "t": "MCP",
+          "f": 904
+        },
+        {
+          "t": "no",
+          "f": 941
+        },
+        {
+          "t": "sustituye",
+          "f": 944
+        },
+        {
+          "t": "a",
+          "f": 964
+        },
+        {
+          "t": "la",
+          "f": 967
+        },
+        {
+          "t": "API,",
+          "f": 971
+        }
+      ],
+      "texto": "MCP no sustituye a la API,"
+    },
+    {
+      "inicio": 996,
+      "fin": 1032,
+      "palabras": [
+        {
+          "t": "simplemente",
+          "f": 997
+        },
+        {
+          "t": "la",
+          "f": 1010
+        },
+        {
+          "t": "envuelve.",
+          "f": 1014
+        }
+      ],
+      "texto": "simplemente la envuelve."
+    },
+    {
+      "inicio": 1052,
+      "fin": 1104,
+      "palabras": [
+        {
+          "t": "Es",
+          "f": 1053
+        },
+        {
+          "t": "un",
+          "f": 1057
+        },
+        {
+          "t": "estándar",
+          "f": 1061
+        },
+        {
+          "t": "universal.",
+          "f": 1073
+        }
+      ],
+      "texto": "Es un estándar universal."
+    },
+    {
+      "inicio": 1105,
+      "fin": 1147,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1106
+        },
+        {
+          "t": "agente",
+          "f": 1110
+        },
+        {
+          "t": "actúa",
+          "f": 1122
+        },
+        {
+          "t": "como",
+          "f": 1133
+        },
+        {
+          "t": "cliente",
+          "f": 1141
+        }
+      ],
+      "texto": "El agente actúa como cliente"
+    },
+    {
+      "inicio": 1148,
+      "fin": 1189,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 1149
+        },
+        {
+          "t": "habla",
+          "f": 1159
+        },
+        {
+          "t": "un",
+          "f": 1167
+        },
+        {
+          "t": "solo",
+          "f": 1171
+        },
+        {
+          "t": "idioma",
+          "f": 1179
+        }
+      ],
+      "texto": "y habla un solo idioma"
+    },
+    {
+      "inicio": 1190,
+      "fin": 1247,
+      "palabras": [
+        {
+          "t": "con",
+          "f": 1191
+        },
+        {
+          "t": "los",
+          "f": 1195
+        },
+        {
+          "t": "servidores",
+          "f": 1199
+        },
+        {
+          "t": "MCP.",
+          "f": 1215
+        }
+      ],
+      "texto": "con los servidores MCP."
+    },
+    {
+      "inicio": 1268,
+      "fin": 1298,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1269
+        },
+        {
+          "t": "servidor",
+          "f": 1272
+        },
+        {
+          "t": "expone",
+          "f": 1284
+        },
+        {
+          "t": "sus",
+          "f": 1296
+        }
+      ],
+      "texto": "El servidor expone sus"
+    },
+    {
+      "inicio": 1299,
+      "fin": 1341,
+      "palabras": [
+        {
+          "t": "herramientas",
+          "f": 1300
+        },
+        {
+          "t": "y",
+          "f": 1316
+        },
+        {
+          "t": "el",
+          "f": 1324
+        },
+        {
+          "t": "modelo",
+          "f": 1328
+        },
+        {
+          "t": "las",
+          "f": 1339
+        }
+      ],
+      "texto": "herramientas y el modelo las"
+    },
+    {
+      "inicio": 1342,
+      "fin": 1396,
+      "palabras": [
+        {
+          "t": "descubre",
+          "f": 1343
+        },
+        {
+          "t": "en",
+          "f": 1355
+        },
+        {
+          "t": "tiempo",
+          "f": 1359
+        },
+        {
+          "t": "de",
+          "f": 1367
+        },
+        {
+          "t": "ejecución,",
+          "f": 1371
+        }
+      ],
+      "texto": "descubre en tiempo de ejecución,"
+    },
+    {
+      "inicio": 1397,
+      "fin": 1438,
+      "palabras": [
+        {
+          "t": "sin",
+          "f": 1398
+        },
+        {
+          "t": "llevarlas",
+          "f": 1402
+        },
+        {
+          "t": "programadas.",
+          "f": 1414
+        }
+      ],
+      "texto": "sin llevarlas programadas."
+    },
+    {
+      "inicio": 1459,
+      "fin": 1488,
+      "palabras": [
+        {
+          "t": "¿Y",
+          "f": 1460
+        },
+        {
+          "t": "por",
+          "f": 1464
+        },
+        {
+          "t": "debajo?",
+          "f": 1467
+        }
+      ],
+      "texto": "¿Y por debajo?"
+    },
+    {
+      "inicio": 1489,
+      "fin": 1524,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1490
+        },
+        {
+          "t": "servidor",
+          "f": 1493
+        },
+        {
+          "t": "MCP",
+          "f": 1503
+        },
+        {
+          "t": "traduce",
+          "f": 1517
+        }
+      ],
+      "texto": "El servidor MCP traduce"
+    },
+    {
+      "inicio": 1525,
+      "fin": 1556,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 1526
+        },
+        {
+          "t": "llama",
+          "f": 1529
+        },
+        {
+          "t": "a",
+          "f": 1545
+        },
+        {
+          "t": "la",
+          "f": 1549
+        },
+        {
+          "t": "misma",
+          "f": 1552
+        }
+      ],
+      "texto": "y llama a la misma"
+    },
+    {
+      "inicio": 1557,
+      "fin": 1608,
+      "palabras": [
+        {
+          "t": "API",
+          "f": 1558
+        },
+        {
+          "t": "REST",
+          "f": 1572
+        },
+        {
+          "t": "de",
+          "f": 1591
+        },
+        {
+          "t": "siempre.",
+          "f": 1594
+        }
+      ],
+      "texto": "API REST de siempre."
+    },
+    {
+      "inicio": 1629,
+      "fin": 1640,
+      "palabras": [
+        {
+          "t": "Veámoslo.",
+          "f": 1630
+        }
+      ],
+      "texto": "Veámoslo."
+    },
+    {
+      "inicio": 1641,
+      "fin": 1695,
+      "palabras": [
+        {
+          "t": "Entra",
+          "f": 1642
+        },
+        {
+          "t": "una",
+          "f": 1672
+        },
+        {
+          "t": "alerta",
+          "f": 1678
+        },
+        {
+          "t": "crítica",
+          "f": 1688
+        }
+      ],
+      "texto": "Entra una alerta crítica"
+    },
+    {
+      "inicio": 1696,
+      "fin": 1771,
+      "palabras": [
+        {
+          "t": "del",
+          "f": 1697
+        },
+        {
+          "t": "SIEM",
+          "f": 1700
+        },
+        {
+          "t": "y",
+          "f": 1719
+        },
+        {
+          "t": "el",
+          "f": 1723
+        },
+        {
+          "t": "agente",
+          "f": 1740
+        },
+        {
+          "t": "SOC",
+          "f": 1749
+        }
+      ],
+      "texto": "del SIEM y el agente SOC"
+    },
+    {
+      "inicio": 1772,
+      "fin": 1812,
+      "palabras": [
+        {
+          "t": "inicia",
+          "f": 1773
+        },
+        {
+          "t": "la",
+          "f": 1783
+        },
+        {
+          "t": "investigación.",
+          "f": 1786
+        }
+      ],
+      "texto": "inicia la investigación."
+    },
+    {
+      "inicio": 1833,
+      "fin": 1855,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1834
+        },
+        {
+          "t": "agente",
+          "f": 1837
+        },
+        {
+          "t": "pregunta",
+          "f": 1847
+        }
+      ],
+      "texto": "El agente pregunta"
+    },
+    {
+      "inicio": 1856,
+      "fin": 1882,
+      "palabras": [
+        {
+          "t": "qué",
+          "f": 1857
+        },
+        {
+          "t": "herramientas",
+          "f": 1861
+        },
+        {
+          "t": "hay,",
+          "f": 1874
+        }
+      ],
+      "texto": "qué herramientas hay,"
+    },
+    {
+      "inicio": 1883,
+      "fin": 1949,
+      "palabras": [
+        {
+          "t": "descubre",
+          "f": 1884
+        },
+        {
+          "t": "la",
+          "f": 1904
+        },
+        {
+          "t": "del",
+          "f": 1908
+        },
+        {
+          "t": "SIEM",
+          "f": 1911
+        },
+        {
+          "t": "y",
+          "f": 1940
+        },
+        {
+          "t": "extrae",
+          "f": 1944
+        }
+      ],
+      "texto": "descubre la del SIEM y extrae"
+    },
+    {
+      "inicio": 1950,
+      "fin": 1987,
+      "palabras": [
+        {
+          "t": "los",
+          "f": 1951
+        },
+        {
+          "t": "eventos",
+          "f": 1954
+        },
+        {
+          "t": "sospechosos.",
+          "f": 1964
+        }
+      ],
+      "texto": "los eventos sospechosos."
+    },
+    {
+      "inicio": 2008,
+      "fin": 2061,
+      "palabras": [
+        {
+          "t": "Analiza",
+          "f": 2009
+        },
+        {
+          "t": "los",
+          "f": 2023
+        },
+        {
+          "t": "datos",
+          "f": 2027
+        },
+        {
+          "t": "y",
+          "f": 2034
+        },
+        {
+          "t": "decide",
+          "f": 2045
+        },
+        {
+          "t": "aislar",
+          "f": 2056
+        }
+      ],
+      "texto": "Analiza los datos y decide aislar"
+    },
+    {
+      "inicio": 2062,
+      "fin": 2120,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 2063
+        },
+        {
+          "t": "equipo",
+          "f": 2067
+        },
+        {
+          "t": "afectado",
+          "f": 2078
+        },
+        {
+          "t": "en",
+          "f": 2095
+        },
+        {
+          "t": "el",
+          "f": 2099
+        },
+        {
+          "t": "EDR,",
+          "f": 2103
+        }
+      ],
+      "texto": "el equipo afectado en el EDR,"
+    },
+    {
+      "inicio": 2121,
+      "fin": 2166,
+      "palabras": [
+        {
+          "t": "siempre",
+          "f": 2122
+        },
+        {
+          "t": "con",
+          "f": 2129
+        },
+        {
+          "t": "aprobación",
+          "f": 2133
+        },
+        {
+          "t": "humana.",
+          "f": 2148
+        }
+      ],
+      "texto": "siempre con aprobación humana."
+    },
+    {
+      "inicio": 2189,
+      "fin": 2258,
+      "palabras": [
+        {
+          "t": "Finalmente,",
+          "f": 2190
+        },
+        {
+          "t": "usa",
+          "f": 2217
+        },
+        {
+          "t": "el",
+          "f": 2224
+        },
+        {
+          "t": "servidor",
+          "f": 2228
+        },
+        {
+          "t": "MCP",
+          "f": 2241
+        }
+      ],
+      "texto": "Finalmente, usa el servidor MCP"
+    },
+    {
+      "inicio": 2259,
+      "fin": 2302,
+      "palabras": [
+        {
+          "t": "de",
+          "f": 2260
+        },
+        {
+          "t": "Jira",
+          "f": 2263
+        },
+        {
+          "t": "para",
+          "f": 2270
+        },
+        {
+          "t": "abrir",
+          "f": 2287
+        },
+        {
+          "t": "un",
+          "f": 2294
+        },
+        {
+          "t": "ticket",
+          "f": 2297
+        }
+      ],
+      "texto": "de Jira para abrir un ticket"
+    },
+    {
+      "inicio": 2303,
+      "fin": 2359,
+      "palabras": [
+        {
+          "t": "documentando",
+          "f": 2304
+        },
+        {
+          "t": "toda",
+          "f": 2321
+        },
+        {
+          "t": "la",
+          "f": 2331
+        },
+        {
+          "t": "evidencia.",
+          "f": 2335
+        }
+      ],
+      "texto": "documentando toda la evidencia."
+    },
+    {
+      "inicio": 2380,
+      "fin": 2425,
+      "palabras": [
+        {
+          "t": "Un",
+          "f": 2381
+        },
+        {
+          "t": "servidor",
+          "f": 2384
+        },
+        {
+          "t": "MCP",
+          "f": 2395
+        },
+        {
+          "t": "por",
+          "f": 2412
+        },
+        {
+          "t": "sistema",
+          "f": 2416
+        }
+      ],
+      "texto": "Un servidor MCP por sistema"
+    },
+    {
+      "inicio": 2426,
+      "fin": 2479,
+      "palabras": [
+        {
+          "t": "da",
+          "f": 2427
+        },
+        {
+          "t": "permisos",
+          "f": 2440
+        },
+        {
+          "t": "mínimos",
+          "f": 2451
+        },
+        {
+          "t": "y",
+          "f": 2462
+        },
+        {
+          "t": "auditoría",
+          "f": 2466
+        }
+      ],
+      "texto": "da permisos mínimos y auditoría"
+    },
+    {
+      "inicio": 2480,
+      "fin": 2531,
+      "palabras": [
+        {
+          "t": "en",
+          "f": 2481
+        },
+        {
+          "t": "un",
+          "f": 2485
+        },
+        {
+          "t": "solo",
+          "f": 2489
+        },
+        {
+          "t": "punto.",
+          "f": 2496
+        },
+        {
+          "t": "Ojo:",
+          "f": 2506
+        }
+      ],
+      "texto": "en un solo punto. Ojo:"
+    },
+    {
+      "inicio": 2532,
+      "fin": 2567,
+      "palabras": [
+        {
+          "t": "cada",
+          "f": 2533
+        },
+        {
+          "t": "servidor",
+          "f": 2554
+        },
+        {
+          "t": "es",
+          "f": 2566
+        }
+      ],
+      "texto": "cada servidor es"
+    },
+    {
+      "inicio": 2568,
+      "fin": 2617,
+      "palabras": [
+        {
+          "t": "superficie",
+          "f": 2569
+        },
+        {
+          "t": "de",
+          "f": 2587
+        },
+        {
+          "t": "ataque;",
+          "f": 2591
+        }
+      ],
+      "texto": "superficie de ataque;"
+    },
+    {
+      "inicio": 2618,
+      "fin": 2643,
+      "palabras": [
+        {
+          "t": "solo",
+          "f": 2619
+        },
+        {
+          "t": "de",
+          "f": 2627
+        },
+        {
+          "t": "confianza",
+          "f": 2630
+        },
+        {
+          "t": "y",
+          "f": 2642
+        }
+      ],
+      "texto": "solo de confianza y"
+    },
+    {
+      "inicio": 2644,
+      "fin": 2679,
+      "palabras": [
+        {
+          "t": "con",
+          "f": 2645
+        },
+        {
+          "t": "el",
+          "f": 2649
+        },
+        {
+          "t": "alcance",
+          "f": 2653
+        },
+        {
+          "t": "justo.",
+          "f": 2664
+        }
+      ],
+      "texto": "con el alcance justo."
+    },
+    {
+      "inicio": 2700,
+      "fin": 2733,
+      "palabras": [
+        {
+          "t": "Pasamos",
+          "f": 2701
+        },
+        {
+          "t": "de",
+          "f": 2711
+        },
+        {
+          "t": "nueve",
+          "f": 2714
+        },
+        {
+          "t": "conectores",
+          "f": 2721
+        }
+      ],
+      "texto": "Pasamos de nueve conectores"
+    },
+    {
+      "inicio": 2734,
+      "fin": 2750,
+      "palabras": [
+        {
+          "t": "frágiles",
+          "f": 2735
+        },
+        {
+          "t": "a",
+          "f": 2745
+        },
+        {
+          "t": "tres",
+          "f": 2749
+        }
+      ],
+      "texto": "frágiles a tres"
+    },
+    {
+      "inicio": 2751,
+      "fin": 2784,
+      "palabras": [
+        {
+          "t": "servidores",
+          "f": 2752
+        },
+        {
+          "t": "reutilizables.",
+          "f": 2766
+        }
+      ],
+      "texto": "servidores reutilizables."
+    },
+    {
+      "inicio": 2785,
+      "fin": 2835,
+      "palabras": [
+        {
+          "t": "API",
+          "f": 2786
+        },
+        {
+          "t": "para",
+          "f": 2813
+        },
+        {
+          "t": "integraciones",
+          "f": 2820
+        }
+      ],
+      "texto": "API para integraciones"
+    },
+    {
+      "inicio": 2836,
+      "fin": 2855,
+      "palabras": [
+        {
+          "t": "deterministas,",
+          "f": 2837
+        }
+      ],
+      "texto": "deterministas,"
+    },
+    {
+      "inicio": 2856,
+      "fin": 2931,
+      "palabras": [
+        {
+          "t": "MCP",
+          "f": 2857
+        },
+        {
+          "t": "para",
+          "f": 2884
+        },
+        {
+          "t": "decisiones",
+          "f": 2894
+        },
+        {
+          "t": "de",
+          "f": 2908
+        },
+        {
+          "t": "IA.",
+          "f": 2911
+        }
+      ],
+      "texto": "MCP para decisiones de IA."
+    }
+  ]
+}

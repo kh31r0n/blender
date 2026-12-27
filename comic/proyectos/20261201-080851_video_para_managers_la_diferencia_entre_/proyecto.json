@@ -1,0 +1,226 @@
+{
+  "descripcion": "Vídeo para Managers: la diferencia entre una API y MCP (Model Context Protocol) en arquitecturas de LLM, con el caso de un agente SOC que investiga una alerta consultando el SIEM, el EDR y Jira. Mensaje central: MCP NO sustituye a las APIs, las envuelve y las usa por debajo. 1) Una API es un contrato entre programas: cada servicio tiene el suyo (rutas, formato, autenticación) y un desarrollador lee la documentación y escribe a mano un conector por cada par aplicación-sistema. 2) Dolor: 3 aplicaciones de IA (agente SOC, copiloto del analista y chat del CISO) por 3 sistemas (SIEM, EDR y Jira) son 9 conectores a medida, cada uno con su credencial, que se rompen cuando cambia la API o el modelo. 3) MCP es un protocolo estándar (JSON-RPC 2.0) entre la aplicación de IA, que actúa como cliente MCP, y un servidor MCP por sistema; el servidor expone herramientas, recursos y prompts, y el modelo los descubre en tiempo de ejecución con tools/list en vez de llevarlos programados; por dentro, el servidor MCP llama a la misma API REST de siempre. 4) Recorrido del caso: entra la alerta del SIEM, el agente pregunta qué herramientas hay (tools/list), consulta los eventos en el SIEM, aísla el equipo en el EDR con aprobación humana y abre un ticket en Jira con la evidencia. 5) Gobernanza: un servidor MCP por sistema con permiso mínimo y auditoría en un solo punto; cada servidor MCP es superficie de ataque, así que solo servidores de confianza con el alcance justo. Cifra única y verificable: 9 conectores a medida frente a 3 servidores MCP reutilizables. NO inventes porcentajes de ahorro ni otras cifras. Diseña una maqueta compacta para formato VERTICAL 9:16 (todas las peanas dentro de x entre -0.75 y 0.75 e y entre -0.75 y 0.75, flujo sin cruces): 1) Alerta del SIEM entrante (peana x=-0.55, y=-0.55, icono alerta), 2) Agente SOC con el LLM y el cliente MCP (peana x=0.0, y=-0.55), 3) Capa MCP: tres servidores MCP para SIEM, EDR y Jira en la peana central (x=0.0, y=0.0, piezas separadas en X) con una pantalla panel fija que muestra tools/list, 4) Sistemas con su API REST, cada uno con un puerto de forma distinta para que se vea que son contratos distintos: SIEM (peana x=-0.55, y=0.55), EDR (peana x=0.0, y=0.55) y Jira (peana x=0.55, y=0.55), 5) Ticket del incidente con evidencia (peana x=0.55, y=-0.55, pantalla panel fija sin bisagra con icono aprobado). Flujo: alerta → agente → servidores MCP → API de cada sistema → vuelta → ticket. En el primer acto los 9 conectores a medida se muestran como datos y alerta sobre el agente, sin mangueras. Cierra con comparativa: API (la consume un programa, se descubre leyendo documentación, un contrato por servicio, cambiar de modelo obliga a reescribir conectores) frente a MCP (la consume el modelo, se descubre con tools/list, un solo protocolo, cambiar de modelo no toca los conectores); cuándo usar cada uno: API para integraciones deterministas entre sistemas, MCP cuando un LLM decide qué herramienta usar. REGLA CRÍTICA DE GEOMETRÍA: NUNCA pongas bisagra ni movimiento abrir o cerrar en piezas de forma panel. Si dos piezas comparten peana, sepáralas en el eje X. No pongas datos sobre carcasas en rayos_x.",
+  "creado": "20261201-080851",
+  "parametros": {
+    "estilo": "tecnico",
+    "tema": "cobalto",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 100.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "contraintuitiva",
+    "caso": "agente SOC que investiga una alerta en SIEM, EDR y Jira",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea"
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "objetos": "01_objetos.blend",
+    "rig": "02_rig.blend",
+    "audio": "tiempos.json",
+    "paneles": "paneles/fotogramas",
+    "subtitulos": "subtitulos/fotogramas",
+    "animacion": "04_animacion.blend",
+    "efectos": "04b_efectos.blend",
+    "previa": "previa/iter_1",
+    "render": "render/animacion.mp4",
+    "montaje": "final/final.mp4",
+    "miniatura": "miniaturas/miniaturas",
+    "publicacion": "publicacion/publicacion/publicacion.md"
+  },
+  "historial": [
+    {
+      "etapa": "guion",
+      "fecha": "2026-12-01T08:12:42",
+      "archivo": "guion.json",
+      "escenas": 14,
+      "avisos": [
+        "separo las peanas 0.76 m en Y (pasillo y=-0.26) para que mang_ag_mcp_jira mida 1 m: mang_ag_mcp_edr 1.00, mang_ag_mcp_jira 1.00, mang_ag_mcp_siem 1.03, mang_alerta_agente 0.27, mang_jira_ticket 1.91, mang_mcp_api_edr 0.25, mang_mcp_api_jira 0.50, mang_mcp_api_siem 0.34",
+        "separo las peanas 0.78 m en Y (pasillo y=0.61) para que mang_mcp_api_edr mida 1 m: mang_ag_mcp_edr 1.00, mang_ag_mcp_jira 1.00, mang_ag_mcp_siem 1.03, mang_alerta_agente 0.27, mang_jira_ticket 2.68, mang_mcp_api_edr 1.00, mang_mcp_api_jira 1.09, mang_mcp_api_siem 1.03",
+        "manguera mang_alerta_agente: mide 0.27 m y no hay pasillo libre que cruce para alargarla a 1 m",
+        "cintas a z=0.052: mang_ag_mcp_siem, mang_ag_mcp_edr, mang_ag_mcp_jira, mang_mcp_api_siem, mang_mcp_api_edr, mang_mcp_api_jira, mang_alerta_agente, mang_jira_ticket"
+      ]
+    },
+    {
+      "etapa": "detalles",
+      "fecha": "2026-12-01T08:15:14",
+      "archivo": "adornos.json",
+      "adornos": 26,
+      "por_tipo": {
+        "cartel": 8,
+        "pantalla": 4,
+        "barras": 2,
+        "leds": 6,
+        "ranuras": 2,
+        "franja": 1,
+        "boton": 1,
+        "placa": 1,
+        "icono": 1
+      },
+      "carpeta": "detalles"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-12-01T08:16:01",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 28,
+        "rayos_x": 15,
+        "adornos": 26,
+        "avisos_adornos": [],
+        "_segundos": 46.9
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-12-01T08:16:03",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 29,
+        "piezas": 28,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-12-01T08:18:21",
+      "archivo": "tiempos.json",
+      "duracion": 122.617,
+      "fotogramas": 2943,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-12-01T08:20:25",
+      "archivo": "paneles/fotogramas",
+      "paneles": 11,
+      "origen": "gemini",
+      "fotogramas": 2943,
+      "segundos": 51.2
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-12-01T08:21:15",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 62,
+      "fotogramas": 2943,
+      "segundos": 49.5
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-01T08:21:16",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 2187,
+        "fotogramas": 2943,
+        "cambios_de_sombra": 24,
+        "piezas": 28,
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-12-01T08:21:17",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 24,
+        "avisos": [],
+        "_segundos": 1.2
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-01T08:24:02",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-12-02T04:52:06",
+      "archivo": "render/animacion.mp4",
+      "vinetas": "render/vinetas",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/vinetas/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/render/animacion.mp4",
+        "fotogramas": 2943,
+        "segundos": 73601.6,
+        "_segundos": 73604.1
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-12-02T04:53:47",
+      "archivo": "final/final.mp4",
+      "pagina": "final/pagina_comic.png",
+      "gif": "final/animacion.gif",
+      "srt": "final/final.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-12-02T04:55:46",
+      "archivo": "miniaturas/miniaturas",
+      "origen": "gemini",
+      "orden": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-12-02T04:56:33",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": []
+    }
+  ],
+  "vinetas": "render/vinetas"
+}

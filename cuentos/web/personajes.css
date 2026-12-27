@@ -1,0 +1,58 @@
+/* Personajes solo con CSS. El tamaño lo da --alto: 120 unidades del dibujo (el de 7 a 10 años mide unas 113 y el pequeño, 103). */
+.cu-pj {
+  --alto: 160px;
+  position: relative;
+  display: inline-block;
+  font-size: calc(var(--alto) / 120);
+  width: 78em;
+  height: 136em;
+}
+.cu-ob {
+  width: 46em;
+  height: 54em;
+}
+.cu-0,
+.cu-h {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.cu-0 {
+  left: 50%;
+  bottom: 6em;
+}
+.cu-f {
+  position: absolute;
+  box-sizing: border-box;
+}
+.cu-f[data-v] {
+  background: linear-gradient(250deg, var(--d) -6%, var(--c) 26% 58%, var(--b) 78%, var(--a) 104%);
+}
+/* Un animal gigante: la misma escala que el niño, con sitio para él. */
+.cu-gg {
+  width: 240em;
+  height: 216em;
+}
+.cu-sombra {
+  position: absolute;
+  width: 44em;
+  height: 7em;
+  left: -22em;
+  bottom: -3em;
+  background: radial-gradient(ellipse, #40311e59, #40311e00 71%);
+}
+.cu-gg .cu-sombra {
+  width: 180em;
+  left: -90em;
+  height: 16em;
+  bottom: -7em;
+}
+.cu-ob .cu-sombra {
+  width: 32em;
+  left: -16em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cu-pj:not(.cu-control) * {
+    animation: none !important;
+  }
+}

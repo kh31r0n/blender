@@ -1,0 +1,135 @@
+{
+  "n": 2,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "paneo_izquierda",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "columnas",
+    "muro",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [
+        168,
+        172,
+        477,
+        303
+      ],
+      "cara_mitad": [
+        193,
+        185,
+        502,
+        316
+      ],
+      "cara_final": [
+        218,
+        246,
+        527,
+        377
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.6,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        205,
+        362,
+        514,
+        493
+      ],
+      "cara_mitad": [
+        230,
+        400,
+        539,
+        531
+      ],
+      "cara_final": [
+        255,
+        481,
+        564,
+        612
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.6,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        443,
+        665,
+        752,
+        796
+      ],
+      "cara_mitad": [
+        468,
+        727,
+        777,
+        858
+      ],
+      "cara_final": [
+        505,
+        852,
+        814,
+        983
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.6,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 0,
+      "quien": "fariseo_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 1,
+      "quien": "fariseo_barba_gris",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "La cámara hace un leve paneo hacia la izquierda mostrando a los fariseos y a la multitud observando atentamente. Se escucha una voz fuera de cuadro llamando a Jesús.",
+  "_reparto": "a4933387ba79"
+}

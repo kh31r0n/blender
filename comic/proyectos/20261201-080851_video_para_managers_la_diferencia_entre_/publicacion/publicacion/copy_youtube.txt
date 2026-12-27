@@ -1,0 +1,5 @@
+Model Context Protocol (MCP) vs API: Arquitectura de IA explicada
+
+El protocolo MCP no reemplaza a las APIs, las envuelve. Aprende cómo pasar de 9 conectores frágiles a 3 servidores MCP auditables en un entorno SOC. Más recursos de arquitectura en vervux.com.
+
+#ModelContextProtocol #Ciberseguridad #ArquitecturaTI #CISO

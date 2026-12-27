@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_018178104504.wav",
+  "huella": "b17581950d898a394f7cd4eaa795f54f2c795378",
+  "duracion": 1.07
+ },
+ "texto": "¿Cuál?",
+ "transcripcion": "cuál",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "cuál",
+   "t0": 0.004,
+   "t1": 0.53,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.004,
+   "t1": 0.114,
+   "palabra": 0
+  },
+  {
+   "f": "w",
+   "v": "U",
+   "t0": 0.114,
+   "t1": 0.2114,
+   "palabra": 0
+  },
+  {
+   "f": "a",
+   "v": "A",
+   "t0": 0.2114,
+   "t1": 0.42,
+   "palabra": 0
+  },
+  {
+   "f": "l",
+   "v": "L",
+   "t0": 0.42,
+   "t1": 0.53,
+   "palabra": 0
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.004,
+   "reposo"
+  ],
+  [
+   0.004,
+   0.114,
+   "C"
+  ],
+  [
+   0.114,
+   0.2114,
+   "U"
+  ],
+  [
+   0.2114,
+   0.42,
+   "A"
+  ],
+  [
+   0.42,
+   0.53,
+   "L"
+  ],
+  [
+   0.53,
+   1.07,
+   "reposo"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   417,
+   "C"
+  ],
+  [
+   419,
+   "U"
+  ],
+  [
+   421,
+   "U"
+  ],
+  [
+   423,
+   "A"
+  ],
+  [
+   425,
+   "A"
+  ],
+  [
+   427,
+   "L"
+  ],
+  [
+   429,
+   "reposo"
+  ],
+  [
+   431,
+   "reposo"
+  ],
+  [
+   433,
+   "reposo"
+  ],
+  [
+   435,
+   "reposo"
+  ],
+  [
+   437,
+   "reposo"
+  ],
+  [
+   439,
+   "reposo"
+  ],
+  [
+   441,
+   "reposo"
+  ],
+  [
+   443,
+   "reposo"
+  ],
+  [
+   445,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 418,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

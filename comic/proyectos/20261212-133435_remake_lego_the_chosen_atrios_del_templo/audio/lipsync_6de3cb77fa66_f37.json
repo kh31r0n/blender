@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_6de3cb77fa66.wav",
+  "huella": "92709ceddd3f15c7d3edc294b265a85aa641de2e",
+  "duracion": 1.07
+ },
+ "texto": "Rabí,",
+ "transcripcion": "rabí",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "rabí",
+   "t0": 0.098,
+   "t1": 0.51,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "rr",
+   "v": "L",
+   "t0": 0.098,
+   "t1": 0.1994,
+   "palabra": 0
+  },
+  {
+   "f": "a",
+   "v": "A",
+   "t0": 0.1994,
+   "t1": 0.3662,
+   "palabra": 0
+  },
+  {
+   "f": "b",
+   "v": "MBP",
+   "t0": 0.3662,
+   "t1": 0.4359,
+   "palabra": 0
+  },
+  {
+   "f": "i",
+   "v": "I",
+   "t0": 0.4359,
+   "t1": 0.51,
+   "palabra": 0
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.08,
+   "A"
+  ],
+  [
+   0.08,
+   0.098,
+   "E"
+  ],
+  [
+   0.098,
+   0.1994,
+   "L"
+  ],
+  [
+   0.1994,
+   0.3662,
+   "A"
+  ],
+  [
+   0.3662,
+   0.4359,
+   "MBP"
+  ],
+  [
+   0.4359,
+   0.51,
+   "I"
+  ],
+  [
+   0.51,
+   1.07,
+   "reposo"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   37,
+   "A"
+  ],
+  [
+   39,
+   "L"
+  ],
+  [
+   41,
+   "A"
+  ],
+  [
+   43,
+   "A"
+  ],
+  [
+   45,
+   "MBP"
+  ],
+  [
+   47,
+   "I"
+  ],
+  [
+   49,
+   "reposo"
+  ],
+  [
+   51,
+   "reposo"
+  ],
+  [
+   53,
+   "reposo"
+  ],
+  [
+   55,
+   "reposo"
+  ],
+  [
+   57,
+   "reposo"
+  ],
+  [
+   59,
+   "reposo"
+  ],
+  [
+   61,
+   "reposo"
+  ],
+  [
+   63,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 37,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

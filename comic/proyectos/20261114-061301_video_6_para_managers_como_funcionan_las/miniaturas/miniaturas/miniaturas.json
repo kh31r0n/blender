@@ -1,0 +1,41 @@
+{
+  "origen": "reglas",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "Pierdes horas buscando soluciones",
+      "clave": [],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "Tiempo medio de búsqueda",
+      "clave": [],
+      "cifra": "-93 %",
+      "etiqueta": "resultado",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "Cómo Funcionan las Bases",
+      "clave": [],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "espera"
+    }
+  ],
+  "ranking": null,
+  "orden": [
+    1,
+    2,
+    3
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/miniaturas/miniaturas/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/miniaturas/miniaturas/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

@@ -1,0 +1,524 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 8,
+      "fin": 36,
+      "palabras": [
+        {
+          "t": "Noventa",
+          "f": 9
+        },
+        {
+          "t": "y",
+          "f": 23
+        },
+        {
+          "t": "siete…",
+          "f": 28
+        }
+      ],
+      "texto": "Noventa y siete…"
+    },
+    {
+      "inicio": 37,
+      "fin": 65,
+      "palabras": [
+        {
+          "t": "noventa",
+          "f": 38
+        },
+        {
+          "t": "y",
+          "f": 52
+        },
+        {
+          "t": "ocho…",
+          "f": 57
+        }
+      ],
+      "texto": "noventa y ocho…"
+    },
+    {
+      "inicio": 66,
+      "fin": 104,
+      "palabras": [
+        {
+          "t": "noventa",
+          "f": 67
+        },
+        {
+          "t": "y",
+          "f": 81
+        },
+        {
+          "t": "nueve.",
+          "f": 86
+        }
+      ],
+      "texto": "noventa y nueve."
+    },
+    {
+      "inicio": 124,
+      "fin": 148,
+      "palabras": [
+        {
+          "t": "Jesús",
+          "f": 125
+        },
+        {
+          "t": "comía",
+          "f": 135
+        },
+        {
+          "t": "con",
+          "f": 145
+        }
+      ],
+      "texto": "Jesús comía con"
+    },
+    {
+      "inicio": 149,
+      "fin": 187,
+      "palabras": [
+        {
+          "t": "gente",
+          "f": 150
+        },
+        {
+          "t": "de",
+          "f": 160
+        },
+        {
+          "t": "mala",
+          "f": 165
+        },
+        {
+          "t": "fama,",
+          "f": 175
+        }
+      ],
+      "texto": "gente de mala fama,"
+    },
+    {
+      "inicio": 188,
+      "fin": 248,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 189
+        },
+        {
+          "t": "algunos",
+          "f": 194
+        },
+        {
+          "t": "no",
+          "f": 209
+        },
+        {
+          "t": "lo",
+          "f": 214
+        },
+        {
+          "t": "soportaban.",
+          "f": 219
+        }
+      ],
+      "texto": "y algunos no lo soportaban."
+    },
+    {
+      "inicio": 251,
+      "fin": 306,
+      "palabras": [
+        {
+          "t": "Este",
+          "f": 252
+        },
+        {
+          "t": "recibe",
+          "f": 262
+        },
+        {
+          "t": "a",
+          "f": 277
+        },
+        {
+          "t": "los",
+          "f": 282
+        },
+        {
+          "t": "pecadores…",
+          "f": 287
+        }
+      ],
+      "texto": "Este recibe a los pecadores…"
+    },
+    {
+      "inicio": 307,
+      "fin": 346,
+      "palabras": [
+        {
+          "t": "¡y",
+          "f": 308
+        },
+        {
+          "t": "come",
+          "f": 313
+        },
+        {
+          "t": "con",
+          "f": 323
+        },
+        {
+          "t": "ellos!",
+          "f": 328
+        }
+      ],
+      "texto": "¡y come con ellos!"
+    },
+    {
+      "inicio": 349,
+      "fin": 375,
+      "palabras": [
+        {
+          "t": "Entonces",
+          "f": 350
+        },
+        {
+          "t": "les",
+          "f": 363
+        },
+        {
+          "t": "contó",
+          "f": 368
+        }
+      ],
+      "texto": "Entonces les contó"
+    },
+    {
+      "inicio": 376,
+      "fin": 408,
+      "palabras": [
+        {
+          "t": "esta",
+          "f": 377
+        },
+        {
+          "t": "historia.",
+          "f": 387
+        }
+      ],
+      "texto": "esta historia."
+    },
+    {
+      "inicio": 428,
+      "fin": 478,
+      "palabras": [
+        {
+          "t": "Un",
+          "f": 429
+        },
+        {
+          "t": "pastor",
+          "f": 434
+        },
+        {
+          "t": "tenía",
+          "f": 444
+        },
+        {
+          "t": "cien",
+          "f": 455
+        },
+        {
+          "t": "ovejas.",
+          "f": 460
+        }
+      ],
+      "texto": "Un pastor tenía cien ovejas."
+    },
+    {
+      "inicio": 479,
+      "fin": 505,
+      "palabras": [
+        {
+          "t": "Al",
+          "f": 480
+        },
+        {
+          "t": "contarlas…",
+          "f": 486
+        }
+      ],
+      "texto": "Al contarlas…"
+    },
+    {
+      "inicio": 509,
+      "fin": 539,
+      "palabras": [
+        {
+          "t": "¡Falta",
+          "f": 510
+        },
+        {
+          "t": "una!",
+          "f": 521
+        }
+      ],
+      "texto": "¡Falta una!"
+    },
+    {
+      "inicio": 558,
+      "fin": 603,
+      "palabras": [
+        {
+          "t": "Dejó",
+          "f": 559
+        },
+        {
+          "t": "a",
+          "f": 570
+        },
+        {
+          "t": "las",
+          "f": 576
+        },
+        {
+          "t": "noventa",
+          "f": 582
+        },
+        {
+          "t": "y",
+          "f": 600
+        }
+      ],
+      "texto": "Dejó a las noventa y"
+    },
+    {
+      "inicio": 604,
+      "fin": 645,
+      "palabras": [
+        {
+          "t": "nueve",
+          "f": 605
+        },
+        {
+          "t": "en",
+          "f": 617
+        },
+        {
+          "t": "el",
+          "f": 623
+        },
+        {
+          "t": "campo",
+          "f": 629
+        },
+        {
+          "t": "y",
+          "f": 641
+        }
+      ],
+      "texto": "nueve en el campo y"
+    },
+    {
+      "inicio": 646,
+      "fin": 691,
+      "palabras": [
+        {
+          "t": "salió",
+          "f": 647
+        },
+        {
+          "t": "a",
+          "f": 658
+        },
+        {
+          "t": "buscarla.",
+          "f": 664
+        }
+      ],
+      "texto": "salió a buscarla."
+    },
+    {
+      "inicio": 694,
+      "fin": 734,
+      "palabras": [
+        {
+          "t": "¿Dónde",
+          "f": 695
+        },
+        {
+          "t": "estás,",
+          "f": 703
+        },
+        {
+          "t": "pequeña?",
+          "f": 715
+        }
+      ],
+      "texto": "¿Dónde estás, pequeña?"
+    },
+    {
+      "inicio": 754,
+      "fin": 787,
+      "palabras": [
+        {
+          "t": "Cuando",
+          "f": 755
+        },
+        {
+          "t": "la",
+          "f": 765
+        },
+        {
+          "t": "encontró,",
+          "f": 770
+        }
+      ],
+      "texto": "Cuando la encontró,"
+    },
+    {
+      "inicio": 788,
+      "fin": 817,
+      "palabras": [
+        {
+          "t": "no",
+          "f": 789
+        },
+        {
+          "t": "la",
+          "f": 794
+        },
+        {
+          "t": "regañó:",
+          "f": 799
+        }
+      ],
+      "texto": "no la regañó:"
+    },
+    {
+      "inicio": 818,
+      "fin": 842,
+      "palabras": [
+        {
+          "t": "la",
+          "f": 819
+        },
+        {
+          "t": "cargó",
+          "f": 824
+        },
+        {
+          "t": "en",
+          "f": 834
+        },
+        {
+          "t": "los",
+          "f": 839
+        }
+      ],
+      "texto": "la cargó en los"
+    },
+    {
+      "inicio": 843,
+      "fin": 878,
+      "palabras": [
+        {
+          "t": "hombros,",
+          "f": 844
+        },
+        {
+          "t": "feliz.",
+          "f": 858
+        }
+      ],
+      "texto": "hombros, feliz."
+    },
+    {
+      "inicio": 896,
+      "fin": 924,
+      "palabras": [
+        {
+          "t": "¡Alégrense",
+          "f": 897
+        },
+        {
+          "t": "conmigo!",
+          "f": 911
+        }
+      ],
+      "texto": "¡Alégrense conmigo!"
+    },
+    {
+      "inicio": 925,
+      "fin": 973,
+      "palabras": [
+        {
+          "t": "¡Encontré",
+          "f": 926
+        },
+        {
+          "t": "a",
+          "f": 937
+        },
+        {
+          "t": "mi",
+          "f": 940
+        },
+        {
+          "t": "oveja",
+          "f": 944
+        },
+        {
+          "t": "perdida!",
+          "f": 955
+        }
+      ],
+      "texto": "¡Encontré a mi oveja perdida!"
+    },
+    {
+      "inicio": 1264,
+      "fin": 1294,
+      "palabras": [
+        {
+          "t": "Para",
+          "f": 1265
+        },
+        {
+          "t": "Dios,",
+          "f": 1275
+        },
+        {
+          "t": "nadie",
+          "f": 1285
+        }
+      ],
+      "texto": "Para Dios, nadie"
+    },
+    {
+      "inicio": 1295,
+      "fin": 1341,
+      "palabras": [
+        {
+          "t": "es",
+          "f": 1296
+        },
+        {
+          "t": "solo",
+          "f": 1301
+        },
+        {
+          "t": "un",
+          "f": 1312
+        },
+        {
+          "t": "número.",
+          "f": 1317
+        }
+      ],
+      "texto": "es solo un número."
+    }
+  ]
+}

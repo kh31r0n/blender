@@ -1,0 +1,135 @@
+{
+  "n": 31,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "poca",
+  "fondo": [
+    "muro",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        0,
+        480,
+        880,
+        920
+      ],
+      "cara_mitad": [
+        0,
+        480,
+        880,
+        920
+      ],
+      "cara_final": [
+        0,
+        480,
+        880,
+        920
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 0.33,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.33,
+          "fin": 1.2,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [
+        520,
+        0,
+        1000,
+        320
+      ],
+      "cara_mitad": [
+        520,
+        0,
+        1000,
+        320
+      ],
+      "cara_final": [
+        520,
+        0,
+        1000,
+        320
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.2,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": false,
+      "cara_inicio": [
+        0,
+        380,
+        350,
+        580
+      ],
+      "cara_mitad": [
+        0,
+        380,
+        350,
+        580
+      ],
+      "cara_final": [
+        0,
+        380,
+        350,
+        580
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.2,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 98,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El fariseo principal termina de hablar con expresión severa, mirando fijamente a Jesús. Otros personajes lo escuchan desenfocados en primer término y en el fondo.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,211 @@
+{
+  "n": 33,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "normal",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "jesus",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "espaldas",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 4.1,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        150,
+        340,
+        300,
+        430
+      ],
+      "cara_mitad": [
+        160,
+        390,
+        310,
+        480
+      ],
+      "cara_final": [
+        150,
+        340,
+        300,
+        430
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 4.1,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "senalar",
+          "inicio": 0.0,
+          "fin": 2.5,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "senalar",
+          "inicio": 2.5,
+          "fin": 4.1,
+          "hacia": "abajo"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        300,
+        590,
+        450,
+        680
+      ],
+      "cara_mitad": [
+        310,
+        610,
+        460,
+        700
+      ],
+      "cara_final": [
+        300,
+        600,
+        450,
+        690
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "cruzar_brazos",
+          "inicio": 0.0,
+          "fin": 4.1,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [
+        170,
+        480,
+        320,
+        570
+      ],
+      "cara_mitad": [
+        180,
+        490,
+        330,
+        580
+      ],
+      "cara_final": [
+        170,
+        510,
+        320,
+        600
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 3.0,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "girar",
+          "inicio": 3.0,
+          "fin": 4.1,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    },
+    {
+      "id": "hombre_tunica_rayas",
+      "en_foco": true,
+      "cara_inicio": [
+        190,
+        780,
+        340,
+        870
+      ],
+      "cara_mitad": [
+        200,
+        790,
+        350,
+        880
+      ],
+      "cara_final": [
+        190,
+        760,
+        340,
+        850
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 4.1,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 102,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 103,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 104,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El fariseo principal amenaza a Jesús, señalándole con el dedo mientras le advierte que informará al sumo sacerdote. Los demás fariseos observan con hostilidad desde atrás.",
+  "_reparto": "a4933387ba79"
+}

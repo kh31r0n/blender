@@ -1,0 +1,753 @@
+{
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 2432,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 768
+  },
+  "paleta": {
+    "fondo": "#F3F6FB",
+    "texto": "#1B2232",
+    "bueno": "#1F4FD6",
+    "problema": "#E5484D",
+    "espera": "#FF8A3D",
+    "neutro": "#1B2232",
+    "tenue": "#C9D4E6",
+    "acento": "#2F6BEA"
+  },
+  "icono_flujo": "sobre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 143,
+      "entra": true,
+      "sale": true
+    },
+    {
+      "inicio": 382,
+      "fin": 2431,
+      "entra": true,
+      "sale": false
+    }
+  ],
+  "paneles": [
+    {
+      "escena": 1,
+      "inicio": 0,
+      "fin": 143,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿Su",
+            "f": 19,
+            "clave": false
+          },
+          {
+            "t": "IA",
+            "f": 43,
+            "clave": false
+          },
+          {
+            "t": "gasta",
+            "f": 46,
+            "clave": false
+          },
+          {
+            "t": "sin",
+            "f": 49,
+            "clave": true
+          },
+          {
+            "t": "control?",
+            "f": 52,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "riesgo.json",
+        "items": [
+          {
+            "etiqueta": "Riesgo",
+            "valor": "Alto",
+            "color": "problema",
+            "puntos": []
+          }
+        ],
+        "f": 25,
+        "f_accion": 33
+      },
+      "cinta": null,
+      "pieza": "cerebro_llm"
+    },
+    {
+      "escena": 3,
+      "inicio": 382,
+      "fin": 622,
+      "titular": {
+        "palabras": [
+          {
+            "t": "MISIÓN",
+            "f": 406,
+            "clave": false
+          },
+          {
+            "t": "ACOTADA",
+            "f": 421,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 412,
+        "f_accion": 420,
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 1,
+        "rapido": false,
+        "hechos": []
+      },
+      "cinta": null,
+      "pieza": "panel_mision"
+    },
+    {
+      "escena": 4,
+      "inicio": 623,
+      "fin": 779,
+      "titular": {
+        "palabras": [
+          {
+            "t": "EL",
+            "f": 645,
+            "clave": false
+          },
+          {
+            "t": "CEREBRO",
+            "f": 658,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 651,
+        "f_accion": 659,
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 2,
+        "rapido": false,
+        "hechos": [
+          1
+        ]
+      },
+      "cinta": null,
+      "pieza": "cerebro_llm"
+    },
+    {
+      "escena": 5,
+      "inicio": 780,
+      "fin": 930,
+      "titular": {
+        "palabras": [
+          {
+            "t": "REGLAS",
+            "f": 811,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 816,
+            "clave": false
+          },
+          {
+            "t": "NEGOCIO",
+            "f": 819,
+            "clave": false
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "politica.json",
+        "items": [
+          {
+            "etiqueta": "Política",
+            "valor": "Estricta",
+            "color": "neutro",
+            "puntos": []
+          }
+        ],
+        "f": 817,
+        "f_accion": 825
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 2,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "caja_reglas"
+    },
+    {
+      "escena": 6,
+      "inicio": 931,
+      "fin": 1098,
+      "titular": {
+        "palabras": [
+          {
+            "t": "PERMISOS",
+            "f": 962,
+            "clave": false
+          },
+          {
+            "t": "MÍNIMOS",
+            "f": 971,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 968,
+        "f_accion": 976,
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 3,
+        "rapido": false,
+        "hechos": [
+          1,
+          2
+        ]
+      },
+      "cinta": null,
+      "pieza": "api_lectura"
+    },
+    {
+      "escena": 7,
+      "inicio": 1099,
+      "fin": 1242,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BLOQUEAMOS",
+            "f": 1118,
+            "clave": true
+          },
+          {
+            "t": "POR",
+            "f": 1132,
+            "clave": false
+          },
+          {
+            "t": "COMPLETO",
+            "f": 1135,
+            "clave": false
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "acceso.log",
+        "items": [
+          {
+            "etiqueta": "Bloqueado",
+            "valor": "Crítico",
+            "color": "problema",
+            "puntos": []
+          }
+        ],
+        "f": 1124,
+        "f_accion": 1132
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "api_critica"
+    },
+    {
+      "escena": 8,
+      "inicio": 1243,
+      "fin": 1410,
+      "titular": {
+        "palabras": [
+          {
+            "t": "LÍMITE",
+            "f": 1319,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 1329,
+            "clave": false
+          },
+          {
+            "t": "CINCO",
+            "f": 1333,
+            "clave": false
+          },
+          {
+            "t": "PASOS",
+            "f": 1340,
+            "clave": false
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1284,
+        "f_accion": 1292,
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 4,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "firewall"
+    },
+    {
+      "escena": 9,
+      "inicio": 1411,
+      "fin": 1554,
+      "titular": {
+        "palabras": [
+          {
+            "t": "PANEL",
+            "f": 1428,
+            "clave": false
+          },
+          {
+            "t": "DE",
+            "f": 1435,
+            "clave": false
+          },
+          {
+            "t": "SUPERVISIÓN",
+            "f": 1439,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1434,
+        "f_accion": 1442
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "supervisor"
+    },
+    {
+      "escena": 10,
+      "inicio": 1555,
+      "fin": 1722,
+      "titular": {
+        "palabras": [
+          {
+            "t": "APRUEBA",
+            "f": 1661,
+            "clave": true
+          },
+          {
+            "t": "AL",
+            "f": 1677,
+            "clave": false
+          },
+          {
+            "t": "INSTANTE",
+            "f": 1680,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "reembolso.json",
+        "items": [
+          {
+            "etiqueta": "Reembolso",
+            "valor": "$200",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "$",
+              "v": 200.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 1596,
+        "f_accion": 1604
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 0,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "cerebro_llm"
+    },
+    {
+      "escena": 11,
+      "inicio": 1723,
+      "fin": 1890,
+      "titular": {
+        "palabras": [
+          {
+            "t": "DATOS",
+            "f": 1826,
+            "clave": false
+          },
+          {
+            "t": "EN",
+            "f": 1832,
+            "clave": false
+          },
+          {
+            "t": "BUCLE",
+            "f": 1836,
+            "clave": true
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "etiqueta": "Pasos",
+        "valor": "1",
+        "hasta": "5",
+        "color": "problema",
+        "f": 1764,
+        "f_accion": 1772,
+        "valor_num": {
+          "pre": "",
+          "v": 1.0,
+          "suf": "",
+          "dec": 0
+        },
+        "hasta_num": {
+          "pre": "",
+          "v": 5.0,
+          "suf": "",
+          "dec": 0
+        },
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 0,
+        "rapido": true,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "cinta": null,
+      "pieza": "cerebro_llm"
+    },
+    {
+      "escena": 12,
+      "inicio": 1891,
+      "fin": 2082,
+      "titular": {
+        "palabras": [
+          {
+            "t": "EL",
+            "f": 2014,
+            "clave": false
+          },
+          {
+            "t": "FIREWALL",
+            "f": 2018,
+            "clave": false
+          },
+          {
+            "t": "LO",
+            "f": 2029,
+            "clave": false
+          },
+          {
+            "t": "CORTA",
+            "f": 2033,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Gasto",
+        "valor": "$0.05",
+        "hasta": "",
+        "color": "neutro",
+        "f": 1938,
+        "f_accion": 1946,
+        "valor_num": {
+          "pre": "$",
+          "v": 5.0,
+          "suf": "",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "firewall"
+    },
+    {
+      "escena": 13,
+      "inicio": 2083,
+      "fin": 2239,
+      "titular": {
+        "palabras": [
+          {
+            "t": "RIESGO",
+            "f": 2177,
+            "clave": false
+          },
+          {
+            "t": "FINANCIERO",
+            "f": 2184,
+            "clave": false
+          },
+          {
+            "t": "NEUTRALIZADO",
+            "f": 2199,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "estado.log",
+        "items": [
+          {
+            "etiqueta": "Revisión",
+            "valor": "Pendiente",
+            "color": "espera",
+            "puntos": []
+          }
+        ],
+        "f": 2122,
+        "f_accion": 2130
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "supervisor"
+    },
+    {
+      "escena": 14,
+      "inicio": 2240,
+      "fin": 2431,
+      "titular": {
+        "palabras": [
+          {
+            "t": "REDUCE",
+            "f": 2288,
+            "clave": true
+          },
+          {
+            "t": "EL",
+            "f": 2298,
+            "clave": false
+          },
+          {
+            "t": "RIESGO",
+            "f": 2302,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Riesgo Financiero",
+        "resultado": "-80 %",
+        "items": [
+          {
+            "etiqueta": "Sin Límites",
+            "valor": "100",
+            "color": "espera",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 100.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "Agente Acotado",
+            "valor": "20",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 20.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 2287,
+        "f_accion": 2295
+      },
+      "cinta": {
+        "pasos": [
+          "Misión",
+          "Cerebro",
+          "Herramientas",
+          "Control"
+        ],
+        "activo": 0,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "panel_mision"
+    }
+  ]
+}

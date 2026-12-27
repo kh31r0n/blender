@@ -1,0 +1,214 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_783640bea86d.wav",
+  "huella": "dd7ebeac2989fc6199ca4b91a08b9f092e622a3b",
+  "duracion": 1.07
+ },
+ "texto": "hipócritas,",
+ "transcripcion": "hipócritas",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "hipócritas",
+   "t0": 0.0,
+   "t1": 1.046,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "i",
+   "v": "I",
+   "t0": 0.0,
+   "t1": 0.1795,
+   "palabra": 0
+  },
+  {
+   "f": "p",
+   "v": "MBP",
+   "t0": 0.1795,
+   "t1": 0.2705,
+   "palabra": 0
+  },
+  {
+   "f": "o",
+   "v": "O",
+   "t0": 0.2705,
+   "t1": 0.3884,
+   "palabra": 0
+  },
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.3884,
+   "t1": 0.4794,
+   "palabra": 0
+  },
+  {
+   "f": "r",
+   "v": "L",
+   "t0": 0.4794,
+   "t1": 0.5476,
+   "palabra": 0
+  },
+  {
+   "f": "i",
+   "v": "I",
+   "t0": 0.5476,
+   "t1": 0.6885,
+   "palabra": 0
+  },
+  {
+   "f": "t",
+   "v": "L",
+   "t0": 0.6885,
+   "t1": 0.7794,
+   "palabra": 0
+  },
+  {
+   "f": "a",
+   "v": "A",
+   "t0": 0.7794,
+   "t1": 0.936,
+   "palabra": 0
+  },
+  {
+   "f": "s",
+   "v": "C",
+   "t0": 0.936,
+   "t1": 1.046,
+   "palabra": 0
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.1795,
+   "I"
+  ],
+  [
+   0.1795,
+   0.2705,
+   "MBP"
+  ],
+  [
+   0.2705,
+   0.3884,
+   "O"
+  ],
+  [
+   0.3884,
+   0.4794,
+   "C"
+  ],
+  [
+   0.4794,
+   0.5476,
+   "L"
+  ],
+  [
+   0.5476,
+   0.6885,
+   "I"
+  ],
+  [
+   0.6885,
+   0.7794,
+   "L"
+  ],
+  [
+   0.7794,
+   0.936,
+   "A"
+  ],
+  [
+   0.936,
+   1.046,
+   "C"
+  ],
+  [
+   1.046,
+   1.07,
+   "E"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   2587,
+   "I"
+  ],
+  [
+   2589,
+   "I"
+  ],
+  [
+   2591,
+   "MBP"
+  ],
+  [
+   2593,
+   "O"
+  ],
+  [
+   2595,
+   "O"
+  ],
+  [
+   2597,
+   "C"
+  ],
+  [
+   2599,
+   "L"
+  ],
+  [
+   2601,
+   "I"
+  ],
+  [
+   2603,
+   "L"
+  ],
+  [
+   2605,
+   "A"
+  ],
+  [
+   2607,
+   "A"
+  ],
+  [
+   2609,
+   "C"
+  ],
+  [
+   2611,
+   "C"
+  ],
+  [
+   2613,
+   "reposo"
+  ],
+  [
+   2615,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 2588,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

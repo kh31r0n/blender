@@ -1,0 +1,98 @@
+{
+  "n": 25,
+  "tipo": "medio_corto",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        180,
+        420,
+        480,
+        580
+      ],
+      "cara_mitad": [
+        150,
+        350,
+        550,
+        650
+      ],
+      "cara_final": [
+        100,
+        300,
+        600,
+        700
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "avanzar",
+          "inicio": 0.0,
+          "fin": 5.63,
+          "hacia": "camara"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.23,
+          "fin": 5.63,
+          "hacia": "camara"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 73,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 74,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 75,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 76,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 77,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 78,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 79,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Jesús avanza hacia la cámara mientras reprende severamente a los fariseos. La cámara hace un zoom in lento hacia su rostro, manteniendo a la multitud del fondo desenfocada.",
+  "_reparto": "a4933387ba79"
+}

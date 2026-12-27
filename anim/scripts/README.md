@@ -86,3 +86,11 @@ Las piezas de una misma figura comparten aproximadamente la misma `x, y`. IDs ha
 - Funciona con las piezas estándar de minifigura. Los puntos de articulación (hombro, muñeca, cadera, cuello) están fijados en el script con las medidas de Mecabricks. Un torso o unos brazos no estándar pueden no encajar.
 - **Cabezas:** Mecabricks imprime la cara con un giro distinto en cada cabeza. Por eso la pose neutra mantiene la dirección en que ya miraba cada cabeza y solo le quita la inclinación.
 - **Piezas desencajadas:** las que en Mecabricks estaban fuera de su articulación se reencajan en ella. La pose original las muestra encajadas, y el `INFORME` las lista.
+
+## Expresiones faciales y LipSync
+
+Las figuras generadas en `Minifigures_rig.blend` son compatibles directamente con la extensión **LipSync & Expresiones v0.2.0** (`~/blender/lipsync_lego`, adaptador `mecabricks`):
+
+- **Modo híbrido `completa` (por defecto):** borra por componente exacta ojos, cejas y boca del decal frontal en `<decal>_sin_cara.png` (conservando barbas, barba de tres días, patillas, arrugas y la cicatriz de `Cicatriz`) y proyecta las **31 expresiones** del catálogo, cejas/ojos asimétricos, mirada 2D, parpadeo automático, detalles y los 10 visemas en español.
+- **Modo `solo_boca`:** conserva los ojos y cejas originales impresos (`<decal>_sin_boca.png`) y anima únicamente la boca.
+- Uso desde el panel **LipSync** de la Vista 3D o sin interfaz (`blender -c lipsync expresion|aplicar …`; ver `~/blender/lipsync_lego/README.md`).

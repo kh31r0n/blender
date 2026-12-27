@@ -1,0 +1,54 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 5,
+      "problema": "El pastor no tiene la mano en la frente ni expresión de preocupación, parece estar posando estático.",
+      "cambio": "Cambiar la expresión facial a preocupada y levantar el brazo para poner la mano sobre los ojos oteando el horizonte."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "No es un plano subjetivo (POV). El fariseo está muy lejos y desenfocado, no se lee la acción de murmurar.",
+      "cambio": "Acercar la cámara a la mesa simulando la vista de Jesús. Poner al fariseo más cerca en el fondo, con expresión de enfado."
+    },
+    {
+      "id": 3,
+      "nota": 6,
+      "problema": "La luz es de día normal, no de atardecer naranja. Las ovejas están cortadas en primer plano sin un redil visible.",
+      "cambio": "Cambiar la iluminación a tonos naranjas de atardecer y mostrar la puerta de un redil de piedra."
+    },
+    {
+      "id": 4,
+      "nota": 7,
+      "problema": "El pastor está completamente estático, no da la sensación de estar caminando por un sendero.",
+      "cambio": "Articular las piernas del muñeco para simular una zancada y girar ligeramente el torso para mostrar búsqueda activa."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La luz es de mediodía en lugar de alba. No hay elementos del entorno que sugieran una grieta o rescate.",
+      "cambio": "Ajustar la luz a tonos suaves y fríos de amanecer y añadir rocas alrededor que sugieran un terreno difícil."
+    },
+    {
+      "id": 6,
+      "nota": 5,
+      "problema": "No hay banquete ni copas claras. El texto bíblico es demasiado largo, pequeño y tapa a los personajes.",
+      "cambio": "Añadir una mesa con comida y copas en las manos. Reducir el texto o reubicarlo para no tapar la celebración."
+    },
+    {
+      "id": 7,
+      "nota": 5,
+      "problema": "Al ser el mismo render que el inicio, repite el error de no tener la mano en la frente ni actitud de búsqueda.",
+      "cambio": "Aplicar el mismo cambio que en la escena 1: mano en la frente y expresión de buscar en la distancia."
+    }
+  ],
+  "gancho": 7,
+  "global": "El estilo visual LEGO es atractivo y limpio, pero las poses de los personajes son demasiado rígidas y no transmiten las acciones del guion (caminar, buscar, POV). Además, la iluminación no refleja los pasos del tiempo (atardecer, noche, alba) que marcan el ritmo de la historia.",
+  "cambios": [
+    "Dar más dinamismo a las poses de los muñecos LEGO (articular brazos y piernas) para que no parezcan estatuas.",
+    "Ajustar la iluminación en las escenas 3, 4 y 5 para reflejar correctamente el atardecer, la noche y el amanecer.",
+    "Mejorar la legibilidad de los textos largos (escena 6) y asegurar que no tapen elementos clave de la acción.",
+    "Asegurar que los planos subjetivos (escena 2) realmente coloquen la cámara en la posición de los ojos del personaje."
+  ]
+}

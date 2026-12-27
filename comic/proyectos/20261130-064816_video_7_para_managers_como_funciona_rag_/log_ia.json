@@ -1,0 +1,87 @@
+[
+  {
+    "etapa": "guion",
+    "fecha": "2026-11-30T06:50:44",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 147.9,
+      "tokens_entrada": 9388,
+      "tokens_salida": 10984,
+      "tokens_razonamiento": 6928
+    },
+    "avisos": [
+      "manguera tubo_5: pasa de la escena 13 a la 14, cuando ya estan sus dos extremos (con 1 flujo)",
+      "manguera tubo_3: mide 0.00 m y no hay pasillo libre que cruce para alargarla a 1 m",
+      "cintas a z=0.052: tubo_1, tubo_2, tubo_3, tubo_4, tubo_5"
+    ]
+  },
+  {
+    "etapa": "detalles",
+    "fecha": "2026-11-30T06:52:40",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 81.2,
+      "tokens_entrada": 4807,
+      "tokens_salida": 1643,
+      "tokens_razonamiento": 6484
+    },
+    "avisos": [],
+    "adornos": 18
+  },
+  {
+    "etapa": "paneles",
+    "fecha": "2026-11-30T06:56:48",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 67.0,
+      "tokens_entrada": 5222,
+      "tokens_salida": 2044,
+      "tokens_razonamiento": 5441
+    },
+    "avisos": [
+      "escena 14: visual barras no valido (cifra que no esta en el guion o faltan campos): por reglas"
+    ],
+    "paneles": 14
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-11-30T22:54:07",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 35.7,
+      "tokens_entrada": 1595,
+      "tokens_salida": 258,
+      "tokens_razonamiento": 2998
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura_ranking",
+    "fecha": "2026-11-30T22:56:03",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 50.6,
+      "tokens_entrada": 3646,
+      "tokens_salida": 257,
+      "tokens_razonamiento": 2189
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-30T22:57:05",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 54.7,
+      "tokens_entrada": 12308,
+      "tokens_salida": 1000,
+      "tokens_razonamiento": 4582
+    },
+    "avisos": []
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "etapa": "guion",
+    "fecha": "2026-11-10T14:55:01",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 154.7,
+      "tokens_entrada": 9564,
+      "tokens_salida": 13502,
+      "tokens_razonamiento": 5421
+    },
+    "avisos": [
+      "separo las peanas 0.48 m en Y (pasillo y=0.12) para que m_aud_erp mida 1 m: m_aud_erp 1.00, m_fin_aud 0.93, m_inbox_orch 0.62, m_leg_aud 0.63, m_ops_aud 1.76, m_orch_fin 1.84, m_orch_leg 1.24, m_orch_ops 0.81",
+      "separo las peanas 0.38 m en Y (pasillo y=-0.64) para que m_inbox_orch mida 1 m: m_aud_erp 1.00, m_fin_aud 1.31, m_inbox_orch 1.00, m_leg_aud 0.63, m_ops_aud 1.76, m_orch_fin 2.22, m_orch_leg 1.24, m_orch_ops 0.81",
+      "separo las peanas 0.37 m en X (pasillo x=0.39) para que m_leg_aud mida 1 m: m_aud_erp 1.00, m_fin_aud 1.68, m_inbox_orch 1.00, m_leg_aud 1.00, m_ops_aud 2.13, m_orch_fin 2.22, m_orch_leg 1.24, m_orch_ops 0.81",
+      "separo las peanas 0.19 m en X (pasillo x=-0.56) para que m_orch_ops mida 1 m: m_aud_erp 1.00, m_fin_aud 1.68, m_inbox_orch 1.00, m_leg_aud 1.00, m_ops_aud 2.13, m_orch_fin 2.41, m_orch_leg 1.43, m_orch_ops 1.00",
+      "cintas a z=0.085: m_inbox_orch, m_orch_fin, m_orch_leg, m_orch_ops, m_fin_aud, m_leg_aud, m_ops_aud, m_aud_erp"
+    ]
+  },
+  {
+    "etapa": "guion_geometria",
+    "fecha": "2026-11-10T14:56:51",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 109.2,
+      "tokens_entrada": 18553,
+      "tokens_salida": 11144,
+      "tokens_razonamiento": 2587
+    },
+    "problemas": [
+      "el ultimo punto de la manguera 'm_inbox_orch' queda suelto, a 0.51 m de la pieza mas cercana"
+    ],
+    "quedan": []
+  },
+  {
+    "etapa": "detalles",
+    "fecha": "2026-11-10T15:02:44",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 111.0,
+      "tokens_entrada": 5259,
+      "tokens_salida": 2359,
+      "tokens_razonamiento": 10946
+    },
+    "avisos": [],
+    "adornos": 26
+  },
+  {
+    "etapa": "paneles",
+    "fecha": "2026-11-10T15:16:30",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 71.9,
+      "tokens_entrada": 5340,
+      "tokens_salida": 1005,
+      "tokens_razonamiento": 7203
+    },
+    "avisos": [],
+    "paneles": 13
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-11-11T04:28:01",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 37.5,
+      "tokens_entrada": 1742,
+      "tokens_salida": 137,
+      "tokens_razonamiento": 2880
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura_ranking",
+    "fecha": "2026-11-11T04:28:47",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 24.8,
+      "tokens_entrada": 3646,
+      "tokens_salida": 352,
+      "tokens_razonamiento": 1837
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-11T04:29:29",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 40.5,
+      "tokens_entrada": 11384,
+      "tokens_salida": 1106,
+      "tokens_razonamiento": 2446
+    },
+    "avisos": []
+  }
+]

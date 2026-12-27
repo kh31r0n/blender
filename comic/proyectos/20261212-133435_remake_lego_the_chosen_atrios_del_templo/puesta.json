@@ -1,0 +1,90 @@
+{
+  "personajes": [
+    {
+      "id": "jesus",
+      "x": 0.0,
+      "y": 0.0,
+      "mira": "fariseo_principal",
+      "notas": "Personaje central en el origen. Se gira constantemente entre los fariseos y la multitud."
+    },
+    {
+      "id": "fariseo_principal",
+      "x": 0.0,
+      "y": 7.5,
+      "mira": "jesus",
+      "notas": "Líder de los fariseos, situado directamente frente a Jesús."
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "x": -3.5999999999999996,
+      "y": 7.5,
+      "mira": "jesus",
+      "notas": "A la izquierda del fariseo principal."
+    },
+    {
+      "id": "fariseo_alto",
+      "x": 3.5999999999999996,
+      "y": 7.5,
+      "mira": "jesus",
+      "notas": "A la derecha del fariseo principal (desde la perspectiva de Jesús)."
+    },
+    {
+      "id": "hombre_barba_gris",
+      "x": 6.0,
+      "y": 4.5,
+      "mira": "mujer_panuelo_naranja",
+      "notas": "En la multitud, a la derecha de Jesús. Interactúa con la mujer del pañuelo naranja."
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "x": 3.5999999999999996,
+      "y": 4.5,
+      "mira": "hombre_barba_gris",
+      "notas": "Junto al hombre de barba gris, escuchando sus comentarios."
+    },
+    {
+      "id": "joven_tunica_amarilla",
+      "x": -7.5,
+      "y": 1.5,
+      "mira": "jesus",
+      "notas": "En el lado izquierdo de la escena, observando en silencio."
+    },
+    {
+      "id": "hombre_escribiendo",
+      "x": 9.0,
+      "y": 0.0,
+      "mira": "jesus",
+      "notas": "Apoyado tomando notas, en el extremo derecho de la escena."
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "x": -6.0,
+      "y": 3.0,
+      "mira": "jesus",
+      "notas": "A la izquierda de Jesús, entre la multitud."
+    },
+    {
+      "id": "hombre_tunica_rayas",
+      "x": 7.5,
+      "y": 1.5,
+      "mira": "jesus",
+      "notas": "A la derecha de Jesús, observando atentamente."
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "x": -4.5,
+      "y": 4.5,
+      "mira": "jesus",
+      "notas": "En la multitud, a la izquierda de Jesús."
+    }
+  ],
+  "multitud": {
+    "radio_min": 3.0,
+    "radio_max": 12.0,
+    "delante_de_jesus": true,
+    "notas": "La multitud forma un círculo denso alrededor de Jesús y los fariseos, llenando el patio del templo en todas direcciones."
+  },
+  "notas": "La escena se organiza con Jesús en el centro (0,0) mirando hacia +Y, donde se ubica el grupo de fariseos. Los demás personajes con diálogo o reacciones específicas se distribuyen en un semicírculo a su alrededor, permitiendo que los paneos de cámara capturen sus reacciones manteniendo la regla de los 180 grados.",
+  "bu_por_metro": 3.0,
+  "_reparto": "a4933387ba79"
+}

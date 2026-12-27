@@ -146,8 +146,8 @@ python3 agente_comic.py todo --estilo tecnico --tema iconos --orientacion horizo
 | `neon` | Maqueta de infraestructura como `referencias/maqueta_neon/maqueta_bases_neon.png`: cada componente sobre una **peana** azul de esquinas redondeadas con el borde luminoso y halo en el suelo, **mangueras de neón** azules (halo en el suelo, brillo claro y conectores metálicos), colores vivos por componente (verde, morado, naranja, rojo, azul, metal plateado), suelo de baldosas blanco y gris claro sin paredes, tinta negra limpia (×1,3) sin temblor ni papel, sombra gris muy clara y un cartel con icono en cada componente principal (modo `detalles`). Sin objetos-icono |
 | `cyberpunk` | Como `escenes/Cyberpunk_fixed.blend`. Las piezas son **mallas 3D** con el material toon de la referencia (`Shader to RGB` → rampas de 4 bandas constantes + emisión). Contornos con **Line Art**, adelantado 5 cm hacia la cámara. Fondo casi negro con rejilla azul de neón, peanas con aro cian y mangueras de neón. El bloom (Glare) es **mínimo** (`bloom: minimo`): umbral 3, intensidad 0,06; solo brilla lo más intenso, sin halo. Render con **EEVEE**, que impone el tema porque `Shader to RGB` solo funciona ahí. Lo dibuja `blender/tema_cyberpunk.py` |
 | `cristal` | Con las referencias de cristal (cubos de un LLM sobre un circuito, flujo azul, blueprint). Piezas de **cristal** translúcido tintado por función, más opaco en los bordes, con bordes de luz azul claro nítidos (Line Art sin brillo GP). Conexiones como líneas de luz finas con nodos, suelo de circuito tenue sobre azul marino, poco bloom. Paleta: azul y cian; morado para bases de datos; verde solo para aciertos y caché; magenta (`rojo`) solo para alertas y fallos. Render **Cycles** en la GPU (32 muestras, denoise OptiX). Lo dibuja `blender/tema_cristal.py` (`piezas: cristal`) |
-| `arcilla` | **Diorama de ingeniería industrial futurista** (referencias en `referencias/arcilla/`, `referencias/pin_945052303052175320/`, `referencias/pin_1102044971367872971/` y `referencias/pin_1102044971368587854/`). **Todo malla: sin Grease Pencil ni Line Art** (parámetro de tema `sin_gp`), tampoco en los efectos (`hervir_malla`: una malla por dibujo, sin sombra) ni en la cartela de FIN (`b_montaje.cartela_malla`, objetos de texto). **Un solo material para todo lo opaco** (cuerpos, acentos, peanas, patas, adornos, rótulos): plástico mate (`SUPERFICIES["plastico"]`) con la **textura descargada Leather039** de ambientCG (CC0, `descargas/ambientcg/`; tema `textura`: relieve por Bump de 12 mm de distancia a 1,6 repeticiones/m y su rugosidad; el color es siempre el de la paleta; la fuerza del relieve es la propiedad de escena `grano`, que la animación baja con el zoom: entera con encuadres de 3 m de alto o más y hasta 0,35 en los planos muy cercanos, `b_tecnico.fuerza_grano`, donde el grano salía aumentado como piedra); **solo cambia el color**. El acrílico translúcido queda para lo transparente por función: canales de las cintas (turquesa), filo de las peanas (cian, brillo 0,1), tarjetas y fichas. Peanas con AO de contacto. Adornos: placas con 1,8 mm de relieve apiladas por orden de dibujo, **líneas continuas** a inglete con vértices compartidos y **marcos moldeados** (tubo redondeado de una pieza) en los contornos cerrados grandes de tinta (carteles, alertas, relojes, pantallas); todo se adelanta por la vista (`PincelMalla`, en este tema). Paleta: turquesa y cian para lo tecnológico y el flujo; acentos por sistema en naranja, lima, violeta (`morado`), magenta (`rosa_vivo`) y amarillo; rojo solo para fallos. **Cintas transportadoras** (`tema_arcilla.cinta`: canal en U de acrílico con el perfil redondeado, banda con lamas que avanzan y patas) a 8,5 cm, reveladas con chispa turquesa; las fichas son cubos de acrílico naranja que brillan. Rótulos «01.»… (paso del ciclo) y tarjetas flotantes sin sombra. **Entorno:** piso blanco mate (`suelo_estudio` `#F3F5F5`, grano muy fino) y una **plataforma** gris (`plataforma` `#B2B7BC`, con el grano del plástico; las peanas, lisas) bajo todo el workflow (`tema_arcilla.PLATAFORMA`: cara de arriba en z=0, canto de 7 cm redondeado; el suelo baja a su base). **Luz** (`tema_arcilla.luces_estudio`, con light linking de Cycles): la **plataforma y las piezas** llevan la luz de estudio —principal cálida **detrás a la derecha a 68°** (sombras cortas hacia la cámara), relleno frío desde la cámara, cenital tenue, contra rasante detrás a la izquierda y una frontal baja sin sombra—, que no da al piso. El **piso** lo ilumina solo un **sol de ventana** (`SOL`: detrás a la derecha, a 38°, casi duro) más una cenital uniforme sin sombra (`Cielo piso`, que regula lo oscura que queda la sombra). **Sombras de árboles** (`sombras_plantas`, parámetro de tema `sombras_plantas`): copas de ramas con hojas grandes, ocultas a la cámara, que solo dan sombra con el sol y solo sobre el piso —un anillo ralo pegado a la plataforma y otro frondoso más lejos—, y se mecen despacio (drivers con `frame`). **Cycles** en la GPU: 96 muestras adaptativas con denoise, transformada **Khronos PBR Neutral**, exposición −0,75, bloom mínimo. Cámara a **35°**, **profundidad de campo** (f/6 en medios, f/3,2 en detalle) y **órbita lenta** (±5°) en los generales fijos. Paneles y subtítulos en claro (`PALETA_PANELES["arcilla"]`). ~4,9–5,5 s por fotograma al 100 % en la RTX 4060 (4,90 s/f sin sombras de hojas; 5,53 s/f con `Sol piso`, `Cielo piso` y `sombras_plantas`). Lo dibuja `blender/tema_arcilla.py` (`piezas: arcilla`) |
-| `cobalto` | **Diorama isométrico blanco y azul cobalto** (referencias en `referencias/cobalto/`: la planta con depósitos azules y panel de datos, el edificio de cristal con árboles y personas, la red de nodos, la maqueta de laboratorio con tubos de bolas, el diorama de cristal y el anillo de datos). Deriva de `arcilla` (todo malla, sin GP, Cycles, plataforma y luz de estudio) con **materiales de BlenderKit** (`TEMA["blenderkit"]`, gratuitos y *Royalty Free*): *Plastic white material* (ydd 3D) para todo lo opaco, sin su mapa de metal; *Blue Plastic Glossy* (L Carter) para los `colores_brillantes` (cobalto, azul, cian); *Frosted Glass 02* (Paco Salas) para el acrílico (paneles, árboles); *Outer / Inner Gloss Glass* (Paco Salas) para el vidrio (tubos); *Neon* (Laura Chilled Moose) para lo que emite (chispas y líneas de luz: su nodo RGB recibe el color, y el pulso o el apagado se enlazan a su Emission); y el HDRI *Studio Small 03* (Poly Haven, CC0, publicado en BlenderKit; imagen de 2K, fuerza 0,6) como fondo y luz ambiente (`blenderkit_mat.mundo_hdri`). **Todos los materiales del tema son de BlenderKit**: si falta una descarga, se usa el material propio de arcilla con un aviso. `blenderkit.py` los baja (`python3 blenderkit.py tema cobalto`; lo hace solo la etapa `objetos`) y `blender/blenderkit_mat.py` los adapta: color de la paleta en su entrada de color (multiplicado si es una textura), coordenadas de objeto con proyección de caja, relieve por `grano`, más el acento arriba, la AO de contacto, la rejilla, el resalte (azul) y los rayos X. Las piezas `enteras` (cilindros, esferas, conos, discos) van de su color; las demás, blancas con el acento arriba. **Mangueras:** con flujo (algún efecto `flujo` en el guion), **tubos de cristal** huecos (pared de 3 mm con Solidify; IOR 1,12 sin rugosidad: una barra maciza deformaba las bolas como una lente) con abrazaderas por los que rueda un tren de bolas cobalto y blancas (`fichas_sep` = 7,5 cm); sin flujo, **líneas de luz** incrustadas en la plataforma con un pulso que avanza. **Tarjetas:** paneles de datos de cristal esmerilado blanco (barras y curva, filas o anillo de progreso). **Entorno:** suelo y plataforma con rejilla fina (`rejilla`) y, alrededor, edificios blancos detrás y, delante, solo cosas bajas: depósitos, grupos de 2–3 esferas cobalto, árboles de cristal azul claro (una sola malla abollada: varias esferas solapadas se oscurecían) y corrillos de 2–4 personas. **Resalte:** borde azul; en las piezas de color cálido (`resalte_propio`: rojo, naranja, amarillo), un filo de su propio color sin base en la cara (el azul sumado al rojo se veía rosa). **Habitación con ventana** (referencia `referencias/pin_1102044971367872971/`; `habitacion`, `ventana`, `sol`): dos paredes gris claro en rincón detrás de la maqueta (`paredes`: a `fondo` = 1 m de la plataforma, unidas al piso con media caña y con la esquina redonda; la ciudad queda dentro) y el sol entrando por una ventana del lado de la cámara (`sombras_ventana`): un marco invisible con parteluz y travesaño en un plano perpendicular al sol y, fuera, 24 copas de árbol que se mecen (la mitad sobre el piso alrededor de la maqueta, la otra mitad sobre las paredes). Todo se coloca en «coordenadas de piso» (el rayo que llega a un punto del piso cruza la ventana a z0 + d·tan e), así que **ni el marco ni las hojas dan sombra a menos de `margen_plantas` (0,5 m) del borde de la plataforma**, contando el alcance real de cada rama y su vaivén. El sol de la ventana solo ilumina el piso y las paredes (light linking: la maqueta y la ciudad conservan la luz de estudio; su sombra sí cae en el piso). Como el HDRI no se puede quitar del piso, el contraste lo da el color del cuarto (`suelo_cuarto`, gris claro) con un sol fuerte (14) de 0,5° y rellenos bajos (`cielo`, y `pared` para las paredes, que el cielo cenital no alcanza). Sin `ventana` en el tema, la luz es la de arcilla. Exposición −0,2. ~2,5 s por fotograma al 50 % en la RTX 4060. Lo dibuja `blender/tema_cobalto.py` |
+| `arcilla` | **Diorama de ingeniería industrial futurista** (referencias en `referencias/arcilla/`, `referencias/pin_945052303052175320/`, `referencias/pin_1102044971367872971/` y `referencias/pin_1102044971368587854/`). **Todo malla: sin Grease Pencil ni Line Art** (parámetro de tema `sin_gp`), tampoco en los efectos (`hervir_malla`: una malla por dibujo, sin sombra) ni en la cartela de FIN (`b_montaje.cartela_malla`, objetos de texto). **Materiales, componentes, cámara y render:** los de maqueta fotografiada (sección siguiente). Lo opaco es plástico con el mismo grano y **solo cambia el color**; el acrílico translúcido queda para lo transparente por función: canales de las cintas (turquesa), filo de las peanas (cian), tarjetas y fichas. Adornos: placas con 1,8 mm de relieve apiladas por orden de dibujo, **líneas continuas** a inglete con vértices compartidos y **marcos moldeados** (tubo redondeado de una pieza) en los contornos cerrados grandes de tinta (carteles, alertas, relojes, pantallas); todo se adelanta por la vista (`PincelMalla`). Paleta: turquesa y cian para lo tecnológico y el flujo; acentos por sistema en naranja, lima, violeta (`morado`), magenta (`rosa_vivo`) y amarillo; rojo solo para fallos. **Cintas transportadoras** (`tema_arcilla.cinta`: canal en U de acrílico con el perfil redondeado, banda con lamas que avanzan y patas) a 8,5 cm, reveladas con chispa turquesa; las fichas son cubos de acrílico naranja que brillan. Rótulos «01.»… (paso del ciclo) y tarjetas flotantes sin sombra. **Entorno:** piso claro mate (`suelo_estudio` `#C9CFD3`) y una **plataforma** gris (`plataforma` `#BFC7CC`) bajo todo el workflow (`tema_arcilla.PLATAFORMA`: cara de arriba en z=0, canto de 7 cm redondeado; el suelo baja a su base). **Luz** (`tema_arcilla.luces_estudio`, con light linking de Cycles; vatios en `estudio` del tema): la **plataforma y las piezas** llevan la luz de estudio —principal cálida **detrás a la derecha a 68°** (sombras cortas hacia la cámara), relleno frío desde la cámara, cenital tenue, contra rasante detrás a la izquierda y una frontal baja sin sombra—, que no da al piso. El **piso** lo ilumina solo un **sol de ventana** (`sol` del tema: detrás a la derecha, a 38°) más una cenital uniforme sin sombra (`Cielo piso`, que regula lo oscura que queda la sombra). **Sombras de árboles** (`sombras_plantas`): copas de ramas con hojas grandes, ocultas a la cámara, que solo dan sombra con el sol y solo sobre el piso —un anillo ralo pegado a la plataforma y otro frondoso más lejos—, y se mecen despacio (drivers con `frame`). Exposición −0,1, bloom mínimo. Paneles y subtítulos en claro (`PALETA_PANELES["arcilla"]`). ~2,9 s por fotograma. Lo dibuja `blender/tema_arcilla.py` (`piezas: arcilla`) |
+| `cobalto` | **Diorama isométrico blanco y azul cobalto** (referencias en `referencias/cobalto/`: la planta con depósitos azules y panel de datos, el edificio de cristal con árboles y personas, la red de nodos, la maqueta de laboratorio con tubos de bolas, el diorama de cristal y el anillo de datos). Deriva de `arcilla` (todo malla, sin GP, Cycles, plataforma y luz de estudio). **Materiales, componentes, cámara y render:** los de maqueta fotografiada (sección siguiente), con el plástico lacado (`brillante`) en los `colores_brillantes` (cobalto, azul, cian). **De BlenderKit quedan dos recursos** (`TEMA["blenderkit"]`, gratuitos): *Neon* (Laura Chilled Moose) para lo que emite en las mangueras (chispas y líneas de luz: su nodo RGB recibe el color, y el pulso o el apagado se enlazan a su Emission) y el HDRI *Studio Small 03* (Poly Haven, CC0; imagen de 2K, fuerza 0,34) como fondo y luz ambiente (`blenderkit_mat.mundo_hdri`). Los baja la etapa `objetos` (o `python3 blenderkit.py tema cobalto`); si faltan, se usa una emisión propia y un fondo liso, con un aviso. Las piezas `enteras` (cilindros, esferas, conos, discos) van de su color; las demás, blancas con el acento arriba. **Mangueras:** con flujo (algún efecto `flujo` en el guion), **tubos de cristal** huecos (pared de 3 mm con Solidify: una barra maciza deformaba las bolas como una lente) con abrazaderas por los que rueda un tren de bolas cobalto y blancas (`fichas_sep` = 7,5 cm); sin flujo, **líneas de luz** incrustadas en la plataforma con un pulso que avanza. **Tarjetas:** paneles de datos de cristal esmerilado blanco (barras y curva, filas o anillo de progreso). **Entorno:** suelo y plataforma con rejilla fina (`rejilla`) y, alrededor, edificios blancos detrás y, delante, solo cosas bajas: depósitos, grupos de 2–3 esferas cobalto, árboles de cristal azul claro (una sola malla abollada: varias esferas solapadas se oscurecían) y corrillos de 2–4 personas. **Resalte:** borde azul; en las piezas de color cálido (`resalte_propio`: rojo, naranja, amarillo), un filo de su propio color sin base en la cara (el azul sumado al rojo se veía rosa). **Habitación con ventana** (referencia `referencias/pin_1102044971367872971/`; `habitacion`, `ventana`, `sol`): dos paredes gris claro en rincón detrás de la maqueta (`paredes`: a `fondo` = 1 m de la plataforma, unidas al piso con media caña y con la esquina redonda; la ciudad queda dentro) y el sol entrando por una ventana del lado de la cámara (`sombras_ventana`): un marco invisible con parteluz y travesaño en un plano perpendicular al sol y, fuera, 24 copas de árbol que se mecen (la mitad sobre el piso alrededor de la maqueta, la otra mitad sobre las paredes). Todo se coloca en «coordenadas de piso» (el rayo que llega a un punto del piso cruza la ventana a z0 + d·tan e), así que **ni el marco ni las hojas dan sombra a menos de `margen_plantas` (0,5 m) del borde de la plataforma**, contando el alcance real de cada rama y su vaivén. El sol de la ventana solo ilumina el piso y las paredes (light linking: la maqueta y la ciudad conservan la luz de estudio; su sombra sí cae en el piso). Como el HDRI no se puede quitar del piso, el contraste lo da el color del cuarto (`suelo_cuarto`, gris) con el sol (fuerza 2,1, de 1,4°) y rellenos bajos (`cielo`, y `pared` para las paredes, que el cielo cenital no alcanza). Sin `ventana` en el tema, la luz es la de arcilla. Exposición −0,1. ~4,9 s por fotograma. Lo dibuja `blender/tema_cobalto.py` |
 | `hormigon` | **Estudio de hormigón** (referencias en `referencias/tema_nuevo_20261224/`, cuatro pins de AdōDesign que pasó el usuario el 2026-12-24). Piso, muro curvo y bloques de hormigón fotografiado, losas grafito que **flotan** con su sombra, componentes blancos con naranja, **cintas naranjas planas** con galones en vez de mangueras, carteles grafito y titulares azul muy oscuro directamente sobre el gris. Deriva de `arcilla` (todo malla, Cycles). Lo dibuja `blender/tema_hormigon.py` |
 | `iconos` | Como un set de iconos isométricos vectoriales (`referencias/iconos/set_iconos_isometricos.png`): cuerpos blancos con el lateral en sombra azul claro, acentos lima, contorno negro grueso (×1,6) sin temblor, cajas con las esquinas redondeadas, fondo liso gris azulado sin paredes, papel ni grano, sombra azul muy clara |
 
@@ -251,13 +251,13 @@ Los tres temas llevan `TEMA["foto"]`: buscan parecer una maqueta fotografiada. L
 
 **Superficies** (`blender/superficies.py`): plástico, brillante, goma, metal, pantalla, cristal, esmerilado y luz, con cantos suaves y sombra de contacto (AO).
 - **Mapas de normales:** el plástico lleva el grano moldeado de `Plastic004` (`TEMA["normal"]`: `id`, `metros`, `fuerza`; más suave en los componentes que en las superficies grandes) y el hormigón, color, rugosidad y normales de `Concrete034` (`TEMA["hormigon_pbr"]`). Ambas son CC0 de ambientCG y la etapa `objetos` las descarga una vez. Si faltan, se usa el relieve procedural.
-- **Qué sustituyen:** desde el 2026-12-24, en `cobalto` a los materiales de BlenderKit (de ahí queda el HDRI) y en `arcilla` a `Leather039`; lo que dice la tabla de temas sobre ellos describe la versión anterior. El tema `menta` del estilo ruta sigue con BlenderKit (`blenderkit_mat.py`).
+- **Qué sustituyen:** desde el 2026-12-24, en `cobalto` a los materiales de BlenderKit (de ahí quedan el HDRI y el neón de chispas y líneas de luz) y en `arcilla` a `Leather039`. El tema `menta` del estilo ruta sigue con BlenderKit (`blenderkit_mat.py`).
 - **Sin UV:** `superficies.mapa_normal` lee el mapa con proyección en caja y suma su (x, y) a la normal de la cara (mezcla UDN).
 - **Al elegir otra textura:** mira la desviación de su mapa. `Leather039` y `Plastic013A` son casi planos (desviación 5–10 de 255) y no se aprecian; `Plastic004` tiene 33. Y comprueba la proporción: `Concrete034` es 2:1.
 
 **Director de arte** (`arte.py`, etapa `arte`): Gemini propone la cámara de cada escena y los modelos, y `validar` lo ajusta al guion. Sin IA, `por_reglas` evita más de dos planos generales seguidos.
 
-**Cámara** (`b_tecnico.mejor_angulo`): prueba los ángulos y, en cada uno, amplía el motivo con lo que el borde cortaría (`sin_cortes`). Penaliza las piezas detrás del titular y los vecinos partidos. En ese plano se ocultan las tarjetas flotantes y los carteles de vecinos que quedarían cortados (`tarjetas_cortadas`).
+**Cámara** (`b_tecnico.mejor_angulo`): teleobjetivo con perspectiva (`lente`: 24° de ángulo de visión), con el desenfoque proporcional a lo que abarca el cuadro (`ABERTURA`). Prueba los ángulos y, en cada uno, amplía el motivo con lo que el borde cortaría (`sin_cortes`). Penaliza las piezas detrás del titular y los vecinos partidos. En ese plano se ocultan las tarjetas flotantes y los carteles de vecinos que quedarían cortados (`tarjetas_cortadas`).
 
 **Revisor exigente** (etapa `previa`): primero mide y después opina.
 - **Medidas** (`blender/metricas.py`, `arte.fallos`): por cada pieza, si se sale del cuadro, si está tapada, si su cartel se lee, si algo queda detrás del titular o de los subtítulos y si la imagen está quemada o plana. Los fallos son graves o leves, y ponen un **techo** a la nota.
@@ -267,6 +267,32 @@ Los tres temas llevan `TEMA["foto"]`: buscan parecer una maqueta fotografiada. L
 **Render:** 48 muestras con umbral 0,06, sin árbol de luces y AO de 4 muestras (`muestras_foto` y `umbral_foto` en el tema los cambian). Los 8 rebotes se mantienen: con menos se oscurecen los cruces de tubos de cristal.
 
 **Diseño editorial** (`CP.editorial`, `motion/src/componentes/editorial.tsx`): en estos temas los paneles van sin banda opaca, sobre la propia imagen, con un velo suave. Letra Plus Jakarta Sans en mayúsculas y minúsculas; el titular se ve entero, atenuado, y se enciende palabra a palabra con la voz. La franja es del 34 % (`tam_panel` del tema) y los subtítulos van en una pastilla. Los colores de `CP.PALETA_PANELES` están validados para daltonismo y contraste.
+
+### Estado y comprobaciones (2026-12-26)
+
+**Comprobado** (el 2026-12-24, con guiones de laboratorio que no se conservan):
+- Las 14 escenas de prueba, sin fallos graves en los tres temas. Fallos leves y techo de la nota: `hormigon` 9 y 8,9; `cobalto` 8 y 9,0; `arcilla` 8 y 9,0.
+- El bucle del revisor, con respuestas de Gemini simuladas: los cuatro casos probados pasan.
+- Los temas `neon`, `cristal` y `cyberpunk` siguen renderizando bien y el estilo ruta sale idéntico (diferencia media de ~0,005 sobre 255).
+- Tiempos a 1080×1920: abajo, en «Tiempos de referencia». El objetivo es no pasar de 5-6 s por fotograma. El plano medio de `hormigon` lo supera: 6,4 s, con otro lote usando la GPU a la vez.
+
+**Sin comprobar:** el director de arte y el revisor con Gemini real. El proyecto de Vertex tiene la facturación desactivada (403 `BILLING_DISABLED`, visto el 2026-12-24 y otra vez el 2026-12-26). Mientras siga así:
+- `arte` avisa y decide por reglas.
+- `previa` se queda con las medidas, sin la opinión de Gemini.
+- `guion`, `detalles` y las voces nuevas no funcionan.
+
+**Cuando vuelva la facturación,** prueba las dos etapas en un proyecto que ya tenga guion y voces, sin renderizar el vídeo:
+
+```bash
+P=proyectos/<carpeta>
+python3 agente_comic.py arte --proyecto $P          # rehace también objetos; en proyecto.json, el arte lleva origen «ia»
+for m in rig animacion efectos; do python3 agente_comic.py $m --proyecto $P; done
+python3 agente_comic.py previa --proyecto $P --iteraciones 2
+```
+
+Comprueba que los modelos elegidos tienen sentido para cada pieza, que la nota no supera el techo y que, si una corrección la baja, vuelve la mejor versión.
+
+**Por decidir:** el usuario no ha dicho si `cobalto` se queda con las superficies propias o vuelve a los materiales de BlenderKit. Los datos de esos materiales siguen en `TEMAS_TECNICOS["cobalto"]["blenderkit"]` y su código, en `blenderkit_mat.py`, pero con `foto` activo no se usan (`tema_arcilla.material_arcilla` pasa antes por `superficies.py`). Las muestras de los tres temas están en `muestras/temas_maqueta_20261224/`.
 
 ## Paneles de datos con Motion Canvas (estilo técnico)
 
@@ -433,6 +459,193 @@ python3 agente_comic.py todo --estilo tecnico --modelo-3d ~/modelos/motor.glb --
 - La tinta va en aristas vivas (más de 35° o de borde) y en las siluetas vistas desde la cámara, encadenadas en trazos largos.
 - Los rayos X, el resalte, la sombra y el rig funcionan igual que con las primitivas.
 
+## Estilo anuncio (anuncios de producto sin voz)
+
+`--estilo anuncio` hace anuncios verticales cortos (15-20 s, 1080×1920) para Reels, TikTok y estados de WhatsApp de
+productos de belleza (pensado para los productos Mary Kay de **maritbar**). No hay voz: lo cuentan la imagen, la música y
+textos breves en pantalla. Los productos se modelan en 3D **a partir de tus fotos**.
+
+```bash
+python3 agente_comic.py guion --estilo anuncio --fotos ~/fotos_marykay --descripcion "sérum TimeWise para el verano"
+python3 agente_comic.py musica   --musica pista.mp3        # o la URL de la pista generada en Higgsfield
+python3 agente_comic.py objetos; python3 agente_comic.py animacion; python3 agente_comic.py textos; python3 agente_comic.py previa
+python3 agente_comic.py render;  python3 agente_comic.py montaje;   python3 agente_comic.py publicacion
+```
+
+Etapas (`anuncio.py` fuera de Blender, `blender/b_anuncio.py` dentro):
+
+| Modo | Qué hace | Salida |
+|---|---|---|
+| `productos` | Gemini analiza cada foto de `--fotos`: envase (gotero, bomba, tubo, tarro, labial…), cajas de tapa, cuerpo y etiqueta, colores, materiales, textos impresos y beneficios. La silueta sale de la máscara (fondo liso) o del contorno de Gemini Flash (foto en escena), parte por parte; si no cuadra con su caja, del perfil. Se guarda en la **biblioteca** `productos/<id>-<huella>/` (la misma foto no se vuelve a analizar). | `productos.json`, `productos/*/vista.png` (cajas y silueta para revisar) |
+| `guion` | Gemini escribe el anuncio: 5-7 escenas (gancho, producto, beneficio, textura, rutina, cierre) con plano, movimiento, objetivo, efectos y texto de pantalla (titular de 2-5 palabras + apoyo). Solo beneficios del envase o de la descripción; nada de promesas médicas. | `guion.json` |
+| `musica` | Sin `--musica`: escribe `musica/prompt.txt` (el prompt para generar la pista en Higgsfield, ElevenLabs Music v2.5, instrumental, con su duración) y los tiempos salen del guion. Con `--musica <archivo o URL>`: baja la pista, detecta el pulso y los cortes de escena caen en el compás. | `tiempos.json`, `musica/pista.vN/` |
+| `objetos` | Ambiente del tema, productos 3D (`blender/producto_3d.py`) y bodegón: el protagonista delante y el resto en pirámide por alturas; decorado alrededor. | `01_escena.vN.blend` + `.png` |
+| `animacion` | Cámara por escena (encuadre del plano, movimiento, punto de mira y enfoque, sin otro producto delante), corte seco entre escenas, y efectos: `posar` (baja y abre ondas), `gota`, `ondas`, `destellos`, `girar`. | `04_animacion.vN.blend` |
+| `textos` | Titulares en Playfair Display (clave en cursiva coral) y apoyo en Montserrat, y la cartela final con la llamada a la acción, la **firma** (`--firma`, por defecto `maritbar`), la web (`--web-marca`, `maritbar.com`) y `--pie-firma`. Motion Canvas (`motion/src/escenas/anuncio.tsx`), respetando las zonas que tapan Reels y TikTok. | `textos/fotogramas.vN/` |
+| `previa` | Un fotograma por escena a media resolución con los textos encima. | `previa/previa.vN/hoja.png` |
+| `render` / `montaje` | Cycles en la GPU; ffmpeg pone los textos y la música (fundido final) y saca la portada. | `final/final.vN.mp4`, `_portada.jpg` |
+| `publicacion` | Copy para Instagram, TikTok, Facebook y WhatsApp (estado y mensaje para reenviar), textos de pantalla alternativos y revisión. | `publicacion/publicacion.vN/` |
+
+**Productos 3D** (`blender/producto_3d.py`): la malla sale de la silueta por secciones (redonda, ovalada o rectangular
+redondeada; el tubo se aplana hasta el sellado) y la **foto se proyecta de frente** (`producto.png`, recortada a la silueta
+modelada) en las caras que miran a la cámara; por detrás, el color de la ficha. Los envases de vidrio tienen pared de grosor
+real, el líquido dentro y solo lo impreso de la etiqueta (`impresion.png`) encima; sus sombras son claras y teñidas. Los
+goteros llevan pipeta y las bombas, boquilla. Si una ficha sale mal, edita `productos/<id>/producto.json` (por ejemplo
+`alto_mm`) y repite desde `objetos`.
+
+**Tema `playa`** (agua y sol, `blender/tema_playa.py`; referencia `referencias/pinterest_20261122/pin_1136525656054791423.jpg`):
+- **Arena:** el fondo del mar en la orilla, con las ondulaciones que deja el agua (*Aerial Beach 01* de Poly Haven,
+  escalada para que midan unos centímetros y paralelas a la orilla y a las olas). Su luminancia da el grano y la paleta el
+  rosa claro; el mapa de normales y el de desplazamiento, el relieve.
+- **Agua:** una lámina de 6 mm que cae hacia el fondo y se vuelve turquesa por absorción.
+- **Cáusticas:** desactivadas (`causticas.activas`): la red de líneas parecía venas de la piel. Si se activan, las dibuja
+  la superficie del agua para los rayos de sombra, así que solo caen bajo el agua.
+- **Reflejos:** el agua refleja un cielo turquesa claro en lugar de los árboles del HDRI; la cámara sí ve el HDRI *Pool* (Poly Haven, palmeras).
+- **Luz:** sol cálido a contraluz.
+- **Decorado:** la caracola *Lambis* (Poly Haven), el berberecho de BlenderKit y cantos rodados procedurales.
+- **Render:** Cycles en la GPU con AgX y destellos en estrella.
+
+Los parámetros están en `comic_parametros.TEMAS_ANUNCIO["playa"]`. Un tema nuevo es otra entrada ahí más su `blender/tema_<nombre>.py` con las mismas funciones (`mundo`, `arena`, `agua`, `sol`, `decorado`, `render`).
+
+**Agua en movimiento** (`TEMA["agua"]["fisica"]`; referencias en `referencias/agua_movimiento/`: los anillos alrededor del
+frasco de los conceptos de LANEIGE y la orilla del vídeo de stock *SPF Skin Care*). La superficie del agua es malla real:
+una rejilla de 4 mm alrededor del bodegón con atributos `fino` y `esponja`, y anillos cada vez más gruesos hasta el
+horizonte. Lleva dos simulaciones:
+- **Oleaje** (modificador Ocean, espectro de aguas someras TMA): olas de 1-2 mm que llegan del fondo hacia la cámara, todo el
+  vídeo. `oleaje.escala` 0,006 da ~0,5 mm rms; con 0,6 salían olas de 5-14 cm.
+- **Ondas** (zona de simulación de Geometry Nodes, grupo «Ondas fisicas»): la ecuación de onda sobre la rejilla, con tres
+  subpasos por fotograma. Los productos que se posan, las gotas y los toques (efecto `ondas`) son impulsos con su fotograma
+  (`Ondas impulsos`). Los productos son obstáculos desde que tocan el agua (`Ondas obstaculos`) y las ondas rebotan en ellos.
+  Cada impulso oscila unos fotogramas (`dur_*`, `periodo_*`), así que emite un tren de anillos concéntricos como en la
+  referencia. Los anillos avanzan ~14 cm/s y se apagan en ~2,5 s. La altura `h` llega al material del agua: en las crestas
+  la cáustica se concentra y se ven anillos de luz en la arena, que es como se ve una onda en agua tan somera. Se hornea a disco en la etapa `animacion`, en
+  `blendcache_04_animacion.vN/ondas/` (~120 MB por vídeo de 18 s), y el render lo lee.
+- **Ola que rompe contra los productos** (efecto `ola`, uno por anuncio; `TEMA["ola"]`): simulación de fluidos Mantaflow.
+  Un muro de agua de 10 cm detrás del bodegón sale a 1,2 m/s hacia la cámara, se desploma, rompe contra los productos
+  (efectores: sus piezas y una losa con la forma de la arena) y sale por delante. Espuma: partículas secundarias de
+  Mantaflow (espuma blanca y gotas de spray instanciadas) y, en la malla, blanco con encaje de burbujas donde el agua corre
+  a más de 0,25-0,8 m/s (atributo `velocity`). Se hornea en la etapa `animacion` (resolución 160: unos 2-3 min) en
+  `blendcache_04_animacion.vN/ola/`. Después se borra el estado de la simulación (`data/`), porque el render solo lee la
+  malla y las partículas (`COMIC_OLA_CONSERVAR_DATOS=1` lo conserva). El dominio solo se ve durante la escena de la ola.
+
+## Estilo parábola (shorts de las parábolas de Jesús con LEGO)
+
+`--estilo parabola` hace shorts verticales de 45-60 s (render a 1440×2560 para postproducción; MP4 a 1080×1920) para YouTube Shorts, Reels y TikTok que cuentan una
+parábola con **minifiguras LEGO armadas con piezas LDraw** (`blender/minifig.py`), caras animadas (`caras.py`: boca con la
+voz, parpadeo y emociones), decorados de ladrillos (`blender/decorados_biblicos.py`) y animación «en dos». Narrador en off
+y frases cortas de los personajes, cada uno con su voz. **Jesús no aparece**: se le nombra, y el contexto se cuenta con un
+plano subjetivo desde su sitio (vacío) hacia los oyentes. El plan completo está en `plan_parabolas_lego.md`.
+
+```
+python3 agente_comic.py catalogo                                          # las parábolas y si hay decorados para ellas
+python3 agente_comic.py todo --estilo parabola --parabola oveja_perdida   # hasta la previa (no renderiza el vídeo)
+python3 agente_comic.py musica --proyecto <dir> --musica pista.mp3        # la pista de Higgsfield (la pasa el usuario)
+python3 agente_comic.py render --proyecto <dir>                           # solo cuando se apruebe la previa
+python3 agente_comic.py montaje --proyecto <dir>; python3 agente_comic.py publicacion --proyecto <dir>
+```
+
+Etapas (`parabola.py` fuera de Blender, `blender/b_parabola.py` dentro):
+- **catalogo**: `parabolas.json` (40 parábolas: pasaje, contexto, cita, personajes, escenarios, lo que falta y `riesgo_redes`).
+- **guion**: Gemini con el pasaje de la **RV1909** (dominio público, `referencias/biblia_rv1909/`, bajada de eBible.org) y los
+  vocabularios de `comic_parametros.py` (pieles, ropa, tocados, pelos y objetos LDraw; escenarios y sus **sitios**; acciones de
+  minifigura y de animal; planos y movimientos). La validación quita a Jesús como personaje, repara voces repetidas, pone el
+  cierre con el escenario y el plano del gancho (bucle) y mete la cita. El gancho va como mucho en plano de conjunto: su
+  texto, arriba, taparía la cara en un plano medio. `--ejemplo`: el guion del piloto sin IA.
+- **cita**: la escena `ensenanza` lleva una línea `[CITA]` que el validador llena con el texto de `citas_nvi.json`. **Ese texto
+  lo pone el usuario** (copiado de la NVI, con `verificado: true`); mientras no esté, se usa la RV1909 y se avisa. Gemini nunca
+  escribe el versículo. El modo `cita --proyecto DIR` cambia solo esa línea por el texto vigente (sin Gemini) y rehace la voz,
+  la animación, los subtítulos y los textos; después, `previa`.
+- **fidelidad**: segunda llamada (temperatura 0,2) que clasifica cada afirmación frente al texto (`del_texto`,
+  `contexto_correcto`, `adorno_visual`, `invencion_narrativa`, `interpretacion`, `contradiccion`). En `todo`, si hay
+  contradicciones se reescribe el guion una vez; si siguen, se para (salvo `--forzar`). Queda en `fidelidad.json`.
+- **personajes**: ficha de cada minifigura (frente, tres cuartos, perfil) y sus 6 expresiones -> `personajes/fichas/hoja_personajes.png`.
+- **audio**: Gemini TTS (`gemini-2.5-pro-tts`) con papel `narrador` o `personaje` en la indicación (los demás estilos no
+  cambian su caché); control de ritmo de siempre; cada escena empieza en fotograma impar; se transcribe cada línea y se avisa
+  si se parece menos de 0,85 al guion (`--sin-transcripcion` lo salta; `--toma-voz N` rehace las voces).
+  - **Bocas con visemas** (parámetro `lipsync`, activo por defecto; pedido el 2026-12-12): la etapa analiza las líneas de
+    los personajes con la extensión **LipSync LEGO** (`~/blender/lipsync_lego`, ver su README), todas en un solo
+    `blender -c lipsync lote`. Usa Vosk sin conexión y el texto del guion.
+  - Cada línea guarda `visemas` ([[fotograma, visema]], impares absolutos) y `lipsync` (JSON en
+    `audio/lipsync_<línea>_f<inicio>.json`, fuente y palabras fuera de vocabulario).
+  - Para un `tiempos.json` ya hecho, el modo **visemas** solo añade esto: no vuelve a sintetizar ni a transcribir, y archiva
+    la versión anterior.
+  - Sin la extensión instalada, la boca sigue la envolvente.
+- **efectos**: ambientes y efectos **CC0 de Freesound** (búsquedas en inglés del guion), con el token en
+  `~/.config/agente_comic/freesound_token`; sin token, el vídeo va sin efectos. Caché en `descargas/freesound/`.
+- **musica**: el prompt para Higgsfield (ElevenLabs Music) con los segundos de cada escena; con `--musica`, la pista (manda la voz:
+  los cortes no se mueven al compás).
+- **escena** (`02_escena.blend`): cada escenario del guion en su sitio del mundo (`campo`, `pedregal`, `aldea`, a 300 BU unos de
+  otros), las minifiguras, los animales (el rebaño de 99 son objetos con mallas compartidas), la luz animable (cielo físico +
+  noche y un sol con claves por escena), la cámara, un relleno pegado a la cámara y un farol para la noche. Guarda los textos
+  `sitios.json` (sitios, vista de cámara de cada uno y obstáculos) y `terrenos.json` (alturas) para la animación.
+- **animacion** (`04_animacion.blend`): por escena, qué decorado y quién se ve (claves de `hide_render`), la luz del momento,
+  posiciones en los sitios (en corro hacia el foco), las acciones, la cara (boca con los visemas de la línea, o con la
+  envolvente de la voz si no hay; parpadeo cada 2,5-4,5 s; catálogo completo de **31 expresiones** de `CP.EMOCIONES`, con cejas/ojos asimétricos, mirada 2D y detalles como lágrimas, rubor o sudor) y la cámara.
+  - Los visemas van en una capa del material de la cara (`idx_visema`, `idx_emocion_boca` con 16 familias emocionales; `lipsync_activo` = 1 solo
+    mientras suena la línea). `minifig.material_cara` ya crea todas las capas v2, y a las figuras de proyectos anteriores se las
+    actualiza automáticamente esta etapa (`asegurar_capas_cara`). **Todo en fotogramas impares** con claves CONSTANT; el informe cuenta las claves en pares
+  (deben ser 0). Reglas de cámara: el cuerpo gira hacia la cámara (−55°/+30°; con cayado −60°/−12°, que el palo no cruce la cara),
+  el plano de conjunto encuadra a todas las personas (alto máximo 10 BU), el azimut prueba ±15-60° hasta que nada tape (terreno,
+  rocas, árboles, casas), el rebaño se aparta del pasillo cámara-objetivo y el enfoque va a la cara (no al centro de la cabeza).
+  Quien camina va de frente: la cámara se pone delante (de tres cuartos) y le acompaña (travelling). En la escena de la cita
+  las caras suben para dejar abajo la tarjeta. El cierre repite el gancho tal cual (bucle), sin lo que se cargó entre medias.
+  El plano subjetivo sale del sitio `maestro`, en la cabecera de la mesa de la aldea: la mesa con los panes queda delante.
+- **subtitulos** (también el versículo, entre comillas latinas: misma letra, mayúsculas, contorno y palabra que suena en oro;
+  pedido el 2026-12-11) y **textos** (Motion Canvas, `src/escenas/parabola.tsx`): gancho grande en Archivo Black con la palabra
+  clave en oro; durante la cita, un degradado oscuro abajo y la referencia fija («LUCAS 15:7 · NVI», Archivo Black en oro) justo
+  encima de la zona de subtítulos; y llamada final. Los subtítulos van encima de los textos (el degradado queda debajo). Zona de
+  subtítulos de shorts: centro a 0,70 del alto y algo a la izquierda (botones de las apps). Las medidas fijas de
+  `parabola.tsx` están pensadas para 1080 de ancho y escalan con `K = W / 1080`.
+- **previa**: un fotograma por escena al 50 % con textos, subtítulos y logo encima, `hoja.png`, `zonas_seguras_E*.png` (lo que
+  tapan las apps, en rojo) y la revisión de Gemini (nota por escena y cambios). `--medir N` estima el tiempo del render final.
+  **`todo` acaba aquí.**
+- **render** (pedido el 2026-12-11: imagen por imagen para postproducción, no MP4 directo): `b_render.py --secuencia --paso 2
+  --formato exr --muestras 256` a `resolucion_render` (1440×2560). Cada fotograma va en dos archivos:
+  - `exr/fNNNN.exr`: OpenEXR multicapa lineal, PIZ sin pérdida, multiparte. Lleva `Combined` (half), `Depth`, `Normal`,
+    `CryptoObject00` y `CryptoMaterial00` (float), y `Noisy Image`. Unos 65 MB.
+  - `png/fNNNN.png`: PNG de 16 bits con la transformada de vista (AgX, Medium High Contrast), que es lo que usa el montaje.
+    Unos 12 MB.
+  Renderiza los impares y escribe los pares como **enlaces duros** al impar anterior, así que la secuencia queda completa a
+  24 fps sin ocupar más disco. Guarda con `.tmp` + `os.replace` y, si se corta, se retoma.
+  - **Dónde va:** `carpeta_render` (por defecto, el HDD `sdb2` en `/run/media/kheiron/64144b0a-…/vervux_render`; si no está
+    montado, `disco_render` lo monta con `udisksctl`). Dentro va a `<proyecto>/render/fotogramas[.vN]`, y el proyecto guarda un
+    enlace simbólico con el mismo nombre.
+  - **`render.json`:** firma con la animación, su fecha, la resolución, el formato, las muestras y el paso. Solo se retoma la
+    carpeta anterior si la firma coincide; si no, crea una versión nueva.
+  - **Tiempo:** 256 muestras con el umbral adaptativo de la escena (0,025) tardan ~1,3× lo que 128. Con el umbral a 0,0125,
+    ~2,2×.
+- **montaje**: la secuencia completa `png/` (o, en renders antiguos, cada PNG dos fotogramas) con textos, subtítulos encima y
+  el logo de Vervux **arriba a la izquierda**. El logo mide `logo_ancho` (26 % del lado corto) y va a color de día, con la
+  versión para fondo oscuro en las escenas de noche. Todo se escala a `PA.SALIDA_REDES` (1080×1920).
+  - Audio: voz + efectos + música con *ducking* (`--ducking-db`) y `loudnorm` a `--lufs` (−14).
+  - Mide el resultado (`ffprobe`, `ebur128`) y escribe el `.srt` y la portada (fotograma limpio del giro, con el gancho en el
+    recorte 4:5, a 1080×1920).
+  - **Paquete de postproducción** (`PA.paquete_post`, en `<carpeta_render>/<proyecto>/post/paquete[.vN]` con su enlace en el
+    proyecto):
+    - `capas/textos`, `capas/subtitulos` y `capas/logo`: secuencias `fNNNN.png` RGBA a la resolución del render. El logo son
+      enlaces duros a la versión de día o de noche.
+    - `audio/voz.wav`, `efectos.wav` y `musica.wav`: 48 kHz, 24 bits, sin normalizar; la música, sin ducking.
+    - `audio/mezcla.wav`: la mezcla del vídeo, sacada del mismo ffmpeg.
+    - `final.mp4` y `subtitulos.srt`.
+    - `linea_de_tiempo.otio`: OpenTimelineIO escrito a mano en JSON (`Clip.1`, `ImageSequenceReference.1`, `Marker.1`, para
+      lectores antiguos), con rutas absolutas y un marcador por escena. Pistas: V1 PNG, V2 EXR (desactivada), V3 textos,
+      V4 subtítulos, V5 logo y A1… audio. Se importa en DaVinci Resolve con Archivo > Importar > Línea de tiempo.
+    - `LEEME.txt`, con el espacio de color y las capas del EXR.
+- **publicacion**: copy de YouTube Shorts (título con #Shorts), Reels y TikTok, títulos alternativos, revisión, decisiones al subir
+  (contenido para niños, etiqueta de IA) y `creditos.txt` con textos fijos (aviso de la versión bíblica, descargo de LEGO,
+  LDraw CC BY 4.0, voces, Freesound y música).
+
+Parámetros propios: `parabola`, `muestras` (256), `render_en_dos` (sí), `resolucion_render` (`1440x2560`; también
+`1080x1920` y `2160x3840`; `CP.resolucion` la usa para el render y para las capas de Motion Canvas), `formato_render`
+(`exr`: EXR + PNG 16 bits; `png`: solo PNG 16 bits), `carpeta_render` (el HDD), `logo_ancho` (0,26), `carga_cordero` (`auto`: sobre el hombro derecho si el
+texto de la escena dice «hombros», como Lc 15:5, y si no en brazos; o `brazos`/`hombros` fijos), `ducking_db`, `lufs` y
+`efectos_sonido`. Por defecto:
+vertical, 52 s, subtítulos y `gemini-2.5-pro-tts`.
+
+Límites conocidos de las minifiguras: los brazos solo giran hacia delante y atrás (no hay «mano de visera»; los gestos que
+subirían la mano a la cara la tapan) y las capas de tela de LDraw son planas (no se usan). Las piezas con estampado (el cordero
+1569p01 con ojos, la cabra 95341p02) conservan sus colores fijos en ranuras de material aparte.
+
 ## Recursos descargados (`descargas/LEEME.md`)
 
 - **Fuentes** (OFL): Bangers y Comic Neue para el cómic; Archivo Black para el estilo técnico.
@@ -476,3 +689,61 @@ Modelos:
     En el HDD ocupa 43 GB: 36 GB de EXR (53–78 MB/fotograma) y 7,2 GB de PNG; el paquete de post, 325 MB más. Con 128 muestras,
     16,9 s en el mismo fotograma; con 256 y umbral 0,0125, 37,5 s.
 
+## Estilo remake (`--estilo remake`)
+
+Rehace **plano a plano** un tramo de un vídeo con minifiguras, conservando el **audio original** (voces, música y ambiente). Lo pidió el usuario el 2026-12-12 con *The Chosen* T5 (YouTube `6bhz6dKZ710`, 12:26–17:10). Usar el audio de una obra ajena tiene derechos de autor: publicarlo es decisión del usuario.
+
+- **Código:**
+  - `remake.py`: descarga, cortes, planos, Gemini, turnos de voz y hojas.
+  - `blender/b_remake.py`: etapas `fichas`, `escena`, `vistas`, `animacion` y `previa`.
+  - `blender/remake_anim.py`: cámara y animación de cada plano.
+  - `blender/decorado_templo.py`: atrio del templo con piezas LDraw.
+- **Parámetros:** `video`, `tramo`, `umbral_cortes`, `figuras_mecabricks` y `resolucion_remake` (1920×864 por defecto), a 24 fps «en dos».
+
+### Etapas
+
+1. **`referencia --video URL --tramo 12:26-17:10`:**
+   - yt-dlp baja solo el tramo y los subtítulos automáticos (tiempos por palabra).
+   - Los cortes se detectan con `ffmpeg select=scene`.
+   - Cada plano empieza en fotograma impar.
+   - Saca clips de 640 px, cuadros a/b/c (inicio, mitad y final), `original.wav` y `voz16k.wav`, y la hoja de planos.
+2. **`reparto`** (Gemini):
+   - Une los personajes del original con figuras de Mecabricks (`figuras_mecabricks`) o con una minifigura LDraw descrita (piel, ropa, tocado, pelo, cara).
+   - `--asignar "id=Figura,..."` cambia la asignación a mano, sin Gemini.
+3. **`planos`** (Gemini, 4 hilos):
+   - Por plano: tipo, ángulo, altura, lente, movimiento, profundidad de campo, `contra_hombro` y multitud.
+   - Por personaje: caja de la cara en a/b/c (`[ymin, xmin, ymax, xmax]` 0–1000), orientación respecto a la cámara, mirada, emoción y acciones con tiempos.
+   - Quién dice cada frase.
+   - Caché en `analisis/plano_NN.json`, ligada a la huella del reparto (id y descripción, no la figura).
+4. **`audio`:** turnos de voz por personaje cortados de `original.wav` y visemas con LipSync LEGO (`voces.json`).
+5. **`escena`:**
+   - Gemini dibuja la planta común (`puesta.json`, en BU, con el personaje central en el origen).
+   - `b_remake.py` construye el atrio (losas, muro con pilastras y ventanas, pórticos con columnas, escalinata y fachada con puertas doradas).
+   - Añade (append) los rigs de Mecabricks sin tocar su `.blend`, crea los LDraw y la multitud con 16 variantes como instancias de colección (unas 600).
+   - Siempre deja libre el pasillo entre el personaje central y los demás.
+   - Pone la luz de tarde cálida (`DB.LUCES["templo"]`) con relleno sin sombras.
+   - Resultado: `02_escena.blend` más las vistas de revisión.
+6. **`animacion`** (`remake_anim.py`) → `04_animacion.blend` más `animacion_planos.json`:
+   - **Principal del plano:** el que habla, si su cara mide al menos la mitad de la mayor; si no, la mayor de las enfocadas. Se queda en su sitio de la planta.
+   - **Cámara:**
+     - Se coloca alrededor del principal según su orientación (frente 0°, tres cuartos ±40°, perfil ±80°, espaldas 180°; izquierda = mira a la izquierda del cuadro).
+     - La altura y la lente salen del análisis (angular 24, normal 40, tele 85).
+     - La distancia hace que su cabeza (1 BU) ocupe lo que la cara en el original. Se apunta para que caiga en el centro de la caja.
+     - Fijo y en mano usan la cámara de b; las panorámicas, la posición de b y reapuntan en a y c; el resto, una cámara por cuadro, interpoladas.
+     - Si no cabe en el atrio (zona sin escalinata, pórticos ni pilastras, salvo cámaras altas), se acerca y acorta la lente.
+   - **Recolocación:** los demás que se ven se recolocan en el plano (el «cheat» de rodaje): rayo por el centro de su caja, a la altura de su cabeza y girados según su orientación.
+   - **Primer término:** el `contra_hombro` va de espaldas, con el hombro en un borde y ocupando un 28 % del ancho.
+   - **Ocultación** (claves por plano):
+     - Los principales que no salen y estorban (pegados a la cámara, delante de alguien o grandes en cuadro) bajan bajo el suelo.
+     - La gente de la multitud que tapa en pantalla, la que se pisa con alguien y la del centro del primer término se oculta con `hide_render`.
+   - **Gestos y caras:**
+     - Gestos según las acciones, gesticulación mientras habla y respiración.
+     - La cabeza mira a su interlocutor, con un máximo de 12° si está de frente.
+     - Actuación facial completa (**31 expresiones**, cejas/ojos asimétricos, detalles, parpadeo y bocas con visemas de 16 familias) **tanto en LDraw como en Mecabricks** (el adaptador híbrido `mecabricks` borra por componente ojos, cejas y boca impresos preservando barbas y cicatrices).
+   - **Formato:** todo en impares y CONSTANT.
+7. **`previa`:** un fotograma por plano (el instante del cuadro b) con Cycles al 50 % y `previa/comparar_N.png` (original a la izquierda, LEGO a la derecha). Se puede limitar con `--planos 3,6,7`.
+8. **`render` y `montaje`:** pendientes. El montaje usa `original.wav` sin tocar. El render, solo cuando lo pida el usuario.
+
+### Limitaciones conocidas
+
+- Las cajas y orientaciones de Gemini a veces se equivocan. Por ejemplo, en el plano 28 tomó por Jesús a otro hombre con barba.

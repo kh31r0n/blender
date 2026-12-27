@@ -1,0 +1,289 @@
+{
+  "origen": "gemini",
+  "paneles": [
+    {
+      "escena": 1,
+      "pieza": "term_pantalla",
+      "titular": {
+        "texto": "¿Pierdes horas en dudas internas?",
+        "clave": [
+          "horas"
+        ],
+        "color": "problema",
+        "bloque": true
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Dudas Nómina",
+        "valor": "120/día",
+        "hasta": "",
+        "color": "problema"
+      }
+    },
+    {
+      "escena": 2,
+      "pieza": "dlp_caja",
+      "titular": {
+        "texto": "¿ES SEGURO PARA LOS DATOS?",
+        "clave": [
+          "SEGURO",
+          "DATOS?"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 3,
+      "pieza": "dlp_barra",
+      "titular": {
+        "texto": "BLOQUEA DATOS CONFIDENCIALES",
+        "clave": [
+          "BLOQUEA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "0%",
+        "etiqueta": "Riesgo Fuga",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 4,
+      "pieza": "ctx_bandeja",
+      "titular": {
+        "texto": "NO TIENE MEMORIA PROPIA",
+        "clave": [
+          "MEMORIA",
+          "PROPIA"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 5,
+      "pieza": "ficha_reglas",
+      "titular": {
+        "texto": "INYECTAMOS LAS REGLAS DE NEGOCIO",
+        "clave": [
+          "REGLAS",
+          "NEGOCIO"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "reglas-negocio.json",
+        "items": [
+          {
+            "etiqueta": "rol",
+            "valor": "asistente-rrhh",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "tono",
+            "valor": "formal",
+            "color": "neutro",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 6,
+      "pieza": "ctx_db",
+      "titular": {
+        "texto": "REDUCE DRÁSTICAMENTE TU FACTURA",
+        "clave": [
+          "REDUCE",
+          "FACTURA"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Coste Tokens",
+        "valor": "-60%",
+        "hasta": "",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 7,
+      "pieza": "ficha_pregunta",
+      "titular": {
+        "texto": "AÑADIMOS LA NUEVA CONSULTA",
+        "clave": [
+          "NUEVA",
+          "CONSULTA"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "consulta-actual.json",
+        "items": [
+          {
+            "etiqueta": "tema",
+            "valor": "vacaciones",
+            "color": "espera",
+            "puntos": []
+          },
+          {
+            "etiqueta": "dias",
+            "valor": "15",
+            "color": "espera",
+            "puntos": []
+          }
+        ]
+      }
+    },
+    {
+      "escena": 8,
+      "pieza": "llm_esfera",
+      "titular": {
+        "texto": "VIAJA AL MOTOR CENTRAL",
+        "clave": [
+          "MOTOR",
+          "CENTRAL"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 9,
+      "pieza": "llm_esfera",
+      "titular": {
+        "texto": "ANALIZA TODO EL CONTEXTO",
+        "clave": [
+          "ANALIZA",
+          "CONTEXTO"
+        ],
+        "color": "neutro",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 10,
+      "pieza": "llm_esfera",
+      "titular": {
+        "texto": "SIN COSTES POR HORAS EXTRA",
+        "clave": [
+          "SIN",
+          "COSTES"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tiempo",
+        "valor": "0.8s",
+        "hasta": "",
+        "color": "espera"
+      }
+    },
+    {
+      "escena": 11,
+      "pieza": "chk_server",
+      "titular": {
+        "texto": "VERIFICADOR DE POLÍTICAS CORPORATIVAS",
+        "clave": [
+          "VERIFICADOR",
+          "POLÍTICAS"
+        ],
+        "color": "espera",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "pasos"
+      }
+    },
+    {
+      "escena": 12,
+      "pieza": "chk_baliza",
+      "titular": {
+        "texto": "CERO ALUCINACIONES",
+        "clave": [
+          "CERO",
+          "ALUCINACIONES"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "100%",
+        "etiqueta": "Cumplimiento",
+        "color": "bueno"
+      }
+    },
+    {
+      "escena": 13,
+      "pieza": "term_pantalla",
+      "titular": {
+        "texto": "EXPERIENCIA FLUIDA Y SIN ESPERAS",
+        "clave": [
+          "FLUIDA",
+          "SIN"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "ninguno"
+      }
+    },
+    {
+      "escena": 14,
+      "pieza": "term_pantalla",
+      "titular": {
+        "texto": "HUNDIENDO TU COSTE OPERATIVO",
+        "clave": [
+          "HUNDIENDO",
+          "COSTE"
+        ],
+        "color": "bueno",
+        "bloque": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Coste Operativo",
+        "resultado": "-90%",
+        "items": [
+          {
+            "etiqueta": "Humano",
+            "valor": "15",
+            "color": "espera"
+          },
+          {
+            "etiqueta": "IA Chat",
+            "valor": "1,5",
+            "color": "bueno"
+          }
+        ]
+      }
+    }
+  ]
+}

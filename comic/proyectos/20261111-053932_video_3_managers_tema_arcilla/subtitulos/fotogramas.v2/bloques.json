@@ -1,0 +1,1081 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 10,
+      "fin": 45,
+      "palabras": [
+        {
+          "t": "¿Tus",
+          "f": 11
+        },
+        {
+          "t": "empleados",
+          "f": 15
+        },
+        {
+          "t": "pierden",
+          "f": 29
+        },
+        {
+          "t": "horas",
+          "f": 38
+        }
+      ],
+      "texto": "¿Tus empleados pierden horas"
+    },
+    {
+      "inicio": 46,
+      "fin": 86,
+      "palabras": [
+        {
+          "t": "respondiendo",
+          "f": 47
+        },
+        {
+          "t": "las",
+          "f": 65
+        },
+        {
+          "t": "mismas",
+          "f": 70
+        },
+        {
+          "t": "dudas",
+          "f": 79
+        }
+      ],
+      "texto": "respondiendo las mismas dudas"
+    },
+    {
+      "inicio": 87,
+      "fin": 142,
+      "palabras": [
+        {
+          "t": "internas",
+          "f": 88
+        },
+        {
+          "t": "una",
+          "f": 102
+        },
+        {
+          "t": "y",
+          "f": 116
+        },
+        {
+          "t": "otra",
+          "f": 120
+        },
+        {
+          "t": "vez?",
+          "f": 129
+        }
+      ],
+      "texto": "internas una y otra vez?"
+    },
+    {
+      "inicio": 163,
+      "fin": 210,
+      "palabras": [
+        {
+          "t": "Un",
+          "f": 164
+        },
+        {
+          "t": "asistente",
+          "f": 166
+        },
+        {
+          "t": "IA",
+          "f": 178
+        },
+        {
+          "t": "puede",
+          "f": 187
+        },
+        {
+          "t": "absorberlo.",
+          "f": 198
+        }
+      ],
+      "texto": "Un asistente IA puede absorberlo."
+    },
+    {
+      "inicio": 211,
+      "fin": 272,
+      "palabras": [
+        {
+          "t": "Pero,",
+          "f": 212
+        },
+        {
+          "t": "¿es",
+          "f": 238
+        },
+        {
+          "t": "seguro",
+          "f": 260
+        },
+        {
+          "t": "para",
+          "f": 269
+        }
+      ],
+      "texto": "Pero, ¿es seguro para"
+    },
+    {
+      "inicio": 273,
+      "fin": 306,
+      "palabras": [
+        {
+          "t": "los",
+          "f": 274
+        },
+        {
+          "t": "datos",
+          "f": 277
+        },
+        {
+          "t": "de",
+          "f": 283
+        },
+        {
+          "t": "tu",
+          "f": 286
+        },
+        {
+          "t": "empresa?",
+          "f": 289
+        }
+      ],
+      "texto": "los datos de tu empresa?"
+    },
+    {
+      "inicio": 327,
+      "fin": 352,
+      "palabras": [
+        {
+          "t": "Todo",
+          "f": 328
+        },
+        {
+          "t": "empieza",
+          "f": 335
+        },
+        {
+          "t": "en",
+          "f": 346
+        },
+        {
+          "t": "la",
+          "f": 350
+        }
+      ],
+      "texto": "Todo empieza en la"
+    },
+    {
+      "inicio": 353,
+      "fin": 402,
+      "palabras": [
+        {
+          "t": "pasarela",
+          "f": 354
+        },
+        {
+          "t": "de",
+          "f": 369
+        },
+        {
+          "t": "privacidad.",
+          "f": 373
+        }
+      ],
+      "texto": "pasarela de privacidad."
+    },
+    {
+      "inicio": 403,
+      "fin": 432,
+      "palabras": [
+        {
+          "t": "Este",
+          "f": 404
+        },
+        {
+          "t": "filtro",
+          "f": 412
+        },
+        {
+          "t": "bloquea",
+          "f": 419
+        },
+        {
+          "t": "datos",
+          "f": 427
+        }
+      ],
+      "texto": "Este filtro bloquea datos"
+    },
+    {
+      "inicio": 433,
+      "fin": 484,
+      "palabras": [
+        {
+          "t": "confidenciales",
+          "f": 434
+        },
+        {
+          "t": "al",
+          "f": 453
+        },
+        {
+          "t": "instante.",
+          "f": 457
+        }
+      ],
+      "texto": "confidenciales al instante."
+    },
+    {
+      "inicio": 505,
+      "fin": 533,
+      "palabras": [
+        {
+          "t": "Una",
+          "f": 506
+        },
+        {
+          "t": "vez",
+          "f": 512
+        },
+        {
+          "t": "seguro,",
+          "f": 516
+        }
+      ],
+      "texto": "Una vez seguro,"
+    },
+    {
+      "inicio": 534,
+      "fin": 583,
+      "palabras": [
+        {
+          "t": "pasa",
+          "f": 535
+        },
+        {
+          "t": "al",
+          "f": 542
+        },
+        {
+          "t": "Ensamblador",
+          "f": 546
+        },
+        {
+          "t": "de",
+          "f": 559
+        },
+        {
+          "t": "Contexto.",
+          "f": 562
+        }
+      ],
+      "texto": "pasa al Ensamblador de Contexto."
+    },
+    {
+      "inicio": 584,
+      "fin": 636,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 585
+        },
+        {
+          "t": "modelo",
+          "f": 589
+        },
+        {
+          "t": "no",
+          "f": 599
+        },
+        {
+          "t": "tiene",
+          "f": 602
+        },
+        {
+          "t": "memoria",
+          "f": 609
+        },
+        {
+          "t": "propia.",
+          "f": 619
+        }
+      ],
+      "texto": "El modelo no tiene memoria propia."
+    },
+    {
+      "inicio": 656,
+      "fin": 685,
+      "palabras": [
+        {
+          "t": "Primero,",
+          "f": 657
+        },
+        {
+          "t": "inyectamos",
+          "f": 670
+        }
+      ],
+      "texto": "Primero, inyectamos"
+    },
+    {
+      "inicio": 686,
+      "fin": 712,
+      "palabras": [
+        {
+          "t": "las",
+          "f": 687
+        },
+        {
+          "t": "reglas",
+          "f": 690
+        },
+        {
+          "t": "de",
+          "f": 697
+        },
+        {
+          "t": "negocio:",
+          "f": 701
+        }
+      ],
+      "texto": "las reglas de negocio:"
+    },
+    {
+      "inicio": 713,
+      "fin": 751,
+      "palabras": [
+        {
+          "t": "cómo",
+          "f": 714
+        },
+        {
+          "t": "debe",
+          "f": 732
+        },
+        {
+          "t": "responder",
+          "f": 739
+        }
+      ],
+      "texto": "cómo debe responder"
+    },
+    {
+      "inicio": 752,
+      "fin": 792,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 753
+        },
+        {
+          "t": "qué",
+          "f": 760
+        },
+        {
+          "t": "tono",
+          "f": 767
+        },
+        {
+          "t": "usar.",
+          "f": 777
+        }
+      ],
+      "texto": "y qué tono usar."
+    },
+    {
+      "inicio": 813,
+      "fin": 842,
+      "palabras": [
+        {
+          "t": "Luego,",
+          "f": 814
+        },
+        {
+          "t": "sumamos",
+          "f": 829
+        },
+        {
+          "t": "un",
+          "f": 840
+        }
+      ],
+      "texto": "Luego, sumamos un"
+    },
+    {
+      "inicio": 843,
+      "fin": 886,
+      "palabras": [
+        {
+          "t": "resumen",
+          "f": 844
+        },
+        {
+          "t": "del",
+          "f": 855
+        },
+        {
+          "t": "historial.",
+          "f": 859
+        }
+      ],
+      "texto": "resumen del historial."
+    },
+    {
+      "inicio": 887,
+      "fin": 926,
+      "palabras": [
+        {
+          "t": "Comprimir",
+          "f": 888
+        },
+        {
+          "t": "la",
+          "f": 899
+        },
+        {
+          "t": "charla",
+          "f": 903
+        },
+        {
+          "t": "reduce",
+          "f": 910
+        }
+      ],
+      "texto": "Comprimir la charla reduce"
+    },
+    {
+      "inicio": 927,
+      "fin": 973,
+      "palabras": [
+        {
+          "t": "drásticamente",
+          "f": 928
+        },
+        {
+          "t": "tu",
+          "f": 946
+        },
+        {
+          "t": "factura.",
+          "f": 950
+        }
+      ],
+      "texto": "drásticamente tu factura."
+    },
+    {
+      "inicio": 995,
+      "fin": 1032,
+      "palabras": [
+        {
+          "t": "Finalmente,",
+          "f": 996
+        },
+        {
+          "t": "añadimos",
+          "f": 1021
+        }
+      ],
+      "texto": "Finalmente, añadimos"
+    },
+    {
+      "inicio": 1033,
+      "fin": 1055,
+      "palabras": [
+        {
+          "t": "la",
+          "f": 1034
+        },
+        {
+          "t": "nueva",
+          "f": 1038
+        },
+        {
+          "t": "consulta.",
+          "f": 1044
+        }
+      ],
+      "texto": "la nueva consulta."
+    },
+    {
+      "inicio": 1056,
+      "fin": 1099,
+      "palabras": [
+        {
+          "t": "Este",
+          "f": 1057
+        },
+        {
+          "t": "paquete",
+          "f": 1078
+        },
+        {
+          "t": "completo",
+          "f": 1088
+        },
+        {
+          "t": "es",
+          "f": 1098
+        }
+      ],
+      "texto": "Este paquete completo es"
+    },
+    {
+      "inicio": 1100,
+      "fin": 1140,
+      "palabras": [
+        {
+          "t": "lo",
+          "f": 1101
+        },
+        {
+          "t": "que",
+          "f": 1105
+        },
+        {
+          "t": "procesa",
+          "f": 1108
+        },
+        {
+          "t": "la",
+          "f": 1118
+        },
+        {
+          "t": "IA.",
+          "f": 1122
+        }
+      ],
+      "texto": "lo que procesa la IA."
+    },
+    {
+      "inicio": 1161,
+      "fin": 1218,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1162
+        },
+        {
+          "t": "paquete",
+          "f": 1166
+        },
+        {
+          "t": "viaja",
+          "f": 1178
+        },
+        {
+          "t": "al",
+          "f": 1186
+        },
+        {
+          "t": "motor",
+          "f": 1190
+        },
+        {
+          "t": "central:",
+          "f": 1198
+        }
+      ],
+      "texto": "El paquete viaja al motor central:"
+    },
+    {
+      "inicio": 1219,
+      "fin": 1242,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 1220
+        },
+        {
+          "t": "Gran",
+          "f": 1224
+        },
+        {
+          "t": "Modelo",
+          "f": 1228
+        },
+        {
+          "t": "de",
+          "f": 1240
+        }
+      ],
+      "texto": "el Gran Modelo de"
+    },
+    {
+      "inicio": 1243,
+      "fin": 1285,
+      "palabras": [
+        {
+          "t": "Lenguaje",
+          "f": 1244
+        },
+        {
+          "t": "o",
+          "f": 1256
+        },
+        {
+          "t": "LLM.",
+          "f": 1260
+        }
+      ],
+      "texto": "Lenguaje o LLM."
+    },
+    {
+      "inicio": 1306,
+      "fin": 1364,
+      "palabras": [
+        {
+          "t": "Aquí,",
+          "f": 1307
+        },
+        {
+          "t": "la",
+          "f": 1315
+        },
+        {
+          "t": "IA",
+          "f": 1329
+        },
+        {
+          "t": "analiza",
+          "f": 1338
+        },
+        {
+          "t": "todo",
+          "f": 1354
+        },
+        {
+          "t": "el",
+          "f": 1363
+        }
+      ],
+      "texto": "Aquí, la IA analiza todo el"
+    },
+    {
+      "inicio": 1365,
+      "fin": 1407,
+      "palabras": [
+        {
+          "t": "contexto",
+          "f": 1366
+        },
+        {
+          "t": "en",
+          "f": 1378
+        },
+        {
+          "t": "milisegundos",
+          "f": 1381
+        },
+        {
+          "t": "para",
+          "f": 1403
+        }
+      ],
+      "texto": "contexto en milisegundos para"
+    },
+    {
+      "inicio": 1408,
+      "fin": 1451,
+      "palabras": [
+        {
+          "t": "redactar",
+          "f": 1409
+        },
+        {
+          "t": "la",
+          "f": 1421
+        },
+        {
+          "t": "respuesta",
+          "f": 1424
+        },
+        {
+          "t": "ideal.",
+          "f": 1436
+        }
+      ],
+      "texto": "redactar la respuesta ideal."
+    },
+    {
+      "inicio": 1473,
+      "fin": 1521,
+      "palabras": [
+        {
+          "t": "Genera",
+          "f": 1474
+        },
+        {
+          "t": "una",
+          "f": 1485
+        },
+        {
+          "t": "solución",
+          "f": 1492
+        },
+        {
+          "t": "precisa,",
+          "f": 1503
+        }
+      ],
+      "texto": "Genera una solución precisa,"
+    },
+    {
+      "inicio": 1522,
+      "fin": 1569,
+      "palabras": [
+        {
+          "t": "disponible",
+          "f": 1523
+        },
+        {
+          "t": "veinticuatro",
+          "f": 1538
+        },
+        {
+          "t": "siete,",
+          "f": 1553
+        }
+      ],
+      "texto": "disponible veinticuatro siete,"
+    },
+    {
+      "inicio": 1570,
+      "fin": 1607,
+      "palabras": [
+        {
+          "t": "sin",
+          "f": 1571
+        },
+        {
+          "t": "costes",
+          "f": 1574
+        },
+        {
+          "t": "por",
+          "f": 1582
+        },
+        {
+          "t": "horas",
+          "f": 1586
+        },
+        {
+          "t": "extra.",
+          "f": 1593
+        }
+      ],
+      "texto": "sin costes por horas extra."
+    },
+    {
+      "inicio": 1627,
+      "fin": 1658,
+      "palabras": [
+        {
+          "t": "Pero",
+          "f": 1628
+        },
+        {
+          "t": "antes",
+          "f": 1634
+        },
+        {
+          "t": "de",
+          "f": 1641
+        },
+        {
+          "t": "entregarla,",
+          "f": 1644
+        }
+      ],
+      "texto": "Pero antes de entregarla,"
+    },
+    {
+      "inicio": 1659,
+      "fin": 1698,
+      "palabras": [
+        {
+          "t": "pasa",
+          "f": 1660
+        },
+        {
+          "t": "por",
+          "f": 1674
+        },
+        {
+          "t": "el",
+          "f": 1677
+        },
+        {
+          "t": "Verificador",
+          "f": 1681
+        },
+        {
+          "t": "de",
+          "f": 1697
+        }
+      ],
+      "texto": "pasa por el Verificador de"
+    },
+    {
+      "inicio": 1699,
+      "fin": 1742,
+      "palabras": [
+        {
+          "t": "Políticas",
+          "f": 1700
+        },
+        {
+          "t": "Corporativas.",
+          "f": 1713
+        }
+      ],
+      "texto": "Políticas Corporativas."
+    },
+    {
+      "inicio": 1772,
+      "fin": 1805,
+      "palabras": [
+        {
+          "t": "Este",
+          "f": 1773
+        },
+        {
+          "t": "servidor",
+          "f": 1779
+        },
+        {
+          "t": "confirma",
+          "f": 1790
+        },
+        {
+          "t": "que",
+          "f": 1800
+        },
+        {
+          "t": "la",
+          "f": 1803
+        }
+      ],
+      "texto": "Este servidor confirma que la"
+    },
+    {
+      "inicio": 1806,
+      "fin": 1838,
+      "palabras": [
+        {
+          "t": "respuesta",
+          "f": 1807
+        },
+        {
+          "t": "cumple",
+          "f": 1817
+        },
+        {
+          "t": "con",
+          "f": 1824
+        },
+        {
+          "t": "tu",
+          "f": 1827
+        },
+        {
+          "t": "marca.",
+          "f": 1831
+        }
+      ],
+      "texto": "respuesta cumple con tu marca."
+    },
+    {
+      "inicio": 1839,
+      "fin": 1895,
+      "palabras": [
+        {
+          "t": "Cero",
+          "f": 1840
+        },
+        {
+          "t": "alucinaciones.",
+          "f": 1863
+        }
+      ],
+      "texto": "Cero alucinaciones."
+    },
+    {
+      "inicio": 1918,
+      "fin": 1955,
+      "palabras": [
+        {
+          "t": "Finalmente,",
+          "f": 1919
+        },
+        {
+          "t": "la",
+          "f": 1942
+        },
+        {
+          "t": "respuesta",
+          "f": 1945
+        }
+      ],
+      "texto": "Finalmente, la respuesta"
+    },
+    {
+      "inicio": 1956,
+      "fin": 2008,
+      "palabras": [
+        {
+          "t": "validada",
+          "f": 1957
+        },
+        {
+          "t": "llega",
+          "f": 1972
+        },
+        {
+          "t": "al",
+          "f": 1979
+        },
+        {
+          "t": "usuario.",
+          "f": 1983
+        }
+      ],
+      "texto": "validada llega al usuario."
+    },
+    {
+      "inicio": 2009,
+      "fin": 2031,
+      "palabras": [
+        {
+          "t": "Una",
+          "f": 2010
+        },
+        {
+          "t": "experiencia",
+          "f": 2018
+        }
+      ],
+      "texto": "Una experiencia"
+    },
+    {
+      "inicio": 2032,
+      "fin": 2072,
+      "palabras": [
+        {
+          "t": "fluida",
+          "f": 2033
+        },
+        {
+          "t": "y",
+          "f": 2041
+        },
+        {
+          "t": "sin",
+          "f": 2044
+        },
+        {
+          "t": "esperas.",
+          "f": 2048
+        }
+      ],
+      "texto": "fluida y sin esperas."
+    },
+    {
+      "inicio": 2093,
+      "fin": 2131,
+      "palabras": [
+        {
+          "t": "Así",
+          "f": 2094
+        },
+        {
+          "t": "automatizas",
+          "f": 2101
+        },
+        {
+          "t": "el",
+          "f": 2119
+        },
+        {
+          "t": "ochenta",
+          "f": 2122
+        }
+      ],
+      "texto": "Así automatizas el ochenta"
+    },
+    {
+      "inicio": 2132,
+      "fin": 2159,
+      "palabras": [
+        {
+          "t": "por",
+          "f": 2133
+        },
+        {
+          "t": "ciento",
+          "f": 2137
+        },
+        {
+          "t": "de",
+          "f": 2144
+        },
+        {
+          "t": "consultas,",
+          "f": 2147
+        }
+      ],
+      "texto": "por ciento de consultas,"
+    },
+    {
+      "inicio": 2160,
+      "fin": 2206,
+      "palabras": [
+        {
+          "t": "protegiendo",
+          "f": 2161
+        },
+        {
+          "t": "datos",
+          "f": 2183
+        },
+        {
+          "t": "y",
+          "f": 2191
+        },
+        {
+          "t": "hundiendo",
+          "f": 2197
+        }
+      ],
+      "texto": "protegiendo datos y hundiendo"
+    },
+    {
+      "inicio": 2207,
+      "fin": 2245,
+      "palabras": [
+        {
+          "t": "tu",
+          "f": 2208
+        },
+        {
+          "t": "coste",
+          "f": 2211
+        },
+        {
+          "t": "operativo.",
+          "f": 2219
+        }
+      ],
+      "texto": "tu coste operativo."
+    }
+  ]
+}

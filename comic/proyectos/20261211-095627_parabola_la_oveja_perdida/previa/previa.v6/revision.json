@@ -1,0 +1,60 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 6,
+      "problema": "Las ovejas apenas se ven en la parte inferior, no se entiende la accion de contar al entrar al redil.",
+      "cambio": "Abrir el plano para mostrar claramente al pastor contando las ovejas que pasan frente a el."
+    },
+    {
+      "id": 2,
+      "nota": 5,
+      "problema": "No se percibe como plano subjetivo y los personajes estan estaticos, sin comer ni murmurar claramente.",
+      "cambio": "Bajar la camara a la altura de los ojos. Mostrar a un personaje comiendo y al fariseo susurrando al oido de otro."
+    },
+    {
+      "id": 3,
+      "nota": 0,
+      "problema": "El plano esta completamente desenfocado, es inutilizable.",
+      "cambio": "Enfocar nitidamente el rostro del pastor en primer plano con expresion de preocupacion."
+    },
+    {
+      "id": 4,
+      "nota": 7,
+      "problema": "Se ve al pastor buscando, pero falta mostrar a la oveja perdida temblando como pide el guion.",
+      "cambio": "Incluir a la oveja encogida en un rincon oscuro del pedregal mientras el pastor se acerca."
+    },
+    {
+      "id": 5,
+      "nota": 6,
+      "problema": "La oveja parece flotar detras de la cabeza del pastor, no esta apoyada en sus hombros.",
+      "cambio": "Colocar la pieza de la oveja cruzada sobre los hombros del pastor, sujetandola por las patas."
+    },
+    {
+      "id": 6,
+      "nota": 8,
+      "problema": "La escena cumple, pero la actitud de los vecinos es muy rigida para una celebracion.",
+      "cambio": "Levantar los brazos de los vecinos LEGO para simular alegria y festejo."
+    },
+    {
+      "id": 7,
+      "nota": 7,
+      "problema": "El cuadro de texto con la cita biblica es demasiado grande y oscuro, restando protagonismo a la imagen.",
+      "cambio": "Hacer el fondo del texto mas transparente y colocarlo en el tercio inferior."
+    },
+    {
+      "id": 8,
+      "nota": 6,
+      "problema": "El cartel superior tapa mucho espacio y la oveja sigue mal posicionada en los hombros.",
+      "cambio": "Reducir el cartel superior y asegurar que la oveja descanse correctamente sobre los hombros del pastor."
+    }
+  ],
+  "gancho": 7,
+  "global": "La iluminacion es buena en general, destacando las escenas nocturnas y de atardecer. Sin embargo, hay errores graves de enfoque y de colocacion de props (la oveja en los hombros). El formato vertical exige cuidar mas los margenes para que los textos no ahoguen la imagen.",
+  "cambios": [
+    "Corregir el enfoque en los primeros planos.",
+    "Asegurar que la oveja se apoye fisicamente en los hombros del pastor y no flote.",
+    "Rediseñar las cajas de texto para que sean menos invasivas.",
+    "Dar mas dinamismo a las poses de los personajes secundarios."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "n": 3,
+  "tipo": "conjunto",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "media",
+  "contra_hombro": "fariseo_principal",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "escalinata"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        550,
+        320,
+        650
+      ],
+      "cara_mitad": [
+        200,
+        430,
+        320,
+        510
+      ],
+      "cara_final": [
+        200,
+        380,
+        320,
+        460
+      ],
+      "cuerpo_visible": "rodillas",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "alegre",
+      "acciones": [
+        {
+          "accion": "caminar",
+          "inicio": 0.0,
+          "fin": 1.0,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "volverse",
+          "inicio": 0.5,
+          "fin": 1.5,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "reir",
+          "inicio": 1.4,
+          "fin": 1.63,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 1,
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 2,
+      "quien": "multitud",
+      "emocion": "alegre"
+    }
+  ],
+  "descripcion": "Jesús camina entre la multitud dándole la espalda a la cámara. Alguien le llama 'Rabí' desde el primer término desenfocado, y él se detiene y se gira hacia la izquierda para mirar, sonriendo levemente mientras se escuchan risas.",
+  "_reparto": "a4933387ba79"
+}

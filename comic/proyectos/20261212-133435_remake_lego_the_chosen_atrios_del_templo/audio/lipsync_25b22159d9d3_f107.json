@@ -1,0 +1,293 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_25b22159d9d3.wav",
+  "huella": "9d0d9fcb2dfb7b96f046a502a5724db3b08a4b9d",
+  "duracion": 1.51
+ },
+ "texto": "¿qué no te cansas?",
+ "transcripcion": "qué no te cansas",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "qué",
+   "t0": 0.16,
+   "t1": 0.27,
+   "origen": "vosk"
+  },
+  {
+   "texto": "no",
+   "t0": 0.277,
+   "t1": 0.36,
+   "origen": "vosk"
+  },
+  {
+   "texto": "te",
+   "t0": 0.362,
+   "t1": 0.48,
+   "origen": "vosk"
+  },
+  {
+   "texto": "cansas",
+   "t0": 0.48,
+   "t1": 0.98,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.16,
+   "t1": 0.2013,
+   "palabra": 0
+  },
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.2013,
+   "t1": 0.27,
+   "palabra": 0
+  },
+  {
+   "f": "n",
+   "v": "L",
+   "t0": 0.277,
+   "t1": 0.3097,
+   "palabra": 1
+  },
+  {
+   "f": "o",
+   "v": "O",
+   "t0": 0.3097,
+   "t1": 0.36,
+   "palabra": 1
+  },
+  {
+   "f": "t",
+   "v": "L",
+   "t0": 0.362,
+   "t1": 0.4062,
+   "palabra": 2
+  },
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.4062,
+   "t1": 0.48,
+   "palabra": 2
+  },
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.48,
+   "t1": 0.5406,
+   "palabra": 3
+  },
+  {
+   "f": "a",
+   "v": "A",
+   "t0": 0.5406,
+   "t1": 0.6416,
+   "palabra": 3
+  },
+  {
+   "f": "n",
+   "v": "L",
+   "t0": 0.6416,
+   "t1": 0.7073,
+   "palabra": 3
+  },
+  {
+   "f": "s",
+   "v": "C",
+   "t0": 0.7073,
+   "t1": 0.7931,
+   "palabra": 3
+  },
+  {
+   "f": "a",
+   "v": "A",
+   "t0": 0.7931,
+   "t1": 0.8941,
+   "palabra": 3
+  },
+  {
+   "f": "s",
+   "v": "C",
+   "t0": 0.8941,
+   "t1": 0.98,
+   "palabra": 3
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.16,
+   "reposo"
+  ],
+  [
+   0.16,
+   0.2013,
+   "C"
+  ],
+  [
+   0.2013,
+   0.2735,
+   "E"
+  ],
+  [
+   0.2735,
+   0.3097,
+   "L"
+  ],
+  [
+   0.3097,
+   0.361,
+   "O"
+  ],
+  [
+   0.361,
+   0.4062,
+   "L"
+  ],
+  [
+   0.4062,
+   0.48,
+   "E"
+  ],
+  [
+   0.48,
+   0.5406,
+   "C"
+  ],
+  [
+   0.5406,
+   0.6416,
+   "A"
+  ],
+  [
+   0.6416,
+   0.7073,
+   "L"
+  ],
+  [
+   0.7073,
+   0.7931,
+   "C"
+  ],
+  [
+   0.7931,
+   0.8941,
+   "A"
+  ],
+  [
+   0.8941,
+   0.98,
+   "C"
+  ],
+  [
+   0.98,
+   1.51,
+   "reposo"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   107,
+   "reposo"
+  ],
+  [
+   109,
+   "reposo"
+  ],
+  [
+   111,
+   "E"
+  ],
+  [
+   113,
+   "O"
+  ],
+  [
+   115,
+   "E"
+  ],
+  [
+   117,
+   "C"
+  ],
+  [
+   119,
+   "A"
+  ],
+  [
+   121,
+   "L"
+  ],
+  [
+   123,
+   "C"
+  ],
+  [
+   125,
+   "A"
+  ],
+  [
+   127,
+   "C"
+  ],
+  [
+   129,
+   "reposo"
+  ],
+  [
+   131,
+   "reposo"
+  ],
+  [
+   133,
+   "reposo"
+  ],
+  [
+   135,
+   "reposo"
+  ],
+  [
+   137,
+   "reposo"
+  ],
+  [
+   139,
+   "reposo"
+  ],
+  [
+   141,
+   "reposo"
+  ],
+  [
+   143,
+   "reposo"
+  ],
+  [
+   145,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 107,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

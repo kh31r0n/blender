@@ -1,0 +1,186 @@
+{
+  "n": 35,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "marcada",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        580,
+        450,
+        700
+      ],
+      "cara_mitad": [
+        30,
+        400,
+        400,
+        700
+      ],
+      "cara_final": [
+        230,
+        300,
+        400,
+        450
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 1.73,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "girar",
+          "inicio": 1.73,
+          "fin": 3.0,
+          "hacia": "derecha"
+        },
+        {
+          "accion": "caminar",
+          "inicio": 3.0,
+          "fin": 6.43,
+          "hacia": "derecha"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        500,
+        800,
+        750,
+        950
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "perfil_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "girar",
+          "inicio": 1.5,
+          "fin": 3.0,
+          "hacia": "derecha"
+        },
+        {
+          "accion": "caminar",
+          "inicio": 3.0,
+          "fin": 6.43,
+          "hacia": "derecha"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": false,
+      "cara_inicio": [
+        450,
+        200,
+        650,
+        320
+      ],
+      "cara_mitad": [
+        10,
+        50,
+        250,
+        220
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 6.43,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        250,
+        700,
+        450,
+        800
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 4.0,
+          "fin": 6.43,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        100,
+        880,
+        350,
+        990
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "mirar",
+          "inicio": 4.0,
+          "fin": 6.43,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 106,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 107,
+      "quien": "multitud",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "El fariseo principal termina de reprender a Jesús, se da la vuelta indignado y se marcha abriéndose paso. La cámara lo sigue con un paneo hacia la derecha, mostrando a la multitud que observa cómo los fariseos se alejan.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "etapa": "guion",
+    "fecha": "2026-11-12T17:22:17",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 109.5,
+      "tokens_entrada": 8750,
+      "tokens_salida": 10476,
+      "tokens_razonamiento": 3550
+    },
+    "avisos": [
+      "separo las peanas 0.50 m en Y (pasillo y=-0.30) para que mang_mision_cerebro mida 1 m: mang_cerebro_herramientas 0.50, mang_mision_cerebro 1.00",
+      "separo las peanas 0.50 m en Y (pasillo y=0.40) para que mang_cerebro_herramientas mida 1 m: mang_cerebro_herramientas 1.00, mang_mision_cerebro 1.00",
+      "cintas a z=0.052: mang_mision_cerebro, mang_cerebro_herramientas, mang_cerebro_control"
+    ]
+  },
+  {
+    "etapa": "detalles",
+    "fecha": "2026-11-12T17:34:55",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 50.2,
+      "tokens_entrada": 4254,
+      "tokens_salida": 2107,
+      "tokens_razonamiento": 4389
+    },
+    "avisos": [],
+    "adornos": 23
+  },
+  {
+    "etapa": "paneles",
+    "fecha": "2026-11-13T07:50:45",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 43.8,
+      "tokens_entrada": 5117,
+      "tokens_salida": 1724,
+      "tokens_razonamiento": 3433
+    },
+    "avisos": [
+      "escena 14: visual barras no valido (cifra que no esta en el guion o faltan campos): por reglas"
+    ],
+    "paneles": 13
+  },
+  {
+    "etapa": "revision",
+    "fecha": "2026-11-13T08:03:36",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 108.0,
+      "tokens_entrada": 31438,
+      "tokens_salida": 9408,
+      "tokens_razonamiento": 3800
+    },
+    "iteracion": 1,
+    "problemas": [
+      "Las posiciones en el eje Y de los componentes principales (-1.001 y 0.901) están demasiado separadas, lo que hace que la maqueta sea muy alargada y no encaje bien en el formato vertical 9:16.",
+      "Las mangueras tienen caminos muy largos debido a la separación excesiva de los componentes."
+    ],
+    "puntuacion": 8
+  },
+  {
+    "etapa": "paneles",
+    "fecha": "2026-11-13T08:04:32",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 50.9,
+      "tokens_entrada": 5117,
+      "tokens_salida": 1762,
+      "tokens_razonamiento": 4257
+    },
+    "avisos": [
+      "escena 12: visual contador no valido (cifra que no esta en el guion o faltan campos): por reglas",
+      "escena 14: visual barras no valido (cifra que no esta en el guion o faltan campos): por reglas"
+    ],
+    "paneles": 13
+  },
+  {
+    "etapa": "revision",
+    "fecha": "2026-11-13T08:08:52",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 102.7,
+      "tokens_entrada": 31347,
+      "tokens_salida": 9374,
+      "tokens_razonamiento": 2919
+    },
+    "iteracion": 2,
+    "problemas": [
+      "La maqueta es demasiado alargada en el eje Y (desde -1.25 hasta 1.05), lo que hace que se salga de los límites recomendados para el formato vertical 9:16 y se vea muy pequeña en los planos generales.",
+      "Se deben compactar las posiciones Y de las peanas y ajustar los caminos de las mangueras para que la maqueta quepa entre y=-0.85 y y=0.85."
+    ],
+    "puntuacion": 8
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-11-24T08:37:03",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 30.7,
+      "tokens_entrada": 1638,
+      "tokens_salida": 240,
+      "tokens_razonamiento": 2441
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-11-24T09:07:24",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 29.6,
+      "tokens_entrada": 1638,
+      "tokens_salida": 126,
+      "tokens_razonamiento": 2322
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura_ranking",
+    "fecha": "2026-11-24T09:09:05",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 35.4,
+      "tokens_entrada": 3641,
+      "tokens_salida": 245,
+      "tokens_razonamiento": 1559
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-24T09:30:24",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 44.5,
+      "tokens_entrada": 12327,
+      "tokens_salida": 1005,
+      "tokens_razonamiento": 3277
+    },
+    "avisos": [
+      "cifra '4' que no esta en el guion, en: Evite que su agente de IA consuma su presupuesto. Descubra los 4 pilares de segu"
+    ]
+  }
+]

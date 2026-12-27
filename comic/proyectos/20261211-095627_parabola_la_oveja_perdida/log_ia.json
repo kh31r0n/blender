@@ -1,0 +1,62 @@
+[
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T18:58:29",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 46.4,
+      "tokens_entrada": 2017,
+      "tokens_salida": 687,
+      "tokens_razonamiento": 2870
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T19:04:40",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 45.9,
+      "tokens_entrada": 2017,
+      "tokens_salida": 1080,
+      "tokens_razonamiento": 2353
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T19:09:45",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 39.5,
+      "tokens_entrada": 2017,
+      "tokens_salida": 801,
+      "tokens_razonamiento": 2463
+    }
+  },
+  {
+    "etapa": "previa",
+    "fecha": "2026-12-11T19:15:21",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 41.3,
+      "tokens_entrada": 2017,
+      "tokens_salida": 860,
+      "tokens_razonamiento": 2313
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-12-11T19:21:39",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 39.8,
+      "tokens_entrada": 2842,
+      "tokens_salida": 480,
+      "tokens_razonamiento": 3170
+    }
+  }
+]

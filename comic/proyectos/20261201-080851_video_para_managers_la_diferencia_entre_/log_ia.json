@@ -1,0 +1,101 @@
+[
+  {
+    "etapa": "guion",
+    "fecha": "2026-12-01T08:12:42",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 231.5,
+      "tokens_entrada": 9398,
+      "tokens_salida": 10324,
+      "tokens_razonamiento": 17288
+    },
+    "avisos": [
+      "separo las peanas 0.76 m en Y (pasillo y=-0.26) para que mang_ag_mcp_jira mida 1 m: mang_ag_mcp_edr 1.00, mang_ag_mcp_jira 1.00, mang_ag_mcp_siem 1.03, mang_alerta_agente 0.27, mang_jira_ticket 1.91, mang_mcp_api_edr 0.25, mang_mcp_api_jira 0.50, mang_mcp_api_siem 0.34",
+      "separo las peanas 0.78 m en Y (pasillo y=0.61) para que mang_mcp_api_edr mida 1 m: mang_ag_mcp_edr 1.00, mang_ag_mcp_jira 1.00, mang_ag_mcp_siem 1.03, mang_alerta_agente 0.27, mang_jira_ticket 2.68, mang_mcp_api_edr 1.00, mang_mcp_api_jira 1.09, mang_mcp_api_siem 1.03",
+      "manguera mang_alerta_agente: mide 0.27 m y no hay pasillo libre que cruce para alargarla a 1 m",
+      "cintas a z=0.052: mang_ag_mcp_siem, mang_ag_mcp_edr, mang_ag_mcp_jira, mang_mcp_api_siem, mang_mcp_api_edr, mang_mcp_api_jira, mang_alerta_agente, mang_jira_ticket"
+    ]
+  },
+  {
+    "etapa": "detalles",
+    "fecha": "2026-12-01T08:15:14",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 83.4,
+      "tokens_entrada": 5108,
+      "tokens_salida": 2423,
+      "tokens_razonamiento": 6680
+    },
+    "avisos": [],
+    "adornos": 26
+  },
+  {
+    "etapa": "paneles",
+    "fecha": "2026-12-01T08:19:34",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 63.7,
+      "tokens_entrada": 5208,
+      "tokens_salida": 1428,
+      "tokens_razonamiento": 5191
+    },
+    "avisos": [],
+    "paneles": 11
+  },
+  {
+    "etapa": "revision",
+    "fecha": "2026-12-01T08:25:22",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 80.2,
+      "tokens_entrada": 33666,
+      "tokens_salida": 28,
+      "tokens_razonamiento": 6040
+    },
+    "iteracion": 1,
+    "problemas": [],
+    "puntuacion": 10
+  },
+  {
+    "etapa": "miniatura",
+    "fecha": "2026-12-02T04:54:06",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 18.7,
+      "tokens_entrada": 1576,
+      "tokens_salida": 120,
+      "tokens_razonamiento": 1651
+    },
+    "avisos": []
+  },
+  {
+    "etapa": "miniatura_ranking",
+    "fecha": "2026-12-02T04:55:46",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 30.8,
+      "tokens_entrada": 3647,
+      "tokens_salida": 269,
+      "tokens_razonamiento": 2480
+    }
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-12-02T04:56:33",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 40.0,
+      "tokens_entrada": 12320,
+      "tokens_salida": 1067,
+      "tokens_razonamiento": 2072
+    },
+    "avisos": []
+  }
+]

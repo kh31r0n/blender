@@ -1,0 +1,219 @@
+{
+  "titulo": "Portal del Tunal a Sopó",
+  "escenas": [
+    {
+      "tipo": "panorama",
+      "camara": "general",
+      "desde_km": 0,
+      "hasta_km": 0,
+      "tarjeta": {
+        "nombre": "Sopó",
+        "dato": "Desde Portal del Tunal"
+      },
+      "hito": null,
+      "vehiculo": null,
+      "lineas": [],
+      "inicio": 1,
+      "fin": 74
+    },
+    {
+      "tipo": "parada",
+      "camara": "parada",
+      "desde_km": 0.0,
+      "hasta_km": 0.0,
+      "tarjeta": {
+        "nombre": "Portal del Tunal",
+        "dato": "TransMilenio B13"
+      },
+      "hito": 0,
+      "vehiculo": "articulado",
+      "lineas": [],
+      "inicio": 75,
+      "fin": 148
+    },
+    {
+      "tipo": "tramo",
+      "camara": "seguimiento",
+      "desde_km": 0.0,
+      "hasta_km": 7.4423351413063195,
+      "tarjeta": {
+        "nombre": "TransMilenio B13",
+        "dato": "Hacia Calle 127"
+      },
+      "hito": null,
+      "vehiculo": "articulado",
+      "lineas": [],
+      "inicio": 149,
+      "fin": 241
+    },
+    {
+      "tipo": "tramo",
+      "camara": "aereo",
+      "desde_km": 7.4423351413063195,
+      "hasta_km": 21.26381468944663,
+      "tarjeta": {
+        "nombre": "Calle 127",
+        "dato": "En camino"
+      },
+      "hito": null,
+      "vehiculo": "articulado",
+      "lineas": [],
+      "inicio": 242,
+      "fin": 379
+    },
+    {
+      "tipo": "parada",
+      "camara": "parada",
+      "desde_km": 21.26381468944663,
+      "hasta_km": 21.26381468944663,
+      "tarjeta": {
+        "nombre": "Calle 127",
+        "dato": "TransMilenio B18"
+      },
+      "hito": 1,
+      "vehiculo": "articulado",
+      "lineas": [],
+      "inicio": 380,
+      "fin": 453
+    },
+    {
+      "tipo": "tramo",
+      "camara": "seguimiento",
+      "desde_km": 21.26381468944663,
+      "hasta_km": 28.606353549914726,
+      "tarjeta": {
+        "nombre": "Terminal",
+        "dato": "Próxima parada"
+      },
+      "hito": null,
+      "vehiculo": "articulado",
+      "lineas": [],
+      "inicio": 454,
+      "fin": 533
+    },
+    {
+      "tipo": "tramo",
+      "camara": "aereo",
+      "desde_km": 28.606353549914726,
+      "hasta_km": 28.793775651128016,
+      "tarjeta": {
+        "nombre": "Terminal del Norte",
+        "dato": "Conexión a pie"
+      },
+      "hito": 2,
+      "vehiculo": "peaton",
+      "lineas": [],
+      "inicio": 534,
+      "fin": 582
+    },
+    {
+      "tipo": "parada",
+      "camara": "parada",
+      "desde_km": 28.793775651128016,
+      "hasta_km": 28.793775651128016,
+      "tarjeta": {
+        "nombre": "Terminal del Norte",
+        "dato": "Bus intermunicipal a Sopó"
+      },
+      "hito": 3,
+      "vehiculo": "bus",
+      "lineas": [],
+      "inicio": 583,
+      "fin": 656
+    },
+    {
+      "tipo": "tramo",
+      "camara": "seguimiento",
+      "desde_km": 28.793775651128016,
+      "hasta_km": 37.51189065112801,
+      "tarjeta": {
+        "nombre": "Bus intermunicipal a Sopó",
+        "dato": "Hacia Briceño"
+      },
+      "hito": null,
+      "vehiculo": "bus",
+      "lineas": [],
+      "inicio": 657,
+      "fin": 764
+    },
+    {
+      "tipo": "tramo",
+      "camara": "aereo",
+      "desde_km": 37.51189065112801,
+      "hasta_km": 53.702675651128004,
+      "tarjeta": {
+        "nombre": "Briceño",
+        "dato": "En camino"
+      },
+      "hito": null,
+      "vehiculo": "bus",
+      "lineas": [],
+      "inicio": 765,
+      "fin": 926
+    },
+    {
+      "tipo": "parada",
+      "camara": "parada",
+      "desde_km": 53.702675651128004,
+      "hasta_km": 53.702675651128004,
+      "tarjeta": {
+        "nombre": "Briceño",
+        "dato": "Bus intermunicipal a Sopó"
+      },
+      "hito": 4,
+      "vehiculo": "bus",
+      "lineas": [],
+      "inicio": 927,
+      "fin": 1001
+    },
+    {
+      "tipo": "tramo",
+      "camara": "seguimiento",
+      "desde_km": 53.702675651128004,
+      "hasta_km": 59.347575651128,
+      "tarjeta": {
+        "nombre": "Sopó",
+        "dato": "Próxima parada"
+      },
+      "hito": null,
+      "vehiculo": "bus",
+      "lineas": [],
+      "inicio": 1002,
+      "fin": 1075
+    },
+    {
+      "tipo": "parada",
+      "camara": "parada",
+      "desde_km": 59.347575651128,
+      "hasta_km": 59.347575651128,
+      "tarjeta": {
+        "nombre": "Sopó",
+        "dato": "km 59 · Llegada"
+      },
+      "hito": 5,
+      "vehiculo": "bus",
+      "lineas": [],
+      "inicio": 1076,
+      "fin": 1149
+    },
+    {
+      "tipo": "cierre",
+      "camara": "parada",
+      "desde_km": 59.347575651128,
+      "hasta_km": 59.347575651128,
+      "tarjeta": {
+        "nombre": "Parapente Paraíso",
+        "dato": "Sopó"
+      },
+      "hito": 6,
+      "vehiculo": null,
+      "lineas": [],
+      "inicio": 1150,
+      "fin": 1248
+    }
+  ],
+  "paradas": [],
+  "fps": 24,
+  "duracion": 52.0,
+  "ejemplo": true
+}

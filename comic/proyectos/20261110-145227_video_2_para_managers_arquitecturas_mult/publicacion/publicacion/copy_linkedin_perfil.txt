@@ -1,0 +1,12 @@
+He visto cómo revisar contratos de 240.000 € con un solo modelo de IA genera cuellos de botella.
+
+Muchos directivos confían en un único modelo gigante para auditar 45 páginas de golpe.
+El problema es que a veces se tragan penalizaciones y el coste sube a 1,80 € por revisión.
+Con el equipo de @Vervux implementamos Arquitecturas Multi-Agente para resolver esto.
+Separamos la tarea en 3 bloques: financiero, legal y operaciones.
+Al trabajar en paralelo, el coste se hunde a 0,18 € y el tiempo a 12 segundos.
+Es un ahorro del 90 % que cambia por completo la operativa del equipo.
+
+¿Confiarías la revisión de un contrato crítico a un solo modelo o prefieres especialistas?
+
+#IA #Management #Eficiencia #Operaciones

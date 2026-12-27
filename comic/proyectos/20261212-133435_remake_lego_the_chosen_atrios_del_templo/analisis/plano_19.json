@@ -1,0 +1,210 @@
+{
+  "n": 19,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "en_mano",
+  "intensidad": "leve",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "escalinata",
+    "antorchas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        250,
+        450,
+        320,
+        490
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "entero",
+      "orientacion": "frente",
+      "mira": "multitud",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.03,
+          "fin": 1.17,
+          "hacia": "multitud"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        190,
+        230,
+        330,
+        310
+      ],
+      "cara_final": [
+        220,
+        220,
+        360,
+        300
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.87,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 1.87,
+          "fin": 2.73,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        220,
+        730,
+        370,
+        810
+      ],
+      "cara_final": [
+        260,
+        730,
+        400,
+        810
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.73,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        300,
+        590,
+        430,
+        660
+      ],
+      "cara_final": [
+        340,
+        580,
+        470,
+        650
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.73,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        350,
+        0,
+        500,
+        80
+      ],
+      "cara_final": [
+        400,
+        0,
+        550,
+        90
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.73,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": false,
+      "cara_inicio": [],
+      "cara_mitad": [
+        250,
+        320,
+        350,
+        380
+      ],
+      "cara_final": [
+        300,
+        310,
+        400,
+        370
+      ],
+      "cuerpo_visible": "cabeza",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 2.73,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 56,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 57,
+      "quien": "fariseo_principal",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El clip contiene un corte: comienza con un plano general de Jesús hablando a la multitud desde las escaleras, y luego corta a un plano medio de los fariseos entre la multitud. El fariseo principal se queja en voz alta mientras los demás observan a Jesús.",
+  "_reparto": "a4933387ba79"
+}

@@ -1,0 +1,82 @@
+{
+  "segmentos": [
+    {
+      "inicio": 0.0,
+      "fin": 6.0,
+      "texto": "¿Qué pasa cuando le pides a un único modelo de IA gigante que revise de golpe un contrato de 240.000 euros?"
+    },
+    {
+      "inicio": 6.0,
+      "fin": 13.0,
+      "texto": "Que tarda 45 segundos, te cuesta 1,80 € por expediente y entre 45 páginas se traga una penalización oculta."
+    },
+    {
+      "inicio": 13.0,
+      "fin": 18.0,
+      "texto": "La solución de las corporaciones es una arquitectura multiagente. Empezamos con un agente orquestador."
+    },
+    {
+      "inicio": 18.0,
+      "fin": 24.0,
+      "texto": "En lugar de un prompt gigante, el orquestador divide las 45 páginas en tres bloques manejables de 15 páginas."
+    },
+    {
+      "inicio": 24.0,
+      "fin": 31.0,
+      "texto": "Y los reparte. El agente financiero cruza el presupuesto con tus tarifas usando un modelo ligero de 6 céntimos."
+    },
+    {
+      "inicio": 31.0,
+      "fin": 35.0,
+      "texto": "El agente legal analiza en paralelo solo las cláusulas y la letra pequeña."
+    },
+    {
+      "inicio": 35.0,
+      "fin": 39.0,
+      "texto": "Y el agente de operaciones verifica el stock y los plazos de entrega."
+    },
+    {
+      "inicio": 39.0,
+      "fin": 45.0,
+      "texto": "Al trabajar a la vez, el tiempo total de revisión cae en picado, de 45 segundos a solo 12."
+    },
+    {
+      "inicio": 45.0,
+      "fin": 50.0,
+      "texto": "Finanzas y operaciones aprueban, pero legal detecta una cláusula abusiva del 15%."
+    },
+    {
+      "inicio": 50.0,
+      "fin": 56.0,
+      "texto": "Aquí está la magia. Corriges ese anexo y solo el agente legal vuelve a procesar. No pagas todo de nuevo."
+    },
+    {
+      "inicio": 56.0,
+      "fin": 61.0,
+      "texto": "Una vez aprobados los tres bloques, un agente auditor consolida el dictamen final."
+    },
+    {
+      "inicio": 61.0,
+      "fin": 65.0,
+      "texto": "Y entrega el contrato validado en tu consola ejecutiva, listo para la firma."
+    },
+    {
+      "inicio": 65.0,
+      "fin": 70.0,
+      "texto": "Pasas de esperar casi un minuto por contrato a tenerlo en 12 segundos."
+    },
+    {
+      "inicio": 70.0,
+      "fin": 76.0,
+      "texto": "Y hundes el coste a 18 céntimos, un 90% de ahorro con control total."
+    }
+  ],
+  "meta": {
+    "modelo": "gemini-3.1-pro-preview",
+    "fin": "STOP",
+    "segundos": 11.3,
+    "tokens_entrada": 2832,
+    "tokens_salida": 810,
+    "tokens_razonamiento": null
+  }
+}

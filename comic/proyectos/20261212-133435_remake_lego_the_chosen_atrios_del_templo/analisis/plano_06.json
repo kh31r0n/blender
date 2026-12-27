@@ -1,0 +1,108 @@
+{
+  "n": 6,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "fariseo_principal",
+  "multitud": "densa",
+  "fondo": [
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        350,
+        650,
+        550
+      ],
+      "cara_mitad": [
+        180,
+        330,
+        630,
+        530
+      ],
+      "cara_final": [
+        200,
+        260,
+        650,
+        460
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "fariseo_principal",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 0.97,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.97,
+          "fin": 11.07,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "girar",
+          "inicio": 11.07,
+          "fin": 12.21,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 12.21,
+          "fin": 12.266,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 11,
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 12,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 13,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 14,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 15,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 16,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 17,
+      "quien": "jesus",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Jesús escucha el final de la pregunta del fariseo y le responde con calma y autoridad, recitando el primer mandamiento. Al terminar la frase, gira la cabeza hacia su derecha para continuar hablando a la multitud.",
+  "_reparto": "a4933387ba79"
+}

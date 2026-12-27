@@ -1,0 +1,54 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 7,
+      "problema": "La expresión del pastor es neutra, no de preocupación como pide el guion. El báculo está cortado por arriba.",
+      "cambio": "Cambiar la expresión facial a una de preocupación (cejas fruncidas). Abrir ligeramente el encuadre para que no se corte el báculo y poner la mano en la frente haciendo visera."
+    },
+    {
+      "id": 2,
+      "nota": 3,
+      "problema": "No es un plano subjetivo (POV). El recaudador sostiene una taza gigante que parece moderna/anacrónica. La mesa es un bloque irreal.",
+      "cambio": "Cambiar la cámara a la perspectiva de Jesús (quizás mostrando sus manos sobre la mesa). Usar una mesa baja de estilo siglo I, cambiar la taza por una copa o cuenco proporcionado y hacer más visible el murmullo del fariseo."
+    },
+    {
+      "id": 3,
+      "nota": 5,
+      "problema": "Las ovejas parecen masas blancas sin forma, no piezas de LEGO. No se ve el redil y la acción de contar es ambigua.",
+      "cambio": "Sustituir las masas blancas por figuras de ovejas LEGO reales. Añadir una valla o muro que simule el redil y cambiar la pose del brazo para que parezca que está señalando/contando una a una."
+    },
+    {
+      "id": 4,
+      "nota": 6,
+      "problema": "La pose es muy estática; no transmite la acción de caminar por un terreno difícil ni la urgencia de la búsqueda.",
+      "cambio": "Articular las piernas para simular un paso sobre las rocas. Inclinar el torso ligeramente hacia adelante para dar sensación de búsqueda activa."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La acción principal se lee bien, pero el entorno es plano, no se percibe que la haya rescatado de una grieta.",
+      "cambio": "Modificar el decorado añadiendo un desnivel o rocas más altas detrás para dar a entender que acaba de subirla de un lugar peligroso."
+    },
+    {
+      "id": 6,
+      "nota": 5,
+      "problema": "No hay sensación de 'gran banquete', solo tres figuras de pie. El texto de la cita bíblica es demasiado pequeño para leerse en móvil.",
+      "cambio": "Añadir una mesa festiva con comida y bebida para justificar el banquete. Aumentar significativamente el tamaño de la fuente del texto de Lucas 15:7."
+    },
+    {
+      "id": 7,
+      "nota": 6,
+      "problema": "Al ser exactamente el mismo fotograma que el 1, la expresión de preocupación choca con el mensaje reconfortante 'Así de valioso eres tú'.",
+      "cambio": "Mantener el encuadre, pero cambiar la cabeza del pastor para que mire directamente a cámara con una expresión cálida y sonriente, conectando con el espectador."
+    }
+  ],
+  "gancho": 7,
+  "global": "La iluminación y la calidad del render son muy buenas, pero la narrativa falla en la ejecución de las poses y los encuadres específicos. Faltan elementos de atrezzo cruciales (ovejas reales, mesa de banquete) y el plano subjetivo de la escena 2 fue ignorado por completo.",
+  "cambios": [
+    "Rehacer la escena 2 para que sea un verdadero plano subjetivo (POV) con atrezzo históricamente correcto.",
+    "Sustituir los elementos amorfos por piezas de LEGO reconocibles (ovejas).",
+    "Mejorar el 'acting' de las minifiguras: articular piernas para caminar y usar expresiones faciales que coincidan con la emoción de cada escena.",
+    "Asegurar que los textos secundarios (como citas bíblicas) tengan un tamaño legible para formato vertical en móviles."
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "descripcion": "Vídeo 7 para Managers: Cómo funciona RAG en el mundo real, caso Company Brain (RAG local con presupuesto aprobado antes de gastar y citas verificadas por código). Explica a un directivo por qué un RAG de juguete que sube miles de documentos a ciegas da facturas sorpresa, citas inventadas y pérdida de control de datos, y cómo Company Brain lo evita: 1) todo corre en la máquina local (127.0.0.1); 2) la extracción, la huella SHA-256 y el troceado son gratis (un documento repetido cuesta 0 € reimportarlo); 3) una compuerta de aprobación con presupuesto previo: el manager ve el rango de coste y apaga etapas (corrección LLM, embeddings, extracción semántica) y nada se paga hasta que pulsa aprobar; 4) tres bases de datos locales, Qdrant (búsqueda por significado con suelo de similitud que declara 'fuera de corpus'), Memgraph (grafo de conceptos y afirmaciones: qué documentos comparten un concepto y si afirman, rechazan o citan) y Postgres con Temporal (catálogo, coste real y flujos durables que no cobran dos veces si hay un corte); 5) el modelo propone y el código verifica: cada cita se comprueba contra los pasajes recuperados, las inventadas se descartan y si no hay respaldo responde 'evidencia insuficiente'. Datos reales de la medición del proyecto: corregir un libro con LLM se lleva el 65 % del coste frente al 6 % de los embeddings; extraer semántica de un lote de 37 documentos costó 19,75 dólares. Diseña una maqueta compacta para formato VERTICAL 9:16 (todas las peanas dentro de x entre -0.75 y 0.75 e y entre -0.75 y 0.75, flujo en anillo o zigzag sin cruces): 1) Documentos de la empresa (peana x=-0.55, y=-0.55, icono 'documento'), 2) Extracción gratuita con huella y troceado (peana x=0.55, y=-0.55), 3) Compuerta de aprobación roja con la consola del manager (peana x=0.55, y=0.0) con interruptores por etapa y coste, 4) Bases de datos locales Qdrant, Memgraph y Postgres (peana central x=0.0, y=0.0, piezas separadas en X), 5) Generador LLM con aduana de verificación de citas (peana x=-0.55, y=0.55) y 6) Respuesta auditable con citas (peana x=0.55, y=0.55, pantalla 'panel' fija sin bisagra con icono 'aprobado'). Cierra con comparativa: presupuesto aprobado antes de gastar frente a factura sorpresa, y citas verificadas frente a citas inventadas. REGLA CRÍTICA DE GEOMETRÍA: NUNCA pongas bisagra ni movimiento 'abrir' o 'cerrar' en piezas de forma 'panel'. Si dos piezas comparten peana, sepáralas en el eje X. No pongas datos sobre carcasas en rayos_x.",
+  "creado": "20261130-064816",
+  "parametros": {
+    "estilo": "tecnico",
+    "tema": "cobalto",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 100.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "caso": "auto",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea"
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "detalles": "adornos.json",
+    "objetos": "01_objetos.v2.blend",
+    "rig": "02_rig.v2.blend",
+    "audio": "tiempos.json",
+    "paneles": "paneles/fotogramas.v3",
+    "subtitulos": "subtitulos/fotogramas",
+    "animacion": "04_animacion.blend",
+    "efectos": "04b_efectos.blend",
+    "previa": "previa/iter_1.v2",
+    "render": "render/animacion.mp4",
+    "montaje": "final/final.mp4",
+    "miniatura": "miniaturas/miniaturas",
+    "publicacion": "publicacion/publicacion/publicacion.md"
+  },
+  "historial": [
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-30T06:50:44",
+      "archivo": "guion.json",
+      "escenas": 14,
+      "avisos": [
+        "manguera tubo_5: pasa de la escena 13 a la 14, cuando ya estan sus dos extremos (con 1 flujo)",
+        "manguera tubo_3: mide 0.00 m y no hay pasillo libre que cruce para alargarla a 1 m",
+        "cintas a z=0.052: tubo_1, tubo_2, tubo_3, tubo_4, tubo_5"
+      ]
+    },
+    {
+      "etapa": "detalles",
+      "fecha": "2026-11-30T06:52:40",
+      "archivo": "adornos.json",
+      "adornos": 18,
+      "por_tipo": {
+        "ranuras": 2,
+        "leds": 4,
+        "cartel": 6,
+        "icono": 3,
+        "pantalla": 1,
+        "franja": 2
+      },
+      "carpeta": "detalles"
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-30T06:52:52",
+      "archivo": "01_objetos.blend",
+      "informe": {
+        "piezas": 22,
+        "rayos_x": 15,
+        "adornos": 18,
+        "avisos_adornos": [],
+        "_segundos": 1.3
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-30T06:52:53",
+      "archivo": "02_rig.blend",
+      "informe": {
+        "huesos": 23,
+        "piezas": 22,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-11-30T06:55:37",
+      "archivo": "tiempos.json",
+      "duracion": 100.502,
+      "fotogramas": 2412,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-30T06:57:25",
+      "archivo": "paneles/fotogramas",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2412,
+      "segundos": 37.4
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-11-30T06:58:03",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 53,
+      "fotogramas": 2412,
+      "segundos": 37.5
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-11-30T06:58:27",
+      "archivo": "guion.json",
+      "origen": "ajuste de maqueta",
+      "avisos": [
+        "manguera tubo_3: pasa de la escena 7 a la 8, cuando ya estan sus dos extremos (con 1 flujo)",
+        "separo las peanas 0.44 m en Y (pasillo y=0.28) para que tubo_4 mida 1 m: tubo_1 0.70, tubo_3 0.81, tubo_4 1.00, tubo_5 0.60",
+        "separo las peanas 0.40 m en X (pasillo x=0.25) para que tubo_5 mida 1 m: tubo_1 1.10, tubo_3 1.21, tubo_4 1.00, tubo_5 1.00"
+      ]
+    },
+    {
+      "etapa": "objetos",
+      "fecha": "2026-11-30T06:58:28",
+      "archivo": "01_objetos.v2.blend",
+      "informe": {
+        "piezas": 22,
+        "rayos_x": 15,
+        "adornos": 18,
+        "avisos_adornos": [],
+        "_segundos": 1.3
+      }
+    },
+    {
+      "etapa": "rig",
+      "fecha": "2026-11-30T06:58:29",
+      "archivo": "02_rig.v2.blend",
+      "informe": {
+        "huesos": 23,
+        "piezas": 22,
+        "desvio_max": 0.0,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-11-30T06:58:30",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 2601,
+        "fotogramas": 2412,
+        "cambios_de_sombra": 24,
+        "piezas": 22,
+        "_segundos": 1.0
+      }
+    },
+    {
+      "etapa": "efectos",
+      "fecha": "2026-11-30T06:58:31",
+      "archivo": "04b_efectos.blend",
+      "informe": {
+        "efectos": 12,
+        "avisos": [],
+        "_segundos": 1.1
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-30T06:59:52",
+      "archivo": "previa/iter_1",
+      "imagenes": 14
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-30T07:33:51",
+      "archivo": "paneles/fotogramas.v2",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2412,
+      "segundos": 37.5
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-11-30T07:35:16",
+      "archivo": "previa/iter_1.v2",
+      "imagenes": 14
+    },
+    {
+      "etapa": "paneles",
+      "fecha": "2026-11-30T07:36:03",
+      "archivo": "paneles/fotogramas.v3",
+      "paneles": 14,
+      "origen": "gemini",
+      "fotogramas": 2412,
+      "segundos": 37.9
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-11-30T19:26:51",
+      "archivo": "render/animacion.mp4",
+      "vinetas": "render/vinetas",
+      "informe": {
+        "resolucion": "1080x1920",
+        "vinetas": [
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_1.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_2.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_3.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_4.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_5.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_6.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_7.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_8.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_9.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_10.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_11.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_12.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_13.png",
+          "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/vinetas/escena_14.png"
+        ],
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "video": "/home/kheiron/blender/comic/proyectos/20261130-064816_video_7_para_managers_como_funciona_rag_/render/animacion.mp4",
+        "fotogramas": 2412,
+        "segundos": 42647.5,
+        "_segundos": 42648.3
+      }
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-11-30T22:53:32",
+      "archivo": "final/final.mp4",
+      "pagina": "final/pagina_comic.png",
+      "gif": "final/animacion.gif",
+      "srt": "final/final.srt"
+    },
+    {
+      "etapa": "miniatura",
+      "fecha": "2026-11-30T22:56:03",
+      "archivo": "miniaturas/miniaturas",
+      "origen": "gemini",
+      "orden": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-11-30T22:57:05",
+      "archivo": "publicacion/publicacion/publicacion.md",
+      "avisos": []
+    }
+  ],
+  "vinetas": "render/vinetas"
+}

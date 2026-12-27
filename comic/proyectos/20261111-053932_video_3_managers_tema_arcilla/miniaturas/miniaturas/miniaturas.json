@@ -1,0 +1,75 @@
+{
+  "origen": "gemini",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "Pierdes horas en dudas",
+      "clave": [
+        "Pierdes",
+        "horas"
+      ],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "Hunde tu coste operativo",
+      "clave": [
+        "coste",
+        "operativo"
+      ],
+      "cifra": "-90%",
+      "etiqueta": "coste por ticket",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "¿Es segura tu IA?",
+      "clave": [
+        "segura"
+      ],
+      "cifra": "0",
+      "etiqueta": "alucinaciones",
+      "color": "espera"
+    }
+  ],
+  "ranking": {
+    "orden": [
+      2,
+      3,
+      1
+    ],
+    "notas": [
+      {
+        "variante": 2,
+        "puntuacion": 9,
+        "motivo": "Apela directamente al principal interes de los directivos (reduccion de costes) con una metrica muy llamativa y especifica.",
+        "mejora": "Aumentar el tamano del texto '-90%' dentro de la etiqueta verde para maximizar su impacto visual en moviles."
+      },
+      {
+        "variante": 3,
+        "puntuacion": 8,
+        "motivo": "Aborda el mayor freno corporativo para adoptar IA (seguridad y fiabilidad), generando urgencia y curiosidad.",
+        "mejora": "Anadir un ligero sombreado o cambiar a negro el texto '0 ALUCINACIONES' para mejorar el contraste sobre el fondo naranja."
+      },
+      {
+        "variante": 1,
+        "puntuacion": 5,
+        "motivo": "El mensaje es demasiado generico y el termino 'dudas' resuena mas con empleados operativos que con perfiles directivos.",
+        "mejora": "Sustituir el texto por un dolor mas estrategico, como 'CUELLOS DE BOTELLA' o 'SATURACION OPERATIVA'."
+      }
+    ]
+  },
+  "orden": [
+    2,
+    3,
+    1
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/miniaturas/miniaturas/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/miniaturas/miniaturas/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

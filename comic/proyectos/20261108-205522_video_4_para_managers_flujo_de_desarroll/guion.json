@@ -13,7 +13,7 @@
       "id": "peana_req",
       "nombre": "Peana Requisitos",
       "forma": "peana",
-      "x": -0.65,
+      "x": -1.374,
       "y": -0.55,
       "z": 0.0,
       "rot_x": 0,
@@ -32,13 +32,13 @@
       "id": "repisa_req",
       "nombre": "Bandeja de Requisitos",
       "forma": "caja",
-      "x": -0.65,
+      "x": -1.374,
       "y": -0.55,
       "z": 0.0408,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "metal",
+      "color": "gris_claro",
       "material": "metal",
       "detalle": "liso",
       "padre": "peana_req",
@@ -51,7 +51,7 @@
       "id": "bloque_negocio",
       "nombre": "Especificaciones",
       "forma": "caja",
-      "x": -0.72,
+      "x": -1.444,
       "y": -0.55,
       "z": 0.09,
       "rot_x": 0,
@@ -70,13 +70,13 @@
       "id": "bloque_criterios",
       "nombre": "Criterios Aceptación",
       "forma": "caja",
-      "x": -0.58,
+      "x": -1.304,
       "y": -0.55,
       "z": 0.09,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "amarillo",
+      "color": "naranja",
       "material": "solido",
       "detalle": "liso",
       "padre": "repisa_req",
@@ -89,7 +89,7 @@
       "id": "peana_agente",
       "nombre": "Peana Agente IA",
       "forma": "peana",
-      "x": -0.65,
+      "x": -1.374,
       "y": 0.45,
       "z": 0.0,
       "rot_x": 0,
@@ -108,13 +108,13 @@
       "id": "servidor_agente",
       "nombre": "Estación Agente IA",
       "forma": "caja",
-      "x": -0.65,
+      "x": -1.374,
       "y": 0.45,
       "z": 0.0408,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "cielo",
+      "color": "cian",
       "material": "metal",
       "detalle": "liso",
       "padre": "peana_agente",
@@ -127,13 +127,13 @@
       "id": "esfera_agente",
       "nombre": "Núcleo IA",
       "forma": "esfera",
-      "x": -0.65,
+      "x": -1.374,
       "y": 0.45,
       "z": 0.44,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "cielo",
+      "color": "cian",
       "material": "transparente",
       "detalle": "liso",
       "padre": "servidor_agente",
@@ -150,7 +150,7 @@
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "azul_neon",
+      "color": "hielo",
       "material": "solido",
       "detalle": "liso",
       "padre": null,
@@ -158,14 +158,14 @@
       "radio": 0.02,
       "camino": [
         [
-          -0.65,
+          -1.374,
           -0.35,
-          0.08
+          0.052
         ],
         [
-          -0.65,
+          -1.374,
           0.25,
-          0.08
+          0.052
         ]
       ]
     },
@@ -173,7 +173,7 @@
       "id": "peana_tunel",
       "nombre": "Peana Túnel",
       "forma": "peana",
-      "x": 0.0,
+      "x": -0.03,
       "y": 0.0,
       "z": 0.0,
       "rot_x": 0,
@@ -192,13 +192,13 @@
       "id": "carcasa_tunel",
       "nombre": "Túnel de Calidad",
       "forma": "caja",
-      "x": 0.0,
+      "x": -0.03,
       "y": 0.0,
       "z": 0.0408,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "morado",
+      "color": "cobalto",
       "material": "metal",
       "detalle": "liso",
       "padre": "peana_tunel",
@@ -211,7 +211,7 @@
       "id": "cilindro_test",
       "nombre": "Escáner Unitario",
       "forma": "cilindro",
-      "x": -0.1,
+      "x": -0.13,
       "y": 0.0,
       "z": 0.0408,
       "rot_x": 0,
@@ -229,7 +229,7 @@
       "id": "cubo_vuln",
       "nombre": "Escáner Seguridad",
       "forma": "caja",
-      "x": 0.12,
+      "x": 0.09,
       "y": 0.0,
       "z": 0.0408,
       "rot_x": 0,
@@ -254,7 +254,7 @@
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "azul_neon",
+      "color": "hielo",
       "material": "solido",
       "detalle": "liso",
       "padre": null,
@@ -262,14 +262,14 @@
       "radio": 0.02,
       "camino": [
         [
-          -0.45,
+          -1.174,
           0.45,
-          0.08
+          0.052
         ],
         [
-          -0.25,
+          -0.28,
           0.0,
-          0.08
+          0.052
         ]
       ]
     },
@@ -283,7 +283,7 @@
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "azul_neon",
+      "color": "hielo",
       "material": "solido",
       "detalle": "liso",
       "padre": null,
@@ -291,14 +291,14 @@
       "radio": 0.02,
       "camino": [
         [
-          -0.25,
+          -0.28,
           0.1,
-          0.08
+          0.052
         ],
         [
-          -0.45,
+          -1.174,
           0.55,
-          0.08
+          0.052
         ]
       ]
     },
@@ -306,7 +306,7 @@
       "id": "peana_tech",
       "nombre": "Peana Tech Lead",
       "forma": "peana",
-      "x": 0.65,
+      "x": 1.374,
       "y": -0.45,
       "z": 0.0,
       "rot_x": 0,
@@ -325,13 +325,13 @@
       "id": "garita_tech",
       "nombre": "Compuerta Tech Lead",
       "forma": "caja",
-      "x": 0.76,
+      "x": 1.484,
       "y": -0.45,
       "z": 0.0408,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "amarillo",
+      "color": "naranja",
       "material": "metal",
       "detalle": "liso",
       "padre": "peana_tech",
@@ -344,13 +344,13 @@
       "id": "portatil_base",
       "nombre": "Teclado Revisión",
       "forma": "caja",
-      "x": 0.52,
+      "x": 1.244,
       "y": -0.48,
       "z": 0.0408,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "metal",
+      "color": "gris_claro",
       "material": "solido",
       "detalle": "liso",
       "padre": "peana_tech",
@@ -363,13 +363,13 @@
       "id": "portatil_pantalla",
       "nombre": "Pantalla Revisión",
       "forma": "panel",
-      "x": 0.52,
-      "y": -0.40,
+      "x": 1.244,
+      "y": -0.4,
       "z": 0.06,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "cielo",
+      "color": "cian",
       "material": "solido",
       "detalle": "liso",
       "padre": "peana_tech",
@@ -388,7 +388,7 @@
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "azul_neon",
+      "color": "hielo",
       "material": "solido",
       "detalle": "liso",
       "padre": null,
@@ -396,14 +396,14 @@
       "radio": 0.02,
       "camino": [
         [
-          0.25,
+          0.22,
           0.0,
-          0.08
+          0.052
         ],
         [
-          0.39,
+          1.114,
           -0.45,
-          0.08
+          0.052
         ]
       ]
     },
@@ -411,7 +411,7 @@
       "id": "peana_prod",
       "nombre": "Peana Producción",
       "forma": "peana",
-      "x": 0.65,
+      "x": 1.374,
       "y": 0.55,
       "z": 0.0,
       "rot_x": 0,
@@ -430,13 +430,13 @@
       "id": "servidor_prod",
       "nombre": "Servidor Producción",
       "forma": "caja",
-      "x": 0.65,
+      "x": 1.374,
       "y": 0.55,
       "z": 0.0408,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "verde",
+      "color": "azul",
       "material": "metal",
       "detalle": "liso",
       "padre": "peana_prod",
@@ -449,13 +449,13 @@
       "id": "baliza_prod",
       "nombre": "Baliza Despliegue",
       "forma": "cilindro",
-      "x": 0.65,
+      "x": 1.374,
       "y": 0.55,
       "z": 0.54,
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "lima",
+      "color": "azul",
       "material": "transparente",
       "detalle": "liso",
       "padre": "servidor_prod",
@@ -473,7 +473,7 @@
       "rot_x": 0,
       "rot_y": 0,
       "rot_z": 0,
-      "color": "azul_neon",
+      "color": "hielo",
       "material": "solido",
       "detalle": "liso",
       "padre": null,
@@ -481,14 +481,14 @@
       "radio": 0.02,
       "camino": [
         [
-          0.65,
+          1.374,
           -0.25,
-          0.08
+          0.052
         ],
         [
-          0.65,
+          1.374,
           0.35,
-          0.08
+          0.052
         ]
       ]
     }

@@ -242,7 +242,14 @@ MOVIMIENTOS = {"fijo": "camara quieta", "paneo": "barrido lateral hacia 'hacia'"
                "zoom_out": "alejamiento", "seguir": "sigue al objetivo", "orbita": "gira alrededor (solo 3d)",
                "temblor": "sacudida (impactos)", "grua": "sube o baja"}
 ANGULOS = {"frontal": "a la altura de los ojos", "picado": "desde arriba", "contrapicado": "desde abajo (heroico)"}
-EMOCIONES = ["neutral", "alegre", "triste", "enfadado", "sorprendido", "asustado", "emocionado", "susurro", "misterioso"]
+EMOCIONES = [
+    "neutral", "alegre", "triste", "enfadado", "sorprendido", "asustado", "emocionado", "susurro", "misterioso",
+    "risa", "guino", "guino_complice", "ternura", "timido", "orgulloso", "picaro",
+    "llanto", "suplica", "panico", "dolor",
+    "furia", "asco", "serio", "concentrado",
+    "duda", "sarcasmo", "confundido", "curioso",
+    "cansado", "dormido", "aliviado",
+]
 
 LIMITE_X = 20.0           # el decorado ocupa x en [-LIMITE_X, LIMITE_X] alrededor del centro de su escenario
 SEPARACION_ESCENARIOS = 150.0
@@ -636,8 +643,8 @@ TEMAS_TECNICOS["arcilla"] = dict(
 
 # COBALTO: diorama isometrico blanco y azul cobalto (referencias/cobalto: la planta con depositos azules y el panel de
 # datos, el edificio de cristal azul con arboles y personas, la red de nodos, la maqueta de laboratorio con tubos de
-# bolas, el diorama de cristal y el anillo de datos). Deriva de arcilla (todo malla, Cycles, sin GP) con MATERIALES DE
-# BLENDERKIT (descargas/blenderkit/, blenderkit.py; los adapta blender/blenderkit_mat.py), tubos de cristal con bolas
+# bolas, el diorama de cristal y el anillo de datos). Deriva de arcilla (todo malla, Cycles, sin GP), con sus
+# superficies de maqueta fotografiada; de BLENDERKIT solo se usan 'emision' y 'hdri' (blenderkit_mat.py). Tubos de cristal con bolas
 # para los flujos, lineas de luz para las conexiones sin flujo, paneles de datos de cristal, suelo con rejilla y una
 # ciudad de maqueta alrededor. Lo dibuja blender/tema_cobalto.py.
 TEMAS_TECNICOS["cobalto"] = dict(
@@ -687,7 +694,8 @@ TEMAS_TECNICOS["cobalto"] = dict(
     sol=dict(elevacion=38, angulo=1.4, fuerza=2.1, cielo=0.55, pared=0.7),
     margen_plantas=0.5,
     textura=None, textura_plataforma=None,
-    # materiales de BlenderKit (gratuitos, Royalty Free): 'color' es la entrada que recibe el color de la paleta;
+    # materiales de BlenderKit (gratuitos, Royalty Free). Con foto=True solo se usan 'emision' y 'hdri': lo demas lo hace
+    # blender/superficies.py. 'color' es la entrada que recibe el color de la paleta;
     # 'escala', repeticiones por metro; 'ganancia', lo que se aclara una textura de color al multiplicarla; 'fijos',
     # entradas que se fijan. 'brillante' se usa para colores_brillantes (los acentos cobalto).
     colores_brillantes=("cobalto", "azul", "cian"),
@@ -756,7 +764,7 @@ PARAMS.insert(1, ("tema", "MENU", "clasico", list(TEMAS_TECNICOS),
                   "contorno negro), neon (maqueta de infraestructura sobre peanas luminosas, mangueras de neon, colores vivos), "
                   "cyberpunk (mallas toon con Line Art, EEVEE), cristal (piezas de cristal con bordes de luz, Cycles) o arcilla (maqueta "
                   "de arcilla blanca con acentos turquesa y naranja, cintas transportadoras, todo malla sin Grease Pencil, Cycles) o "
-                  "cobalto (diorama blanco y azul cobalto con materiales de BlenderKit, tubos de cristal con bolas, Cycles) o hormigon (estudio "
+                  "cobalto (diorama blanco y azul cobalto, tubos de cristal con bolas, Cycles) o hormigon (estudio "
                   "de hormigon con losas grafito que flotan, ventanas de interfaz y cintas naranjas, Cycles)."))
 PARAMS_POR_CLAVE = {p[0]: p for p in PARAMS}
 

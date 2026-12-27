@@ -1,0 +1,270 @@
+{
+ "referencias": {
+  "calle": "3e03bb85-ccd8-4e7a-8cfc-a7f462815c36",
+  "libreria": "6c20a6f3-f8e6-49c8-a48e-224f279bd202",
+  "arboles": "d4cb2c9f-5429-482a-bde6-eb07e2a3f9e8",
+  "kerala": "2b2268f2-85c4-40d6-9bf5-688e05ca7178",
+  "molino": "7ca1f9b6-6351-4fa2-91e2-35e7a5a4bfc0",
+  "oleo": "ad16bec2-ed09-4def-aa1e-3c0c2af876e6",
+  "paseo": "11b4bc8c-244e-4afd-80f6-a9d5bcfa4f2f"
+ },
+ "texturas": {
+  "teja": [
+   {
+    "archivo": "texturas/crudas/teja.v1.png",
+    "trabajo": "80ed1abe-0536-4e1a-9112-63fa24633a03",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "calle",
+     "libreria"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: mediterranean barrel clay roof tiles seen flat from the front, straight vertical columns of semicylindrical overlapping tiles, exactly 8 columns and 6 rows, terracotta orange, brick red and salmon tiles, each a slightly different tone, dark plum gaps."
+   }
+  ],
+  "trazos": [
+   {
+    "archivo": "texturas/crudas/trazos.v1.png",
+    "trabajo": "e1f0020e-d26c-43bc-a982-86b54192f332",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "oleo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: a clean sprite sheet on a PURE BLACK background, a regular grid of 4 columns by 4 rows, 16 separate sprites, each fully inside its own cell with generous black space around it, none touching or overlapping. No text, no grid lines, no labels, no shadows. Each sprite is one single thick horizontal impasto oil brush stroke in WHITE paint, made with a flat bristle brush or a palette knife, seen from directly above: visible parallel bristle ridges running along the stroke, a loaded start, a ragged dry-brush end, slightly irregular edges. Grey shading only for the ridges. Every stroke is horizontal, about three times longer than tall, and all 16 are different."
+   }
+  ],
+  "hojas": [
+   {
+    "archivo": "texturas/crudas/hojas.v1.png",
+    "trabajo": "9746c6f1-e098-45d7-b570-fb05da6f60da",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "libreria",
+     "arboles"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: a clean sprite sheet on a PURE BLACK background, a regular grid of 4 columns by 4 rows, 16 separate sprites, each fully inside its own cell with generous black space around it, none touching or overlapping. No text, no grid lines, no labels, no shadows. Each sprite is a small flat cluster of 3 to 7 pointed tree leaves painted in clean anime style, in PALE GREY-GREEN almost white tones: each leaf split along its midrib into a lighter half and a darker half, crisp edges. Leaves fan out from the centre in different directions. All 16 clusters are different."
+   }
+  ],
+  "flores": [
+   {
+    "archivo": "texturas/crudas/flores.v1.png",
+    "trabajo": "f038a1cd-c48a-4aa5-94e6-c2c3eb4e2cbb",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "libreria",
+     "paseo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: a clean sprite sheet on a PURE BLACK background, a regular grid of 4 columns by 4 rows, 16 separate sprites, each fully inside its own cell with generous black space around it, none touching or overlapping. No text, no grid lines, no labels, no shadows. Each sprite is one flower seen from the front painted in clean anime style: five-petal blossoms, daisies, cosmos and small round blooms with WHITE to very pale grey petals, soft petal shading and a warm yellow centre. No stems, no leaves. All 16 flowers are different."
+   }
+  ],
+  "pradera": [
+   {
+    "archivo": "texturas/crudas/pradera.v1.png",
+    "trabajo": "03993898-a0af-4134-986e-3dadbdb94f22",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "molino"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: wildflower meadow painted in loose gouache dabs: lime and yellow-green grass with patches of coral red, orange, golden yellow, pink, lilac, violet, turquoise and white blooms."
+   }
+  ],
+  "roca_musgo": [
+   {
+    "archivo": "texturas/crudas/roca_musgo.v1.png",
+    "trabajo": "8330168a-8580-4030-9e65-cde2268a9fe5",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "kerala"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: old weathered stone partly covered with bright lime and olive moss patches, warm grey and violet-grey stone with small cracks."
+   }
+  ],
+  "tablas": [
+   {
+    "archivo": "texturas/crudas/tablas.v1.png",
+    "trabajo": "70b3e960-d075-4d2b-81bd-2cce5f5424ca",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "paseo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: horizontal wooden boardwalk planks, exactly 8 straight planks of equal height running across the full width, in NEUTRAL LIGHT GREY-BEIGE wood tones, painted wood grain lines, a few knots and nail heads, thin dark gaps between planks."
+   }
+  ],
+  "arena": [
+   {
+    "archivo": "texturas/crudas/arena.v1.png",
+    "trabajo": "20661437-7018-4a4b-90c8-ec6b1b1f4106",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "paseo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: golden beach sand with soft wind ripples and fine painted grains, warm yellow, peach and cream tones, a few tiny shell specks. No objects."
+   }
+  ],
+  "nube": [
+   {
+    "archivo": "texturas/crudas/nube.v1.png",
+    "trabajo": "50ef2f34-14f1-4992-bdef-2463dce60d33",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "paseo",
+     "oleo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: close view of billowing cumulus cloud puffs filling everything, rounded cauliflower lobes, warm white tops, pale blue and lavender shading between the lobes. No sky visible."
+   }
+  ],
+  "follaje": [
+   {
+    "archivo": "texturas/crudas/follaje.v1.png",
+    "trabajo": "4188dd55-af21-4bfc-851e-2375f645a03b",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "libreria",
+     "arboles"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: dense sunlit tree canopy made of hundreds of small overlapping pointed leaves in clusters: bright lime-yellow leaves on top, fresh green in the middle, deep teal-green gaps behind."
+   }
+  ],
+  "floracion": [
+   {
+    "archivo": "texturas/crudas/floracion.v1.png",
+    "trabajo": "ea0c7a4b-44bb-416a-94a0-d46cf0316be3",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "arboles"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: dense canopy of white tree blossoms: hundreds of small overlapping white petals and flower clusters, creamy white on top, pale lavender-grey in the gaps behind, a few tiny dark twigs."
+   }
+  ],
+  "enredadera": [
+   {
+    "archivo": "texturas/crudas/enredadera.v1.png",
+    "trabajo": "856fe668-09a8-4f80-a2d0-caaf685b1c18",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "libreria",
+     "paseo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: wall completely covered by climbing ivy, fresh lime and green leaves with many pink and magenta five-petal flowers scattered evenly, deep teal gaps between the leaves."
+   }
+  ],
+  "hierba": [
+   {
+    "archivo": "texturas/crudas/hierba.v1.png",
+    "trabajo": "e5d6a158-e054-4a57-b5a6-31c6887a97a8",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "oleo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: lush grass hillside painted in thick impasto oil with short upward brush strokes: yellow-green, lime, emerald and touches of deep blue-green and pale cream blades."
+   }
+  ],
+  "corteza": [
+   {
+    "archivo": "texturas/crudas/corteza.v1.png",
+    "trabajo": "a2b97eac-6366-4620-8e4f-941c4ce1884e",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "arboles"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: tree bark with vertical plates and cracks, painted in warm ochre brown and caramel plates with dark plum-brown cracks, crisp cel-shaded shapes. Vertical direction."
+   }
+  ],
+  "yeso": [
+   {
+    "archivo": "texturas/crudas/yeso.v1.png",
+    "trabajo": "b70a4670-f7d1-420f-9986-9ce5fbb7f4dc",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "calle",
+     "kerala"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: plain old lime plaster wall in NEUTRAL OFF-WHITE and light grey only: soft visible brush marks, faint cloudy stains, a few hairline cracks and small chips. Very low contrast, no colour."
+   }
+  ],
+  "adoquin": [
+   {
+    "archivo": "texturas/crudas/adoquin.v1.png",
+    "trabajo": "53315205-1c29-4b18-b05b-e3a9b7020fc8",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "calle"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: old street paving of irregular rectangular stone blocks in staggered rows, warm grey, sand, pale violet and bluish stones, painted worn edges, dark mossy joints."
+   }
+  ],
+  "asfalto": [
+   {
+    "archivo": "texturas/crudas/asfalto.v1.png",
+    "trabajo": "f7c59451-7e37-4fe3-b0f9-d0fd83f4e2dc",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "kerala",
+     "calle"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: sunlit asphalt road surface, fine painted speckles and small pebbles in violet-grey, blue-grey, warm pinkish beige and slate. Uniform, no lines, no cracks."
+   }
+  ],
+  "mar": [
+   {
+    "archivo": "texturas/crudas/mar.v1.png",
+    "trabajo": "003630aa-2efa-40c9-9573-e66a7d8bedda",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "paseo",
+     "oleo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Output: one square seamless tileable game texture that fills the whole frame edge to edge, viewed perfectly straight on (orthographic, no perspective), even density everywhere, opposite edges match. Flat even ambient lighting: no sun direction, no cast shadows, no vignette, no gradient across the image. No text, no border, no frame, no objects other than the surface itself. Hand-painted anime background art, crisp, detailed. Subject: clear tropical sea surface seen from above, turquoise, aqua and cobalt blue patches with crisp white and pale mint net-like foam lines and small wave highlights."
+   }
+  ],
+  "cielo": [
+   {
+    "archivo": "texturas/crudas/cielo.v1.png",
+    "trabajo": "5923b4d4-16a3-48dc-a23b-82b23179cfb9",
+    "modelo": "nano_banana_3",
+    "resolucion": "2k",
+    "creditos_estimados": 0.75,
+    "referencias": [
+     "calle",
+     "paseo"
+    ],
+    "prompt": "The attached images are ONLY a guide for painting style and colour palette: do not reproduce their scenes, buildings, text or composition. Wide panoramic summer sky, sky only, nothing else: saturated cobalt blue at the top fading smoothly to light cyan at the bottom, a row of big bright cumulus clouds of different sizes rising from the lower third with pale blue and lavender shading, a few thin wisps above. No land, no sea, no horizon, no birds, no text. Hand-painted anime background art, crisp, detailed."
+   }
+  ]
+ }
+}

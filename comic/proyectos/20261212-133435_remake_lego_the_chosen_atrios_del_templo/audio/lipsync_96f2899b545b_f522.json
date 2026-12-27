@@ -1,0 +1,233 @@
+{
+ "version": 1,
+ "programa": "lipsync_lego 0.1.0",
+ "audio": {
+  "ruta": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/audio/turnos/linea_96f2899b545b.wav",
+  "huella": "7eade3fa9443246cc9a338de2b787772a2ed18ed",
+  "duracion": 1.271
+ },
+ "texto": "Qué sencillo.",
+ "transcripcion": "qué sencillo",
+ "fuente": "vosk+texto",
+ "oov": [],
+ "palabras": [
+  {
+   "texto": "qué",
+   "t0": 0.15,
+   "t1": 0.27,
+   "origen": "vosk"
+  },
+  {
+   "texto": "sencillo",
+   "t0": 0.27,
+   "t1": 0.93,
+   "origen": "vosk"
+  }
+ ],
+ "fonemas": [
+  {
+   "f": "k",
+   "v": "C",
+   "t0": 0.15,
+   "t1": 0.195,
+   "palabra": 0
+  },
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.195,
+   "t1": 0.27,
+   "palabra": 0
+  },
+  {
+   "f": "s",
+   "v": "C",
+   "t0": 0.27,
+   "t1": 0.3635,
+   "palabra": 1
+  },
+  {
+   "f": "e",
+   "v": "E",
+   "t0": 0.3635,
+   "t1": 0.4735,
+   "palabra": 1
+  },
+  {
+   "f": "n",
+   "v": "L",
+   "t0": 0.4735,
+   "t1": 0.545,
+   "palabra": 1
+  },
+  {
+   "f": "s",
+   "v": "C",
+   "t0": 0.545,
+   "t1": 0.6385,
+   "palabra": 1
+  },
+  {
+   "f": "i",
+   "v": "I",
+   "t0": 0.6385,
+   "t1": 0.7375,
+   "palabra": 1
+  },
+  {
+   "f": "y",
+   "v": "C",
+   "t0": 0.7375,
+   "t1": 0.82,
+   "palabra": 1
+  },
+  {
+   "f": "o",
+   "v": "O",
+   "t0": 0.82,
+   "t1": 0.93,
+   "palabra": 1
+  }
+ ],
+ "segmentos": [
+  [
+   0.0,
+   0.15,
+   "reposo"
+  ],
+  [
+   0.15,
+   0.195,
+   "C"
+  ],
+  [
+   0.195,
+   0.27,
+   "E"
+  ],
+  [
+   0.27,
+   0.3635,
+   "C"
+  ],
+  [
+   0.3635,
+   0.4735,
+   "E"
+  ],
+  [
+   0.4735,
+   0.545,
+   "L"
+  ],
+  [
+   0.545,
+   0.6385,
+   "C"
+  ],
+  [
+   0.6385,
+   0.7375,
+   "I"
+  ],
+  [
+   0.7375,
+   0.82,
+   "C"
+  ],
+  [
+   0.82,
+   0.93,
+   "O"
+  ],
+  [
+   0.93,
+   1.271,
+   "reposo"
+  ]
+ ],
+ "ajustes": {
+  "pausa": 0.15,
+  "silencio_db": -30.0,
+  "radio_cierre": 0.04
+ },
+ "retoques": {},
+ "pista": [
+  [
+   521,
+   "reposo"
+  ],
+  [
+   523,
+   "reposo"
+  ],
+  [
+   525,
+   "E"
+  ],
+  [
+   527,
+   "C"
+  ],
+  [
+   529,
+   "E"
+  ],
+  [
+   531,
+   "E"
+  ],
+  [
+   533,
+   "L"
+  ],
+  [
+   535,
+   "C"
+  ],
+  [
+   537,
+   "I"
+  ],
+  [
+   539,
+   "C"
+  ],
+  [
+   541,
+   "O"
+  ],
+  [
+   543,
+   "reposo"
+  ],
+  [
+   545,
+   "reposo"
+  ],
+  [
+   547,
+   "reposo"
+  ],
+  [
+   549,
+   "reposo"
+  ],
+  [
+   551,
+   "reposo"
+  ],
+  [
+   553,
+   "reposo"
+  ]
+ ],
+ "pista_parametros": {
+  "fps": 24.0,
+  "inicio": 522,
+  "en_dos": true,
+  "paridad": "impar",
+  "anticipacion": 0.04,
+  "minimo": 2
+ }
+}

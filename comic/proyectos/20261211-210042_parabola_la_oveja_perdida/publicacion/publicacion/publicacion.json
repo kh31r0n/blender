@@ -1,0 +1,53 @@
+{
+  "youtube": {
+    "texto": "Jesús contó esta historia para los que se sienten perdidos (Lucas 15:3-7). ¿Alguna vez alguien hizo un gran sacrificio por ti? Comenta abajo.",
+    "hashtags": [
+      "#Parabolas",
+      "#Animacion",
+      "#Vervux"
+    ],
+    "titulo": "¿Dejarías 99 por 1? La oveja perdida #Shorts"
+  },
+  "instagram": {
+    "texto": "¿Dejarías a 99 a salvo para buscar a una sola? 🐑 [más] Jesús contó esta historia cuando lo criticaban por juntarse con los rechazados. El pastor no descansa hasta encontrar lo que se perdió (Lucas 15:3-7). ¿Qué harías tú en su lugar? Animación hecha con piezas tipo LEGO por Vervux.",
+    "hashtags": [
+      "#parabolas",
+      "#biblia",
+      "#fe",
+      "#animacion",
+      "#stopmotion",
+      "#historia",
+      "#reflexion",
+      "#vervux"
+    ]
+  },
+  "tiktok": {
+    "texto": "El pastor que no se rinde 🐑 Animación hecha con piezas tipo LEGO por Vervux.",
+    "hashtags": [
+      "#parabolas",
+      "#animacion",
+      "#stopmotion",
+      "#reflexion",
+      "#vervux"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿A quién le importa una?",
+    "El pastor que dejó todo",
+    "¿Vale la pena buscarla?",
+    "Nadie se queda atrás"
+  ],
+  "revision": {
+    "gancho": 9,
+    "claridad": 9,
+    "bucle": 10,
+    "cambios": [
+      "Escena 6: Añadir una línea de diálogo del pastor invitando a celebrar para conectar mejor con la cita bíblica del gozo.",
+      "Escena 2: Hacer que el murmullo del fariseo sea más audible para enfatizar el conflicto inicial."
+    ]
+  },
+  "decisiones": [
+    "YouTube: Marcar como NO creado para ninos. Aunque es animacion, busca generar debate en comentarios para un publico general.",
+    "TikTok: Activar la etiqueta de contenido generado por IA por el uso de voces sinteticas."
+  ]
+}

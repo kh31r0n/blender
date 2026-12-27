@@ -1,0 +1,1770 @@
+{
+  "descripcion": "parabola: La oveja perdida",
+  "creado": "20261211-210042",
+  "parametros": {
+    "estilo": "parabola",
+    "tema": "clasico",
+    "formato": "3d",
+    "orientacion": "vertical",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 52.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-pro-tts",
+    "ritmo_voz": 2.5,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "caso": "auto",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": true,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea",
+    "parabola": "oveja_perdida",
+    "muestras": 256,
+    "render_en_dos": true,
+    "resolucion_render": "1440x2560",
+    "formato_render": "exr",
+    "carpeta_render": "/run/media/kheiron/64144b0a-0679-402b-8c7a-fd783cc25fcd/vervux_render",
+    "carga_cordero": "auto",
+    "ducking_db": 12.0,
+    "logo_ancho": 0.26,
+    "lufs": -14.0,
+    "efectos_sonido": true,
+    "lipsync": true
+  },
+  "archivos": {
+    "guion": "guion.json",
+    "fidelidad": "fidelidad.json",
+    "personajes": "personajes/fichas/hoja_personajes.png",
+    "audio": "tiempos.json",
+    "escena": "02_escena.v7.blend",
+    "animacion": "04_animacion.v10.blend",
+    "subtitulos": "subtitulos/fotogramas.v4",
+    "textos": "textos/fotogramas.v10",
+    "previa": "previa/previa.v11",
+    "render": "render/fotogramas",
+    "post": "post/paquete",
+    "montaje": "final/final.mp4",
+    "publicacion": "publicacion/publicacion.v2/publicacion.md",
+    "visemas": "tiempos.json"
+  },
+  "historial": [
+    {
+      "etapa": "guion",
+      "fecha": "2026-12-11T21:02:20",
+      "archivo": "guion.json",
+      "escenas": 7,
+      "avisos": [
+        "la cita Lucas 15:7 va en RV1909: copia el texto NVI en citas_nvi.json y pon verificado: true"
+      ]
+    },
+    {
+      "etapa": "fidelidad",
+      "fecha": "2026-12-11T21:03:11",
+      "archivo": "fidelidad.json",
+      "veredicto": "aceptable",
+      "cuenta": {
+        "adorno_visual": 4,
+        "del_texto": 6,
+        "contexto_correcto": 3,
+        "invencion_narrativa": 1,
+        "interpretacion": 1
+      }
+    },
+    {
+      "etapa": "personajes",
+      "fecha": "2026-12-11T21:04:50",
+      "archivo": "personajes/fichas/hoja_personajes.png",
+      "fichas": 4
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-12-11T21:07:08",
+      "archivo": "tiempos.json",
+      "duracion": 46.583,
+      "fotogramas": 1118,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T21:07:51",
+      "archivo": "02_escena.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 96,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro"
+            ]
+          }
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios/escenario_aldea.png"
+        ],
+        "construccion_s": 43.0,
+        "segundos_blender": 43.1,
+        "_segundos": 43.5
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T21:07:52",
+      "archivo": "04_animacion.blend",
+      "informe": {
+        "claves": 7689,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "medio",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 35.9,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "general",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 9.0,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": 12.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "medio",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.3,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-12-11T21:08:09",
+      "archivo": "subtitulos/fotogramas",
+      "bloques": 19,
+      "fotogramas": 1118,
+      "segundos": 16.5
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T21:08:27",
+      "archivo": "textos/fotogramas",
+      "fotogramas": 1118,
+      "segundos": 18
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:10:53",
+      "archivo": "previa/previa",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T21:19:05",
+      "archivo": "02_escena.v2.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 96,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro"
+            ]
+          }
+        },
+        "cargas": {
+          "perdida": "hombros"
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v2/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v2/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v2/escenario_aldea.png"
+        ],
+        "construccion_s": 43.0,
+        "segundos_blender": 43.1,
+        "_segundos": 43.5
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T21:19:06",
+      "archivo": "04_animacion.v2.blend",
+      "informe": {
+        "claves": 7748,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 277.3,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "general",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": 12.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:21:34",
+      "archivo": "previa/previa.v2",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v2/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v2/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v2/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T21:24:40",
+      "archivo": "02_escena.v3.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 96,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro"
+            ]
+          }
+        },
+        "cargas": {
+          "perdida": "hombros"
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v3/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v3/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v3/escenario_aldea.png"
+        ],
+        "construccion_s": 42.9,
+        "segundos_blender": 43.0,
+        "_segundos": 43.4
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T21:24:41",
+      "archivo": "04_animacion.v3.blend",
+      "informe": {
+        "claves": 7765,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 276.2,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "general",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": 12.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T21:24:59",
+      "archivo": "textos/fotogramas.v2",
+      "fotogramas": 1118,
+      "segundos": 17.7
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:27:19",
+      "archivo": "previa/previa.v3",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v3/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v3/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v3/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T21:29:18",
+      "archivo": "02_escena.v4.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 95,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro"
+            ]
+          }
+        },
+        "cargas": {
+          "perdida": "hombros"
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v4/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v4/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v4/escenario_aldea.png"
+        ],
+        "construccion_s": 44.9,
+        "segundos_blender": 45.0,
+        "_segundos": 45.4
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T21:29:19",
+      "archivo": "04_animacion.v4.blend",
+      "informe": {
+        "claves": 7758,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 276.2,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "general",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:31:36",
+      "archivo": "previa/previa.v4",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v4/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v4/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v4/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T21:32:38",
+      "archivo": "04_animacion.v5.blend",
+      "informe": {
+        "claves": 7762,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 276.2,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "general",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T21:32:55",
+      "archivo": "textos/fotogramas.v3",
+      "fotogramas": 1118,
+      "segundos": 17.6
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:35:05",
+      "archivo": "previa/previa.v5",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v5/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v5/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v5/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T21:36:42",
+      "archivo": "02_escena.v5.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 95,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro"
+            ]
+          }
+        },
+        "cargas": {
+          "perdida": "hombros"
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v5/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v5/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v5/escenario_aldea.png"
+        ],
+        "construccion_s": 44.9,
+        "segundos_blender": 45.0,
+        "_segundos": 45.4
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T21:36:43",
+      "archivo": "04_animacion.v6.blend",
+      "informe": {
+        "claves": 7742,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 287.8,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "general",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T21:37:02",
+      "archivo": "textos/fotogramas.v4",
+      "fotogramas": 1118,
+      "segundos": 18.3
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:39:28",
+      "archivo": "previa/previa.v6",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v6/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v6/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v6/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T21:40:30",
+      "archivo": "textos/fotogramas.v5",
+      "fotogramas": 1118,
+      "segundos": 18.5
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T21:42:50",
+      "archivo": "previa/previa.v7",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v7/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v7/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v7/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T22:00:01",
+      "archivo": "02_escena.v6.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 95,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro",
+              "comensal"
+            ]
+          }
+        },
+        "cargas": {
+          "perdida": "hombros"
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v6/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v6/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v6/escenario_aldea.png"
+        ],
+        "construccion_s": 44.9,
+        "segundos_blender": 44.9,
+        "_segundos": 45.4
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T22:00:02",
+      "archivo": "04_animacion.v7.blend",
+      "informe": {
+        "claves": 7774,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 265.5,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T22:02:12",
+      "archivo": "previa/previa.v8",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v8/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v8/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v8/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-11T22:04:08",
+      "archivo": "02_escena.v7.blend",
+      "informe": {
+        "escenarios": {
+          "campo": {
+            "objetos": 83,
+            "sitios": [
+              "puerta_redil",
+              "dentro_redil",
+              "prado",
+              "camino",
+              "olivo",
+              "colina",
+              "lejos"
+            ]
+          },
+          "pedregal": {
+            "objetos": 56,
+            "sitios": [
+              "sendero",
+              "rocas",
+              "grieta",
+              "alto",
+              "barranco"
+            ]
+          },
+          "aldea": {
+            "objetos": 95,
+            "sitios": [
+              "plaza",
+              "mesa",
+              "puerta_casa",
+              "calle",
+              "oyentes",
+              "maestro",
+              "comensal"
+            ]
+          }
+        },
+        "cargas": {
+          "perdida": "hombros"
+        },
+        "dispositivo": "CPU",
+        "previas": [
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v7/escenario_campo.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v7/escenario_pedregal.png",
+          "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/escenarios.v7/escenario_aldea.png"
+        ],
+        "construccion_s": 45.6,
+        "segundos_blender": 45.7,
+        "_segundos": 46.1
+      }
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T22:04:09",
+      "archivo": "04_animacion.v8.blend",
+      "informe": {
+        "claves": 7774,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 265.5,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1040,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1041,
+            "f1": 1118,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1118,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.2,
+        "_segundos": 0.8
+      }
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T22:04:28",
+      "archivo": "textos/fotogramas.v6",
+      "fotogramas": 1118,
+      "segundos": 18.1
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T22:07:11",
+      "archivo": "previa/previa.v9",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v9/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v9/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v9/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T22:10:48",
+      "archivo": "previa/previa.v10",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v10/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v10/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v10/zonas_seguras_E6.png"
+      ],
+      "medida": {
+        "resolucion": "1080x1920",
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "secuencia": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v10/medida",
+        "renders": 3,
+        "renders_total": 559,
+        "paso": 2,
+        "s_por_fotograma": 7.27,
+        "estimado_min": 61.8,
+        "segundos": 21.8,
+        "_segundos": 22.5
+      }
+    },
+    {
+      "etapa": "guion",
+      "fecha": "2026-12-11T22:12:38",
+      "archivo": "guion.json",
+      "escenas": 7,
+      "avisos": [
+        "cita cambiada a NVI"
+      ]
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-12-11T22:13:31",
+      "archivo": "tiempos.json",
+      "duracion": 47.5,
+      "fotogramas": 1140,
+      "fuente": "tts"
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-11T22:13:31",
+      "archivo": "04_animacion.v9.blend",
+      "informe": {
+        "claves": 7835,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 265.5,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1062,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1063,
+            "f1": 1140,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1140,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.3,
+        "_segundos": 0.9
+      }
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-12-11T22:13:49",
+      "archivo": "subtitulos/fotogramas.v2",
+      "bloques": 19,
+      "fotogramas": 1140,
+      "segundos": 17.4
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T22:14:08",
+      "archivo": "textos/fotogramas.v7",
+      "fotogramas": 1140,
+      "segundos": 19
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-11T22:15:21",
+      "archivo": "previa/previa.v11",
+      "imagenes": 7,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v11/hoja.png",
+      "zonas": [
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v11/zonas_seguras_E1.png",
+        "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/previa/previa.v11/zonas_seguras_E6.png"
+      ]
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-12-11T22:18:37",
+      "archivo": "subtitulos/fotogramas.v3",
+      "bloques": 26,
+      "fotogramas": 1140,
+      "segundos": 18.4
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T22:18:55",
+      "archivo": "textos/fotogramas.v8",
+      "fotogramas": 1140,
+      "segundos": 17.9
+    },
+    {
+      "etapa": "subtitulos",
+      "fecha": "2026-12-11T22:36:35",
+      "archivo": "subtitulos/fotogramas.v4",
+      "bloques": 26,
+      "fotogramas": 1140,
+      "segundos": 26.1
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T22:37:00",
+      "archivo": "textos/fotogramas.v9",
+      "fotogramas": 1140,
+      "segundos": 24.9
+    },
+    {
+      "etapa": "textos",
+      "fecha": "2026-12-11T22:37:56",
+      "archivo": "textos/fotogramas.v10",
+      "fotogramas": 1140,
+      "segundos": 24.9
+    },
+    {
+      "etapa": "render",
+      "fecha": "2026-12-12T01:51:49",
+      "archivo": "render/fotogramas",
+      "informe": {
+        "resolucion": "1440x2560",
+        "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060",
+        "formato": "exr",
+        "muestras": 256,
+        "transformada": "AgX / AgX - Medium High Contrast",
+        "secuencia": "/home/kheiron/blender/comic/proyectos/20261211-210042_parabola_la_oveja_perdida/render/fotogramas",
+        "renders": 570,
+        "renders_total": 570,
+        "paso": 2,
+        "s_por_fotograma": 19.54,
+        "mb_por_fotograma": {
+          "png": 13.0,
+          "exr": 70.5
+        },
+        "enlaces": 1140,
+        "segundos": 11137.0,
+        "_segundos": 11137.8
+      }
+    },
+    {
+      "etapa": "post",
+      "fecha": "2026-12-12T01:53:29",
+      "archivo": "post/paquete",
+      "pistas_video": [
+        "render",
+        "render EXR lineal",
+        "textos",
+        "subtitulos",
+        "logo"
+      ],
+      "pistas_audio": [
+        "voz"
+      ]
+    },
+    {
+      "etapa": "montaje",
+      "fecha": "2026-12-12T01:53:30",
+      "archivo": "final/final.mp4",
+      "portada": "final/final_portada.jpg",
+      "medida": {
+        "duracion": 47.5,
+        "ancho": 1080,
+        "alto": 1920,
+        "fps": "24/1",
+        "lufs": -13.9
+      },
+      "musica": false
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-12-12T01:54:06",
+      "archivo": "publicacion/publicacion/publicacion.md"
+    },
+    {
+      "etapa": "publicacion",
+      "fecha": "2026-12-12T01:56:24",
+      "archivo": "publicacion/publicacion.v2/publicacion.md"
+    },
+    {
+      "etapa": "visemas",
+      "fecha": "2026-12-12T08:20:40",
+      "archivo": "tiempos.json",
+      "lineas": 2
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-12T08:20:52",
+      "archivo": "04_animacion.v10.blend",
+      "informe": {
+        "claves": 7863,
+        "escenas": [
+          {
+            "id": 1,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1,
+            "f1": 96,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 2,
+            "escenario": "aldea",
+            "plano": "subjetivo",
+            "az": 265.5,
+            "f0": 97,
+            "f1": 278,
+            "presentes": [
+              "fariseo",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 3,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": -14.0,
+            "f0": 279,
+            "f1": 432,
+            "presentes": [
+              "pastor",
+              "rebano"
+            ]
+          },
+          {
+            "id": 4,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": 196.3,
+            "f0": 433,
+            "f1": 624,
+            "presentes": [
+              "pastor"
+            ]
+          },
+          {
+            "id": 5,
+            "escenario": "pedregal",
+            "plano": "conjunto",
+            "az": -18.0,
+            "f0": 625,
+            "f1": 798,
+            "presentes": [
+              "pastor",
+              "perdida"
+            ]
+          },
+          {
+            "id": 6,
+            "escenario": "aldea",
+            "plano": "conjunto",
+            "az": -3.0,
+            "f0": 799,
+            "f1": 1062,
+            "presentes": [
+              "pastor",
+              "vecina",
+              "recaudador"
+            ]
+          },
+          {
+            "id": 7,
+            "escenario": "campo",
+            "plano": "conjunto",
+            "az": 0.0,
+            "f0": 1063,
+            "f1": 1140,
+            "presentes": [
+              "pastor"
+            ]
+          }
+        ],
+        "fotogramas": 1140,
+        "claves_en_pares": 0,
+        "segundos_blender": 0.4,
+        "_segundos": 1.1
+      }
+    }
+  ]
+}

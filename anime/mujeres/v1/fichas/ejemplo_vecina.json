@@ -1,0 +1,12 @@
+{
+  "nombre": "Ejemplo vecina",
+  "descripcion": "Otra mujer con la misma base: cambia la cara y los colores de la piel, el pelo y la ropa.",
+  "cara": "vecina",
+  "peinado": "largo",
+  "manto": 1,
+  "colores": {
+    "piel": "Piel oliva", "iris": "Iris castaño", "pelo": "Pelo castaño rojizo",
+    "tunica": "Lino tostado", "faja": "Faja azul", "manto": "Manto grana", "cuero": "Cuero nogal"
+  },
+  "sin": []
+}

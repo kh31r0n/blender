@@ -1,0 +1,652 @@
+{
+  "descripcion": "remake LEGO The Chosen: atrios del templo (12:26-17:10)",
+  "creado": "20261212-133435",
+  "parametros": {
+    "estilo": "remake",
+    "tema": "clasico",
+    "formato": "3d",
+    "orientacion": "horizontal",
+    "fps": 24,
+    "en_dos": true,
+    "calidad": "final",
+    "motor": "cycles",
+    "duracion": 30.0,
+    "idioma": "es",
+    "voz_narrador": "Charon",
+    "modelo_tts": "gemini-2.5-flash-tts",
+    "ritmo_voz": 2.6,
+    "icono_flujo": "sobre",
+    "gancho": "dolor",
+    "caso": "auto",
+    "datos_vivos": true,
+    "pasos_ciclo": true,
+    "comparativa": true,
+    "paneles_mc": true,
+    "tam_panel": 0.4,
+    "subtitulos": false,
+    "marca": "/home/kheiron/Pictures/logo/vervux",
+    "web_marca": "vervux.com",
+    "audiencia_redes": "lideres de ciberseguridad y TI (CISO, responsables de TI, riesgo y cumplimiento) en Latinoamerica",
+    "corte_redes": 40.0,
+    "largo_flujo": 1.0,
+    "toma_voz": 0,
+    "grosor_tinta": 1.0,
+    "temblor_linea": 0.4,
+    "semitono": true,
+    "papel": true,
+    "bocadillos": false,
+    "cartelas": false,
+    "saturacion": 1.1,
+    "brillo_fx": true,
+    "fotos": "",
+    "textos": "todos",
+    "firma": "maritbar",
+    "pie_firma": "Tienda en línea",
+    "parabola": "oveja_perdida",
+    "muestras": 256,
+    "render_en_dos": true,
+    "resolucion_render": "1440x2560",
+    "formato_render": "exr",
+    "carpeta_render": "/run/media/kheiron/64144b0a-0679-402b-8c7a-fd783cc25fcd/vervux_render",
+    "carga_cordero": "auto",
+    "ducking_db": 12.0,
+    "logo_ancho": 0.26,
+    "lufs": -14.0,
+    "efectos_sonido": true,
+    "lipsync": true,
+    "video": "https://www.youtube.com/watch?v=6bhz6dKZ710",
+    "tramo": "12:26-17:10",
+    "umbral_cortes": 0.3,
+    "figuras_mecabricks": "~/blender/anim/Minifigures_rig.blend",
+    "resolucion_remake": "1920x864"
+  },
+  "archivos": {
+    "referencia": "referencia.json",
+    "reparto": "reparto.json",
+    "planos": "planos.json",
+    "audio": "voces.json",
+    "escena": "02_escena.v4.blend",
+    "animacion": "04_animacion.v5.blend",
+    "previa": "previa.v3"
+  },
+  "historial": [
+    {
+      "etapa": "referencia",
+      "fecha": "2026-12-12T13:35:52",
+      "archivo": "referencia.json",
+      "planos": 44,
+      "duracion": 284.0,
+      "frases": 132,
+      "hoja": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/referencia/hoja_planos.png"
+    },
+    {
+      "etapa": "reparto",
+      "fecha": "2026-12-12T13:37:16",
+      "archivo": "reparto.json",
+      "personajes": 11,
+      "avisos": [
+        "Asegurar que los fariseos destaquen con sus vestimentas oscuras y tocados característicos.",
+        "La multitud debe verse densa y atenta a las palabras de Jesús.",
+        "El tono de la escena pasa de la enseñanza a la confrontación directa."
+      ]
+    },
+    {
+      "etapa": "planos",
+      "fecha": "2026-12-12T13:46:10",
+      "archivo": "planos.json",
+      "planos": 44,
+      "frases": 132,
+      "hoja_reparto": "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/reparto/hoja_reparto.png"
+    },
+    {
+      "etapa": "reparto",
+      "fecha": "2026-12-12T18:16:32",
+      "archivo": "reparto.json",
+      "personajes": 11,
+      "a_mano": "joven_tunica_amarilla=Chaleco,hombre_pelo_rizado=Cicatriz,mujer_panuelo_naranja=Panuelo,hombre_escribiendo=TunicaBlanca"
+    },
+    {
+      "etapa": "audio",
+      "fecha": "2026-12-12T18:17:39",
+      "archivo": "voces.json",
+      "turnos": 59,
+      "con_visemas": 59,
+      "fuentes": {
+        "vosk+texto": 59
+      }
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-12T18:27:55",
+      "archivo": "02_escena.blend",
+      "informe": {
+        "personajes": {
+          "jesus": {
+            "rig": "RIG_jesus",
+            "x": 0.0,
+            "y": 0.0,
+            "yaw": 180.0,
+            "figura": "Barbudo"
+          },
+          "fariseo_principal": {
+            "rig": "RIG_fariseo_principal",
+            "x": 0.0,
+            "y": 7.5,
+            "yaw": 0.0,
+            "figura": "ldraw"
+          },
+          "fariseo_barba_gris": {
+            "rig": "RIG_fariseo_barba_gris",
+            "x": -3.5999999999999996,
+            "y": 7.5,
+            "yaw": 25.6,
+            "figura": "ldraw"
+          },
+          "fariseo_alto": {
+            "rig": "RIG_fariseo_alto",
+            "x": 3.5999999999999996,
+            "y": 7.5,
+            "yaw": -25.6,
+            "figura": "ldraw"
+          },
+          "hombre_barba_gris": {
+            "rig": "RIG_hombre_barba_gris",
+            "x": 6.0,
+            "y": 4.5,
+            "yaw": -90.0,
+            "figura": "ldraw"
+          },
+          "mujer_panuelo_naranja": {
+            "rig": "RIG_mujer_panuelo_naranja",
+            "x": 3.5999999999999996,
+            "y": 4.5,
+            "yaw": 90.0,
+            "figura": "Panuelo"
+          },
+          "joven_tunica_amarilla": {
+            "rig": "RIG_joven_tunica_amarilla",
+            "x": -7.5,
+            "y": 1.5,
+            "yaw": 78.7,
+            "figura": "Chaleco"
+          },
+          "hombre_escribiendo": {
+            "rig": "RIG_hombre_escribiendo",
+            "x": 9.0,
+            "y": 0.0,
+            "yaw": -90.0,
+            "figura": "TunicaBlanca"
+          },
+          "hombre_pelo_rizado": {
+            "rig": "RIG_hombre_pelo_rizado",
+            "x": -6.0,
+            "y": 3.0,
+            "yaw": 63.4,
+            "figura": "Cicatriz"
+          },
+          "hombre_tunica_rayas": {
+            "rig": "RIG_hombre_tunica_rayas",
+            "x": 7.5,
+            "y": 1.5,
+            "yaw": -78.7,
+            "figura": "ldraw"
+          },
+          "mujer_panuelo_rojo": {
+            "rig": "RIG_mujer_panuelo_rojo",
+            "x": -4.5,
+            "y": 4.5,
+            "yaw": 45.0,
+            "figura": "ldraw"
+          }
+        },
+        "multitud": {
+          "personas": 115,
+          "variantes": 16
+        },
+        "piezas_decorado": 5213,
+        "segundos_blender": 5.9,
+        "_segundos": 6.3
+      },
+      "vistas": [
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas/general.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas/contraplano_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas/jesus_desde_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas/lateral.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-12T18:29:19",
+      "archivo": "02_escena.v2.blend",
+      "informe": {
+        "personajes": {
+          "jesus": {
+            "rig": "RIG_jesus",
+            "x": 0.0,
+            "y": 0.0,
+            "yaw": 180.0,
+            "figura": "Barbudo",
+            "pies": 0.002,
+            "alto": 4.19
+          },
+          "fariseo_principal": {
+            "rig": "RIG_fariseo_principal",
+            "x": 0.0,
+            "y": 7.5,
+            "yaw": 0.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "fariseo_barba_gris": {
+            "rig": "RIG_fariseo_barba_gris",
+            "x": -3.5999999999999996,
+            "y": 7.5,
+            "yaw": 25.6,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "fariseo_alto": {
+            "rig": "RIG_fariseo_alto",
+            "x": 3.5999999999999996,
+            "y": 7.5,
+            "yaw": -25.6,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "hombre_barba_gris": {
+            "rig": "RIG_hombre_barba_gris",
+            "x": 6.0,
+            "y": 4.5,
+            "yaw": -90.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.25
+          },
+          "mujer_panuelo_naranja": {
+            "rig": "RIG_mujer_panuelo_naranja",
+            "x": 3.5999999999999996,
+            "y": 4.5,
+            "yaw": 90.0,
+            "figura": "Panuelo",
+            "pies": 0.002,
+            "alto": 4.78
+          },
+          "joven_tunica_amarilla": {
+            "rig": "RIG_joven_tunica_amarilla",
+            "x": -7.5,
+            "y": 1.5,
+            "yaw": 78.7,
+            "figura": "Chaleco",
+            "pies": 0.002,
+            "alto": 4.29
+          },
+          "hombre_escribiendo": {
+            "rig": "RIG_hombre_escribiendo",
+            "x": 9.0,
+            "y": 0.0,
+            "yaw": -90.0,
+            "figura": "TunicaBlanca",
+            "pies": 0.002,
+            "alto": 4.24
+          },
+          "hombre_pelo_rizado": {
+            "rig": "RIG_hombre_pelo_rizado",
+            "x": -6.0,
+            "y": 3.0,
+            "yaw": 63.4,
+            "figura": "Cicatriz",
+            "pies": 0.002,
+            "alto": 4.22
+          },
+          "hombre_tunica_rayas": {
+            "rig": "RIG_hombre_tunica_rayas",
+            "x": 7.5,
+            "y": 1.5,
+            "yaw": -78.7,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.19
+          },
+          "mujer_panuelo_rojo": {
+            "rig": "RIG_mujer_panuelo_rojo",
+            "x": -4.5,
+            "y": 4.5,
+            "yaw": 45.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.24
+          }
+        },
+        "multitud": {
+          "personas": 613,
+          "variantes": 16
+        },
+        "piezas_decorado": 5213,
+        "segundos_blender": 4.0,
+        "_segundos": 4.4
+      },
+      "vistas": [
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v2/general.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v2/contraplano_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v2/jesus_desde_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v2/lateral.png"
+      ]
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-12T18:37:56",
+      "archivo": "04_animacion.blend",
+      "claves": 50709,
+      "segundos": 3.1
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-12T18:39:11",
+      "archivo": "previa",
+      "fotos": 44,
+      "hojas": [
+        "previa/comparar_1.png",
+        "previa/comparar_2.png",
+        "previa/comparar_3.png",
+        "previa/comparar_4.png"
+      ]
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-12T18:41:53",
+      "archivo": "02_escena.v3.blend",
+      "informe": {
+        "personajes": {
+          "jesus": {
+            "rig": "RIG_jesus",
+            "x": 0.0,
+            "y": 0.0,
+            "yaw": 180.0,
+            "figura": "Barbudo",
+            "pies": 0.002,
+            "alto": 4.19
+          },
+          "fariseo_principal": {
+            "rig": "RIG_fariseo_principal",
+            "x": 0.0,
+            "y": 7.5,
+            "yaw": 0.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "fariseo_barba_gris": {
+            "rig": "RIG_fariseo_barba_gris",
+            "x": -3.5999999999999996,
+            "y": 7.5,
+            "yaw": 25.6,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "fariseo_alto": {
+            "rig": "RIG_fariseo_alto",
+            "x": 3.5999999999999996,
+            "y": 7.5,
+            "yaw": -25.6,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "hombre_barba_gris": {
+            "rig": "RIG_hombre_barba_gris",
+            "x": 6.0,
+            "y": 4.5,
+            "yaw": -90.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.25
+          },
+          "mujer_panuelo_naranja": {
+            "rig": "RIG_mujer_panuelo_naranja",
+            "x": 3.5999999999999996,
+            "y": 4.5,
+            "yaw": 90.0,
+            "figura": "Panuelo",
+            "pies": 0.002,
+            "alto": 4.78
+          },
+          "joven_tunica_amarilla": {
+            "rig": "RIG_joven_tunica_amarilla",
+            "x": -7.5,
+            "y": 1.5,
+            "yaw": 78.7,
+            "figura": "Chaleco",
+            "pies": 0.002,
+            "alto": 4.29
+          },
+          "hombre_escribiendo": {
+            "rig": "RIG_hombre_escribiendo",
+            "x": 9.0,
+            "y": 0.0,
+            "yaw": -90.0,
+            "figura": "TunicaBlanca",
+            "pies": 0.002,
+            "alto": 4.24
+          },
+          "hombre_pelo_rizado": {
+            "rig": "RIG_hombre_pelo_rizado",
+            "x": -6.0,
+            "y": 3.0,
+            "yaw": 63.4,
+            "figura": "Cicatriz",
+            "pies": 0.002,
+            "alto": 4.22
+          },
+          "hombre_tunica_rayas": {
+            "rig": "RIG_hombre_tunica_rayas",
+            "x": 7.5,
+            "y": 1.5,
+            "yaw": -78.7,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.19
+          },
+          "mujer_panuelo_rojo": {
+            "rig": "RIG_mujer_panuelo_rojo",
+            "x": -4.5,
+            "y": 4.5,
+            "yaw": 45.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.24
+          }
+        },
+        "multitud": {
+          "personas": 612,
+          "variantes": 16
+        },
+        "piezas_decorado": 5213,
+        "segundos_blender": 4.0,
+        "_segundos": 4.4
+      },
+      "vistas": [
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v3/general.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v3/contraplano_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v3/jesus_desde_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v3/lateral.png"
+      ]
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-12T18:41:56",
+      "archivo": "04_animacion.v2.blend",
+      "claves": 50687,
+      "segundos": 3.3
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-12T18:43:11",
+      "archivo": "previa.v2",
+      "fotos": 44,
+      "hojas": [
+        "previa.v2/comparar_1.png",
+        "previa.v2/comparar_2.png",
+        "previa.v2/comparar_3.png",
+        "previa.v2/comparar_4.png"
+      ]
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-12T18:43:50",
+      "archivo": "04_animacion.v3.blend",
+      "claves": 51002,
+      "segundos": 3.5
+    },
+    {
+      "etapa": "escena",
+      "fecha": "2026-12-12T18:53:03",
+      "archivo": "02_escena.v4.blend",
+      "informe": {
+        "personajes": {
+          "jesus": {
+            "rig": "RIG_jesus",
+            "x": 0.0,
+            "y": 0.0,
+            "yaw": 180.0,
+            "figura": "Barbudo",
+            "pies": 0.002,
+            "alto": 4.19
+          },
+          "fariseo_principal": {
+            "rig": "RIG_fariseo_principal",
+            "x": 0.0,
+            "y": 7.5,
+            "yaw": 0.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "fariseo_barba_gris": {
+            "rig": "RIG_fariseo_barba_gris",
+            "x": -3.5999999999999996,
+            "y": 7.5,
+            "yaw": 25.6,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "fariseo_alto": {
+            "rig": "RIG_fariseo_alto",
+            "x": 3.5999999999999996,
+            "y": 7.5,
+            "yaw": -25.6,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.26
+          },
+          "hombre_barba_gris": {
+            "rig": "RIG_hombre_barba_gris",
+            "x": 6.0,
+            "y": 4.5,
+            "yaw": -90.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.25
+          },
+          "mujer_panuelo_naranja": {
+            "rig": "RIG_mujer_panuelo_naranja",
+            "x": 3.5999999999999996,
+            "y": 4.5,
+            "yaw": 90.0,
+            "figura": "Panuelo",
+            "pies": 0.002,
+            "alto": 4.78
+          },
+          "joven_tunica_amarilla": {
+            "rig": "RIG_joven_tunica_amarilla",
+            "x": -7.5,
+            "y": 1.5,
+            "yaw": 78.7,
+            "figura": "Chaleco",
+            "pies": 0.002,
+            "alto": 4.29
+          },
+          "hombre_escribiendo": {
+            "rig": "RIG_hombre_escribiendo",
+            "x": 9.0,
+            "y": 0.0,
+            "yaw": -90.0,
+            "figura": "TunicaBlanca",
+            "pies": 0.002,
+            "alto": 4.24
+          },
+          "hombre_pelo_rizado": {
+            "rig": "RIG_hombre_pelo_rizado",
+            "x": -6.0,
+            "y": 3.0,
+            "yaw": 63.4,
+            "figura": "Cicatriz",
+            "pies": 0.002,
+            "alto": 4.22
+          },
+          "hombre_tunica_rayas": {
+            "rig": "RIG_hombre_tunica_rayas",
+            "x": 7.5,
+            "y": 1.5,
+            "yaw": -78.7,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.19
+          },
+          "mujer_panuelo_rojo": {
+            "rig": "RIG_mujer_panuelo_rojo",
+            "x": -4.5,
+            "y": 4.5,
+            "yaw": 45.0,
+            "figura": "ldraw",
+            "pies": 0.0,
+            "alto": 4.24
+          }
+        },
+        "multitud": {
+          "personas": 612,
+          "variantes": 16
+        },
+        "piezas_decorado": 5213,
+        "segundos_blender": 3.9,
+        "_segundos": 4.3
+      },
+      "vistas": [
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v4/general.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v4/contraplano_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v4/jesus_desde_fariseos.png",
+        "/home/kheiron/blender/comic/proyectos/20261212-133435_remake_lego_the_chosen_atrios_del_templo/escena/vistas.v4/lateral.png"
+      ]
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-12T18:53:07",
+      "archivo": "04_animacion.v4.blend",
+      "claves": 50733,
+      "segundos": 3.4
+    },
+    {
+      "etapa": "previa",
+      "fecha": "2026-12-12T18:54:24",
+      "archivo": "previa.v3",
+      "fotos": 44,
+      "hojas": [
+        "previa.v3/comparar_1.png",
+        "previa.v3/comparar_2.png",
+        "previa.v3/comparar_3.png",
+        "previa.v3/comparar_4.png"
+      ]
+    },
+    {
+      "etapa": "animacion",
+      "fecha": "2026-12-12T18:54:52",
+      "archivo": "04_animacion.v5.blend",
+      "claves": 50993,
+      "segundos": 3.8
+    }
+  ]
+}

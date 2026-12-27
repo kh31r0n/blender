@@ -1,0 +1,109 @@
+{
+  "n": 11,
+  "tipo": "gran_general",
+  "angulo": "picado",
+  "altura": "por_encima",
+  "lente": "angular",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "larga",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "columnas",
+    "puerta",
+    "escalinata"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        400,
+        495,
+        435,
+        515
+      ],
+      "cara_mitad": [
+        380,
+        490,
+        415,
+        510
+      ],
+      "cara_final": [
+        375,
+        480,
+        415,
+        500
+      ],
+      "cuerpo_visible": "entero",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 0.7,
+          "hacia": "frente"
+        },
+        {
+          "accion": "girar",
+          "inicio": 0.7,
+          "fin": 1.5,
+          "hacia": "izquierda"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 1.5,
+          "fin": 8.6,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 28,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 29,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 30,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 31,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 32,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 33,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 34,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 35,
+      "quien": "jesus",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Plano gran general desde arriba de una inmensa multitud en el patio del templo. Jesús, en el centro, se gira hacia la gente y comienza a predicar sobre la autoridad de los fariseos mientras la cámara se acerca muy lentamente.",
+  "_reparto": "a4933387ba79"
+}

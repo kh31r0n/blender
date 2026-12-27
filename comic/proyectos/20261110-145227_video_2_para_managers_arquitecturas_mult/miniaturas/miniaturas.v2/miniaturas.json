@@ -1,0 +1,73 @@
+{
+  "origen": "gemini",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "Riesgo de IA gigante",
+      "clave": [
+        "Riesgo"
+      ],
+      "cifra": "240k €",
+      "etiqueta": "en juego",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "El poder Multi-Agente",
+      "clave": [
+        "Multi-Agente"
+      ],
+      "cifra": "-90 %",
+      "etiqueta": "en costes",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "IA gigante vs Agentes",
+      "clave": [
+        "Agentes"
+      ],
+      "cifra": "12 s",
+      "etiqueta": "por revisión",
+      "color": "espera"
+    }
+  ],
+  "ranking": {
+    "orden": [
+      1,
+      2,
+      3
+    ],
+    "notas": [
+      {
+        "variante": 1,
+        "puntuacion": 9,
+        "motivo": "Apela a la aversión a la pérdida y muestra una cifra económica concreta, captando inmediatamente la atención de directivos enfocados en el riesgo y el ROI.",
+        "mejora": "Aumentar el tamaño del símbolo del euro y del texto de la cifra para que el impacto financiero sea inconfundible en pantallas pequeñas."
+      },
+      {
+        "variante": 2,
+        "puntuacion": 8,
+        "motivo": "El mensaje de reducción de costes del 90% es un beneficio de negocio clarísimo para managers, aunque el título principal carece de la urgencia de la primera opción.",
+        "mejora": "Cambiar 'EL PODER' por un texto orientado a resultados como 'AHORRA CON' para conectar directamente el título con la etiqueta de costes."
+      },
+      {
+        "variante": 3,
+        "puntuacion": 6,
+        "motivo": "Plantea un buen debate conceptual, pero la métrica de '12 s por revisión' es demasiado operativa y táctica, sin resonar a nivel estratégico o directivo.",
+        "mejora": "Sustituir la métrica de tiempo por el impacto global que esa velocidad genera en la empresa, como por ejemplo 'Multiplica x10 tu capacidad'."
+      }
+    ]
+  },
+  "orden": [
+    1,
+    2,
+    3
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/miniaturas/miniaturas.v2/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261110-145227_video_2_para_managers_arquitecturas_mult/miniaturas/miniaturas.v2/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

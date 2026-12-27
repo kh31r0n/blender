@@ -1,0 +1,7 @@
+Dar acceso directo a un LLM corporativo sin filtros previos es un riesgo inaceptable de seguridad.
+
+La IA generativa requiere barreras estrictas en entornos empresariales. Si no enmascaras la información antes de procesarla, expones a la compañía a graves fugas de datos. El valor real de estas herramientas reside en la arquitectura de control que audita cada interacción. En @Vervux construimos estas capas para asegurar que la automatización no comprometa el cumplimiento normativo.
+
+¿Qué controles de privacidad exiges antes de aprobar una nueva herramienta tecnológica en tu departamento?
+
+#Ciberseguridad #InteligenciaArtificial #CISO

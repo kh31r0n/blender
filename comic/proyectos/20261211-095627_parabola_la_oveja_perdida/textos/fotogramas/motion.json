@@ -1,0 +1,62 @@
+{
+  "tipo": "parabola",
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 1352,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 0,
+    "h": 0
+  },
+  "paleta": {
+    "fondo": "#F4F7F9",
+    "texto": "#1F2A33",
+    "bueno": "#139C98",
+    "problema": "#E5484D",
+    "espera": "#F07F2E",
+    "neutro": "#1F2A33",
+    "tenue": "#C7D2DA",
+    "acento": "#16A9A5"
+  },
+  "icono_flujo": "",
+  "tramos": [],
+  "paneles": [],
+  "parabola": {
+    "gancho": {
+      "inicio": 2,
+      "fin": 116,
+      "texto": "¿99 o 1?",
+      "clave": [
+        "1"
+      ]
+    },
+    "cita": {
+      "inicio": 988,
+      "fin": 1256,
+      "texto": "Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.",
+      "ref": "Lucas 15:7",
+      "version": "RV1909"
+    },
+    "cta": {
+      "inicio": 1265,
+      "fin": 1352,
+      "texto": "Sigue la serie: una parábola cada semana"
+    },
+    "colores": {
+      "texto": "#FFFFFF",
+      "clave": "#F6C445",
+      "sombra": "rgba(20,12,4,0.85)",
+      "tarjeta": "rgba(28,20,12,0.62)",
+      "tarjeta_borde": "rgba(246,196,69,0.55)",
+      "ref": "#F6C445"
+    },
+    "seguro": {
+      "arriba": 0.12,
+      "abajo": 0.2,
+      "derecha": 0.16
+    }
+  }
+}

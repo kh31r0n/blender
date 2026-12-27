@@ -1,0 +1,75 @@
+{
+  "origen": "gemini",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "IA gastando sin control",
+      "clave": [
+        "sin",
+        "control"
+      ],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "Agentes de IA seguros",
+      "clave": [
+        "IA",
+        "seguros"
+      ],
+      "cifra": "-80 %",
+      "etiqueta": "riesgo financiero",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "Límites para tu IA",
+      "clave": [
+        "Límites"
+      ],
+      "cifra": "5",
+      "etiqueta": "pasos por tarea",
+      "color": "espera"
+    }
+  ],
+  "ranking": {
+    "orden": [
+      2,
+      1,
+      3
+    ],
+    "notas": [
+      {
+        "variante": 2,
+        "puntuacion": 9,
+        "motivo": "El dato cuantificable de reducción de riesgo financiero capta instantáneamente la atención de directivos enfocados en el ROI y la seguridad corporativa.",
+        "mejora": "Aumentar el tamaño de la fuente en el -80% para que sea el punto focal absoluto y se lea sin esfuerzo en pantallas pequeñas."
+      },
+      {
+        "variante": 1,
+        "puntuacion": 7,
+        "motivo": "Apela fuertemente a la aversión a la pérdida y al miedo al descontrol presupuestario, un punto de dolor crítico para cualquier manager.",
+        "mejora": "Añadir un elemento visual de apoyo como un gráfico rojo en declive o un icono de alerta para reforzar la sensación de urgencia financiera."
+      },
+      {
+        "variante": 3,
+        "puntuacion": 5,
+        "motivo": "El enfoque en pasos por tarea resulta demasiado operativo y técnico, perdiendo el impacto estratégico de negocio que buscan los altos ejecutivos.",
+        "mejora": "Cambiar el texto de la etiqueta naranja a un beneficio de negocio directo y claro, como por ejemplo Control total en 5 pasos."
+      }
+    ]
+  },
+  "orden": [
+    2,
+    1,
+    3
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/miniaturas/miniaturas.v2/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261108-214214_video_5_para_managers_como_disenar_un_ag/miniaturas/miniaturas.v2/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

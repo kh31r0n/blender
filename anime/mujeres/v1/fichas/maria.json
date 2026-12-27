@@ -1,0 +1,12 @@
+{
+  "nombre": "María",
+  "descripcion": "María, la madre de Jesús, con túnica de lino, faja ciruela y manto añil. Control «manto» en el hueso «raiz»: 1 con manto, 0 con la melena suelta.",
+  "cara": "maria",
+  "peinado": "largo",
+  "manto": 1,
+  "colores": {
+    "piel": "Piel canela", "iris": "Iris castaño", "pelo": "Pelo moreno",
+    "tunica": "Lino marfil", "faja": "Faja ciruela", "manto": "Manto añil", "cuero": "Cuero nogal"
+  },
+  "sin": []
+}

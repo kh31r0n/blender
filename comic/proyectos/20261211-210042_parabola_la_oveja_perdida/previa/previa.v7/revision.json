@@ -1,0 +1,54 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 6,
+      "problema": "El pastor no tiene la mano en la frente ni expresion de preocupacion, parece estar posando feliz.",
+      "cambio": "Cambiar la cara a una expresion de angustia y levantar el brazo libre poniendo la mano sobre los ojos para otear."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "No es un plano subjetivo desde la vista de Jesus. Los personajes estan de perfil y no interactuan claramente.",
+      "cambio": "Poner la camara a la altura de los ojos de Jesus mirando de frente al fariseo quejandose y al recaudador."
+    },
+    {
+      "id": 3,
+      "nota": 6,
+      "problema": "Las ovejas estan estaticas y dispersas, no desfilando. El pastor no hace el gesto de contar.",
+      "cambio": "Alinear a las ovejas entrando a un redil y hacer que el pastor las senale con la mano para simular que cuenta."
+    },
+    {
+      "id": 4,
+      "nota": 6,
+      "problema": "El pastor tiene una sonrisa en lugar de cara de preocupacion y su postura es estatica, no camina.",
+      "cambio": "Cambiar la expresion a preocupacion y adelantar una pierna para simular la caminata en el pedregal."
+    },
+    {
+      "id": 5,
+      "nota": 8,
+      "problema": "La oveja parece flotar un poco sobre el hombro derecho y la postura es algo rigida.",
+      "cambio": "Ajustar la oveja para que descanse centrada sobre los hombros, sujetando las patas con las manos del pastor."
+    },
+    {
+      "id": 6,
+      "nota": 7,
+      "problema": "El bloque de texto biblico es demasiado grande y denso, tapando los cuerpos de los personajes.",
+      "cambio": "Reducir el tamano del texto biblico, subirlo un poco o dividirlo en dos planos para no tapar la celebracion."
+    },
+    {
+      "id": 7,
+      "nota": 6,
+      "problema": "Al ser el mismo plano que el inicio, hereda el problema de la falta de expresion y gesto incorrecto.",
+      "cambio": "Aplicar la mano en la frente oteando el horizonte, aunque aqui puede tener una expresion mas reflexiva."
+    }
+  ],
+  "gancho": 7,
+  "global": "Visualmente atractivo y con buena iluminacion, pero falla en la actuacion de los personajes LEGO. Las expresiones faciales no coinciden con las emociones del guion (preocupacion) y las posturas son demasiado estaticas. El plano subjetivo de la escena 2 no se ha respetado en absoluto.",
+  "cambios": [
+    "Usar cabezas de LEGO con expresiones de preocupacion o enfado segun lo pida el guion, no solo sonrisas genericas.",
+    "Dinamizar las posturas: adelantar piernas para caminar, levantar brazos para otear o contar.",
+    "Respetar estrictamente los tipos de plano solicitados, especialmente el plano subjetivo de la escena 2.",
+    "Evitar bloques de texto demasiado grandes que tapen la accion principal en el tercio inferior."
+  ]
+}

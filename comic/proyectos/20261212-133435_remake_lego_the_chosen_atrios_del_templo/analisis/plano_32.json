@@ -1,0 +1,95 @@
+{
+  "n": 32,
+  "tipo": "medio_corto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "marcada",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        178,
+        381,
+        680,
+        617
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "asustado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.0,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        126,
+        356,
+        747,
+        577
+      ],
+      "cara_final": [
+        14,
+        343,
+        829,
+        615
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.11,
+          "fin": 6.367,
+          "hacia": "multitud"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 99,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 100,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 101,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 102,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "El plano comienza mostrando la reacción de asombro del fariseo principal ante las palabras de Jesús. Un rápido paneo a la derecha nos lleva hasta Jesús, quien reprende a la multitud con dureza mientras la cámara se acerca lentamente a él.",
+  "_reparto": "a4933387ba79"
+}

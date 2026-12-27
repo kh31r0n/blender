@@ -1,0 +1,72 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "¿Tus equipos pierden horas respondiendo las mismas dudas internas? Automatizar el 80% es posible y seguro.",
+    "texto": "En Vervux sabemos que las consultas repetitivas de RRHH consumen recursos valiosos. Implementar un asistente de chat con IA permite resolver dudas sobre nóminas o vacaciones al instante. El proceso incluye una pasarela de privacidad que bloquea datos confidenciales antes de procesarlos. Así logramos reducir el coste operativo por ticket en un 90%, pasando por ejemplo de 15 a 1.5. Todo con validación corporativa para asegurar cero alucinaciones y proteger la información.",
+    "cta": "¿Qué proceso interno de tu empresa consume más horas en consultas repetitivas?",
+    "hashtags": [
+      "#InteligenciaArtificial",
+      "#RecursosHumanos",
+      "#InnovacionCorporativa",
+      "#Vervux"
+    ]
+  },
+  "linkedin_perfil": {
+    "primera_linea": "He visto cómo gestionar 120 dudas diarias sobre nóminas colapsa a los departamentos de RRHH.",
+    "texto": "La carga operativa de responder siempre a las mismas preguntas frena el talento de los equipos. Muchos directivos temen usar IA por la seguridad de sus datos internos. Pero con la arquitectura adecuada, la IA filtra la información confidencial antes de leerla. En @Vervux diseñamos asistentes que automatizan el 80% de estas consultas de forma totalmente segura. El resultado es un servicio interno disponible siempre, que reduce drásticamente el coste por ticket.",
+    "cta": "¿Crees que tu departamento de recursos humanos confía en la IA para gestionar datos internos?",
+    "hashtags": [
+      "#Management",
+      "#Automatizacion",
+      "#Productividad",
+      "#IA"
+    ]
+  },
+  "shorts": {
+    "titulo": "Cómo funciona un Asistente IA interno",
+    "descripcion": "Descubre cómo la IA automatiza el 80% de las consultas internas protegiendo tus datos. Reduce tu coste operativo un 90%. 🚀",
+    "hashtags": [
+      "#IA",
+      "#RecursosHumanos",
+      "#Productividad",
+      "#Vervux",
+      "#Innovacion"
+    ]
+  },
+  "youtube": {
+    "titulo": "Asistentes de Chat con IA: Cómo funcionan y reducen costes",
+    "descripcion": "Explicación paso a paso de cómo un asistente de Inteligencia Artificial gestiona consultas internas de RRHH. Descubre cómo proteger datos confidenciales y reducir el coste por ticket un 90%.",
+    "hashtags": [
+      "#InteligenciaArtificial",
+      "#AsistentesVirtuales",
+      "#Vervux",
+      "#ProductividadEmpresarial"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Cuánto te cuesta responder a la misma duda de nómina 120 veces?",
+    "El 80% de las consultas de RRHH se pueden automatizar con IA",
+    "Asistentes IA vs Humanos: Cómo reducir el coste por ticket un 90%",
+    "El error de usar IA sin una pasarela de privacidad de datos",
+    "Protege tus datos y hunde tu coste operativo con IA corporativa"
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 9,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 9
+    },
+    "fortalezas": [
+      "La metáfora visual isométrica explica un proceso técnico de forma muy ejecutiva.",
+      "La aparición del texto 120/día en los primeros segundos genera un impacto visual fuerte.",
+      "La miniatura transmite el beneficio principal de forma directa y sin ambigüedades."
+    ],
+    "cambios": [
+      "En el segundo 1.5, el texto gigante 120/día tapa parte de la maqueta; reducir su escala un 10%.",
+      "Añadir un sutil destello visual en la garita roja cuando bloquea los datos para enfatizar la seguridad.",
+      "Asegurar que los subtítulos en la escena final del Verificador de Políticas no oculten la peana del componente."
+    ]
+  },
+  "avisos": [],
+  "miniatura": "/home/kheiron/blender/comic/proyectos/20261111-053932_video_3_managers_tema_arcilla/miniaturas/miniaturas/mejor_vertical.png"
+}

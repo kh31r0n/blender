@@ -1,0 +1,73 @@
+{
+  "origen": "gemini",
+  "variantes": [
+    {
+      "enfoque": "dolor",
+      "titular": "Conectores que se rompen",
+      "clave": [
+        "rompen"
+      ],
+      "cifra": "9",
+      "etiqueta": "conectores a medida",
+      "color": "problema"
+    },
+    {
+      "enfoque": "cifra",
+      "titular": "Menos código a medida",
+      "clave": [
+        "Menos"
+      ],
+      "cifra": "3",
+      "etiqueta": "servidores MCP",
+      "color": "bueno"
+    },
+    {
+      "enfoque": "curiosidad",
+      "titular": "¿MCP mata la API?",
+      "clave": [
+        "mata"
+      ],
+      "cifra": "",
+      "etiqueta": "",
+      "color": "espera"
+    }
+  ],
+  "ranking": {
+    "orden": [
+      3,
+      1,
+      2
+    ],
+    "notas": [
+      {
+        "variante": 3,
+        "puntuacion": 9,
+        "motivo": "Su texto grande, conciso y la pregunta provocativa generan alta curiosidad inmediata, siendo la opción más legible para el scroll rápido en móviles.",
+        "mejora": "Añadir un elemento visual sutil, como una 'X' roja sobre un icono de API, para reforzar el concepto de 'matar' sin añadir más texto."
+      },
+      {
+        "variante": 1,
+        "puntuacion": 7,
+        "motivo": "Apela fuertemente al punto de dolor de los directivos técnicos (mantenimiento y fallos), pero la etiqueta roja tiene demasiado texto para leerse bien en miniatura.",
+        "mejora": "Reducir el texto de la etiqueta roja a simplemente '9 A MEDIDA' para poder aumentar el tamaño de la fuente y maximizar su impacto en móvil."
+      },
+      {
+        "variante": 2,
+        "puntuacion": 6,
+        "motivo": "Presenta un beneficio claro de negocio (reducción de costes), pero visualmente carece de la urgencia o el contraste emocional que impulse el clic instintivo.",
+        "mejora": "Cambiar el color de la etiqueta azul a uno más vibrante, como naranja o verde, para que destaque más sobre el fondo y el diagrama."
+      }
+    ]
+  },
+  "orden": [
+    3,
+    1,
+    2
+  ],
+  "avisos": [],
+  "fondos": {
+    "vertical": "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/miniaturas/miniaturas/fondo_vertical.png",
+    "horizontal": "/home/kheiron/blender/comic/proyectos/20261201-080851_video_para_managers_la_diferencia_entre_/miniaturas/miniaturas/fondo_horizontal.png"
+  },
+  "dispositivo": "OPTIX: NVIDIA GeForce RTX 4060"
+}

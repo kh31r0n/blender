@@ -1,0 +1,117 @@
+{
+  "n": 29,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "en_mano",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "jesus",
+  "multitud": "media",
+  "fondo": [
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        480,
+        450,
+        630
+      ],
+      "cara_mitad": [
+        200,
+        460,
+        450,
+        580
+      ],
+      "cara_final": [
+        200,
+        520,
+        450,
+        630
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.73,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.73,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [
+        200,
+        680,
+        450,
+        830
+      ],
+      "cara_mitad": [
+        200,
+        630,
+        450,
+        750
+      ],
+      "cara_final": [
+        200,
+        680,
+        450,
+        790
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 1.73,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "mirar",
+          "inicio": 0.0,
+          "fin": 1.73,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 87,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 88,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 89,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Plano medio sobre el hombro de Jesús, mostrando a dos fariseos que lo escuchan con atención y semblante severo. La cámara tiene un ligero movimiento en mano, manteniendo el foco en los fariseos mientras el fondo y el primer término permanecen desenfocados.",
+  "_reparto": "a4933387ba79"
+}

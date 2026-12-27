@@ -1,0 +1,53 @@
+{
+  "escenas": [
+    {
+      "id": 1,
+      "nota": 5,
+      "problema": "El pastor está cortado por el borde izquierdo del encuadre y no tiene la mano en la frente como indica el guion, perdiendo fuerza la acción de búsqueda.",
+      "cambio": "Centrar al pastor en el encuadre y levantarle el brazo para simular la mano en la frente (haciendo visera) mirando hacia el horizonte."
+    },
+    {
+      "id": 2,
+      "nota": 4,
+      "problema": "El plano no es subjetivo (POV), es un escorzo con un elemento en primer plano demasiado grande y desenfocado que ensucia la composición y distrae.",
+      "cambio": "Cambiar a un plano subjetivo real desde los ojos de Jesús, eliminando el hombro borroso en primer plano y enfocando directamente al fariseo y al recaudador."
+    },
+    {
+      "id": 3,
+      "nota": 6,
+      "problema": "El pastor se ve muy estático y lejano; no se lee claramente la acción de estar contando a las ovejas que entran.",
+      "cambio": "Acercar un poco la cámara y posicionar al pastor con el bastón levantado o señalando hacia las ovejas para evidenciar que las está contando."
+    },
+    {
+      "id": 4,
+      "nota": 5,
+      "problema": "El personaje está posando estático mirando casi a cámara. No transmite la sensación de estar caminando ni la preocupación de la búsqueda nocturna.",
+      "cambio": "Girar el cuerpo del pastor para que parezca avanzar por el sendero, inclinarlo ligeramente hacia adelante y girar su cabeza buscando hacia los lados."
+    },
+    {
+      "id": 5,
+      "nota": 4,
+      "problema": "La oveja tapa gran parte de la cara del pastor, ocultando su expresión de alegría. Además, la luz parece de mediodía brillante, no del alba.",
+      "cambio": "Reposicionar la oveja detrás del cuello (sobre los hombros reales) para dejar la cara del pastor 100% visible. Cambiar la iluminación a tonos cálidos y rasantes del amanecer."
+    },
+    {
+      "id": 6,
+      "nota": 3,
+      "problema": "El cuadro de texto del versículo es demasiado grande y opaco, tapando la mitad de los personajes. La oveja está balanceada de forma poco natural sobre la cabeza del pastor.",
+      "cambio": "Reducir el tamaño del cuadro de texto o hacerlo semitransparente. Bajar a la oveja a los brazos del pastor o ponerla en el suelo junto a él."
+    },
+    {
+      "id": 7,
+      "nota": 5,
+      "problema": "Es un reciclaje exacto del primer plano, heredando el problema del personaje cortado a la izquierda.",
+      "cambio": "Usar la versión corregida de la escena 1 (centrada) o cambiar a un plano donde el pastor mire directamente a cámara para conectar con el espectador en el mensaje final."
+    }
+  ],
+  "gancho": 6,
+  "global": "La narrativa visual es comprensible y los escenarios están bien construidos, pero el cortometraje sufre de problemas de encuadre vertical (personajes cortados en los bordes) y poses demasiado estáticas que no transmiten la emoción del guion. Además, la integración de los textos debe cuidarse para no tapar la acción principal.",
+  "cambios": [
+    "Asegurar que los personajes principales estén centrados en el formato vertical y no cortados por los márgenes laterales.",
+    "Exagerar las poses de los muñecos LEGO (brazos levantados, inclinaciones del torso) para que acciones como buscar, caminar o contar se lean claramente sin necesidad de audio.",
+    "Revisar la jerarquía visual de los textos y subtítulos, asegurando que nunca cubran los rostros o la mitad del cuerpo de los personajes clave."
+  ]
+}

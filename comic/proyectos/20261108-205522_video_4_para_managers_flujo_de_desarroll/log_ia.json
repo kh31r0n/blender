@@ -41,5 +41,18 @@
       "escena 14: visual barras no valido (cifra que no esta en el guion o faltan campos): por reglas"
     ],
     "paneles": 14
+  },
+  {
+    "etapa": "publicacion",
+    "fecha": "2026-11-19T11:40:15",
+    "meta": {
+      "modelo": "gemini-3.1-pro-preview",
+      "fin": "STOP",
+      "segundos": 46.4,
+      "tokens_entrada": 11133,
+      "tokens_salida": 1012,
+      "tokens_razonamiento": 3377
+    },
+    "avisos": []
   }
 ]

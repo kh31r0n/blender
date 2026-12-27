@@ -1,0 +1,251 @@
+{
+  "_como": "Copia en 'texto' el versiculo de la NVI tal cual (Biblica) y pon 'verificado': true. Mientras no este verificado, el video usa la RV1909 (dominio publico) y lo avisa. 'aviso' es el texto de copyright que va en la descripcion.",
+  "citas": {
+    "oveja_perdida": {
+      "ref": "Lucas 15:7",
+      "texto": "Les digo que así es también en el cielo: habrá más alegría por un solo pecador que se arrepienta que por noventa y nueve justos que no necesitan arrepentirse.",
+      "verificado": true,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "moneda_perdida": {
+      "ref": "Lucas 15:10",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "hijo_prodigo": {
+      "ref": "Lucas 15:20",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "sembrador": {
+      "ref": "Mateo 13:23",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "buen_samaritano": {
+      "ref": "Lucas 10:37",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "grano_mostaza": {
+      "ref": "Mateo 13:31",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "levadura": {
+      "ref": "Mateo 13:33",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "tesoro_escondido": {
+      "ref": "Mateo 13:44",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "perla": {
+      "ref": "Mateo 13:45-46",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "red": {
+      "ref": "Mateo 13:47",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "trigo_cizana": {
+      "ref": "Mateo 13:30",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "semilla_crece": {
+      "ref": "Marcos 4:27",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "casa_roca": {
+      "ref": "Mateo 7:24",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "siervo_sin_compasion": {
+      "ref": "Mateo 18:33",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "obreros_vina": {
+      "ref": "Mateo 20:16",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "dos_hijos": {
+      "ref": "Mateo 21:31",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "labradores_malvados": {
+      "ref": "Mateo 21:42",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "gran_banquete": {
+      "ref": "Lucas 14:21",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "diez_virgenes": {
+      "ref": "Mateo 25:13",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "talentos": {
+      "ref": "Mateo 25:21",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "minas": {
+      "ref": "Lucas 19:17",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "ovejas_cabritos": {
+      "ref": "Mateo 25:40",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "rico_insensato": {
+      "ref": "Lucas 12:15",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "rico_lazaro": {
+      "ref": "Lucas 16:31",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "amigo_inoportuno": {
+      "ref": "Lucas 11:9",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "viuda_juez": {
+      "ref": "Lucas 18:1",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "fariseo_publicano": {
+      "ref": "Lucas 18:14",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "higuera_esteril": {
+      "ref": "Lucas 13:8",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "siervos_vigilantes": {
+      "ref": "Lucas 12:40",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "administrador_astuto": {
+      "ref": "Lucas 16:10",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "torre": {
+      "ref": "Lucas 14:28",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "dos_deudores": {
+      "ref": "Lucas 7:47",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "lampara": {
+      "ref": "Mateo 5:16",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "vino_nuevo": {
+      "ref": "Lucas 5:38",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "primeros_puestos": {
+      "ref": "Lucas 14:11",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "siervo_inutil": {
+      "ref": "Lucas 17:10",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "higuera_brotes": {
+      "ref": "Mateo 24:32",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "ladron_noche": {
+      "ref": "Mateo 24:44",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "siervo_fiel": {
+      "ref": "Mateo 24:46",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "ninos_plaza": {
+      "ref": "Mateo 11:17",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    },
+    "buen_pastor": {
+      "ref": "Juan 10:11",
+      "texto": "",
+      "verificado": false,
+      "aviso": "Texto bíblico tomado de la Santa Biblia, Nueva Versión Internacional® NVI® © 1999, 2015, 2022 por Biblica, Inc.® Usado con permiso de Biblica, Inc.® Reservados todos los derechos en todo el mundo."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "n": 39,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        181,
+        360,
+        804,
+        608
+      ],
+      "cara_mitad": [
+        168,
+        356,
+        804,
+        616
+      ],
+      "cara_final": [
+        154,
+        350,
+        811,
+        623
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "sorprendido",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.8,
+          "hacia": ""
+        }
+      ]
+    }
+  ],
+  "frases": [],
+  "descripcion": "Jesús mira hacia adelante con expresión de asombro y la boca ligeramente abierta. La cámara se acerca lentamente a él mientras la multitud de fondo permanece desenfocada.",
+  "_reparto": "a4933387ba79"
+}

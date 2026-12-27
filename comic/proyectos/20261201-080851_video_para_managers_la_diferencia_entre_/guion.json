@@ -1,0 +1,1387 @@
+{
+  "estilo": "tecnico",
+  "titulo": "API vs MCP: Por qué el Model Context Protocol no mata a la API",
+  "sinopsis": "Explicación visual de cómo MCP envuelve a las APIs tradicionales para resolver el problema de integraciones N x M en agentes de IA, usando un caso de uso de un SOC.",
+  "objeto": {
+    "nombre": "Arquitectura MCP",
+    "alto": 1.5
+  },
+  "suelo": "baldosa",
+  "tema": "cobalto",
+  "piezas": [
+    {
+      "id": "peana_alerta",
+      "nombre": "Peana de Alerta",
+      "forma": "peana",
+      "x": -0.55,
+      "y": -1.3155,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.04
+    },
+    {
+      "id": "alerta_biohazard",
+      "nombre": "Alerta Crítica",
+      "forma": "biohazard",
+      "x": -0.55,
+      "y": -1.3155,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "rojo",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "alto": 0.1
+    },
+    {
+      "id": "peana_agente",
+      "nombre": "Peana del Agente SOC",
+      "forma": "peana",
+      "x": 0.0,
+      "y": -1.3155,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "cerebro_agente",
+      "nombre": "Agente SOC LLM",
+      "forma": "cerebro",
+      "x": 0.0,
+      "y": -1.3155,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "cian",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.1
+    },
+    {
+      "id": "peana_ticket",
+      "nombre": "Peana del Ticket",
+      "forma": "peana",
+      "x": 0.55,
+      "y": -1.3155,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.04
+    },
+    {
+      "id": "panel_ticket",
+      "nombre": "Ticket de Jira",
+      "forma": "panel",
+      "x": 0.55,
+      "y": -1.3155,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "cian",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.15,
+      "alto": 0.2,
+      "grosor": 0.02
+    },
+    {
+      "id": "peana_mcp",
+      "nombre": "Capa MCP",
+      "forma": "peana",
+      "x": 0.0,
+      "y": -0.0095,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.8,
+      "fondo": 0.25,
+      "alto": 0.04
+    },
+    {
+      "id": "mcp_siem",
+      "nombre": "Servidor MCP SIEM",
+      "forma": "caja",
+      "x": -0.3,
+      "y": -0.0095,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.15,
+      "fondo": 0.15,
+      "alto": 0.2
+    },
+    {
+      "id": "mcp_edr",
+      "nombre": "Servidor MCP EDR",
+      "forma": "caja",
+      "x": -0.1,
+      "y": -0.0095,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.15,
+      "fondo": 0.15,
+      "alto": 0.2
+    },
+    {
+      "id": "mcp_jira",
+      "nombre": "Servidor MCP Jira",
+      "forma": "caja",
+      "x": 0.1,
+      "y": -0.0095,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.15,
+      "fondo": 0.15,
+      "alto": 0.2
+    },
+    {
+      "id": "panel_tools",
+      "nombre": "Lista de Herramientas",
+      "forma": "panel",
+      "x": 0.3,
+      "y": -0.0095,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "cian",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.15,
+      "alto": 0.2,
+      "grosor": 0.02
+    },
+    {
+      "id": "peana_siem",
+      "nombre": "Peana Sistema SIEM",
+      "forma": "peana",
+      "x": -0.55,
+      "y": 1.3155,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "cilindro_siem",
+      "nombre": "Sistema SIEM",
+      "forma": "cilindro",
+      "x": -0.55,
+      "y": 1.3155,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.1,
+      "alto": 0.3
+    },
+    {
+      "id": "puerto_siem",
+      "nombre": "Puerto API SIEM",
+      "forma": "caja",
+      "x": -0.55,
+      "y": 1.1855,
+      "z": 0.1,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.08,
+      "fondo": 0.05,
+      "alto": 0.08
+    },
+    {
+      "id": "peana_edr",
+      "nombre": "Peana Sistema EDR",
+      "forma": "peana",
+      "x": 0.0,
+      "y": 1.3155,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "caja_edr",
+      "nombre": "Sistema EDR",
+      "forma": "caja",
+      "x": 0.0,
+      "y": 1.3155,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.3
+    },
+    {
+      "id": "puerto_edr",
+      "nombre": "Puerto API EDR",
+      "forma": "cono",
+      "x": 0.0,
+      "y": 1.1855,
+      "z": 0.1,
+      "rot_x": 90.0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.04,
+      "radio2": 0.02,
+      "alto": 0.08
+    },
+    {
+      "id": "peana_jira",
+      "nombre": "Peana Sistema Jira",
+      "forma": "peana",
+      "x": 0.55,
+      "y": 1.3155,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "tablero_jira",
+      "nombre": "Sistema Jira",
+      "forma": "caja",
+      "x": 0.55,
+      "y": 1.3155,
+      "z": 0.0408,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "blanco",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.3
+    },
+    {
+      "id": "puerto_jira",
+      "nombre": "Puerto API Jira",
+      "forma": "tubo",
+      "x": 0.55,
+      "y": 1.1855,
+      "z": 0.1,
+      "rot_x": 90.0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.04,
+      "alto": 0.08,
+      "grosor": 0.01
+    },
+    {
+      "id": "mang_ag_mcp_siem",
+      "nombre": "Conexión Agente a MCP SIEM",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          -0.05,
+          -1.1495,
+          0.052
+        ],
+        [
+          -0.3,
+          -0.1505,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_ag_mcp_edr",
+      "nombre": "Conexión Agente a MCP EDR",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          0.0,
+          -1.1495,
+          0.052
+        ],
+        [
+          -0.1,
+          -0.1505,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_ag_mcp_jira",
+      "nombre": "Conexión Agente a MCP Jira",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          0.05,
+          -1.1495,
+          0.052
+        ],
+        [
+          0.1,
+          -0.1505,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_mcp_api_siem",
+      "nombre": "Conexión MCP a API SIEM",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          -0.3,
+          0.1315,
+          0.052
+        ],
+        [
+          -0.55,
+          1.1255,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_mcp_api_edr",
+      "nombre": "Conexión MCP a API EDR",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          -0.1,
+          0.1315,
+          0.052
+        ],
+        [
+          0.0,
+          1.1255,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_mcp_api_jira",
+      "nombre": "Conexión MCP a API Jira",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          0.1,
+          0.1315,
+          0.052
+        ],
+        [
+          0.55,
+          1.1255,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_alerta_agente",
+      "nombre": "Conexión Alerta a Agente",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          -0.434,
+          -1.3155,
+          0.052
+        ],
+        [
+          -0.166,
+          -1.3155,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "mang_jira_ticket",
+      "nombre": "Conexión Jira a Ticket",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0,
+      "rot_y": 0,
+      "rot_z": 0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.01,
+      "camino": [
+        [
+          0.72,
+          1.3155,
+          0.052
+        ],
+        [
+          0.72,
+          -1.3155,
+          0.052
+        ],
+        [
+          0.666,
+          -1.3155,
+          0.052
+        ]
+      ]
+    }
+  ],
+  "accesorios": [],
+  "escenas": [
+    {
+      "id": 1,
+      "descripcion": "Presentación de la pregunta gancho mostrando los sistemas aislados con sus puertos API.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "¿Crees que el protocolo MCP de la IA va a jubilar a las APIs tradicionales?",
+          "emocion": "misterioso"
+        },
+        {
+          "quien": "narrador",
+          "texto": "Piénsalo otra vez.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_siem",
+        "cilindro_siem",
+        "puerto_siem",
+        "peana_edr",
+        "caja_edr",
+        "puerto_edr",
+        "peana_jira",
+        "tablero_jira",
+        "puerto_jira"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "puerto_siem",
+        "puerto_edr",
+        "puerto_jira"
+      ],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_edr",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 2,
+      "descripcion": "Explicación de qué es una API tradicional.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Una API es un contrato estricto entre programas. Cada sistema tiene el suyo, con rutas y formatos únicos.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "puerto_siem",
+        "puerto_edr",
+        "puerto_jira"
+      ],
+      "animaciones": [
+        {
+          "pieza": "puerto_siem",
+          "movimiento": "vibrar",
+          "inicio": 0.1,
+          "fin": 0.4,
+          "cantidad": 0
+        },
+        {
+          "pieza": "puerto_edr",
+          "movimiento": "vibrar",
+          "inicio": 0.4,
+          "fin": 0.7,
+          "cantidad": 0
+        },
+        {
+          "pieza": "puerto_jira",
+          "movimiento": "vibrar",
+          "inicio": 0.7,
+          "fin": 1,
+          "cantidad": 0
+        }
+      ],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_edr",
+        "objetivos": [
+          "puerto_siem",
+          "puerto_edr",
+          "puerto_jira"
+        ],
+        "movimiento": "rodear"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 3,
+      "descripcion": "El problema de crear conectores a medida para el Agente SOC.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Si el agente SOC, el copiloto del analista y el chat del CISO consultan SIEM, EDR y Jira, son nueve conectores a medida, programados a mano.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_agente",
+        "cerebro_agente"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "cerebro_agente"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "alerta",
+          "pieza": "cerebro_agente",
+          "momento": 0.5,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "cerebro_agente",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "cerebro_agente",
+          "etiqueta": "Conectores",
+          "valor": "9",
+          "hasta": "",
+          "color": "rojo"
+        }
+      ],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 4,
+      "descripcion": "Fragilidad de los conectores a medida.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Cada conector lleva su credencial. Si cambias de modelo de IA o la API se actualiza, todo se rompe.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "cerebro_agente"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "rechazo",
+          "pieza": "cerebro_agente",
+          "momento": 0.3,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "cerebro_agente",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "cerebro_agente",
+          "etiqueta": "Estado",
+          "valor": "Roto",
+          "hasta": "",
+          "color": "rojo"
+        }
+      ],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 5,
+      "descripcion": "Introducción de la capa MCP.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Aquí entra el Model Context Protocol. MCP no sustituye a la API, simplemente la envuelve.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [
+        "peana_mcp",
+        "mcp_siem",
+        "mcp_edr",
+        "mcp_jira"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "peana_mcp"
+      ],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_mcp",
+        "objetivos": [],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "cerebro_agente",
+          "etiqueta": "Estado",
+          "valor": "Activo",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 6,
+      "descripcion": "El estándar universal entre cliente y servidor MCP.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Es un estándar universal. El agente actúa como cliente y habla un solo idioma con los servidores MCP.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "mang_ag_mcp_siem",
+        "mang_ag_mcp_edr",
+        "mang_ag_mcp_jira"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "mang_ag_mcp_siem",
+        "mang_ag_mcp_edr",
+        "mang_ag_mcp_jira"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "mang_ag_mcp_siem",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_ag_mcp_edr",
+          "momento": 0.2,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_ag_mcp_jira",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_mcp",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 7,
+      "descripcion": "Descubrimiento dinámico de herramientas.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El servidor expone sus herramientas y el modelo las descubre en tiempo de ejecución, sin llevarlas programadas.",
+          "emocion": "emocionado"
+        }
+      ],
+      "aparecen": [
+        "panel_tools"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "panel_tools"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "rayo",
+          "pieza": "panel_tools",
+          "momento": 0.4,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "panel_tools",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "panel_tools",
+          "etiqueta": "Servidores",
+          "valor": "3",
+          "hasta": "",
+          "color": "azul"
+        }
+      ],
+      "paso": 2,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 8,
+      "descripcion": "MCP por debajo usa la API REST tradicional.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "¿Y por debajo? El servidor MCP traduce y llama a la misma API REST de siempre.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "mang_mcp_api_siem",
+        "mang_mcp_api_edr",
+        "mang_mcp_api_jira"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "mang_mcp_api_siem",
+        "mang_mcp_api_edr",
+        "mang_mcp_api_jira"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "mang_mcp_api_siem",
+          "momento": 0.3,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_mcp_api_edr",
+          "momento": 0.3,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_mcp_api_jira",
+          "momento": 0.3,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_edr",
+        "objetivos": [
+          "peana_mcp",
+          "peana_siem"
+        ],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 9,
+      "descripcion": "Entra la alerta del SIEM al Agente SOC.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Veámoslo. Entra una alerta crítica del SIEM y el agente SOC inicia la investigación.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_alerta",
+        "alerta_biohazard",
+        "mang_alerta_agente"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "alerta_biohazard"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "mang_alerta_agente",
+          "momento": 0.4,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_alerta",
+        "objetivos": [
+          "peana_alerta",
+          "peana_agente"
+        ],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 5.0,
+      "datos": [],
+      "paso": 1,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 10,
+      "descripcion": "El agente consulta los eventos en el SIEM.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El agente pregunta qué herramientas hay, descubre la del SIEM y extrae los eventos sospechosos.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "mcp_siem",
+        "cilindro_siem"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "mang_ag_mcp_siem",
+          "momento": 0.1,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_mcp_api_siem",
+          "momento": 0.3,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo_vuelta",
+          "pieza": "mang_mcp_api_siem",
+          "momento": 0.5,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo_vuelta",
+          "pieza": "mang_ag_mcp_siem",
+          "momento": 0.7,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_mcp",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 7.0,
+      "datos": [],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 11,
+      "descripcion": "El agente aísla el equipo en el EDR.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Analiza los datos y decide aislar el equipo afectado en el EDR, siempre con aprobación humana.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "mcp_edr",
+        "caja_edr"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "mang_ag_mcp_edr",
+          "momento": 0.1,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_mcp_api_edr",
+          "momento": 0.3,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "aprobado",
+          "pieza": "caja_edr",
+          "momento": 0.6,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_edr",
+        "objetivos": [
+          "peana_agente",
+          "peana_edr"
+        ],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [],
+      "paso": 4,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 12,
+      "descripcion": "El agente abre un ticket en Jira.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Finalmente, usa el servidor MCP de Jira para abrir un ticket documentando toda la evidencia.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_ticket",
+        "panel_ticket",
+        "mang_jira_ticket"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "mcp_jira",
+        "tablero_jira",
+        "panel_ticket"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "mang_ag_mcp_jira",
+          "momento": 0.1,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_mcp_api_jira",
+          "momento": 0.3,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "flujo",
+          "pieza": "mang_jira_ticket",
+          "momento": 0.5,
+          "duracion": 2.0
+        },
+        {
+          "tipo": "aprobado",
+          "pieza": "panel_ticket",
+          "momento": 0.75,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_ticket",
+        "objetivos": [
+          "peana_jira",
+          "peana_ticket"
+        ],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 7.0,
+      "datos": [],
+      "paso": 5,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 13,
+      "descripcion": "Gobernanza y seguridad de MCP.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Un servidor MCP por sistema da permisos mínimos y auditoría en un solo punto. Ojo: cada servidor es superficie de ataque; solo de confianza y con el alcance justo.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "peana_mcp"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "ondas",
+          "pieza": "mcp_siem",
+          "momento": 0.3,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "ondas",
+          "pieza": "mcp_edr",
+          "momento": 0.3,
+          "duracion": 3.0
+        },
+        {
+          "tipo": "ondas",
+          "pieza": "mcp_jira",
+          "momento": 0.3,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "peana_mcp",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [
+        {
+          "pieza": "mcp_siem",
+          "etiqueta": "Permisos",
+          "valor": "Mínimos",
+          "hasta": "",
+          "color": "azul"
+        }
+      ],
+      "paso": 0,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 14,
+      "descripcion": "Conclusión y comparativa final.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Pasamos de nueve conectores frágiles a tres servidores reutilizables. API para integraciones deterministas, MCP para decisiones de IA.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "peana_mcp",
+        "cerebro_agente"
+      ],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "peana_mcp",
+        "objetivos": [],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [],
+      "paso": 0,
+      "ciclo_rapido": false
+    }
+  ],
+  "personajes": [],
+  "escenarios": [],
+  "caso": "Agente SOC de ciberseguridad que investiga una alerta consultando SIEM, EDR y Jira.",
+  "gancho": {
+    "pregunta": "¿Crees que el protocolo MCP de la IA va a jubilar a las APIs tradicionales?",
+    "texto_pantalla": "¿MCP jubilará a las APIs?"
+  },
+  "ciclo": [
+    {
+      "pieza": "alerta_biohazard",
+      "texto": "Alerta"
+    },
+    {
+      "pieza": "panel_tools",
+      "texto": "Descubre"
+    },
+    {
+      "pieza": "mcp_siem",
+      "texto": "Consulta"
+    },
+    {
+      "pieza": "mcp_edr",
+      "texto": "Aísla"
+    },
+    {
+      "pieza": "panel_ticket",
+      "texto": "Ticket"
+    }
+  ],
+  "comparativa": {
+    "escena": 14,
+    "titulo": "Conexiones necesarias",
+    "a_etiqueta": "A medida",
+    "a_valor": 9.0,
+    "b_etiqueta": "Servidores MCP",
+    "b_valor": 3.0,
+    "resultado": "3× menos",
+    "curva_titulo": ""
+  }
+}

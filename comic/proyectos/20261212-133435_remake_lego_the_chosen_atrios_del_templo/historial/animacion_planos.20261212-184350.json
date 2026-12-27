@@ -1,0 +1,905 @@
+[
+  {
+    "n": 1,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto"
+    ],
+    "escondidos": [
+      "jesus"
+    ],
+    "multitud_oculta": 4,
+    "lente": 85.0,
+    "camara": [
+      0.0,
+      -5.62,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 2,
+    "principal": "fariseo_alto",
+    "otros": [
+      "fariseo_principal",
+      "hombre_barba_gris"
+    ],
+    "escondidos": [
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_pelo_rizado",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 7,
+    "lente": 85.0,
+    "camara": [
+      -11.85,
+      0.51,
+      2.92
+    ],
+    "mov": "paneo_izquierda"
+  },
+  {
+    "n": 3,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_principal"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris",
+      "fariseo_alto",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 16,
+    "lente": 78.7,
+    "camara": [
+      -26.01,
+      31.0,
+      2.92
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 4,
+    "principal": "hombre_barba_gris",
+    "otros": [
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "jesus",
+      "joven_tunica_amarilla",
+      "mujer_panuelo_naranja"
+    ],
+    "escondidos": [
+      "fariseo_principal",
+      "fariseo_alto",
+      "hombre_escribiendo"
+    ],
+    "multitud_oculta": 2,
+    "lente": 40.0,
+    "camara": [
+      0.75,
+      8.91,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 5,
+    "principal": "fariseo_principal",
+    "otros": [
+      "jesus"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris",
+      "mujer_panuelo_naranja"
+    ],
+    "multitud_oculta": 0,
+    "lente": 85.0,
+    "camara": [
+      5.19,
+      1.32,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 6,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_principal"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 3,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      11.66,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 7,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_principal",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 112,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      29.14,
+      2.92
+    ],
+    "mov": "paneo_izquierda"
+  },
+  {
+    "n": 8,
+    "principal": "hombre_barba_gris",
+    "otros": [
+      "mujer_panuelo_naranja"
+    ],
+    "escondidos": [
+      "fariseo_principal",
+      "fariseo_alto",
+      "hombre_escribiendo",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 3,
+    "lente": 85.0,
+    "camara": [
+      -0.93,
+      10.31,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 9,
+    "principal": "jesus",
+    "otros": [
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "fariseo_principal",
+      "fariseo_barba_gris",
+      "fariseo_alto",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 11,
+    "lente": 40.0,
+    "camara": [
+      -11.34,
+      13.51,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 10,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_barba_gris"
+    ],
+    "escondidos": [
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "hombre_escribiendo",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 8,
+    "lente": 85.0,
+    "camara": [
+      9.55,
+      -3.89,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 11,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal",
+      "fariseo_barba_gris",
+      "fariseo_alto",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 0,
+    "lente": 24.0,
+    "camara": [
+      -25.98,
+      30.97,
+      16.32
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 12,
+    "principal": "fariseo_barba_gris",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_principal",
+      "jesus"
+    ],
+    "escondidos": [
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 9,
+    "lente": 85.0,
+    "camara": [
+      1.81,
+      -3.76,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 13,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_principal",
+      "hombre_barba_gris"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris",
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 36,
+    "lente": 70.3,
+    "camara": [
+      -0.0,
+      31.0,
+      2.92
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 14,
+    "principal": "fariseo_principal",
+    "otros": [
+      "hombre_pelo_rizado",
+      "jesus",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris"
+    ],
+    "multitud_oculta": 42,
+    "lente": 85.0,
+    "camara": [
+      0.0,
+      -11.22,
+      2.92
+    ],
+    "mov": "paneo_izquierda"
+  },
+  {
+    "n": 15,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_barba_gris",
+      "fariseo_principal"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 0,
+    "lente": 40.0,
+    "camara": [
+      -0.0,
+      6.94,
+      3.82
+    ],
+    "mov": "paneo_izquierda"
+  },
+  {
+    "n": 16,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto",
+      "jesus"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris",
+      "mujer_panuelo_naranja",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 4,
+    "lente": 85.0,
+    "camara": [
+      9.55,
+      -3.89,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 17,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_barba_gris",
+      "fariseo_principal",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja"
+    ],
+    "escondidos": [
+      "fariseo_alto",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 50,
+    "lente": 40.0,
+    "camara": [
+      0.0,
+      -15.41,
+      2.92
+    ],
+    "mov": "paneo_izquierda"
+  },
+  {
+    "n": 18,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "jesus"
+    ],
+    "multitud_oculta": 17,
+    "lente": 85.0,
+    "camara": [
+      0.0,
+      -2.99,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 19,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_barba_gris",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "jesus",
+      "hombre_barba_gris",
+      "hombre_escribiendo",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 65,
+    "lente": 73.7,
+    "camara": [
+      0.0,
+      -25.0,
+      3.82
+    ],
+    "mov": "en_mano"
+  },
+  {
+    "n": 20,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_principal"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 6,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      12.2,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 21,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_barba_gris",
+      "jesus",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "fariseo_alto"
+    ],
+    "multitud_oculta": 21,
+    "lente": 85.0,
+    "camara": [
+      0.0,
+      -7.93,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 22,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 3,
+    "lente": 85.0,
+    "camara": [
+      -5.43,
+      6.47,
+      1.52
+    ],
+    "mov": "alejar"
+  },
+  {
+    "n": 23,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_barba_gris",
+      "jesus"
+    ],
+    "escondidos": [
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 20,
+    "lente": 85.0,
+    "camara": [
+      0.0,
+      -9.93,
+      3.82
+    ],
+    "mov": "paneo_izquierda"
+  },
+  {
+    "n": 24,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_principal",
+      "hombre_pelo_rizado"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 12,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      10.49,
+      3.82
+    ],
+    "mov": "en_mano"
+  },
+  {
+    "n": 25,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal"
+    ],
+    "multitud_oculta": 9,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      13.09,
+      2.92
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 26,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_barba_gris",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "jesus",
+      "joven_tunica_amarilla",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 35,
+    "lente": 85.0,
+    "camara": [
+      4.82,
+      1.76,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 27,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal"
+    ],
+    "multitud_oculta": 1,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      7.72,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 28,
+    "principal": "jesus",
+    "otros": [
+      "hombre_escribiendo",
+      "joven_tunica_amarilla"
+    ],
+    "escondidos": [
+      "fariseo_principal"
+    ],
+    "multitud_oculta": 3,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      6.83,
+      1.52
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 29,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_barba_gris",
+      "jesus"
+    ],
+    "escondidos": [
+      "fariseo_alto",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "hombre_escribiendo",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 12,
+    "lente": 85.0,
+    "camara": [
+      13.48,
+      -8.56,
+      2.92
+    ],
+    "mov": "en_mano"
+  },
+  {
+    "n": 30,
+    "principal": "fariseo_barba_gris",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_principal",
+      "jesus"
+    ],
+    "escondidos": [
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 16,
+    "lente": 85.0,
+    "camara": [
+      0.94,
+      -1.96,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 31,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_barba_gris",
+      "mujer_panuelo_naranja"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 8,
+    "lente": 85.0,
+    "camara": [
+      3.83,
+      2.93,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 32,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_principal"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 3,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      8.45,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 33,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_alto",
+      "fariseo_barba_gris",
+      "hombre_tunica_rayas",
+      "jesus"
+    ],
+    "escondidos": [
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 11,
+    "lente": 40.0,
+    "camara": [
+      0.0,
+      -8.96,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 34,
+    "principal": "jesus",
+    "otros": [
+      "fariseo_principal"
+    ],
+    "escondidos": [],
+    "multitud_oculta": 0,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      7.72,
+      3.82
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 35,
+    "principal": "fariseo_principal",
+    "otros": [
+      "fariseo_barba_gris",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "fariseo_alto",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 27,
+    "lente": 85.0,
+    "camara": [
+      9.12,
+      -3.36,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 36,
+    "principal": "joven_tunica_amarilla",
+    "otros": [],
+    "escondidos": [
+      "jesus",
+      "hombre_pelo_rizado"
+    ],
+    "multitud_oculta": 0,
+    "lente": 40.0,
+    "camara": [
+      -0.21,
+      0.04,
+      2.92
+    ],
+    "mov": "alejar"
+  },
+  {
+    "n": 37,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal",
+      "fariseo_barba_gris",
+      "fariseo_alto",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 0,
+    "lente": 14.0,
+    "camara": [
+      0.0,
+      -25.0,
+      16.32
+    ],
+    "mov": "fijo"
+  },
+  {
+    "n": 38,
+    "principal": "jesus",
+    "otros": [
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "mujer_panuelo_rojo"
+    ],
+    "escondidos": [
+      "mujer_panuelo_naranja"
+    ],
+    "multitud_oculta": 3,
+    "lente": 40.0,
+    "camara": [
+      3.97,
+      4.73,
+      3.82
+    ],
+    "mov": "paneo_derecha"
+  },
+  {
+    "n": 39,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal"
+    ],
+    "multitud_oculta": 0,
+    "lente": 85.0,
+    "camara": [
+      -0.0,
+      8.25,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 40,
+    "principal": "mujer_panuelo_naranja",
+    "otros": [
+      "hombre_barba_gris"
+    ],
+    "escondidos": [
+      "jesus",
+      "fariseo_principal",
+      "fariseo_barba_gris",
+      "fariseo_alto",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 18,
+    "lente": 85.0,
+    "camara": [
+      32.75,
+      4.5,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 41,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal"
+    ],
+    "multitud_oculta": 0,
+    "lente": 40.0,
+    "camara": [
+      -0.0,
+      6.17,
+      3.82
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 42,
+    "principal": "hombre_barba_gris",
+    "otros": [
+      "jesus",
+      "mujer_panuelo_naranja"
+    ],
+    "escondidos": [
+      "fariseo_alto",
+      "hombre_escribiendo",
+      "hombre_tunica_rayas"
+    ],
+    "multitud_oculta": 2,
+    "lente": 40.0,
+    "camara": [
+      2.77,
+      7.21,
+      2.92
+    ],
+    "mov": "alejar"
+  },
+  {
+    "n": 43,
+    "principal": "jesus",
+    "otros": [],
+    "escondidos": [
+      "fariseo_principal",
+      "fariseo_barba_gris",
+      "fariseo_alto",
+      "hombre_barba_gris",
+      "mujer_panuelo_naranja",
+      "joven_tunica_amarilla",
+      "hombre_escribiendo",
+      "hombre_pelo_rizado",
+      "hombre_tunica_rayas",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 0,
+    "lente": 24.0,
+    "camara": [
+      22.4,
+      26.69,
+      16.32
+    ],
+    "mov": "acercar"
+  },
+  {
+    "n": 44,
+    "principal": "joven_tunica_amarilla",
+    "otros": [
+      "hombre_pelo_rizado",
+      "jesus"
+    ],
+    "escondidos": [
+      "fariseo_barba_gris",
+      "mujer_panuelo_rojo"
+    ],
+    "multitud_oculta": 11,
+    "lente": 40.0,
+    "camara": [
+      -1.59,
+      -5.88,
+      2.92
+    ],
+    "mov": "seguir"
+  }
+]

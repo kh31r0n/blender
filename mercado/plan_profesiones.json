@@ -1,0 +1,59 @@
+{
+ "_que": "2026-12-12: profesiones para cursos de IA (12 meses; 'ia para contadores' como ancla comun en los 3 grupos)",
+ "consultas": [
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para abogados,ia para docentes,ia para recursos humanos,ia para marketing",
+   "geo": "CO",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para ventas,ia para ingenieros,ia para arquitectos,ia para médicos",
+   "geo": "CO",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para finanzas,ia para psicólogos,ia para diseñadores,ia para emprendedores",
+   "geo": "CO",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para abogados,ia para docentes,ia para recursos humanos,ia para marketing",
+   "geo": "MX",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para ventas,ia para ingenieros,ia para arquitectos,ia para médicos",
+   "geo": "MX",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para finanzas,ia para psicólogos,ia para diseñadores,ia para emprendedores",
+   "geo": "MX",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para abogados,ia para docentes,ia para recursos humanos,ia para marketing",
+   "geo": "ES",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para ventas,ia para ingenieros,ia para arquitectos,ia para médicos",
+   "geo": "ES",
+   "fecha": "today 12-m"
+  },
+  {
+   "tipo": "tendencias",
+   "q": "ia para contadores,ia para finanzas,ia para psicólogos,ia para diseñadores,ia para emprendedores",
+   "geo": "ES",
+   "fecha": "today 12-m"
+  }
+ ]
+}

@@ -46,16 +46,21 @@ export interface ColoresCurso {
   azul: string; azul_claro: string; violeta: string; rojo: string; verde: string; ambar: string; burbuja_ia: string; hecho: string;
 }
 export interface Curso {
-  escena: 'curso_chat' | 'curso_caso' | 'curso_checklist' | 'curso_norma' | 'curso_comparativa' | 'curso_flujo' | 'curso_cifra';
+  escena: 'curso_chat' | 'curso_caso' | 'curso_checklist' | 'curso_norma' | 'curso_comparativa' | 'curso_flujo' | 'curso_cifra' | 'curso_apertura' | 'curso_cierre';
   titulo: string; clave: string; subtitulo?: string; rotulo?: string; fuente_pie?: string; f_titulo: number;
   colores: ColoresCurso;
   chat?: { mensajes: MensajeCurso[] };
   caso?: { casos: CasoCurso[] };
   checklist?: { pasos: PasoCurso[] };
-  norma?: { referencia: string; texto: string; palabra_clave: string; f: number; f_clave: number };
+  norma?: { referencia: string; texto: string; palabra_clave: string; f: number; f_clave: number;
+            citas?: { referencia: string; texto: string; palabra_clave: string; f: number; f_clave: number }[] };
   comparativa?: { columnas: string[]; filas: string[][]; f: number; f_filas: number[] };
   flujo?: { nodos: string[]; f_nodos: number[] };
   cifra?: { valor: string; f: number };
+  /** lecciones sin presentador: el gancho (camino de riesgo y mapa de tareas) y la despedida con el logo real */
+  apertura?: { leccion: string; riesgo: string; rotulo_riesgo: string; nodos: string[]; pregunta: string;
+               f_riesgo: number; f_rotulo: number; f_mapa: number; f_pregunta: number };
+  cierre?: { pasos: { titulo: string; detalle: string; f: number }[]; f_logo: number; logo: string; logo_ancho: number; logo_alto: number };
 }
 export interface Motion {
   diseno?: 'editorial';          // temas de maqueta fotografiada: sin banda opaca (paneles) y pastilla oscura (subtitulos)

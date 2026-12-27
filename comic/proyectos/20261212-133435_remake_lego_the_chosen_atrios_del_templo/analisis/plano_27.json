@@ -1,0 +1,67 @@
+{
+  "n": 27,
+  "tipo": "primer_plano",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "tele",
+  "movimiento": "acercar",
+  "intensidad": "leve",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "puerta",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        180,
+        400,
+        750,
+        650
+      ],
+      "cara_mitad": [
+        120,
+        380,
+        800,
+        680
+      ],
+      "cara_final": [
+        80,
+        350,
+        850,
+        700
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 2.33,
+          "hacia": "camara"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 83,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 84,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "Primer plano de Jesús, que habla con indignación mirando fijamente hacia adelante. La cámara realiza un leve acercamiento hacia su rostro mientras la multitud permanece desenfocada en el fondo.",
+  "_reparto": "a4933387ba79"
+}

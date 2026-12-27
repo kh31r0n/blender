@@ -1,0 +1,107 @@
+{
+  "linkedin_empresa": {
+    "primera_linea": "Las herramientas de búsqueda tradicional están limitando la eficiencia de los equipos de soporte.",
+    "texto": "En lugar de depender de palabras exactas, las bases de datos vectoriales agrupan la información por significado. Así garantizamos que los agentes accedan a la solución correcta al instante y respetando los permisos de seguridad de la infraestructura.",
+    "cta": "¿Cómo gestionáis los tickets duplicados en vuestra mesa de ayuda?",
+    "hashtags": [
+      "#SoporteTecnico",
+      "#BasesDeDatos",
+      "#InnovacionIT"
+    ],
+    "primer_comentario": "Conoce más sobre la optimización de procesos técnicos en vervux.com"
+  },
+  "linkedin_perfil": {
+    "primera_linea": "Depender de coincidencias exactas para buscar conocimiento interno es un desastre financiero para tu mesa de ayuda.",
+    "texto": "Cada vez que un cliente describe un problema con sinónimos, el buscador clásico falla. Esto obliga a tus agentes a resolver el mismo incidente desde cero y retrasa toda la operación. Una base de datos vectorial elimina este vacío al entender el significado real detrás de cada consulta. En este análisis de @Vervux te muestro cómo auditar el acceso a la información y frenar respuestas inventadas antes de gastar en modelos de lenguaje.",
+    "cta": "¿Qué estrategia usas hoy para unificar el conocimiento técnico cuando cada usuario reporta los fallos a su manera?",
+    "hashtags": [
+      "#SoporteIT",
+      "#Ciberseguridad",
+      "#InteligenciaArtificial"
+    ],
+    "primer_comentario": "Descubre cómo estructurar la base de conocimiento de tu equipo en vervux.com"
+  },
+  "shorts": {
+    "titulo": "Por qué Ctrl+F destruye la productividad IT",
+    "descripcion": "Descubre cómo las bases de datos vectoriales buscan por significado y no por coincidencias exactas. 🚀",
+    "hashtags": [
+      "#Tecnologia",
+      "#BasesDeDatos",
+      "#SoporteIT",
+      "#InteligenciaArtificial",
+      "#Productividad"
+    ]
+  },
+  "youtube": {
+    "titulo": "Bases de Datos Vectoriales: Cómo superar la búsqueda tradicional",
+    "descripcion": "Entiende cómo una Base de Datos Vectorial busca por significado y agiliza el soporte técnico. Aprende a filtrar consultas, evitar respuestas inventadas y reducir los tiempos de respuesta. Visita vervux.com para más detalles.",
+    "hashtags": [
+      "#BasesDeDatosVectoriales",
+      "#SoporteIT",
+      "#ArquitecturaIT"
+    ]
+  },
+  "titulos_alternativos": [
+    "¿Por qué la búsqueda tradicional está hundiendo tu soporte IT?",
+    "Cómo reducir en un 93 % el tiempo de búsqueda en soporte técnico.",
+    "Búsqueda por palabras vs. Búsqueda por significado real.",
+    "El error de depender de palabras clave en tu base de conocimiento.",
+    "El riesgo de alimentar tu IA sin filtrar primero las consultas."
+  ],
+  "corte": [
+    1,
+    2,
+    6,
+    10,
+    14
+  ],
+  "carrusel": [
+    1,
+    2,
+    4,
+    8,
+    11,
+    14
+  ],
+  "revision": {
+    "puntuaciones": {
+      "gancho": 8,
+      "claridad": 9,
+      "retencion": 8,
+      "miniatura": 7
+    },
+    "fortalezas": [
+      "Uso excelente de metáforas visuales como la Cámara Vectorial 3D para explicar conceptos matemáticos complejos.",
+      "El enfoque en el ahorro de costes y la prevención de respuestas inventadas conecta perfectamente con los líderes de TI."
+    ],
+    "cambios": [
+      "En la escena 1, el texto en pantalla aparece palabra por palabra de forma algo lenta; muestra la frase completa más rápido para retener la atención en los primeros segundos.",
+      "En la miniatura, reduce la cantidad de texto; deja solo la cifra de 500 tickets diarios para generar más intriga visual sin saturar la imagen."
+    ]
+  },
+  "avisos": [],
+  "miniatura": "/home/kheiron/blender/comic/proyectos/20261114-061301_video_6_para_managers_como_funcionan_las/miniaturas/miniaturas.v2/mejor_vertical.png",
+  "corte_linkedin": {
+    "archivo": "publicacion/publicacion/corte_linkedin.mp4",
+    "escenas": [
+      1,
+      2,
+      6,
+      10,
+      14
+    ],
+    "duracion": 43.39499999999999
+  },
+  "carrusel_linkedin": {
+    "archivo": "publicacion/publicacion/carrusel_linkedin.pdf",
+    "escenas": [
+      1,
+      2,
+      4,
+      8,
+      11,
+      14
+    ],
+    "laminas": 8
+  }
+}

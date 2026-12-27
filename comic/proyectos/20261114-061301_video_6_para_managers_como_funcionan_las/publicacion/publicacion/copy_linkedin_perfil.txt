@@ -1,0 +1,7 @@
+Depender de coincidencias exactas para buscar conocimiento interno es un desastre financiero para tu mesa de ayuda.
+
+Cada vez que un cliente describe un problema con sinónimos, el buscador clásico falla. Esto obliga a tus agentes a resolver el mismo incidente desde cero y retrasa toda la operación. Una base de datos vectorial elimina este vacío al entender el significado real detrás de cada consulta. En este análisis de @Vervux te muestro cómo auditar el acceso a la información y frenar respuestas inventadas antes de gastar en modelos de lenguaje.
+
+¿Qué estrategia usas hoy para unificar el conocimiento técnico cuando cada usuario reporta los fallos a su manera?
+
+#SoporteIT #Ciberseguridad #InteligenciaArtificial

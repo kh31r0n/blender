@@ -1,0 +1,115 @@
+{
+  "n": 28,
+  "tipo": "medio",
+  "angulo": "contrapicado",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "marcada",
+  "profundidad_campo": "corta",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "puerta",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "joven_tunica_amarilla",
+      "en_foco": true,
+      "cara_inicio": [
+        100,
+        400,
+        550,
+        600
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 3.0,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_escribiendo",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        50,
+        450,
+        450,
+        650
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 2.0,
+          "fin": 5.0,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [
+        20,
+        300,
+        750,
+        650
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "enfadado",
+      "acciones": [
+        {
+          "accion": "hablar",
+          "inicio": 0.0,
+          "fin": 7.5,
+          "hacia": "camara"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 84,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 85,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 86,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    },
+    {
+      "i": 87,
+      "quien": "jesus",
+      "emocion": "enfadado"
+    }
+  ],
+  "descripcion": "La cámara realiza un paneo continuo hacia la derecha a través de la multitud, enfocando a diferentes oyentes antes de detenerse en Jesús. Jesús habla con vehemencia y enfado, dirigiéndose directamente hacia adelante.",
+  "_reparto": "a4933387ba79"
+}

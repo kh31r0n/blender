@@ -83,6 +83,17 @@ ESTILO_TTS = {
     "neutral": "", "alegre": "with a cheerful tone", "triste": "with a sad tone", "enfadado": "with an angry tone",
     "sorprendido": "with a surprised tone", "asustado": "with a fearful tone", "emocionado": "with an excited tone",
     "susurro": "softly, almost whispering", "misterioso": "with an intriguing tone",
+    "risa": "with a joyful, laughing tone", "guino": "with a playful, friendly tone",
+    "guino_complice": "with a knowing, playful tone", "ternura": "with a warm, tender tone",
+    "timido": "with a shy, gentle tone", "orgulloso": "with a proud, confident tone",
+    "picaro": "with a mischievous, cheeky tone", "llanto": "with a tearful, crying tone",
+    "suplica": "with a pleading, earnest tone", "panico": "with an urgent, panicked tone",
+    "dolor": "with a strained, pained tone", "furia": "with a fierce, furious tone",
+    "asco": "with a disgusted, displeased tone", "serio": "with a serious, solemn tone",
+    "concentrado": "with a focused, determined tone", "duda": "with a doubtful, hesitant tone",
+    "sarcasmo": "with a dry, ironic tone", "confundido": "with a puzzled, confused tone",
+    "curioso": "with a curious, attentive tone", "cansado": "with a tired, weary tone",
+    "dormido": "very softly, sleepy", "aliviado": "with a relieved, calm tone",
 }
 IDIOMA_TTS = {"es": "Spanish (Latin America)", "en": "English", "pt": "Portuguese", "fr": "French", "it": "Italian"}
 # papel del que habla (estilo parabola): None = narrador de documental, como siempre (la cache de los demas estilos no cambia)

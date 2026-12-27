@@ -1,0 +1,180 @@
+{
+  "n": 13,
+  "tipo": "medio",
+  "angulo": "normal",
+  "altura": "pecho",
+  "lente": "tele",
+  "movimiento": "paneo_derecha",
+  "intensidad": "marcada",
+  "profundidad_campo": "media",
+  "contra_hombro": "fariseo_principal",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "columnas",
+    "multitud"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        210,
+        390,
+        350,
+        490
+      ],
+      "cara_mitad": [],
+      "cara_final": [
+        190,
+        400,
+        330,
+        500
+      ],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "brazos_abiertos",
+          "inicio": 0.0,
+          "fin": 2.0,
+          "hacia": "multitud"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 2.24,
+          "fin": 4.14,
+          "hacia": "fariseo_principal"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 5.24,
+          "fin": 7.9,
+          "hacia": "fariseo_principal"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        180,
+        460,
+        320,
+        540
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 3.0,
+          "fin": 4.5,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_alto",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        270,
+        830,
+        410,
+        910
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "cintura",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 3.0,
+          "fin": 4.5,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        360,
+        680,
+        480,
+        760
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 3.0,
+          "fin": 4.5,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_rojo",
+      "en_foco": false,
+      "cara_inicio": [
+        300,
+        160,
+        380,
+        220
+      ],
+      "cara_mitad": [],
+      "cara_final": [
+        300,
+        160,
+        380,
+        220
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "jesus",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 7.9,
+          "hacia": "jesus"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 36,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 37,
+      "quien": "jesus",
+      "emocion": "neutral"
+    },
+    {
+      "i": 38,
+      "quien": "jesus",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Jesús habla a la multitud. La cámara realiza un paneo rápido (whip pan) hacia la derecha para mostrar a los fariseos escuchando, y luego otro paneo rápido de vuelta a la izquierda para terminar en Jesús mientras concluye su frase.",
+  "_reparto": "a4933387ba79"
+}

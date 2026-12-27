@@ -1,0 +1,1152 @@
+{
+  "estilo": "tecnico",
+  "titulo": "Cómo Funcionan las Bases de Datos Vectoriales",
+  "sinopsis": "Explicación de cómo las BBDD vectoriales buscan por significado y no por palabra exacta, ahorrando tiempo y costes de LLM.",
+  "objeto": {
+    "nombre": "Sistema de Búsqueda Vectorial",
+    "alto": 1.0
+  },
+  "suelo": "baldosa",
+  "tema": "cobalto",
+  "piezas": [
+    {
+      "id": "peana_in",
+      "nombre": "Peana de Entrada",
+      "forma": "peana",
+      "x": -0.55,
+      "y": -0.55,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "bandeja",
+      "nombre": "Bandeja de Consultas",
+      "forma": "caja",
+      "x": -0.55,
+      "y": -0.55,
+      "z": 0.06,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "gris_claro",
+      "material": "solido",
+      "detalle": "rayado",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.1
+    },
+    {
+      "id": "ticket_1",
+      "nombre": "Ticket de Usuario",
+      "forma": "caja",
+      "x": -0.52,
+      "y": -0.55,
+      "z": 0.18,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.12,
+      "fondo": 0.12,
+      "alto": 0.02
+    },
+    {
+      "id": "peana_emb",
+      "nombre": "Peana de Embeddings",
+      "forma": "peana",
+      "x": 0.55,
+      "y": -0.55,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "motor",
+      "nombre": "Motor de Embeddings",
+      "forma": "caja",
+      "x": 0.52,
+      "y": -0.55,
+      "z": 0.06,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "nervado",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.15
+    },
+    {
+      "id": "procesador",
+      "nombre": "Procesador Semántico",
+      "forma": "caja",
+      "x": 0.58,
+      "y": -0.55,
+      "z": 0.23,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "cian",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.08,
+      "fondo": 0.08,
+      "alto": 0.04
+    },
+    {
+      "id": "peana_vec",
+      "nombre": "Peana Vectorial",
+      "forma": "peana",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.4,
+      "fondo": 0.4,
+      "alto": 0.04
+    },
+    {
+      "id": "camara_vec",
+      "nombre": "Cámara Vectorial 3D",
+      "forma": "caja",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.06,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "blanco",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.3
+    },
+    {
+      "id": "cluster_1",
+      "nombre": "Clúster 1",
+      "forma": "esfera",
+      "x": -0.08,
+      "y": 0.0,
+      "z": 0.15,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "azul",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.04
+    },
+    {
+      "id": "cluster_2",
+      "nombre": "Clúster 2",
+      "forma": "esfera",
+      "x": 0.08,
+      "y": 0.0,
+      "z": 0.25,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.04
+    },
+    {
+      "id": "cluster_3",
+      "nombre": "Clúster 3",
+      "forma": "esfera",
+      "x": 0.0,
+      "y": 0.08,
+      "z": 0.2,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "cian",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.04
+    },
+    {
+      "id": "peana_fil",
+      "nombre": "Peana de Filtro",
+      "forma": "peana",
+      "x": -0.55,
+      "y": 0.55,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "filtro_base",
+      "nombre": "Filtro de Umbral",
+      "forma": "caja",
+      "x": -0.58,
+      "y": 0.55,
+      "z": 0.06,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "gris_claro",
+      "material": "solido",
+      "detalle": "rejilla",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.18,
+      "fondo": 0.18,
+      "alto": 0.1
+    },
+    {
+      "id": "filtro_anillo",
+      "nombre": "Anillo de Permisos",
+      "forma": "tubo",
+      "x": -0.52,
+      "y": 0.55,
+      "z": 0.18,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "naranja",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.08,
+      "alto": 0.04,
+      "grosor": 0.02
+    },
+    {
+      "id": "peana_out",
+      "nombre": "Peana de Salida",
+      "forma": "peana",
+      "x": 0.55,
+      "y": 0.55,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "azul_base",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.3,
+      "fondo": 0.3,
+      "alto": 0.04
+    },
+    {
+      "id": "consola_base",
+      "nombre": "Base de Consola",
+      "forma": "caja",
+      "x": 0.52,
+      "y": 0.55,
+      "z": 0.06,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "gris_claro",
+      "material": "solido",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "fondo": 0.2,
+      "alto": 0.05
+    },
+    {
+      "id": "pantalla",
+      "nombre": "Pantalla de Resultados",
+      "forma": "panel",
+      "x": 0.52,
+      "y": 0.62,
+      "z": 0.1108,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "blanco",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "ancho": 0.2,
+      "alto": 0.15,
+      "grosor": 0.02
+    },
+    {
+      "id": "tubo_in_emb",
+      "nombre": "Conexión Entrada a Motor",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.02,
+      "camino": [
+        [
+          -0.374,
+          -0.55,
+          0.052
+        ],
+        [
+          0.374,
+          -0.55,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "tubo_emb_vec",
+      "nombre": "Conexión Motor a Cámara",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.02,
+      "camino": [
+        [
+          0.52,
+          -0.374,
+          0.052
+        ],
+        [
+          0.52,
+          -0.18,
+          0.052
+        ],
+        [
+          0.226,
+          -0.18,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "tubo_vec_fil",
+      "nombre": "Conexión Cámara a Filtro",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.02,
+      "camino": [
+        [
+          -0.226,
+          0.18,
+          0.052
+        ],
+        [
+          -0.45,
+          0.18,
+          0.052
+        ],
+        [
+          -0.45,
+          0.374,
+          0.052
+        ]
+      ]
+    },
+    {
+      "id": "tubo_fil_out",
+      "nombre": "Conexión Filtro a Consola",
+      "forma": "manguera",
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "rot_x": 0.0,
+      "rot_y": 0.0,
+      "rot_z": 0.0,
+      "color": "hielo",
+      "material": "transparente",
+      "detalle": "liso",
+      "padre": null,
+      "bisagra": "ninguna",
+      "radio": 0.02,
+      "camino": [
+        [
+          -0.374,
+          0.55,
+          0.052
+        ],
+        [
+          0.374,
+          0.55,
+          0.052
+        ]
+      ]
+    }
+  ],
+  "accesorios": [
+    {
+      "tipo": "enchufe",
+      "x": 1.2,
+      "y": 1.2,
+      "color": "gris_claro"
+    }
+  ],
+  "escenas": [
+    {
+      "id": 1,
+      "descripcion": "Vista general de la bandeja de entrada donde llegan los tickets.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "¿Tu equipo pierde horas buscando soluciones porque cada cliente describe el problema con palabras distintas?",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_in",
+        "bandeja"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "bandeja"
+      ],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "bandeja",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 1,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 2,
+      "descripcion": "Un ticket llega y es rechazado por la búsqueda literal.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Si alguien reporta 'pantalla rota' y tu manual dice 'display dañado', la búsqueda tradicional no encuentra nada.",
+          "emocion": "triste"
+        }
+      ],
+      "aparecen": [
+        "ticket_1"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "ticket_1"
+      ],
+      "animaciones": [
+        {
+          "pieza": "ticket_1",
+          "movimiento": "vibrar",
+          "inicio": 0.2,
+          "fin": 0.5,
+          "cantidad": 0.0
+        }
+      ],
+      "efectos": [
+        {
+          "tipo": "rechazo",
+          "pieza": "bandeja",
+          "momento": 0.6,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "bandeja",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_in",
+          "etiqueta": "Resultados",
+          "valor": "0",
+          "hasta": "",
+          "color": "rojo"
+        }
+      ],
+      "paso": 1,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 3,
+      "descripcion": "El ticket viaja al Motor de Embeddings.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Aquí entra la Base de Datos Vectorial. Primero, la consulta llega al Motor de Embeddings.",
+          "emocion": "emocionado"
+        }
+      ],
+      "aparecen": [
+        "peana_emb",
+        "motor",
+        "tubo_in_emb"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "motor",
+        "tubo_in_emb"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "tubo_in_emb",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "motor",
+        "objetivos": [],
+        "movimiento": "rodear"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 2,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 4,
+      "descripcion": "El procesador semántico convierte el texto en números.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Este motor no lee letras, lee conceptos. Traduce el significado real a coordenadas matemáticas exactas.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "procesador"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "procesador"
+      ],
+      "animaciones": [
+        {
+          "pieza": "procesador",
+          "movimiento": "girar",
+          "inicio": 0.1,
+          "fin": 0.9,
+          "cantidad": 2.0
+        }
+      ],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "procesador",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_emb",
+          "etiqueta": "Coordenadas",
+          "valor": "Calculando",
+          "hasta": "1536",
+          "color": "lima"
+        }
+      ],
+      "paso": 2,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 5,
+      "descripcion": "Las coordenadas viajan a la Cámara Vectorial 3D.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Estas coordenadas viajan a una Cámara Vectorial 3D, un mapa espacial de todo tu conocimiento.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_vec",
+        "camara_vec",
+        "tubo_emb_vec"
+      ],
+      "desaparecen": [],
+      "rayos_x": [
+        "camara_vec"
+      ],
+      "resaltar": [
+        "camara_vec"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "tubo_emb_vec",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "camara_vec",
+        "objetivos": [],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 6,
+      "descripcion": "Se muestran los clústeres de significado dentro de la cámara.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Aquí, las ideas similares se agrupan en clústeres. 'Pantalla rota' y 'display dañado' acaban en el mismo lugar.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [
+        "cluster_1",
+        "cluster_2",
+        "cluster_3"
+      ],
+      "desaparecen": [],
+      "rayos_x": [
+        "camara_vec"
+      ],
+      "resaltar": [
+        "cluster_2"
+      ],
+      "animaciones": [
+        {
+          "pieza": "cluster_2",
+          "movimiento": "vibrar",
+          "inicio": 0.3,
+          "fin": 0.8,
+          "cantidad": 0.0
+        }
+      ],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "camara_vec",
+        "objetivos": [],
+        "movimiento": "rodear"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_vec",
+          "etiqueta": "Agrupación",
+          "valor": "Hardware",
+          "hasta": "",
+          "color": "azul"
+        }
+      ],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 7,
+      "descripcion": "El sistema encuentra una coincidencia exacta por contexto.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "El sistema encuentra el documento más cercano al instante. Busca por contexto, no por coincidencias exactas.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [
+        "camara_vec"
+      ],
+      "resaltar": [
+        "cluster_2"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "rayo",
+          "pieza": "cluster_2",
+          "momento": 0.4,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "cluster_2",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_vec",
+          "etiqueta": "Precisión",
+          "valor": "0 %",
+          "hasta": "98 %",
+          "color": "lima"
+        }
+      ],
+      "paso": 3,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 8,
+      "descripcion": "Se detectan duplicados que apuntan al mismo clúster.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Esto también detecta duplicados ocultos. Diez quejas escritas diferente aterrizan en el mismo punto exacto.",
+          "emocion": "sorprendido"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [
+        "camara_vec"
+      ],
+      "resaltar": [
+        "cluster_2"
+      ],
+      "animaciones": [
+        {
+          "pieza": "cluster_2",
+          "movimiento": "subir",
+          "inicio": 0.1,
+          "fin": 0.4,
+          "cantidad": 0.02
+        },
+        {
+          "pieza": "cluster_2",
+          "movimiento": "volver",
+          "inicio": 0.6,
+          "fin": 0.9,
+          "cantidad": 0.0
+        }
+      ],
+      "efectos": [
+        {
+          "tipo": "ondas",
+          "pieza": "cluster_2",
+          "momento": 0.3,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "camara_vec",
+        "objetivos": [],
+        "movimiento": "fijo"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_vec",
+          "etiqueta": "Duplicados",
+          "valor": "1",
+          "hasta": "10",
+          "color": "blanco"
+        }
+      ],
+      "paso": 3,
+      "ciclo_rapido": true
+    },
+    {
+      "id": 9,
+      "descripcion": "La información viaja al Filtro de Umbral.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Pero, ¿qué pasa si la consulta no tiene sentido o el usuario no tiene permisos?",
+          "emocion": "misterioso"
+        }
+      ],
+      "aparecen": [
+        "peana_fil",
+        "filtro_base",
+        "filtro_anillo",
+        "tubo_vec_fil"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "filtro_base"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "tubo_vec_fil",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "filtro_base",
+        "objetivos": [],
+        "movimiento": "rodear"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 4,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 10,
+      "descripcion": "El filtro bloquea consultas fuera de umbral.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Un Filtro de Umbral mide la distancia. Si está fuera de tema, bloquea la petición de inmediato.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "filtro_anillo"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "rechazo",
+          "pieza": "filtro_anillo",
+          "momento": 0.4,
+          "duracion": 2.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "filtro_anillo",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_fil",
+          "etiqueta": "Relevancia",
+          "valor": "Baja",
+          "hasta": "",
+          "color": "rojo"
+        }
+      ],
+      "paso": 4,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 11,
+      "descripcion": "Ahorro de tokens al evitar consultas inútiles.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Esto frena respuestas inventadas y ahorra dinero antes de siquiera llamar a tu costosa Inteligencia Artificial.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "filtro_base"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "alerta",
+          "pieza": "filtro_base",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "filtro_base",
+        "objetivos": [],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_fil",
+          "etiqueta": "Tokens Ahorrados",
+          "valor": "0",
+          "hasta": "450",
+          "color": "lima"
+        }
+      ],
+      "paso": 4,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 12,
+      "descripcion": "La solución verificada viaja a la consola.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Finalmente, solo la solución correcta y verificada llega a la consola de tu agente.",
+          "emocion": "neutral"
+        }
+      ],
+      "aparecen": [
+        "peana_out",
+        "consola_base",
+        "pantalla",
+        "tubo_fil_out"
+      ],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "pantalla"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "flujo",
+          "pieza": "tubo_fil_out",
+          "momento": 0.2,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "medio",
+        "objetivo": "consola_base",
+        "objetivos": [],
+        "movimiento": "rodear"
+      },
+      "duracion_minima": 6.0,
+      "datos": [],
+      "paso": 5,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 13,
+      "descripcion": "La pantalla muestra un aprobado instantáneo.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Obtienes la respuesta relevante en milisegundos, sin jugar a adivinar las palabras clave del manual.",
+          "emocion": "emocionado"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "pantalla"
+      ],
+      "animaciones": [],
+      "efectos": [
+        {
+          "tipo": "aprobado",
+          "pieza": "pantalla",
+          "momento": 0.4,
+          "duracion": 3.0
+        }
+      ],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "detalle",
+        "objetivo": "pantalla",
+        "objetivos": [],
+        "movimiento": "acercar"
+      },
+      "duracion_minima": 7.0,
+      "datos": [
+        {
+          "pieza": "peana_out",
+          "etiqueta": "Tiempo",
+          "valor": "12 ms",
+          "hasta": "",
+          "color": "lima"
+        }
+      ],
+      "paso": 5,
+      "ciclo_rapido": false
+    },
+    {
+      "id": 14,
+      "descripcion": "Vista general del sistema completo con la comparativa final.",
+      "lineas": [
+        {
+          "quien": "narrador",
+          "texto": "Deja atrás el 'Control F'. Busca por significado y resuelve los problemas de tus clientes a la primera.",
+          "emocion": "alegre"
+        }
+      ],
+      "aparecen": [],
+      "desaparecen": [],
+      "rayos_x": [],
+      "resaltar": [
+        "motor",
+        "camara_vec",
+        "pantalla"
+      ],
+      "animaciones": [],
+      "efectos": [],
+      "acciones": [],
+      "presentes": [],
+      "camara": {
+        "plano": "general",
+        "objetivo": "camara_vec",
+        "objetivos": [],
+        "movimiento": "alejar"
+      },
+      "duracion_minima": 8.0,
+      "datos": [],
+      "paso": 5,
+      "ciclo_rapido": false
+    }
+  ],
+  "personajes": [],
+  "escenarios": [],
+  "caso": "Un equipo de soporte técnico IT corporativo que recibe 500 tickets diarios y necesita encontrar soluciones previas a pesar de usar sinónimos.",
+  "gancho": {
+    "pregunta": "¿Tu equipo pierde horas buscando soluciones porque cada cliente describe el problema con palabras distintas?",
+    "texto_pantalla": "¿Pierdes horas buscando soluciones?"
+  },
+  "ciclo": [
+    {
+      "pieza": "bandeja",
+      "texto": "Recibe"
+    },
+    {
+      "pieza": "motor",
+      "texto": "Traduce"
+    },
+    {
+      "pieza": "camara_vec",
+      "texto": "Agrupa"
+    },
+    {
+      "pieza": "filtro_base",
+      "texto": "Filtra"
+    },
+    {
+      "pieza": "pantalla",
+      "texto": "Entrega"
+    }
+  ],
+  "comparativa": {
+    "escena": 14,
+    "titulo": "Tiempo medio de búsqueda (segundos)",
+    "a_etiqueta": "Ctrl+F",
+    "a_valor": 45.0,
+    "b_etiqueta": "Vectorial",
+    "b_valor": 3.0,
+    "resultado": "-93 %",
+    "curva_titulo": "Búsquedas por significado"
+  }
+}

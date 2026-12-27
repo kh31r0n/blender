@@ -1,0 +1,1162 @@
+{
+  "problemas": [
+    "La maqueta es demasiado alargada en el eje Y (desde -1.25 hasta 1.05), lo que hace que se salga de los límites recomendados para el formato vertical 9:16 y se vea muy pequeña en los planos generales.",
+    "Se deben compactar las posiciones Y de las peanas y ajustar los caminos de las mangueras para que la maqueta quepa entre y=-0.85 y y=0.85."
+  ],
+  "puntuacion": 8,
+  "cumple": false,
+  "guion": {
+    "titulo": "Cómo Diseñar un Agente de IA Seguro",
+    "sinopsis": "Un directivo aprende a construir agentes de inteligencia artificial corporativos aplicando límites de seguridad, permisos mínimos y firewall de presupuesto para evitar riesgos financieros.",
+    "gancho": {
+      "pregunta": "¿Teme que su nuevo agente de IA alucine y funda su presupuesto en una noche?",
+      "texto_pantalla": "¿Su IA gasta sin control?"
+    },
+    "caso": "Una aerolínea implementa un agente de IA para procesar reembolsos de clientes automáticamente, limitando sus accesos y presupuesto por tarea para evitar errores costosos.",
+    "objeto": {
+      "nombre": "Arquitectura de Agente IA",
+      "alto": 0.5
+    },
+    "suelo": "baldosa",
+    "piezas": [
+      {
+        "id": "p_mision",
+        "nombre": "Base Misión",
+        "forma": "peana",
+        "modelo": "ninguno",
+        "x": 0.0,
+        "y": -0.6,
+        "z": 0.0,
+        "ancho": 0.3,
+        "fondo": 0.2,
+        "alto": 0.04,
+        "radio": 0.0,
+        "camino": [],
+        "color": "azul_base",
+        "material": "solido",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "panel_mision",
+        "nombre": "Panel de Alcance",
+        "forma": "panel",
+        "modelo": "ninguno",
+        "x": 0.0,
+        "y": -0.6,
+        "z": 0.04,
+        "ancho": 0.2,
+        "fondo": 0.0,
+        "alto": 0.3,
+        "radio": 0.0,
+        "grosor": 0.05,
+        "camino": [],
+        "color": "blanco",
+        "material": "transparente",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "p_cerebro",
+        "nombre": "Base Cerebro",
+        "forma": "peana",
+        "modelo": "ninguno",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "ancho": 0.5,
+        "fondo": 0.3,
+        "alto": 0.04,
+        "radio": 0.0,
+        "camino": [],
+        "color": "azul_base",
+        "material": "solido",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "cerebro_llm",
+        "nombre": "Cerebro LLM",
+        "forma": "cerebro",
+        "modelo": "ninguno",
+        "x": -0.15,
+        "y": 0.0,
+        "z": 0.04,
+        "ancho": 0.0,
+        "fondo": 0.0,
+        "alto": 0.0,
+        "radio": 0.1,
+        "camino": [],
+        "color": "naranja",
+        "material": "solido",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "caja_reglas",
+        "nombre": "Reglas de Negocio",
+        "forma": "caja",
+        "modelo": "ninguno",
+        "x": 0.15,
+        "y": 0.0,
+        "z": 0.04,
+        "ancho": 0.15,
+        "fondo": 0.15,
+        "alto": 0.15,
+        "radio": 0.0,
+        "camino": [],
+        "color": "blanco",
+        "material": "solido",
+        "detalle": "nervado",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "p_herramientas",
+        "nombre": "Base Herramientas",
+        "forma": "peana",
+        "modelo": "ninguno",
+        "x": -0.35,
+        "y": 0.6,
+        "z": 0.0,
+        "ancho": 0.4,
+        "fondo": 0.3,
+        "alto": 0.04,
+        "radio": 0.0,
+        "camino": [],
+        "color": "azul_base",
+        "material": "solido",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "api_lectura",
+        "nombre": "API Lectura",
+        "forma": "cilindro",
+        "modelo": "ninguno",
+        "x": -0.45,
+        "y": 0.6,
+        "z": 0.04,
+        "ancho": 0.0,
+        "fondo": 0.0,
+        "alto": 0.2,
+        "radio": 0.08,
+        "camino": [],
+        "color": "cian",
+        "material": "transparente",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "api_critica",
+        "nombre": "API Crítica",
+        "forma": "cilindro",
+        "modelo": "ninguno",
+        "x": -0.25,
+        "y": 0.6,
+        "z": 0.04,
+        "ancho": 0.0,
+        "fondo": 0.0,
+        "alto": 0.2,
+        "radio": 0.08,
+        "camino": [],
+        "color": "rojo",
+        "material": "solido",
+        "detalle": "rayado",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "p_control",
+        "nombre": "Base Control",
+        "forma": "peana",
+        "modelo": "ninguno",
+        "x": 0.35,
+        "y": 0.6,
+        "z": 0.0,
+        "ancho": 0.4,
+        "fondo": 0.3,
+        "alto": 0.04,
+        "radio": 0.0,
+        "camino": [],
+        "color": "azul_base",
+        "material": "solido",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "firewall",
+        "nombre": "Firewall",
+        "forma": "caja",
+        "modelo": "ninguno",
+        "x": 0.45,
+        "y": 0.6,
+        "z": 0.04,
+        "ancho": 0.15,
+        "fondo": 0.15,
+        "alto": 0.2,
+        "radio": 0.0,
+        "camino": [],
+        "color": "gris_oscuro",
+        "material": "solido",
+        "detalle": "rejilla",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "supervisor",
+        "nombre": "Panel Supervisor",
+        "forma": "panel",
+        "modelo": "ninguno",
+        "x": 0.25,
+        "y": 0.6,
+        "z": 0.04,
+        "ancho": 0.15,
+        "fondo": 0.0,
+        "alto": 0.2,
+        "radio": 0.0,
+        "grosor": 0.05,
+        "camino": [],
+        "color": "blanco",
+        "material": "transparente",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "mang_mision_cerebro",
+        "nombre": "Conexión Misión",
+        "forma": "manguera",
+        "modelo": "ninguno",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "ancho": 0.0,
+        "fondo": 0.0,
+        "alto": 0.0,
+        "radio": 0.015,
+        "camino": [
+          [
+            0.0,
+            -0.5,
+            0.052
+          ],
+          [
+            0.0,
+            -0.15,
+            0.052
+          ]
+        ],
+        "color": "blanco",
+        "material": "transparente",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "mang_cerebro_herramientas",
+        "nombre": "Conexión Herramientas",
+        "forma": "manguera",
+        "modelo": "ninguno",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "ancho": 0.0,
+        "fondo": 0.0,
+        "alto": 0.0,
+        "radio": 0.015,
+        "camino": [
+          [
+            -0.15,
+            0.15,
+            0.052
+          ],
+          [
+            -0.15,
+            0.45,
+            0.052
+          ],
+          [
+            -0.35,
+            0.45,
+            0.052
+          ]
+        ],
+        "color": "blanco",
+        "material": "transparente",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      },
+      {
+        "id": "mang_cerebro_control",
+        "nombre": "Conexión Control",
+        "forma": "manguera",
+        "modelo": "ninguno",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "ancho": 0.0,
+        "fondo": 0.0,
+        "alto": 0.0,
+        "radio": 0.015,
+        "camino": [
+          [
+            0.15,
+            0.15,
+            0.052
+          ],
+          [
+            0.15,
+            0.45,
+            0.052
+          ],
+          [
+            0.35,
+            0.45,
+            0.052
+          ]
+        ],
+        "color": "blanco",
+        "material": "transparente",
+        "detalle": "liso",
+        "bisagra": "ninguna"
+      }
+    ],
+    "accesorios": [],
+    "escenas": [
+      {
+        "id": 1,
+        "descripcion": "Plano medio del cerebro girando descontrolado, planteando el problema de los agentes de IA sin límites.",
+        "lineas": [
+          {
+            "texto": "¿Teme que su nuevo agente de IA alucine y funda su presupuesto en una noche?",
+            "emocion": "misterioso"
+          }
+        ],
+        "aparecen": [
+          "p_cerebro",
+          "cerebro_llm"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "cerebro_llm"
+        ],
+        "animaciones": [
+          {
+            "pieza": "cerebro_llm",
+            "movimiento": "girar",
+            "inicio": 0.0,
+            "fin": 1.0,
+            "cantidad": 2.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "alerta",
+            "pieza": "cerebro_llm",
+            "momento": 0.5,
+            "duracion": 3.0
+          }
+        ],
+        "camara": {
+          "plano": "medio",
+          "objetivo": "cerebro_llm",
+          "movimiento": "acercar",
+          "objetivos": [
+            "cerebro_llm"
+          ]
+        },
+        "duracion_minima": 6.0,
+        "datos": [
+          {
+            "pieza": "cerebro_llm",
+            "etiqueta": "Riesgo",
+            "valor": "Alto",
+            "hasta": "",
+            "color": "rojo"
+          }
+        ],
+        "paso": 0,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 2,
+        "descripcion": "Introducción del caso de uso: automatizar reembolsos en una aerolínea requiere diseño, no solo dar acceso total.",
+        "lineas": [
+          {
+            "texto": "Para automatizar reembolsos en su aerolínea, darle acceso total es un suicidio financiero.",
+            "emocion": "neutral"
+          },
+          {
+            "texto": "Necesita cuatro pilares de seguridad.",
+            "emocion": "emocionado"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "cerebro_llm"
+        ],
+        "animaciones": [
+          {
+            "pieza": "cerebro_llm",
+            "movimiento": "vibrar",
+            "inicio": 0.1,
+            "fin": 0.5,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [],
+        "camara": {
+          "plano": "general",
+          "objetivo": "p_cerebro",
+          "movimiento": "alejar",
+          "objetivos": []
+        },
+        "duracion_minima": 7.0,
+        "datos": [],
+        "paso": 0,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 3,
+        "descripcion": "Se añade el primer pilar: La misión acotada.",
+        "lineas": [
+          {
+            "texto": "Pilar uno: Misión acotada. El agente tiene un único objetivo medible.",
+            "emocion": "neutral"
+          },
+          {
+            "texto": "Solo procesa devoluciones menores a 500 dólares.",
+            "emocion": "alegre"
+          }
+        ],
+        "aparecen": [
+          "p_mision",
+          "panel_mision",
+          "mang_mision_cerebro"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "panel_mision"
+        ],
+        "animaciones": [
+          {
+            "pieza": "panel_mision",
+            "movimiento": "subir",
+            "inicio": 0.0,
+            "fin": 0.3,
+            "cantidad": 0.02
+          },
+          {
+            "pieza": "panel_mision",
+            "movimiento": "volver",
+            "inicio": 0.3,
+            "fin": 0.6,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "flujo",
+            "pieza": "mang_mision_cerebro",
+            "momento": 0.5,
+            "duracion": 2.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "panel_mision",
+          "movimiento": "fijo",
+          "objetivos": [
+            "panel_mision",
+            "cerebro_llm"
+          ]
+        },
+        "duracion_minima": 7.0,
+        "datos": [
+          {
+            "pieza": "panel_mision",
+            "etiqueta": "Misión",
+            "valor": "Reembolsos",
+            "hasta": "",
+            "color": "blanco"
+          }
+        ],
+        "paso": 1,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 4,
+        "descripcion": "Se destaca el cerebro LLM como motor comprensivo.",
+        "lineas": [
+          {
+            "texto": "Pilar dos: El cerebro. Usamos un modelo potente para entender el problema del cliente.",
+            "emocion": "emocionado"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "cerebro_llm"
+        ],
+        "animaciones": [
+          {
+            "pieza": "cerebro_llm",
+            "movimiento": "oscilar",
+            "inicio": 0.2,
+            "fin": 0.8,
+            "cantidad": 15.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "ondas",
+            "pieza": "cerebro_llm",
+            "momento": 0.3,
+            "duracion": 3.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "cerebro_llm",
+          "movimiento": "acercar",
+          "objetivos": [
+            "cerebro_llm"
+          ]
+        },
+        "duracion_minima": 6.0,
+        "datos": [],
+        "paso": 2,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 5,
+        "descripcion": "Se añade la caja de reglas de negocio junto al cerebro.",
+        "lineas": [
+          {
+            "texto": "Pero lo anclamos a sus reglas de negocio. Si el vuelo no se canceló, no hay dinero.",
+            "emocion": "neutral"
+          }
+        ],
+        "aparecen": [
+          "caja_reglas"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "caja_reglas"
+        ],
+        "animaciones": [
+          {
+            "pieza": "caja_reglas",
+            "movimiento": "subir",
+            "inicio": 0.0,
+            "fin": 0.3,
+            "cantidad": 0.02
+          },
+          {
+            "pieza": "caja_reglas",
+            "movimiento": "volver",
+            "inicio": 0.3,
+            "fin": 0.5,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "aprobado",
+            "pieza": "caja_reglas",
+            "momento": 0.6,
+            "duracion": 2.0
+          }
+        ],
+        "camara": {
+          "plano": "medio",
+          "objetivo": "p_cerebro",
+          "movimiento": "rodear",
+          "objetivos": [
+            "cerebro_llm",
+            "caja_reglas"
+          ]
+        },
+        "duracion_minima": 6.0,
+        "datos": [
+          {
+            "pieza": "caja_reglas",
+            "etiqueta": "Política",
+            "valor": "Estricta",
+            "hasta": "",
+            "color": "blanco"
+          }
+        ],
+        "paso": 2,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 6,
+        "descripcion": "Se añade el tercer pilar: herramientas con permisos mínimos (API lectura).",
+        "lineas": [
+          {
+            "texto": "Pilar tres: Permisos mínimos. Puede usar la herramienta para leer la base de reservas.",
+            "emocion": "neutral"
+          }
+        ],
+        "aparecen": [
+          "p_herramientas",
+          "api_lectura",
+          "mang_cerebro_herramientas"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "api_lectura"
+        ],
+        "animaciones": [
+          {
+            "pieza": "api_lectura",
+            "movimiento": "vibrar",
+            "inicio": 0.5,
+            "fin": 0.9,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "flujo",
+            "pieza": "mang_cerebro_herramientas",
+            "momento": 0.2,
+            "duracion": 2.0
+          },
+          {
+            "tipo": "aprobado",
+            "pieza": "api_lectura",
+            "momento": 0.6,
+            "duracion": 2.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "api_lectura",
+          "movimiento": "acercar",
+          "objetivos": [
+            "api_lectura"
+          ]
+        },
+        "duracion_minima": 7.0,
+        "datos": [
+          {
+            "pieza": "api_lectura",
+            "etiqueta": "Acceso",
+            "valor": "Lectura",
+            "hasta": "",
+            "color": "blanco"
+          }
+        ],
+        "paso": 3,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 7,
+        "descripcion": "Se muestra la API crítica bloqueada.",
+        "lineas": [
+          {
+            "texto": "Pero le bloqueamos por completo el acceso a nóminas o borrado de datos.",
+            "emocion": "enfadado"
+          }
+        ],
+        "aparecen": [
+          "api_critica"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "api_critica"
+        ],
+        "animaciones": [
+          {
+            "pieza": "api_critica",
+            "movimiento": "desplazar_x",
+            "inicio": 0.0,
+            "fin": 0.2,
+            "cantidad": 0.02
+          },
+          {
+            "pieza": "api_critica",
+            "movimiento": "volver",
+            "inicio": 0.2,
+            "fin": 0.4,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "rechazo",
+            "pieza": "api_critica",
+            "momento": 0.3,
+            "duracion": 3.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "api_critica",
+          "movimiento": "fijo",
+          "objetivos": [
+            "api_lectura",
+            "api_critica"
+          ]
+        },
+        "duracion_minima": 6.0,
+        "datos": [
+          {
+            "pieza": "api_critica",
+            "etiqueta": "Bloqueado",
+            "valor": "Crítico",
+            "hasta": "",
+            "color": "rojo"
+          }
+        ],
+        "paso": 3,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 8,
+        "descripcion": "Se añade el cuarto pilar: Firewall de presupuesto.",
+        "lineas": [
+          {
+            "texto": "Pilar cuatro: El firewall. Le damos un límite de cinco pasos por tarea para evitar bucles.",
+            "emocion": "neutral"
+          }
+        ],
+        "aparecen": [
+          "p_control",
+          "firewall",
+          "mang_cerebro_control"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "firewall"
+        ],
+        "animaciones": [
+          {
+            "pieza": "firewall",
+            "movimiento": "subir",
+            "inicio": 0.0,
+            "fin": 0.3,
+            "cantidad": 0.02
+          },
+          {
+            "pieza": "firewall",
+            "movimiento": "volver",
+            "inicio": 0.3,
+            "fin": 0.5,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "reloj",
+            "pieza": "firewall",
+            "momento": 0.5,
+            "duracion": 3.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "firewall",
+          "movimiento": "acercar",
+          "objetivos": [
+            "firewall"
+          ]
+        },
+        "duracion_minima": 7.0,
+        "datos": [
+          {
+            "pieza": "firewall",
+            "etiqueta": "Límite",
+            "valor": "5 pasos",
+            "hasta": "",
+            "color": "blanco"
+          }
+        ],
+        "paso": 4,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 9,
+        "descripcion": "Se añade el panel supervisor para los humanos.",
+        "lineas": [
+          {
+            "texto": "Y un panel de supervisión para que un humano revise los casos dudosos.",
+            "emocion": "alegre"
+          }
+        ],
+        "aparecen": [
+          "supervisor"
+        ],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "supervisor"
+        ],
+        "animaciones": [
+          {
+            "pieza": "supervisor",
+            "movimiento": "oscilar",
+            "inicio": 0.1,
+            "fin": 0.6,
+            "cantidad": 5.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "ondas",
+            "pieza": "supervisor",
+            "momento": 0.4,
+            "duracion": 2.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "supervisor",
+          "movimiento": "fijo",
+          "objetivos": [
+            "firewall",
+            "supervisor"
+          ]
+        },
+        "duracion_minima": 6.0,
+        "datos": [],
+        "paso": 4,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 10,
+        "descripcion": "Ejemplo de éxito: Un reembolso normal fluye rápido.",
+        "lineas": [
+          {
+            "texto": "Llega un reembolso normal. El agente lee, aplica la regla y aprueba al instante.",
+            "emocion": "alegre"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "cerebro_llm",
+          "api_lectura"
+        ],
+        "animaciones": [
+          {
+            "pieza": "cerebro_llm",
+            "movimiento": "vibrar",
+            "inicio": 0.2,
+            "fin": 0.5,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "flujo",
+            "pieza": "mang_cerebro_herramientas",
+            "momento": 0.1,
+            "duracion": 2.0
+          },
+          {
+            "tipo": "rayo",
+            "pieza": "caja_reglas",
+            "momento": 0.4,
+            "duracion": 2.0
+          },
+          {
+            "tipo": "aprobado",
+            "pieza": "cerebro_llm",
+            "momento": 0.7,
+            "duracion": 2.0
+          }
+        ],
+        "camara": {
+          "plano": "medio",
+          "objetivo": "p_cerebro",
+          "movimiento": "alejar",
+          "objetivos": [
+            "cerebro_llm",
+            "api_lectura",
+            "caja_reglas"
+          ]
+        },
+        "duracion_minima": 7.0,
+        "datos": [
+          {
+            "pieza": "cerebro_llm",
+            "etiqueta": "Reembolso",
+            "valor": "$200",
+            "hasta": "",
+            "color": "blanco"
+          }
+        ],
+        "paso": 0,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 11,
+        "descripcion": "Caso de error: el agente entra en bucle con un caso raro.",
+        "lineas": [
+          {
+            "texto": "Pero llega un caso extraño. El agente se confunde y empieza a pedir datos en bucle.",
+            "emocion": "asustado"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "cerebro_llm"
+        ],
+        "animaciones": [
+          {
+            "pieza": "cerebro_llm",
+            "movimiento": "girar",
+            "inicio": 0.1,
+            "fin": 1.0,
+            "cantidad": 3.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "flujo",
+            "pieza": "mang_cerebro_herramientas",
+            "momento": 0.2,
+            "duracion": 1.0
+          },
+          {
+            "tipo": "flujo_vuelta",
+            "pieza": "mang_cerebro_herramientas",
+            "momento": 0.5,
+            "duracion": 1.0
+          },
+          {
+            "tipo": "flujo",
+            "pieza": "mang_cerebro_herramientas",
+            "momento": 0.75,
+            "duracion": 1.0
+          }
+        ],
+        "camara": {
+          "plano": "medio",
+          "objetivo": "cerebro_llm",
+          "movimiento": "acercar",
+          "objetivos": [
+            "cerebro_llm",
+            "api_lectura"
+          ]
+        },
+        "duracion_minima": 7.0,
+        "datos": [
+          {
+            "pieza": "firewall",
+            "etiqueta": "Pasos",
+            "valor": "1",
+            "hasta": "5",
+            "color": "rojo"
+          }
+        ],
+        "paso": 0,
+        "ciclo_rapido": true
+      },
+      {
+        "id": 12,
+        "descripcion": "El firewall detiene al agente antes de que el coste se dispare.",
+        "lineas": [
+          {
+            "texto": "En un sistema abierto, gastaría miles de dólares en la nube. Aquí, el firewall lo corta.",
+            "emocion": "neutral"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "firewall"
+        ],
+        "animaciones": [
+          {
+            "pieza": "firewall",
+            "movimiento": "vibrar",
+            "inicio": 0.2,
+            "fin": 0.6,
+            "cantidad": 0.0
+          },
+          {
+            "pieza": "cerebro_llm",
+            "movimiento": "volver",
+            "inicio": 0.7,
+            "fin": 0.9,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "rechazo",
+            "pieza": "firewall",
+            "momento": 0.5,
+            "duracion": 3.0
+          },
+          {
+            "tipo": "chispas",
+            "pieza": "cerebro_llm",
+            "momento": 0.7,
+            "duracion": 2.0
+          }
+        ],
+        "camara": {
+          "plano": "medio",
+          "objetivo": "p_control",
+          "movimiento": "fijo",
+          "objetivos": [
+            "firewall",
+            "cerebro_llm"
+          ]
+        },
+        "duracion_minima": 8.0,
+        "datos": [
+          {
+            "pieza": "firewall",
+            "etiqueta": "Gasto",
+            "valor": "$0.05",
+            "hasta": "",
+            "color": "blanco"
+          }
+        ],
+        "paso": 4,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 13,
+        "descripcion": "La tarea pasa al supervisor, riesgo evitado.",
+        "lineas": [
+          {
+            "texto": "La tarea se detiene y pasa al supervisor. Riesgo financiero neutralizado.",
+            "emocion": "alegre"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "supervisor"
+        ],
+        "animaciones": [
+          {
+            "pieza": "supervisor",
+            "movimiento": "subir",
+            "inicio": 0.1,
+            "fin": 0.3,
+            "cantidad": 0.02
+          },
+          {
+            "pieza": "supervisor",
+            "movimiento": "volver",
+            "inicio": 0.3,
+            "fin": 0.5,
+            "cantidad": 0.0
+          }
+        ],
+        "efectos": [
+          {
+            "tipo": "alerta",
+            "pieza": "supervisor",
+            "momento": 0.4,
+            "duracion": 3.0
+          }
+        ],
+        "camara": {
+          "plano": "detalle",
+          "objetivo": "supervisor",
+          "movimiento": "acercar",
+          "objetivos": [
+            "supervisor"
+          ]
+        },
+        "duracion_minima": 6.0,
+        "datos": [
+          {
+            "pieza": "supervisor",
+            "etiqueta": "Revisión",
+            "valor": "Pendiente",
+            "hasta": "",
+            "color": "rojo"
+          }
+        ],
+        "paso": 4,
+        "ciclo_rapido": false
+      },
+      {
+        "id": 14,
+        "descripcion": "Plano general mostrando toda la arquitectura acotada y respondiendo al gancho.",
+        "lineas": [
+          {
+            "texto": "Diseñar agentes con límites reduce el riesgo un ochenta por ciento. Automatice, pero con seguridad.",
+            "emocion": "neutral"
+          }
+        ],
+        "aparecen": [],
+        "desaparecen": [],
+        "rayos_x": [],
+        "resaltar": [
+          "panel_mision",
+          "caja_reglas",
+          "api_lectura",
+          "firewall"
+        ],
+        "animaciones": [],
+        "efectos": [
+          {
+            "tipo": "aprobado",
+            "pieza": "p_cerebro",
+            "momento": 0.5,
+            "duracion": 3.0
+          }
+        ],
+        "camara": {
+          "plano": "general",
+          "objetivo": "p_cerebro",
+          "movimiento": "alejar",
+          "objetivos": []
+        },
+        "duracion_minima": 8.0,
+        "datos": [],
+        "paso": 0,
+        "ciclo_rapido": false
+      }
+    ],
+    "ciclo": [
+      {
+        "pieza": "panel_mision",
+        "texto": "Misión"
+      },
+      {
+        "pieza": "cerebro_llm",
+        "texto": "Cerebro"
+      },
+      {
+        "pieza": "api_lectura",
+        "texto": "Herramientas"
+      },
+      {
+        "pieza": "firewall",
+        "texto": "Control"
+      }
+    ],
+    "comparativa": {
+      "escena": 14,
+      "titulo": "Riesgo Financiero",
+      "a_etiqueta": "Sin Límites",
+      "a_valor": 100.0,
+      "b_etiqueta": "Agente Acotado",
+      "b_valor": 20.0,
+      "resultado": "-80 %",
+      "curva_titulo": "Gasto Descontrolado vs Presupu"
+    }
+  }
+}

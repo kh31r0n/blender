@@ -1,0 +1,1281 @@
+{
+  "fps": 24,
+  "bloques": [
+    {
+      "inicio": 9,
+      "fin": 41,
+      "palabras": [
+        {
+          "t": "¿Tu",
+          "f": 10
+        },
+        {
+          "t": "equipo",
+          "f": 14
+        },
+        {
+          "t": "pierde",
+          "f": 26
+        },
+        {
+          "t": "horas",
+          "f": 34
+        }
+      ],
+      "texto": "¿Tu equipo pierde horas"
+    },
+    {
+      "inicio": 42,
+      "fin": 81,
+      "palabras": [
+        {
+          "t": "buscando",
+          "f": 43
+        },
+        {
+          "t": "soluciones",
+          "f": 55
+        },
+        {
+          "t": "porque",
+          "f": 75
+        }
+      ],
+      "texto": "buscando soluciones porque"
+    },
+    {
+      "inicio": 82,
+      "fin": 115,
+      "palabras": [
+        {
+          "t": "cada",
+          "f": 83
+        },
+        {
+          "t": "cliente",
+          "f": 92
+        },
+        {
+          "t": "describe",
+          "f": 100
+        },
+        {
+          "t": "el",
+          "f": 112
+        }
+      ],
+      "texto": "cada cliente describe el"
+    },
+    {
+      "inicio": 116,
+      "fin": 173,
+      "palabras": [
+        {
+          "t": "problema",
+          "f": 117
+        },
+        {
+          "t": "con",
+          "f": 129
+        },
+        {
+          "t": "palabras",
+          "f": 136
+        },
+        {
+          "t": "distintas?",
+          "f": 149
+        }
+      ],
+      "texto": "problema con palabras distintas?"
+    },
+    {
+      "inicio": 194,
+      "fin": 214,
+      "palabras": [
+        {
+          "t": "Si",
+          "f": 195
+        },
+        {
+          "t": "alguien",
+          "f": 198
+        },
+        {
+          "t": "reporta",
+          "f": 205
+        }
+      ],
+      "texto": "Si alguien reporta"
+    },
+    {
+      "inicio": 215,
+      "fin": 258,
+      "palabras": [
+        {
+          "t": "'pantalla",
+          "f": 216
+        },
+        {
+          "t": "rota'",
+          "f": 232
+        },
+        {
+          "t": "y",
+          "f": 240
+        },
+        {
+          "t": "tu",
+          "f": 243
+        },
+        {
+          "t": "manual",
+          "f": 253
+        }
+      ],
+      "texto": "'pantalla rota' y tu manual"
+    },
+    {
+      "inicio": 259,
+      "fin": 294,
+      "palabras": [
+        {
+          "t": "dice",
+          "f": 260
+        },
+        {
+          "t": "'display",
+          "f": 268
+        },
+        {
+          "t": "dañado',",
+          "f": 283
+        }
+      ],
+      "texto": "dice 'display dañado',"
+    },
+    {
+      "inicio": 295,
+      "fin": 336,
+      "palabras": [
+        {
+          "t": "la",
+          "f": 296
+        },
+        {
+          "t": "búsqueda",
+          "f": 300
+        },
+        {
+          "t": "tradicional",
+          "f": 323
+        }
+      ],
+      "texto": "la búsqueda tradicional"
+    },
+    {
+      "inicio": 337,
+      "fin": 365,
+      "palabras": [
+        {
+          "t": "no",
+          "f": 338
+        },
+        {
+          "t": "encuentra",
+          "f": 341
+        },
+        {
+          "t": "nada.",
+          "f": 352
+        }
+      ],
+      "texto": "no encuentra nada."
+    },
+    {
+      "inicio": 386,
+      "fin": 408,
+      "palabras": [
+        {
+          "t": "Aquí",
+          "f": 387
+        },
+        {
+          "t": "entra",
+          "f": 393
+        },
+        {
+          "t": "la",
+          "f": 400
+        },
+        {
+          "t": "Base",
+          "f": 403
+        }
+      ],
+      "texto": "Aquí entra la Base"
+    },
+    {
+      "inicio": 409,
+      "fin": 431,
+      "palabras": [
+        {
+          "t": "de",
+          "f": 410
+        },
+        {
+          "t": "Datos",
+          "f": 414
+        },
+        {
+          "t": "Vectorial.",
+          "f": 420
+        }
+      ],
+      "texto": "de Datos Vectorial."
+    },
+    {
+      "inicio": 432,
+      "fin": 484,
+      "palabras": [
+        {
+          "t": "Primero,",
+          "f": 433
+        },
+        {
+          "t": "la",
+          "f": 466
+        },
+        {
+          "t": "consulta",
+          "f": 469
+        },
+        {
+          "t": "llega",
+          "f": 479
+        }
+      ],
+      "texto": "Primero, la consulta llega"
+    },
+    {
+      "inicio": 485,
+      "fin": 522,
+      "palabras": [
+        {
+          "t": "al",
+          "f": 486
+        },
+        {
+          "t": "Motor",
+          "f": 490
+        },
+        {
+          "t": "de",
+          "f": 496
+        },
+        {
+          "t": "Embeddings.",
+          "f": 500
+        }
+      ],
+      "texto": "al Motor de Embeddings."
+    },
+    {
+      "inicio": 542,
+      "fin": 571,
+      "palabras": [
+        {
+          "t": "Este",
+          "f": 543
+        },
+        {
+          "t": "motor",
+          "f": 549
+        },
+        {
+          "t": "no",
+          "f": 556
+        },
+        {
+          "t": "lee",
+          "f": 560
+        },
+        {
+          "t": "letras,",
+          "f": 563
+        }
+      ],
+      "texto": "Este motor no lee letras,"
+    },
+    {
+      "inicio": 572,
+      "fin": 597,
+      "palabras": [
+        {
+          "t": "lee",
+          "f": 573
+        },
+        {
+          "t": "conceptos.",
+          "f": 586
+        }
+      ],
+      "texto": "lee conceptos."
+    },
+    {
+      "inicio": 598,
+      "fin": 648,
+      "palabras": [
+        {
+          "t": "Traduce",
+          "f": 599
+        },
+        {
+          "t": "el",
+          "f": 622
+        },
+        {
+          "t": "significado",
+          "f": 626
+        },
+        {
+          "t": "real",
+          "f": 643
+        },
+        {
+          "t": "a",
+          "f": 646
+        }
+      ],
+      "texto": "Traduce el significado real a"
+    },
+    {
+      "inicio": 649,
+      "fin": 706,
+      "palabras": [
+        {
+          "t": "coordenadas",
+          "f": 650
+        },
+        {
+          "t": "matemáticas",
+          "f": 663
+        },
+        {
+          "t": "exactas.",
+          "f": 680
+        }
+      ],
+      "texto": "coordenadas matemáticas exactas."
+    },
+    {
+      "inicio": 727,
+      "fin": 760,
+      "palabras": [
+        {
+          "t": "Estas",
+          "f": 728
+        },
+        {
+          "t": "coordenadas",
+          "f": 735
+        },
+        {
+          "t": "viajan",
+          "f": 750
+        },
+        {
+          "t": "a",
+          "f": 758
+        }
+      ],
+      "texto": "Estas coordenadas viajan a"
+    },
+    {
+      "inicio": 761,
+      "fin": 804,
+      "palabras": [
+        {
+          "t": "una",
+          "f": 762
+        },
+        {
+          "t": "Cámara",
+          "f": 769
+        },
+        {
+          "t": "Vectorial",
+          "f": 781
+        },
+        {
+          "t": "3D,",
+          "f": 792
+        }
+      ],
+      "texto": "una Cámara Vectorial 3D,"
+    },
+    {
+      "inicio": 805,
+      "fin": 843,
+      "palabras": [
+        {
+          "t": "un",
+          "f": 806
+        },
+        {
+          "t": "mapa",
+          "f": 822
+        },
+        {
+          "t": "espacial",
+          "f": 830
+        },
+        {
+          "t": "de",
+          "f": 841
+        }
+      ],
+      "texto": "un mapa espacial de"
+    },
+    {
+      "inicio": 844,
+      "fin": 887,
+      "palabras": [
+        {
+          "t": "todo",
+          "f": 845
+        },
+        {
+          "t": "tu",
+          "f": 856
+        },
+        {
+          "t": "conocimiento.",
+          "f": 859
+        }
+      ],
+      "texto": "todo tu conocimiento."
+    },
+    {
+      "inicio": 908,
+      "fin": 950,
+      "palabras": [
+        {
+          "t": "Aquí,",
+          "f": 909
+        },
+        {
+          "t": "las",
+          "f": 927
+        },
+        {
+          "t": "ideas",
+          "f": 930
+        },
+        {
+          "t": "similares",
+          "f": 938
+        }
+      ],
+      "texto": "Aquí, las ideas similares"
+    },
+    {
+      "inicio": 951,
+      "fin": 1000,
+      "palabras": [
+        {
+          "t": "se",
+          "f": 952
+        },
+        {
+          "t": "agrupan",
+          "f": 956
+        },
+        {
+          "t": "en",
+          "f": 967
+        },
+        {
+          "t": "clústeres.",
+          "f": 971
+        }
+      ],
+      "texto": "se agrupan en clústeres."
+    },
+    {
+      "inicio": 1001,
+      "fin": 1036,
+      "palabras": [
+        {
+          "t": "'Pantalla",
+          "f": 1002
+        },
+        {
+          "t": "rota'",
+          "f": 1013
+        },
+        {
+          "t": "y",
+          "f": 1023
+        },
+        {
+          "t": "'display",
+          "f": 1027
+        }
+      ],
+      "texto": "'Pantalla rota' y 'display"
+    },
+    {
+      "inicio": 1037,
+      "fin": 1094,
+      "palabras": [
+        {
+          "t": "dañado'",
+          "f": 1038
+        },
+        {
+          "t": "acaban",
+          "f": 1049
+        },
+        {
+          "t": "en",
+          "f": 1065
+        },
+        {
+          "t": "el",
+          "f": 1068
+        },
+        {
+          "t": "mismo",
+          "f": 1072
+        },
+        {
+          "t": "lugar.",
+          "f": 1079
+        }
+      ],
+      "texto": "dañado' acaban en el mismo lugar."
+    },
+    {
+      "inicio": 1115,
+      "fin": 1160,
+      "palabras": [
+        {
+          "t": "El",
+          "f": 1116
+        },
+        {
+          "t": "sistema",
+          "f": 1119
+        },
+        {
+          "t": "encuentra",
+          "f": 1131
+        },
+        {
+          "t": "el",
+          "f": 1143
+        },
+        {
+          "t": "documento",
+          "f": 1147
+        }
+      ],
+      "texto": "El sistema encuentra el documento"
+    },
+    {
+      "inicio": 1161,
+      "fin": 1210,
+      "palabras": [
+        {
+          "t": "más",
+          "f": 1162
+        },
+        {
+          "t": "cercano",
+          "f": 1166
+        },
+        {
+          "t": "al",
+          "f": 1178
+        },
+        {
+          "t": "instante.",
+          "f": 1181
+        }
+      ],
+      "texto": "más cercano al instante."
+    },
+    {
+      "inicio": 1211,
+      "fin": 1237,
+      "palabras": [
+        {
+          "t": "Busca",
+          "f": 1212
+        },
+        {
+          "t": "por",
+          "f": 1220
+        },
+        {
+          "t": "contexto,",
+          "f": 1224
+        }
+      ],
+      "texto": "Busca por contexto,"
+    },
+    {
+      "inicio": 1238,
+      "fin": 1296,
+      "palabras": [
+        {
+          "t": "no",
+          "f": 1239
+        },
+        {
+          "t": "por",
+          "f": 1251
+        },
+        {
+          "t": "coincidencias",
+          "f": 1255
+        },
+        {
+          "t": "exactas.",
+          "f": 1271
+        }
+      ],
+      "texto": "no por coincidencias exactas."
+    },
+    {
+      "inicio": 1317,
+      "fin": 1343,
+      "palabras": [
+        {
+          "t": "Esto",
+          "f": 1318
+        },
+        {
+          "t": "también",
+          "f": 1325
+        },
+        {
+          "t": "detecta",
+          "f": 1333
+        }
+      ],
+      "texto": "Esto también detecta"
+    },
+    {
+      "inicio": 1344,
+      "fin": 1387,
+      "palabras": [
+        {
+          "t": "duplicados",
+          "f": 1345
+        },
+        {
+          "t": "ocultos.",
+          "f": 1360
+        }
+      ],
+      "texto": "duplicados ocultos."
+    },
+    {
+      "inicio": 1388,
+      "fin": 1410,
+      "palabras": [
+        {
+          "t": "Diez",
+          "f": 1389
+        },
+        {
+          "t": "quejas",
+          "f": 1393
+        },
+        {
+          "t": "escritas",
+          "f": 1401
+        }
+      ],
+      "texto": "Diez quejas escritas"
+    },
+    {
+      "inicio": 1411,
+      "fin": 1450,
+      "palabras": [
+        {
+          "t": "diferente",
+          "f": 1412
+        },
+        {
+          "t": "aterrizan",
+          "f": 1428
+        },
+        {
+          "t": "en",
+          "f": 1448
+        }
+      ],
+      "texto": "diferente aterrizan en"
+    },
+    {
+      "inicio": 1451,
+      "fin": 1496,
+      "palabras": [
+        {
+          "t": "el",
+          "f": 1452
+        },
+        {
+          "t": "mismo",
+          "f": 1456
+        },
+        {
+          "t": "punto",
+          "f": 1464
+        },
+        {
+          "t": "exacto.",
+          "f": 1472
+        }
+      ],
+      "texto": "el mismo punto exacto."
+    },
+    {
+      "inicio": 1517,
+      "fin": 1565,
+      "palabras": [
+        {
+          "t": "Pero,",
+          "f": 1518
+        },
+        {
+          "t": "¿qué",
+          "f": 1528
+        },
+        {
+          "t": "pasa",
+          "f": 1541
+        },
+        {
+          "t": "si",
+          "f": 1548
+        },
+        {
+          "t": "la",
+          "f": 1552
+        },
+        {
+          "t": "consulta",
+          "f": 1555
+        }
+      ],
+      "texto": "Pero, ¿qué pasa si la consulta"
+    },
+    {
+      "inicio": 1566,
+      "fin": 1606,
+      "palabras": [
+        {
+          "t": "no",
+          "f": 1567
+        },
+        {
+          "t": "tiene",
+          "f": 1570
+        },
+        {
+          "t": "sentido",
+          "f": 1578
+        },
+        {
+          "t": "o",
+          "f": 1589
+        },
+        {
+          "t": "el",
+          "f": 1592
+        }
+      ],
+      "texto": "no tiene sentido o el"
+    },
+    {
+      "inicio": 1607,
+      "fin": 1653,
+      "palabras": [
+        {
+          "t": "usuario",
+          "f": 1608
+        },
+        {
+          "t": "no",
+          "f": 1619
+        },
+        {
+          "t": "tiene",
+          "f": 1623
+        },
+        {
+          "t": "permisos?",
+          "f": 1630
+        }
+      ],
+      "texto": "usuario no tiene permisos?"
+    },
+    {
+      "inicio": 1674,
+      "fin": 1695,
+      "palabras": [
+        {
+          "t": "Un",
+          "f": 1675
+        },
+        {
+          "t": "Filtro",
+          "f": 1678
+        },
+        {
+          "t": "de",
+          "f": 1686
+        },
+        {
+          "t": "Umbral",
+          "f": 1689
+        }
+      ],
+      "texto": "Un Filtro de Umbral"
+    },
+    {
+      "inicio": 1696,
+      "fin": 1723,
+      "palabras": [
+        {
+          "t": "mide",
+          "f": 1697
+        },
+        {
+          "t": "la",
+          "f": 1707
+        },
+        {
+          "t": "distancia.",
+          "f": 1711
+        }
+      ],
+      "texto": "mide la distancia."
+    },
+    {
+      "inicio": 1724,
+      "fin": 1765,
+      "palabras": [
+        {
+          "t": "Si",
+          "f": 1725
+        },
+        {
+          "t": "está",
+          "f": 1728
+        },
+        {
+          "t": "fuera",
+          "f": 1746
+        },
+        {
+          "t": "de",
+          "f": 1753
+        },
+        {
+          "t": "tema,",
+          "f": 1757
+        }
+      ],
+      "texto": "Si está fuera de tema,"
+    },
+    {
+      "inicio": 1766,
+      "fin": 1822,
+      "palabras": [
+        {
+          "t": "bloquea",
+          "f": 1767
+        },
+        {
+          "t": "la",
+          "f": 1780
+        },
+        {
+          "t": "petición",
+          "f": 1784
+        },
+        {
+          "t": "de",
+          "f": 1795
+        },
+        {
+          "t": "inmediato.",
+          "f": 1799
+        }
+      ],
+      "texto": "bloquea la petición de inmediato."
+    },
+    {
+      "inicio": 1843,
+      "fin": 1883,
+      "palabras": [
+        {
+          "t": "Esto",
+          "f": 1844
+        },
+        {
+          "t": "frena",
+          "f": 1851
+        },
+        {
+          "t": "respuestas",
+          "f": 1859
+        },
+        {
+          "t": "inventadas",
+          "f": 1870
+        }
+      ],
+      "texto": "Esto frena respuestas inventadas"
+    },
+    {
+      "inicio": 1884,
+      "fin": 1925,
+      "palabras": [
+        {
+          "t": "y",
+          "f": 1885
+        },
+        {
+          "t": "ahorra",
+          "f": 1889
+        },
+        {
+          "t": "dinero",
+          "f": 1904
+        },
+        {
+          "t": "antes",
+          "f": 1915
+        },
+        {
+          "t": "de",
+          "f": 1923
+        }
+      ],
+      "texto": "y ahorra dinero antes de"
+    },
+    {
+      "inicio": 1926,
+      "fin": 1969,
+      "palabras": [
+        {
+          "t": "siquiera",
+          "f": 1927
+        },
+        {
+          "t": "llamar",
+          "f": 1941
+        },
+        {
+          "t": "a",
+          "f": 1949
+        },
+        {
+          "t": "tu",
+          "f": 1952
+        },
+        {
+          "t": "costosa",
+          "f": 1956
+        }
+      ],
+      "texto": "siquiera llamar a tu costosa"
+    },
+    {
+      "inicio": 1970,
+      "fin": 2013,
+      "palabras": [
+        {
+          "t": "Inteligencia",
+          "f": 1971
+        },
+        {
+          "t": "Artificial.",
+          "f": 1989
+        }
+      ],
+      "texto": "Inteligencia Artificial."
+    },
+    {
+      "inicio": 2035,
+      "fin": 2077,
+      "palabras": [
+        {
+          "t": "Finalmente,",
+          "f": 2036
+        },
+        {
+          "t": "solo",
+          "f": 2057
+        },
+        {
+          "t": "la",
+          "f": 2064
+        },
+        {
+          "t": "solución",
+          "f": 2068
+        }
+      ],
+      "texto": "Finalmente, solo la solución"
+    },
+    {
+      "inicio": 2078,
+      "fin": 2127,
+      "palabras": [
+        {
+          "t": "correcta",
+          "f": 2079
+        },
+        {
+          "t": "y",
+          "f": 2089
+        },
+        {
+          "t": "verificada",
+          "f": 2096
+        },
+        {
+          "t": "llega",
+          "f": 2114
+        }
+      ],
+      "texto": "correcta y verificada llega"
+    },
+    {
+      "inicio": 2128,
+      "fin": 2174,
+      "palabras": [
+        {
+          "t": "a",
+          "f": 2129
+        },
+        {
+          "t": "la",
+          "f": 2133
+        },
+        {
+          "t": "consola",
+          "f": 2137
+        },
+        {
+          "t": "de",
+          "f": 2148
+        },
+        {
+          "t": "tu",
+          "f": 2151
+        },
+        {
+          "t": "agente.",
+          "f": 2155
+        }
+      ],
+      "texto": "a la consola de tu agente."
+    },
+    {
+      "inicio": 2195,
+      "fin": 2219,
+      "palabras": [
+        {
+          "t": "Obtienes",
+          "f": 2196
+        },
+        {
+          "t": "la",
+          "f": 2208
+        },
+        {
+          "t": "respuesta",
+          "f": 2211
+        }
+      ],
+      "texto": "Obtienes la respuesta"
+    },
+    {
+      "inicio": 2220,
+      "fin": 2262,
+      "palabras": [
+        {
+          "t": "relevante",
+          "f": 2221
+        },
+        {
+          "t": "en",
+          "f": 2234
+        },
+        {
+          "t": "milisegundos,",
+          "f": 2237
+        }
+      ],
+      "texto": "relevante en milisegundos,"
+    },
+    {
+      "inicio": 2263,
+      "fin": 2291,
+      "palabras": [
+        {
+          "t": "sin",
+          "f": 2264
+        },
+        {
+          "t": "jugar",
+          "f": 2267
+        },
+        {
+          "t": "a",
+          "f": 2274
+        },
+        {
+          "t": "adivinar",
+          "f": 2277
+        },
+        {
+          "t": "las",
+          "f": 2290
+        }
+      ],
+      "texto": "sin jugar a adivinar las"
+    },
+    {
+      "inicio": 2292,
+      "fin": 2330,
+      "palabras": [
+        {
+          "t": "palabras",
+          "f": 2293
+        },
+        {
+          "t": "clave",
+          "f": 2303
+        },
+        {
+          "t": "del",
+          "f": 2312
+        },
+        {
+          "t": "manual.",
+          "f": 2315
+        }
+      ],
+      "texto": "palabras clave del manual."
+    },
+    {
+      "inicio": 2364,
+      "fin": 2403,
+      "palabras": [
+        {
+          "t": "Deja",
+          "f": 2365
+        },
+        {
+          "t": "atrás",
+          "f": 2373
+        },
+        {
+          "t": "el",
+          "f": 2381
+        },
+        {
+          "t": "'Control",
+          "f": 2385
+        },
+        {
+          "t": "F'.",
+          "f": 2393
+        }
+      ],
+      "texto": "Deja atrás el 'Control F'."
+    },
+    {
+      "inicio": 2404,
+      "fin": 2454,
+      "palabras": [
+        {
+          "t": "Busca",
+          "f": 2405
+        },
+        {
+          "t": "por",
+          "f": 2427
+        },
+        {
+          "t": "significado",
+          "f": 2431
+        },
+        {
+          "t": "y",
+          "f": 2451
+        }
+      ],
+      "texto": "Busca por significado y"
+    },
+    {
+      "inicio": 2455,
+      "fin": 2492,
+      "palabras": [
+        {
+          "t": "resuelve",
+          "f": 2456
+        },
+        {
+          "t": "los",
+          "f": 2474
+        },
+        {
+          "t": "problemas",
+          "f": 2478
+        },
+        {
+          "t": "de",
+          "f": 2490
+        }
+      ],
+      "texto": "resuelve los problemas de"
+    },
+    {
+      "inicio": 2493,
+      "fin": 2536,
+      "palabras": [
+        {
+          "t": "tus",
+          "f": 2494
+        },
+        {
+          "t": "clientes",
+          "f": 2498
+        },
+        {
+          "t": "a",
+          "f": 2506
+        },
+        {
+          "t": "la",
+          "f": 2510
+        },
+        {
+          "t": "primera.",
+          "f": 2514
+        }
+      ],
+      "texto": "tus clientes a la primera."
+    }
+  ]
+}

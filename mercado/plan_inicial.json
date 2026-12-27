@@ -1,0 +1,35 @@
+{
+ "_que": "Primera investigacion (2026-12-12): como busca la gente el servicio, cuanto interes hay en la formacion virtual y en que temas, quien se anuncia ya en Google y que completa Google al escribir. 26 busquedas de SerpApi.",
+ "consultas": [
+  {"tipo": "tendencias", "q": "video animado,animación 3d,video explicativo,motion graphics,animación 2d", "geo": "CO"},
+  {"tipo": "tendencias", "q": "video animado,animación 3d,video explicativo,motion graphics,animación 2d", "geo": "MX"},
+  {"tipo": "tendencias", "q": "video animado,animación 3d,video explicativo,motion graphics,animación 2d", "geo": "ES"},
+  {"tipo": "tendencias", "q": "capacitación virtual,curso virtual,e-learning,video educativo,microlearning", "geo": "CO"},
+  {"tipo": "tendencias", "q": "capacitación virtual,curso virtual,e-learning,video educativo,microlearning", "geo": "MX"},
+  {"tipo": "tendencias", "q": "curso de ciberseguridad,curso sst,curso de inteligencia artificial,curso de liderazgo,curso de excel", "geo": "CO"},
+  {"tipo": "tendencias", "q": "curso de ciberseguridad,curso sst,curso de inteligencia artificial,curso de liderazgo,curso de excel", "geo": "MX"},
+
+  {"tipo": "relacionadas", "q": "video animado", "geo": "CO"},
+  {"tipo": "relacionadas", "q": "video animado", "geo": "MX"},
+  {"tipo": "relacionadas", "q": "animación 3d", "geo": "CO"},
+  {"tipo": "relacionadas", "q": "video explicativo", "geo": "MX"},
+  {"tipo": "relacionadas", "q": "capacitación virtual", "geo": "CO"},
+
+  {"tipo": "regiones", "q": "video animado", "geo": "CO"},
+  {"tipo": "regiones", "q": "capacitación virtual", "geo": "CO"},
+
+  {"tipo": "anuncios", "q": "video animado para empresas", "pais": "co"},
+  {"tipo": "anuncios", "q": "video animado para empresas", "pais": "mx"},
+  {"tipo": "anuncios", "q": "productora de videos animados", "pais": "co"},
+  {"tipo": "anuncios", "q": "video explicativo animado", "pais": "mx"},
+  {"tipo": "anuncios", "q": "videos de capacitación para empresas", "pais": "co"},
+  {"tipo": "anuncios", "q": "videos de capacitación para empresas", "pais": "mx"},
+  {"tipo": "anuncios", "q": "animación 3d para empresas", "pais": "co"},
+  {"tipo": "anuncios", "q": "curso de ciberseguridad para empleados", "pais": "co"},
+
+  {"tipo": "autocompletar", "q": "video animado para", "pais": "co"},
+  {"tipo": "autocompletar", "q": "video animado para", "pais": "mx"},
+  {"tipo": "autocompletar", "q": "videos de capacitación", "pais": "co"},
+  {"tipo": "autocompletar", "q": "animación 3d para", "pais": "co"}
+ ]
+}

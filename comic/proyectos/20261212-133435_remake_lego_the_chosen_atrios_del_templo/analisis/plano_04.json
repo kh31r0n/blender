@@ -1,0 +1,299 @@
+{
+  "n": 4,
+  "tipo": "conjunto",
+  "angulo": "normal",
+  "altura": "ojos",
+  "lente": "normal",
+  "movimiento": "fijo",
+  "intensidad": "nula",
+  "profundidad_campo": "media",
+  "contra_hombro": "",
+  "multitud": "densa",
+  "fondo": [
+    "muro",
+    "multitud",
+    "puerta"
+  ],
+  "personajes": [
+    {
+      "id": "jesus",
+      "en_foco": true,
+      "cara_inicio": [
+        150,
+        350,
+        450,
+        510
+      ],
+      "cara_mitad": [],
+      "cara_final": [
+        140,
+        440,
+        340,
+        550
+      ],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "alegre",
+      "acciones": [
+        {
+          "accion": "reir",
+          "inicio": 0.0,
+          "fin": 1.0,
+          "hacia": "camara"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 0.99,
+          "fin": 2.13,
+          "hacia": "camara"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 2.13,
+          "fin": 9.63,
+          "hacia": "camara"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 9.63,
+          "fin": 11.05,
+          "hacia": "derecha"
+        }
+      ]
+    },
+    {
+      "id": "hombre_tunica_rayas",
+      "en_foco": false,
+      "cara_inicio": [
+        0,
+        0,
+        400,
+        250
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "jesus",
+      "emocion": "alegre",
+      "acciones": [
+        {
+          "accion": "reir",
+          "inicio": 0.0,
+          "fin": 1.0,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 1.0,
+          "fin": 11.43,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "hombre_pelo_rizado",
+      "en_foco": true,
+      "cara_inicio": [
+        130,
+        730,
+        450,
+        930
+      ],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "jesus",
+      "emocion": "alegre",
+      "acciones": [
+        {
+          "accion": "reir",
+          "inicio": 0.0,
+          "fin": 1.0,
+          "hacia": "jesus"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 1.0,
+          "fin": 11.43,
+          "hacia": "jesus"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_principal",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 2.87,
+          "hacia": "camara"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 2.87,
+          "fin": 4.47,
+          "hacia": "camara"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 4.47,
+          "fin": 11.43,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "fariseo_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "frente",
+      "mira": "camara",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 11.43,
+          "hacia": "camara"
+        }
+      ]
+    },
+    {
+      "id": "hombre_barba_gris",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        140,
+        250,
+        500,
+        400
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_derecha",
+      "mira": "derecha",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "quieto",
+          "inicio": 0.0,
+          "fin": 4.47,
+          "hacia": "derecha"
+        },
+        {
+          "accion": "hablar",
+          "inicio": 4.47,
+          "fin": 7.65,
+          "hacia": "derecha"
+        },
+        {
+          "accion": "quieto",
+          "inicio": 7.65,
+          "fin": 11.43,
+          "hacia": "derecha"
+        }
+      ]
+    },
+    {
+      "id": "mujer_panuelo_naranja",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        120,
+        600,
+        450,
+        750
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "hombre_barba_gris",
+      "emocion": "alegre",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 11.43,
+          "hacia": "hombre_barba_gris"
+        }
+      ]
+    },
+    {
+      "id": "joven_tunica_amarilla",
+      "en_foco": true,
+      "cara_inicio": [],
+      "cara_mitad": [
+        270,
+        810,
+        600,
+        950
+      ],
+      "cara_final": [],
+      "cuerpo_visible": "busto",
+      "orientacion": "tres_cuartos_izquierda",
+      "mira": "izquierda",
+      "emocion": "neutral",
+      "acciones": [
+        {
+          "accion": "escuchar",
+          "inicio": 0.0,
+          "fin": 11.43,
+          "hacia": "izquierda"
+        }
+      ]
+    }
+  ],
+  "frases": [
+    {
+      "i": 2,
+      "quien": "multitud",
+      "emocion": "alegre"
+    },
+    {
+      "i": 3,
+      "quien": "jesus",
+      "emocion": "alegre"
+    },
+    {
+      "i": 4,
+      "quien": "fariseo_principal",
+      "emocion": "neutral"
+    },
+    {
+      "i": 5,
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 6,
+      "quien": "hombre_barba_gris",
+      "emocion": "neutral"
+    },
+    {
+      "i": 7,
+      "quien": "multitud",
+      "emocion": "alegre"
+    },
+    {
+      "i": 8,
+      "quien": "jesus",
+      "emocion": "neutral"
+    }
+  ],
+  "descripcion": "Secuencia de cortes donde Jesús ríe con sus discípulos, los fariseos hacen una pregunta, un hombre en la multitud comenta sobre la parábola de los talentos y Jesús responde rodeado de gente.",
+  "_reparto": "a4933387ba79"
+}

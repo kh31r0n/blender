@@ -1,0 +1,7 @@
+{
+  "nombre": "Antagonista calvo",
+  "descripcion": "El antagonista sin pelo ni barba, como en la segunda fila de la hoja de modelo",
+  "cara": "antagonista", "peinado": "calvo", "barba": false,
+  "colores": {"piel": "Piel clara", "iris": "Azul hielo", "pelo": "Pelo negro", "traje": "Paño vino", "camisa": "Algodón blanco", "corbata": "Seda vino", "metal": "Acero", "boton": "Paño vino", "panuelo": "Algodón blanco", "cuero": "Cuero negro"},
+  "sin": []
+}

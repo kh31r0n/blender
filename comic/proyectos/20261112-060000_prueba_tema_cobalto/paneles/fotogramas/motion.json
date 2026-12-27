@@ -1,0 +1,909 @@
+{
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 24,
+  "frames": 2275,
+  "orientacion": "vertical",
+  "banda": {
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 768
+  },
+  "paleta": {
+    "fondo": "#F3F6FB",
+    "texto": "#1B2232",
+    "bueno": "#1F4FD6",
+    "problema": "#E5484D",
+    "espera": "#FF8A3D",
+    "neutro": "#1B2232",
+    "tenue": "#C9D4E6",
+    "acento": "#2F6BEA"
+  },
+  "icono_flujo": "sobre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 2274,
+      "entra": true,
+      "sale": false
+    }
+  ],
+  "paneles": [
+    {
+      "escena": 1,
+      "inicio": 0,
+      "fin": 152,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿Pierdes",
+            "f": 28,
+            "clave": false
+          },
+          {
+            "t": "horas",
+            "f": 37,
+            "clave": true
+          },
+          {
+            "t": "en",
+            "f": 40,
+            "clave": false
+          },
+          {
+            "t": "dudas",
+            "f": 78,
+            "clave": false
+          },
+          {
+            "t": "internas?",
+            "f": 87,
+            "clave": false
+          }
+        ],
+        "color": "problema",
+        "bloque": true,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Dudas Nómina",
+        "valor": "120/día",
+        "hasta": "",
+        "color": "problema",
+        "f": 34,
+        "f_accion": 78,
+        "valor_num": {
+          "pre": "",
+          "v": 120.0,
+          "suf": "/día",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 1,
+        "hechos": [],
+        "rapido": false
+      },
+      "pieza": "term_pantalla"
+    },
+    {
+      "escena": 2,
+      "inicio": 153,
+      "fin": 317,
+      "titular": {
+        "palabras": [
+          {
+            "t": "¿ES",
+            "f": 237,
+            "clave": false
+          },
+          {
+            "t": "SEGURO",
+            "f": 259,
+            "clave": true
+          },
+          {
+            "t": "PARA",
+            "f": 268,
+            "clave": false
+          },
+          {
+            "t": "LOS",
+            "f": 273,
+            "clave": false
+          },
+          {
+            "t": "DATOS?",
+            "f": 276,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 194,
+        "f_accion": 202,
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 2,
+        "rapido": false,
+        "hechos": [
+          1
+        ]
+      },
+      "cinta": null,
+      "pieza": "dlp_caja"
+    },
+    {
+      "escena": 3,
+      "inicio": 318,
+      "fin": 495,
+      "titular": {
+        "palabras": [
+          {
+            "t": "BLOQUEA",
+            "f": 418,
+            "clave": true
+          },
+          {
+            "t": "DATOS",
+            "f": 426,
+            "clave": false
+          },
+          {
+            "t": "CONFIDENCIALES",
+            "f": 433,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "0%",
+        "etiqueta": "Riesgo Fuga",
+        "color": "bueno",
+        "f": 362,
+        "f_accion": 370,
+        "valor_num": {
+          "pre": "",
+          "v": 0.0,
+          "suf": "%",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 2,
+        "hechos": [
+          1,
+          2
+        ],
+        "rapido": false
+      },
+      "pieza": "dlp_barra"
+    },
+    {
+      "escena": 4,
+      "inicio": 496,
+      "fin": 646,
+      "titular": {
+        "palabras": [
+          {
+            "t": "NO",
+            "f": 598,
+            "clave": false
+          },
+          {
+            "t": "TIENE",
+            "f": 601,
+            "clave": false
+          },
+          {
+            "t": "MEMORIA",
+            "f": 608,
+            "clave": true
+          },
+          {
+            "t": "PROPIA",
+            "f": 618,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 533,
+        "f_accion": 541,
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 3,
+        "rapido": false,
+        "hechos": [
+          1,
+          2
+        ]
+      },
+      "cinta": null,
+      "pieza": "ctx_bandeja"
+    },
+    {
+      "escena": 5,
+      "inicio": 647,
+      "fin": 802,
+      "titular": {
+        "palabras": [
+          {
+            "t": "INYECTAMOS",
+            "f": 669,
+            "clave": false
+          },
+          {
+            "t": "LAS",
+            "f": 686,
+            "clave": false
+          },
+          {
+            "t": "REGLAS",
+            "f": 689,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 696,
+            "clave": false
+          },
+          {
+            "t": "NEGOCIO",
+            "f": 700,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "reglas-negocio.json",
+        "items": [
+          {
+            "etiqueta": "rol",
+            "valor": "asistente-rrhh",
+            "color": "neutro",
+            "puntos": []
+          },
+          {
+            "etiqueta": "tono",
+            "valor": "formal",
+            "color": "neutro",
+            "puntos": []
+          }
+        ],
+        "f": 675,
+        "f_accion": 683
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "ficha_reglas"
+    },
+    {
+      "escena": 6,
+      "inicio": 803,
+      "fin": 983,
+      "titular": {
+        "palabras": [
+          {
+            "t": "REDUCE",
+            "f": 909,
+            "clave": true
+          },
+          {
+            "t": "DRÁSTICAMENTE",
+            "f": 927,
+            "clave": false
+          },
+          {
+            "t": "TU",
+            "f": 945,
+            "clave": false
+          },
+          {
+            "t": "FACTURA",
+            "f": 949,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Coste Tokens",
+        "valor": "-60%",
+        "hasta": "",
+        "color": "bueno",
+        "f": 848,
+        "f_accion": 856,
+        "valor_num": {
+          "pre": "",
+          "v": -60.0,
+          "suf": "%",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "ctx_db"
+    },
+    {
+      "escena": 7,
+      "inicio": 984,
+      "fin": 1151,
+      "titular": {
+        "palabras": [
+          {
+            "t": "AÑADIMOS",
+            "f": 1020,
+            "clave": false
+          },
+          {
+            "t": "LA",
+            "f": 1033,
+            "clave": false
+          },
+          {
+            "t": "NUEVA",
+            "f": 1037,
+            "clave": true
+          },
+          {
+            "t": "CONSULTA",
+            "f": 1043,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "tarjeta",
+        "titulo": "consulta-actual.json",
+        "items": [
+          {
+            "etiqueta": "tema",
+            "valor": "vacaciones",
+            "color": "espera",
+            "puntos": []
+          },
+          {
+            "etiqueta": "dias",
+            "valor": "15",
+            "color": "espera",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 15.0,
+              "suf": "",
+              "dec": 0
+            }
+          }
+        ],
+        "f": 1025,
+        "f_accion": 1033
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 3,
+        "hechos": [
+          1,
+          2,
+          3
+        ],
+        "rapido": false
+      },
+      "pieza": "ficha_pregunta"
+    },
+    {
+      "escena": 8,
+      "inicio": 1152,
+      "fin": 1295,
+      "titular": {
+        "palabras": [
+          {
+            "t": "VIAJA",
+            "f": 1177,
+            "clave": false
+          },
+          {
+            "t": "AL",
+            "f": 1185,
+            "clave": false
+          },
+          {
+            "t": "MOTOR",
+            "f": 1189,
+            "clave": true
+          },
+          {
+            "t": "CENTRAL",
+            "f": 1197,
+            "clave": true
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1183,
+        "f_accion": 1191,
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 4,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cinta": null,
+      "pieza": "llm_esfera"
+    },
+    {
+      "escena": 9,
+      "inicio": 1296,
+      "fin": 1461,
+      "titular": {
+        "palabras": [
+          {
+            "t": "ANALIZA",
+            "f": 1337,
+            "clave": true
+          },
+          {
+            "t": "TODO",
+            "f": 1353,
+            "clave": false
+          },
+          {
+            "t": "EL",
+            "f": 1362,
+            "clave": false
+          },
+          {
+            "t": "CONTEXTO",
+            "f": 1365,
+            "clave": true
+          }
+        ],
+        "color": "neutro",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1337,
+        "f_accion": 1345
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "llm_esfera"
+    },
+    {
+      "escena": 10,
+      "inicio": 1462,
+      "fin": 1617,
+      "titular": {
+        "palabras": [
+          {
+            "t": "SIN",
+            "f": 1570,
+            "clave": true
+          },
+          {
+            "t": "COSTES",
+            "f": 1573,
+            "clave": true
+          },
+          {
+            "t": "POR",
+            "f": 1581,
+            "clave": false
+          },
+          {
+            "t": "HORAS",
+            "f": 1585,
+            "clave": false
+          },
+          {
+            "t": "EXTRA",
+            "f": 1592,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "contador",
+        "etiqueta": "Tiempo",
+        "valor": "0,8 s",
+        "hasta": "",
+        "color": "espera",
+        "f": 1500,
+        "f_accion": 1508,
+        "valor_num": {
+          "pre": "",
+          "v": 0.8,
+          "suf": " s",
+          "dec": 1
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 4,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rapido": false
+      },
+      "pieza": "llm_esfera"
+    },
+    {
+      "escena": 11,
+      "inicio": 1618,
+      "fin": 1761,
+      "titular": {
+        "palabras": [
+          {
+            "t": "VERIFICADOR",
+            "f": 1680,
+            "clave": true
+          },
+          {
+            "t": "DE",
+            "f": 1696,
+            "clave": false
+          },
+          {
+            "t": "POLÍTICAS",
+            "f": 1699,
+            "clave": true
+          },
+          {
+            "t": "CORPORATIVAS",
+            "f": 1712,
+            "clave": false
+          }
+        ],
+        "color": "espera",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "pasos",
+        "f": 1653,
+        "f_accion": 1661,
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 5,
+        "rapido": false,
+        "hechos": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "cinta": null,
+      "pieza": "chk_server"
+    },
+    {
+      "escena": 12,
+      "inicio": 1762,
+      "fin": 1905,
+      "titular": {
+        "palabras": [
+          {
+            "t": "CERO",
+            "f": 1839,
+            "clave": true
+          },
+          {
+            "t": "ALUCINACIONES",
+            "f": 1862,
+            "clave": true
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "medidor",
+        "valor": "100%",
+        "etiqueta": "Cumplimiento",
+        "color": "bueno",
+        "f": 1797,
+        "f_accion": 1805,
+        "valor_num": {
+          "pre": "",
+          "v": 100.0,
+          "suf": "%",
+          "dec": 0
+        }
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 5,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "chk_baliza"
+    },
+    {
+      "escena": 13,
+      "inicio": 1906,
+      "fin": 2082,
+      "titular": {
+        "palabras": [
+          {
+            "t": "EXPERIENCIA",
+            "f": 2017,
+            "clave": false
+          },
+          {
+            "t": "FLUIDA",
+            "f": 2032,
+            "clave": true
+          },
+          {
+            "t": "Y",
+            "f": 2040,
+            "clave": false
+          },
+          {
+            "t": "SIN",
+            "f": 2043,
+            "clave": true
+          },
+          {
+            "t": "ESPERAS",
+            "f": 2047,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": true
+      },
+      "visual": {
+        "tipo": "ninguno",
+        "f": 1950,
+        "f_accion": 1958
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 1,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": false
+      },
+      "pieza": "term_pantalla"
+    },
+    {
+      "escena": 14,
+      "inicio": 2083,
+      "fin": 2274,
+      "titular": {
+        "palabras": [
+          {
+            "t": "HUNDIENDO",
+            "f": 2196,
+            "clave": true
+          },
+          {
+            "t": "TU",
+            "f": 2207,
+            "clave": false
+          },
+          {
+            "t": "COSTE",
+            "f": 2210,
+            "clave": true
+          },
+          {
+            "t": "OPERATIVO",
+            "f": 2218,
+            "clave": false
+          }
+        ],
+        "color": "bueno",
+        "bloque": false,
+        "grande": false
+      },
+      "visual": {
+        "tipo": "barras",
+        "titulo": "Coste Operativo",
+        "resultado": "-90%",
+        "items": [
+          {
+            "etiqueta": "Humano",
+            "valor": "15",
+            "color": "espera",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 15.0,
+              "suf": "",
+              "dec": 0
+            }
+          },
+          {
+            "etiqueta": "IA Chat",
+            "valor": "1,5",
+            "color": "bueno",
+            "puntos": [],
+            "num": {
+              "pre": "",
+              "v": 1.5,
+              "suf": "",
+              "dec": 1
+            }
+          }
+        ],
+        "f": 2130,
+        "f_accion": 2138
+      },
+      "cinta": {
+        "pasos": [
+          "Consulta",
+          "Privacidad",
+          "Contexto",
+          "Procesado",
+          "Validación"
+        ],
+        "activo": 0,
+        "hechos": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rapido": true
+      },
+      "pieza": "term_pantalla"
+    }
+  ]
+}
